@@ -2,20 +2,6 @@
   "github_obhod": true,
   "opublikovannye": [
     {
-      "data": "2026-11-15T10:18:09Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261115/p5#a261115p5",
-      "vid": "dengi",
-      "zagolovok": "Nidus, делающая ИИ для производственных роботов оборонной промышленности США, привлекла $30 млн на пре-сид и сид"
-    },
-    {
-      "data": "2026-11-15T10:18:09Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261115/p3#a261115p3",
-      "vid": "dengi",
-      "zagolovok": "Nebuly, измеряющая бизнес-пользу ИИ-агентов, привлекла $21 млн в раунде A"
-    },
-    {
       "data": "2026-11-16T02:17:57Z",
       "oboroty": false,
       "url": "https://x.com/Alibaba_Qwen/status/2122148127520289151",
@@ -1673,10 +1659,17 @@
       "url": "https://github.com/anthropics/claude-code/issues/3433",
       "vid": "github",
       "zagolovok": "Claude Code не подключается к удалённому серверу MCP от GitHub через OAuth: команда объяснила обходные пути"
+    },
+    {
+      "data": "2026-11-29T18:17:33Z",
+      "oboroty": false,
+      "url": "https://x.com/btibor91/status/2127068194506703153",
+      "vid": "x",
+      "zagolovok": "Итоги недели OpenAI и Anthropic: Anthropic представила Siren — тест, сбегают ли ИИ-агенты из ослабленной песочницы; OpenAI и Cisco выпустили открытый рантайм Shirudo; Claude Messages API переписан с Python на Rust и потребляет на 70% меньше процессора"
     }
   ],
-  "posledniy_sbor": "2026-11-29T09:14:42Z",
-  "posledniy_slot": "2026-11-29T10:00:00Z",
+  "posledniy_sbor": "2026-11-29T17:09:58Z",
+  "posledniy_slot": "2026-11-29T18:00:00Z",
   "vidennye": {
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/": "2026-11-24T02:21:47Z",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/": "2026-11-24T18:22:58Z",
@@ -2461,6 +2454,8 @@
     "https://www.techmeme.com/261129/p5#a261129p5": "2026-11-29T10:16:55Z",
     "https://www.techmeme.com/261129/p6#a261129p6": "2026-11-29T10:16:56Z",
     "https://www.techmeme.com/261129/p7#a261129p7": "2026-11-29T10:16:56Z",
+    "https://www.techmeme.com/261129/p8#a261129p8": "2026-11-29T18:17:33Z",
+    "https://www.techmeme.com/261129/p9#a261129p9": "2026-11-29T18:17:33Z",
     "https://x.com/AIatMeta/status/2119912647034642817": "2026-11-10T20:46:16Z",
     "https://x.com/AIatMeta/status/2123484005089558692": "2026-11-20T02:21:40Z",
     "https://x.com/AIatMeta/status/2123882678332322134": "2026-11-21T02:23:16Z",
@@ -2615,6 +2610,8 @@
     "https://x.com/btibor91/status/2126357062879940899": "2026-11-27T18:17:48Z",
     "https://x.com/btibor91/status/2126406628249575466": "2026-11-28T02:19:04Z",
     "https://x.com/btibor91/status/2126410343308288420": "2026-11-28T02:19:04Z",
+    "https://x.com/btibor91/status/2127066711706784226": "2026-11-29T18:17:33Z",
+    "https://x.com/btibor91/status/2127068194506703153": "2026-11-29T18:17:33Z",
     "https://x.com/claudeai/status/2119899459761131615": "2026-11-10T20:46:17Z",
     "https://x.com/claudeai/status/2120174844822298730": "2026-11-10T20:46:17Z",
     "https://x.com/claudeai/status/2120206365759094857": "2026-11-10T20:46:17Z",
