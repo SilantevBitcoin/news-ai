@@ -1,5 +1,20 @@
 {
-  "sobrano": "2026-11-29T02:17:11Z",
-  "nachalo_poiska": "2026-11-22T02:17:11Z",
-  "issue": []
+  "sobrano": "2026-11-29T09:25:20Z",
+  "nachalo_poiska": "2026-11-22T09:25:20Z",
+  "issue": [
+    {
+      "url": "https://github.com/anthropics/claude-code/issues/3433",
+      "zagolovok": "Claude Code cannot connect to GitHub's remote MCP server using OAuth authentication",
+      "obnovleno": "2026-11-29T05:19:30Z",
+      "reakcii": 154,
+      "kommentariev": 59,
+      "sostoyanie": "closed",
+      "tekst": "## Environment\n- Platform (select one):\n  - [x] Anthropic API\n  - [ ] AWS Bedrock\n  - [ ] Google Vertex AI\n  - [ ] Other: <!-- specify -->\n- Claude CLI version: 1.0.51 (Claude Code)\n- Operating System: Ubuntu 22.04\n- Terminal: any\n\n## Bug Description\nClaude Code cannot connect to GitHub's remote MCP server using OAuth authentication at `https://api.githubcopilot.com/mcp/`, while the same configuration works in VS Code.\n\n## Steps to Reproduce\nConfigure Claude Code with GitHub MCP server:\n`claude mcp add github-server https://api.githubcopilot.com/mcp/`\n\n## Additional Context\n### Related Issues:\nhttps://github.com/github/github-mcp-server/issues/549#issuecomment-3013969822\nhttps://github.com/github/github-mcp-server/issues/603",
+      "otvet_komandy": {
+        "login": "localden",
+        "data": "2026-11-29T05:19:30Z",
+        "tekst": "GitHub's MCP server didn't support dynamic client registration when this was reported, so Claude Code couldn't register itself to sign in. There are two documented ways to connect:\n\n- A personal access token: `claude mcp add --transport http github https://api.githubcopilot.com/mcp/ --header \"Authorization: Bearer YOUR_GITHUB_PAT\"`\n- Your own GitHub OAuth app, with `--client-id`, `--client-secret` and `--callback-port`: https://code.claude.com/docs/en/mcp#use-pre-configured-oauth-credentials\n\nIf you use the GitHub plugin, set `GITHUB_PERSONAL_ACCESS_TOKEN` in your environment. Closing this because registration has to be supported on GitHub's side. If one of these still fails on a current version, please open a new issue with the version and the lines about the server from `claude --debug`."
+      }
+    }
+  ]
 }
