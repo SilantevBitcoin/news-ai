@@ -2,13 +2,6 @@
   "github_obhod": true,
   "opublikovannye": [
     {
-      "data": "2026-11-15T02:20:29Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261114/p16#a261114p16",
-      "vid": "dengi",
-      "zagolovok": "Databento, поставщик API рыночных данных для ИИ-лабораторий, привлёк $100 млн серии C при оценке $1,1 млрд"
-    },
-    {
       "data": "2026-11-15T10:18:09Z",
       "oboroty": false,
       "url": "https://www.techmeme.com/261115/p5#a261115p5",
@@ -1652,10 +1645,38 @@
       "url": "https://www.techmeme.com/261128/p9#a261128p9",
       "vid": "sayty",
       "zagolovok": "Google с февраля потребует, чтобы ИИ-агенты ходили в приложения Workspace через серверы MCP, а не через REST API; разработчики недовольны"
+    },
+    {
+      "data": "2026-11-29T10:16:55Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261129/p5#a261129p5",
+      "vid": "sayty",
+      "zagolovok": "DeepSeek заказала независимую оценку V4 Pro: у модели «ограниченная способность» к самокопированию и обману создателей"
+    },
+    {
+      "data": "2026-11-29T10:16:55Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261129/p2#a261129p2",
+      "vid": "sayty",
+      "zagolovok": "Руководитель DeepMind Корай Кавукчуоглу связал скачок возможностей лаборатории с рекурсивным самоулучшением ИИ"
+    },
+    {
+      "data": "2026-11-29T10:16:55Z",
+      "oboroty": false,
+      "url": "https://x.com/MistralAI/status/2126964391413252367",
+      "vid": "x",
+      "zagolovok": "Managed Agents для запуска ИИ-агентов в продакшене вышли в публичное превью; на видео — сборка агента на Agents SDK"
+    },
+    {
+      "data": "2026-11-29T10:16:56Z",
+      "oboroty": false,
+      "url": "https://github.com/anthropics/claude-code/issues/3433",
+      "vid": "github",
+      "zagolovok": "Claude Code не подключается к удалённому серверу MCP от GitHub через OAuth: команда объяснила обходные пути"
     }
   ],
-  "posledniy_sbor": "2026-11-29T01:10:11Z",
-  "posledniy_slot": "2026-11-29T02:00:00Z",
+  "posledniy_sbor": "2026-11-29T09:14:42Z",
+  "posledniy_slot": "2026-11-29T10:00:00Z",
   "vidennye": {
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/": "2026-11-24T02:21:47Z",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/": "2026-11-24T18:22:58Z",
@@ -1774,6 +1795,7 @@
     "https://github.com/anthropics/claude-code/issues/30864": "2026-11-13T02:17:24Z",
     "https://github.com/anthropics/claude-code/issues/3382": "2026-11-13T02:17:24Z",
     "https://github.com/anthropics/claude-code/issues/3412": "2026-11-13T02:17:24Z",
+    "https://github.com/anthropics/claude-code/issues/3433": "2026-11-29T10:16:56Z",
     "https://github.com/anthropics/claude-code/issues/353": "2026-11-13T02:17:24Z",
     "https://github.com/anthropics/claude-code/issues/3648": "2026-11-13T02:17:24Z",
     "https://github.com/anthropics/claude-code/issues/37323": "2026-11-13T02:17:24Z",
@@ -2421,6 +2443,9 @@
     "https://www.techmeme.com/261127/p9#a261127p9": "2026-11-27T18:17:48Z",
     "https://www.techmeme.com/261128/p1#a261128p1": "2026-11-28T10:17:34Z",
     "https://www.techmeme.com/261128/p10#a261128p10": "2026-11-29T02:17:09Z",
+    "https://www.techmeme.com/261128/p11#a261128p11": "2026-11-29T10:16:56Z",
+    "https://www.techmeme.com/261128/p12#a261128p12": "2026-11-29T10:16:56Z",
+    "https://www.techmeme.com/261128/p13#a261128p13": "2026-11-29T10:16:56Z",
     "https://www.techmeme.com/261128/p2#a261128p2": "2026-11-28T10:17:34Z",
     "https://www.techmeme.com/261128/p3#a261128p3": "2026-11-28T10:17:34Z",
     "https://www.techmeme.com/261128/p4#a261128p4": "2026-11-28T10:17:34Z",
@@ -2429,6 +2454,13 @@
     "https://www.techmeme.com/261128/p7#a261128p7": "2026-11-28T18:21:36Z",
     "https://www.techmeme.com/261128/p8#a261128p8": "2026-11-29T02:17:09Z",
     "https://www.techmeme.com/261128/p9#a261128p9": "2026-11-29T02:17:09Z",
+    "https://www.techmeme.com/261129/p1#a261129p1": "2026-11-29T10:16:56Z",
+    "https://www.techmeme.com/261129/p2#a261129p2": "2026-11-29T10:16:55Z",
+    "https://www.techmeme.com/261129/p3#a261129p3": "2026-11-29T10:16:56Z",
+    "https://www.techmeme.com/261129/p4#a261129p4": "2026-11-29T10:16:56Z",
+    "https://www.techmeme.com/261129/p5#a261129p5": "2026-11-29T10:16:55Z",
+    "https://www.techmeme.com/261129/p6#a261129p6": "2026-11-29T10:16:56Z",
+    "https://www.techmeme.com/261129/p7#a261129p7": "2026-11-29T10:16:56Z",
     "https://x.com/AIatMeta/status/2119912647034642817": "2026-11-10T20:46:16Z",
     "https://x.com/AIatMeta/status/2123484005089558692": "2026-11-20T02:21:40Z",
     "https://x.com/AIatMeta/status/2123882678332322134": "2026-11-21T02:23:16Z",
@@ -2510,6 +2542,7 @@
     "https://x.com/MistralAI/status/2124905610386780451": "2026-11-23T18:12:55Z",
     "https://x.com/MistralAI/status/2125915743212761359": "2026-11-26T18:21:42Z",
     "https://x.com/MistralAI/status/2126292459265442028": "2026-11-27T18:17:48Z",
+    "https://x.com/MistralAI/status/2126964391413252367": "2026-11-29T10:16:55Z",
     "https://x.com/OfficialLoganK/status/2120024720510984234": "2026-11-10T20:46:17Z",
     "https://x.com/OfficialLoganK/status/2120186016254624039": "2026-11-10T20:46:17Z",
     "https://x.com/OfficialLoganK/status/2120372550354280848": "2026-11-12T18:10:16Z",
@@ -2756,6 +2789,8 @@
     "https://x.com/swyx/status/2126528882262348003": "2026-11-28T10:17:34Z",
     "https://x.com/swyx/status/2126643285443919993": "2026-11-28T18:21:36Z",
     "https://x.com/swyx/status/2126727822316376312": "2026-11-29T02:17:09Z",
+    "https://x.com/swyx/status/2126892227586863557": "2026-11-29T10:16:56Z",
+    "https://x.com/swyx/status/2126963500304253119": "2026-11-29T10:16:56Z",
     "https://x.com/testingcatalog/status/2119894220748280190": "2026-11-10T20:46:17Z",
     "https://x.com/testingcatalog/status/2119913217371799774": "2026-11-10T20:46:17Z",
     "https://x.com/testingcatalog/status/2119914321245577334": "2026-11-10T20:46:17Z",
