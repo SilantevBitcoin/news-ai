@@ -1,0 +1,306 @@
+{
+  "nachalo_progona": "2026-11-29T10:08:23Z",
+  "nachalo_perioda": "2026-11-29T01:10:11Z",
+  "nachalo_okna": "2026-11-28T10:08:23Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "data": "2026-11-28T17:45:40Z",
+      "tekst": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model.\n\nPoster design with Gemini 4 Neon\n\nGemini 4 Neon is getting some buzz for its 2D design skills, so I decided to try it out in AI Studio starting with the prompt:\n\nCreate an SVG poster promoting the Kakapo recovery project, research details first, make the poster look really cool and give it a 1970s graphic design\n\nIt took some iteration, partly because AI Studio doesn't render SVGs, so the models there can't spot visual mistakes without assistance.\n\nMake the kakapo a bit more realistic, especially the face (image search for references)\n\nThen:\n\n[IMAGE] The text here doesn't fit the pill, fix it\n\nAnd:\n\n[IMAGE 2], [IMAGE 3] Also these\n\nHere's the full transcript, exported from AI Studio as Markdown because I couldn't find a way to share a session that didn't require a Google login to view.\n\nThe end result is pretty solid:\n\nAI Studio ran Google searches to find those numbers - I've checked and they are all correct. I like that it included red rimu tree fruit on the branch, since those are essential for the breeding season.\n\nWhether or not you like the poster, the key thing about it is that everything is editable. You can directly edit the text in the SVG, or you can open it in Inkscape or Adobe Illustrator or Boxy SVG and edit it visually.\n\nIt's not just SVG\n\nI have a well documented fondness for SVG generation, but it's not the only game in town.\n\nA model hooked up to a coding agent environment can execute code to generate images. This opens up a whole realm of possibilities - generated image files, HTML and CSS, 2D HTML Canvas elements, Blender scripts, WebGPU shaders, PDF... any image mechanism that can be represented by a file on disk or the output of a script can be targeted by a model with a coding agent.\n\nOne of the reasons vibe game development has exploded recently is that models like Claude Opus 5.5 and GPT-6 Astra and Gemini 4 Neon are capable of creating good-enough quality game assets - 3D models, textures, sprites, etc - entirely through writing code.\n\nBuilding them with code means that tweaking, reusing, and remixing them is a case of the model writing even more code.\n\nIn comparison to image models\n\nMost AI image generation tools use models that directly output bitmap graphics. Stable Diffusion, DALL-E, and Midjourney were early leaders in that space. The past ~15 months have seen the emergence of LLM-driven variants of this like Google's Nano Banana and Open",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261129/p7#a261129p7",
+      "istochnik": "Techmeme",
+      "zagolovok": "At Russia's AI Journey conference, Putin pushed for AI in \"all spheres of the economy and people's lives\", but labor shortages and war undercut Russia's AI aims (Ivan Nechepurenko/New York Times)",
+      "url": "https://www.techmeme.com/261129/p7#a261129p7",
+      "data": "2026-11-29T07:00:01Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html?unlocked_article_code=1.T1E.8bjf.M3H3TV1ZBJRu&smid=url-share\nIvan Nechepurenko / New York Times:\n\nAt Russia's AI Journey conference, Putin pushed for AI in “all spheres of the economy and people's lives”, but labor shortages and war undercut Russia's AI aims — Russian officials see artificial intelligence as a way to solve the country's pressing problems.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261129/p6#a261129p6",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices (Financial Times)",
+      "url": "https://www.techmeme.com/261129/p6#a261129p6",
+      "data": "2026-11-29T06:35:00Z",
+      "tekst": "Статья: https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958\nFinancial Times:\n\nSources: US law firms considering sales to private equity have delayed decisions as investors seek assurances they will adapt to AI with new billing practices — Investors seek assurance that firms will adapt to the technology with new billing practices — US law firms considering a sale …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261129/p5#a261129p5",
+      "istochnik": "Techmeme",
+      "zagolovok": "A DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed \"limited ability\" to self-replicate or deceive its creators (Chong Ming Lee/South China Morning Post)",
+      "url": "https://www.techmeme.com/261129/p5#a261129p5",
+      "data": "2026-11-29T06:30:00Z",
+      "tekst": "Статья: https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai\nChong Ming Lee / South China Morning Post:\n\nA DeepSeek-commissioned evaluation by Chinese AI safety consultancy Concordia AI says V4 Pro showed “limited ability” to self-replicate or deceive its creators — Chinese artificial intelligence start-up DeepSeek has commissioned a third-party evaluation to assess whether its flagship model …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261129/p4#a261129p4",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: Russian VC Vitaly Bezrodnykh, founder of Fulgur Ventures, holds a multibillion-dollar stake in Tether; Forbes valued Tether at ~$200B earlier this year (Financial Times)",
+      "url": "https://www.techmeme.com/261129/p4#a261129p4",
+      "data": "2026-11-29T06:25:16Z",
+      "tekst": "Статья: https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?accessToken=zwAAAaImUEFakc8mDN8v-HhLANOeo1JT12l9Ew.MEYCIQCkyTuOg4eerGdcHKyaxTQGhzfDsPCTKr7OblcCu2hIPAIhAJt3bFnsiSSXmzxapf-lwGGkbfzDulrTz3D9GOmVdbxZ&sharetype=gift&token=c58b508c-4042-4063-9c12-464052121c49\nFinancial Times:\n\nSources: Russian VC Vitaly Bezrodnykh, founder of Fulgur Ventures, holds a multibillion-dollar stake in Tether; Forbes valued Tether at ~$200B earlier this year — Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261129/p3#a261129p3",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: the UK Culture Secretary plans to announce before Christmas that streaming subscribers must pay the BBC license fee on top of their subscriptions (The Times)",
+      "url": "https://www.techmeme.com/261129/p3#a261129p3",
+      "data": "2026-11-29T06:10:17Z",
+      "tekst": "Статья: https://www.thetimes.com/\nThe Times:\n\nSources: the UK Culture Secretary plans to announce before Christmas that streaming subscribers must pay the BBC license fee on top of their subscriptions — “Netflix viewers will be forced to pay the BBC licence fee even if they do not watch its programmes under plans for streaming giants to help fund the corporation.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261129/p2#a261129p2",
+      "istochnik": "Techmeme",
+      "zagolovok": "Google DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months (Stephen Morris/Financial Times)",
+      "url": "https://www.techmeme.com/261129/p2#a261129p2",
+      "data": "2026-11-29T05:55:15Z",
+      "tekst": "Статья: https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?accessToken=zwAAAaImUMRNkdPznKpW3KxKAdOD0mSXnlcJsQ.MEQCIBrofyJzrvBdv_H15RUfPfyMrLNXYb7pDjDGvvViTqMAAiA9Llkp9bD0qtVokpFSu1FBYxhCu6QYAU641vxpHGzR-g&sharetype=gift&token=e0aff548-6e0d-425b-9fb2-e66b3e125716\nStephen Morris / Financial Times:\n\nGoogle DeepMind SVP Koray Kavukcuoglu credits RSI advancements for the recent capability leap of the AI lab, which released four Gemini models in recent months — Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261129/p1#a261129p1",
+      "istochnik": "Techmeme",
+      "zagolovok": "Source: Samsung presented its humanoid robot prototype to its board last week, with a focus on full-body control, and plans to showcase it at CES in January (Hyunjoo Jin/Reuters)",
+      "url": "https://www.techmeme.com/261129/p1#a261129p1",
+      "data": "2026-11-29T05:50:01Z",
+      "tekst": "Статья: https://www.reuters.com/world/asia-pacific/samsung-electronics-gears-up-debut-its-first-humanoid-robot-2026-11-29/\nHyunjoo Jin / Reuters:\n\nSource: Samsung presented its humanoid robot prototype to its board last week, with a focus on full-body control, and plans to showcase it at CES in January — Samsung Electronics (005930.KS) presented its humanoid robot prototype to its board last week and plans to unveil the model …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261128/p13#a261128p13",
+      "istochnik": "Techmeme",
+      "zagolovok": "India's free e-government platform DIGIT, serving up to 2B people in 10 countries, has a critical SQL injection bug; over 1,000 live deployments must patch (Simon Sharwood/The Register)",
+      "url": "https://www.techmeme.com/261128/p13#a261128p13",
+      "data": "2026-11-29T04:35:00Z",
+      "tekst": "Статья: https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449\nSimon Sharwood / The Register:\n\nIndia's free e-government platform DIGIT, serving up to 2B people in 10 countries, has a critical SQL injection bug; over 1,000 live deployments must patch — India's Digital Infrastructure for Governance Impact and Transformation tool can leak data — India's free e-government platform …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261128/p12#a261128p12",
+      "istochnik": "Techmeme",
+      "zagolovok": "UK's Department for Work and Pensions confirms a cyberattack a day after taking its portal offline; officials say no evidence personal data was compromised (Nadeem Badshah/The Guardian)",
+      "url": "https://www.techmeme.com/261128/p12#a261128p12",
+      "data": "2026-11-29T04:10:14Z",
+      "tekst": "Статья: https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services\nNadeem Badshah / The Guardian:\n\nUK's Department for Work and Pensions confirms a cyberattack a day after taking its portal offline; officials say no evidence personal data was compromised — Spokesperson says DWP working to understand cause of attack after benefits and pension services taken offline",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261128/p11#a261128p11",
+      "istochnik": "Techmeme",
+      "zagolovok": "Frontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive (Simon Willison/Simon Willison's Weblog)",
+      "url": "https://www.techmeme.com/261128/p11#a261128p11",
+      "data": "2026-11-29T02:40:09Z",
+      "tekst": "Статья: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/\nSimon Willison / Simon Willison's Weblog:\n\nFrontier LLMs' code-driven AI illustrations are more useful than images from models like ChatGPT Images and can be aesthetically impressive — An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261128/p10#a261128p10",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program (Washington Post)",
+      "url": "https://www.techmeme.com/261128/p10#a261128p10",
+      "data": "2026-11-28T21:20:01Z",
+      "tekst": "Статья: https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzk1ODQyMDAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzk3MjI0Mzk5LCJpYXQiOjE3OTU4NDIwMDAsImp0aSI6ImEyNDExOTRjLWJmZjQtNGZhNC04OWVjLWQyM2FiMmFhNDE5YyIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS9uYXRpb25hbC1zZWN1cml0eS8yMDI2LzExLzI4L2lyYW4tdXNlZC1lbG9uLW11c2tzLXN0YXJsaW5rLWludGVybmV0LXNhdGVsbGl0ZS1zeXN0ZW0tYXR0YWNrLXVzLyJ9.4dpZX_ewdFkRpFQdsgdzjwL9gbC-HWdyR6hJMJBejQg\nWashington Post:\n\nSources: Iran used Starlink to help wage attacks on US forces early in the war; SpaceX later imposed new restrictions and paused its Indirect Reselling Program — In the early days of the Iran war, Musk was furious to learn of violations of his satellite internet service both by Tehran and the Pentagon.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261128/p9#a261128p9",
+      "istochnik": "Techmeme",
+      "zagolovok": "Google will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash (The Information)",
+      "url": "https://www.techmeme.com/261128/p9#a261128p9",
+      "data": "2026-11-28T19:30:01Z",
+      "tekst": "Статья: https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps\nThe Information:\n\nGoogle will require that AI agents use MCP servers, not the REST API, to access Workspace apps starting in February, drawing developer backlash — Two days before Thanksgiving, Google unveiled new controls on how AI assistants access Gmail and other Google-run productivity applications.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261128/p8#a261128p8",
+      "istochnik": "Techmeme",
+      "zagolovok": "Trump-backed World Liberty's WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it (Robin Respaut/Reuters)",
+      "url": "https://www.techmeme.com/261128/p8#a261128p8",
+      "data": "2026-11-28T17:25:00Z",
+      "tekst": "Статья: https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/\nRobin Respaut / Reuters:\n\nTrump-backed World Liberty's WLFI token falls ~50% overnight; the company says Binance automatically closed perpetual futures positions tied to it — The cryptocurrency token of Trump family-backed World Liberty Financial lost around 50% of its value overnight, highlighting volatility in politically linked crypto assets.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261128/p7#a261128p7",
+      "istochnik": "Techmeme",
+      "zagolovok": "The US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom (Christian Davies/Financial Times)",
+      "url": "https://www.techmeme.com/261128/p7#a261128p7",
+      "data": "2026-11-28T16:15:03Z",
+      "tekst": "Статья: https://www.ft.com/content/76143592-b1c8-42d2-bf4c-17aa87255467?accessToken=zwAAAaIgiLyjkc92FDWSschC0tO_TBeqhyVUZw.MEQCIBmgVqJJzHOv1Qe-PIiWUFFtTF5ylTNetqBdlwsyHc7_AiAChLJ-vCeIaMVO5WUFLlz5TOaszBKx430YqEkEKnp9BA&sharetype=gift&token=838699d9-46f1-4d5e-8012-243438eac6c0\nChristian Davies / Financial Times:\n\nThe US aerospace and defense sector is struggling to secure memory chips, labor, land, power, and factory infrastructure amid the AI data center boom — Boeing and leading defence contractors wrestle with ballooning backlogs fuelled by a surge in air travel and military spending",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261128/p6#a261128p6",
+      "istochnik": "Techmeme",
+      "zagolovok": "Q&A with Q.ANT CEO Michael Förtsch on making AI photonic processors which could be built with 90nm nodes, their memory efficiency, adoption challenges, and more (Joel Khalili/Wired)",
+      "url": "https://www.techmeme.com/261128/p6#a261128p6",
+      "data": "2026-11-28T14:40:01Z",
+      "tekst": "Статья: https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/\nJoel Khalili / Wired:\n\nQ&A with Q.ANT CEO Michael Förtsch on making AI photonic processors which could be built with 90nm nodes, their memory efficiency, adoption challenges, and more — German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://x.com/trq212/status/2126714525894533192",
+      "istochnik": "X",
+      "zagolovok": "The margin of error we give AIs is 100x less than that of a human. A single waymo crash will be in the news. A coding ag",
+      "url": "https://x.com/trq212/status/2126714525894533192",
+      "data": "2026-11-28T16:27:10Z",
+      "tekst": "@trq212: The margin of error we give AIs is 100x less than that of a human.\n\nA single waymo crash will be in the news. A coding agent has to ask for your decision 5x loudly, despite you ignoring it and not reading the code over and over again.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "trq212"
+    },
+    {
+      "id": "https://x.com/jackclarkSF/status/2126710747682234671",
+      "istochnik": "X",
+      "zagolovok": "Ways I have failed my toddler today: Tried to separate stuffing from some mashed potatoes. But upon serving the toddler ",
+      "url": "https://x.com/jackclarkSF/status/2126710747682234671",
+      "data": "2026-11-28T16:12:09Z",
+      "tekst": "@jackclarkSF: Ways I have failed my toddler today: Tried to separate stuffing from some mashed potatoes. But upon serving the toddler discovered a speck of stuffing; dish ruined. Moved to off-menu item of toast & marmite. Toast is \"too round\" and not \"big gigantic\" like they wanted.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "jackclarkSF"
+    },
+    {
+      "id": "https://x.com/demishassabis/status/2126802664591958209",
+      "istochnik": "X",
+      "zagolovok": "Yes, as we discussed, I think a 'hall monitor'-type AI would be very useful in the mix to help keep track of an AI/SI sw",
+      "url": "https://x.com/demishassabis/status/2126802664591958209",
+      "data": "2026-11-28T22:17:23Z",
+      "tekst": "@demishassabis: Yes, as we discussed, I think a 'hall monitor'-type AI would be very useful in the mix to help keep track of an AI/SI swarm and to ensure it stays within bounds.\n\nЦитирует @elonmusk: Someone should make “KarenBench” for AI/SI. How much of a Karen is any given super intelligence? Something we should probably measure.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "demishassabis"
+    },
+    {
+      "id": "https://x.com/MistralAI/status/2126964391413252367",
+      "istochnik": "X",
+      "zagolovok": "nobody: your agent in prod at 3am: crashes silently. Managed Agents are built for that part. In this video, @megaconfide",
+      "url": "https://x.com/MistralAI/status/2126964391413252367",
+      "data": "2026-11-29T09:00:02Z",
+      "tekst": "@MistralAI: nobody:\nyour agent in prod at 3am: crashes silently.\n\nManaged Agents are built for that part.\n\nIn this video, @megaconfidence shows you:\n1. What an agent is made of\n2. How to build one with the Agents SDK\n3. A Mistral Large 4 agent vs a critical security flaw\n\nhttps://youtu.be/GwU67Vajviw\n\nNow in public preview.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "MistralAI"
+    },
+    {
+      "id": "https://x.com/swyx/status/2126963500304253119",
+      "istochnik": "X",
+      "zagolovok": "design critique pls Цитирует @C0NWIC: @swyx @swyx g, were the heck is dark mode on https://latent.space. Love the site, ",
+      "url": "https://x.com/swyx/status/2126963500304253119",
+      "data": "2026-11-29T08:56:30Z",
+      "tekst": "@swyx: design critique pls\n\nЦитирует @C0NWIC: @swyx @swyx g, were the heck is dark mode on https://latent.space. \n\nLove the site, but eyes got sun burn now",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/swyx/status/2126892227586863557",
+      "istochnik": "X",
+      "zagolovok": "mildly disagree in that ive been finding imagegen models more \"creative\" and \"aesthetic\" in offering design iterations o",
+      "url": "https://x.com/swyx/status/2126892227586863557",
+      "data": "2026-11-29T04:13:17Z",
+      "tekst": "@swyx: mildly disagree in that ive been finding imagegen models more \"creative\" and \"aesthetic\" in offering design iterations on existing ui (vs 0 to 1 as simon and claude design emphasize in here). as you might imagine, brownfield is the majority of \"normal\" app work. \n\na simple intuition is that imagen-for-design has constant-cost for generating new image assets and doing spatial reasoning\n\nЦитирует @simonw: Code-driven AI illustrations are more useful than images from dedicated image models: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/\n\nI thought Anthropic had a product gap: no equivalent to Nano Banana or ChatGPT Images\n\nThey closed it: their text-output models got really good at design through code",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/swyx/status/2126727822316376312",
+      "istochnik": "X",
+      "zagolovok": "Why labs DON'T usually have an exclusivity clause when buying data from rl env vendors — big surprise moment for me pers",
+      "url": "https://x.com/swyx/status/2126727822316376312",
+      "data": "2026-11-28T17:20:00Z",
+      "tekst": "@swyx: Why labs DON'T usually have an exclusivity clause when buying data from rl env vendors — big surprise moment for me personally chatting with @gabegreenberg\n\nЦитирует @latentspacepod: 🆕 What data is going into post-training top coding models like Gemini 4 Neon, Anthropic's Opus 5.5 and OpenAI's GPT-6 Astra? Who are the staff engineers creating the RL Envs to replace their own jobs? \n\nThe coding data vendor industry is exploding, and we're excited to dive in:\n\nhttps://youtu.be/lCtMq8jegvo\n\n@gabegreenberg says @g2i_ai will grow from $15M to ~$100M this year as the only completely bootstrapped human data vendor, and we go into:\n\n• How to set task difficulty just beyond what the model can already solve\n• How one training task can take two weeks of engineering\n• When labs pay extra for exclusive data and when they take the discount\n• What happens when the GPUs are ready before the data\n• Why a project’s history across GitHub, Linear, and Slack is valuable for computer-use training\n\nEnjoy!",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/swyx/status/2126643285443919993",
+      "istochnik": "X",
+      "zagolovok": "theres a lot of disingenuous/wishful thinking on “open catching up to closed” and more recently have heard that a few to",
+      "url": "https://x.com/swyx/status/2126643285443919993",
+      "data": "2026-11-28T11:44:05Z",
+      "tekst": "@swyx: theres a lot of disingenuous/wishful thinking on “open catching up to closed” and more recently have heard that a few top open models are benchmaxxed (rank much lower on any private eval)\n\nthis pretrain pplx estimate probably better reflects reality at least from a pretrain perspective. \n\nthe good news - open models eventually get there! only 1.5 year behind!\n\nthe bad news - best model rn is opus 4.1/gemini 2.5 tier. unusable by 2027 standard\n\nposttraining is NOT to be ignored and in fact @jietang has been basically entirely investing in scaling posttraining for glm. but generally intelligent “big model smell” is probably best tracked by pplx\n\nЦитирует @anpaure: I found a way to estimate log-perplexity/BPB for all frontier models! Introducing the Anpaure Pretrain Index.\nResults are shocking: Gemini 3.1 Pro was a Fable 5-level pretrain, Chinese pretrains lag behind US by around 8-12 months, and it now makes sense why Opus 5 was a flop!",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2126690558529732890",
+      "istochnik": "X",
+      "zagolovok": "Google is planning to upgrade Flashcards in Gemini Notebook to use the \"spaced repetition\" method. > The spaced repetiti",
+      "url": "https://x.com/testingcatalog/status/2126690558529732890",
+      "data": "2026-11-28T14:51:55Z",
+      "tekst": "@testingcatalog: Google is planning to upgrade Flashcards in Gemini Notebook to use the \"spaced repetition\" method. \n\n> The spaced repetition method is a learning technique in which you review information at gradually increasing intervals rather than cramming it all at once. \n\n> Each time you recall something correctly, the gap before your next review grows longer, helping move facts into long-term memory with less total study time.\n\nI seriously need to try to learn German again 👀",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://github.com/anthropics/claude-code/issues/3433",
+      "istochnik": "GitHub Claude Code",
+      "zagolovok": "Claude Code cannot connect to GitHub's remote MCP server using OAuth authentication",
+      "url": "https://github.com/anthropics/claude-code/issues/3433",
+      "data": "2026-11-29T05:19:30Z",
+      "tekst": "Реакций: 154. Комментариев: 59. Состояние: closed.\nОтвет команды (localden, 2026-11-29T05:19:30Z): GitHub's MCP server didn't support dynamic client registration when this was reported, so Claude Code couldn't register itself to sign in. There are two documented ways to connect:\n\n- A personal access token: `claude mcp add --transport http github https://api.githubcopilot.com/mcp/ --header \"Authorization: Bearer YOUR_GITHUB_PAT\"`\n- Your own GitHub OAuth app, with `--client-id`, `--client-secret` and `--callback-port`: https://code.claude.com/docs/en/mcp#use-pre-configured-oauth-credentials\n\nIf you use the GitHub plugin, set `GITHUB_PERSONAL_ACCESS_TOKEN` in your environment. Closing this because registration has to be supported on GitHub's side. If one of these still fails on a current version, please open a new issue with the version and the lines about the server from `claude --debug`.\n\nIssue: ## Environment\n- Platform (select one):\n  - [x] Anthropic API\n  - [ ] AWS Bedrock\n  - [ ] Google Vertex AI\n  - [ ] Other: <!-- specify -->\n- Claude CLI version: 1.0.51 (Claude Code)\n- Operating System: Ubuntu 22.04\n- Terminal: any\n\n## Bug Description\nClaude Code cannot connect to GitHub's remote MCP server using OAuth authentication at `https://api.githubcopilot.com/mcp/`, while the same configuration works in VS Code.\n\n## Steps to Reproduce\nConfigure Claude Code with GitHub MCP server:\n`claude mcp add github-server https://api.githubcopilot.com/mcp/`\n\n## Additional Context\n### Related Issues:\nhttps://github.com/github/github-mcp-server/issues/549#issuecomment-3013969822\nhttps://github.com/github/github-mcp-server/issues/603",
+      "skoro": true,
+      "novyy": true
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "cursor_ai",
+      "karpathy",
+      "simonw"
+    ]
+  }
+}

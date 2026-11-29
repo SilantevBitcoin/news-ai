@@ -1,0 +1,14 @@
+{
+  "krupnye": [],
+  "sayty": [
+    {"zagolovok": "DeepSeek заказала независимую оценку V4 Pro: у модели «ограниченная способность» к самокопированию и обману создателей", "url": "https://www.techmeme.com/261129/p5#a261129p5", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261129/p5#a261129p5"]},
+    {"zagolovok": "Руководитель DeepMind Корай Кавукчуоглу связал скачок возможностей лаборатории с рекурсивным самоулучшением ИИ", "url": "https://www.techmeme.com/261129/p2#a261129p2", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261129/p2#a261129p2"]}
+  ],
+  "x": [
+    {"zagolovok": "Managed Agents для запуска ИИ-агентов в продакшене вышли в публичное превью; на видео — сборка агента на Agents SDK", "url": "https://x.com/MistralAI/status/2126964391413252367", "akkaunt": "MistralAI", "zvezda": false, "idy": ["https://x.com/MistralAI/status/2126964391413252367"]}
+  ],
+  "dengi": [],
+  "github": [
+    {"zagolovok": "Claude Code не подключается к удалённому серверу MCP от GitHub через OAuth: команда объяснила обходные пути", "url": "https://github.com/anthropics/claude-code/issues/3433", "idy": ["https://github.com/anthropics/claude-code/issues/3433"]}
+  ]
+}
