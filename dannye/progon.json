@@ -1,0 +1,401 @@
+{
+  "nachalo_progona": "2026-11-30T18:08:43Z",
+  "nachalo_perioda": "2026-11-30T09:14:28Z",
+  "nachalo_okna": "2026-11-29T18:08:43Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "data": "2026-11-30T00:00:00Z",
+      "tekst": "Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyber defense, available in AWS GovCloud (US).",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "data": "2026-11-29T23:58:09Z",
+      "tekst": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison\n\nI made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.\n\nAt one point Lenny asked me if I think we will continue to need experienced engineers, and I said:\n\nThere are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...]\n\nBut the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who's not technically engaged with what's going on, who isn't a specialist, is conjuring up software that's not just good for personal use but good for other people to use as well.\n\nAnd on fears of AI takeover (at 1:04:49:\n\nThe one thing I don't think agents have is agency. That I still think is a uniquely human trait, where you think about your position in the world and what you want to change about the world, and why you want to change it, and you go and you get things going, you make things happen.\n\nAnd human agency is also the reason I'm not so scared about terrifying AI takeovers, because humans adapt. As a species, we are very, very good at adapting to what is going on.\n\nIf AI stuff gets super scary, I think I trust human beings, both the ones who are directly involved in labs and just general society, to react to that in a way that counteracts the bad things that are happening.\n\nThat's a very optimistic take on all of this. But I do think it's important to remember that stuff does not just happen to people, people happen to everything else.\n\nWe covered a whole lot of ground in the episode. Here's the YouTube version:\n\nHere's a Claude-assisted index of other interesting topics we covered:\n\n- 7:17 AI mania\n\n- 11:00 The game that got fun overnight\n\n- 14:33 Maybe robots don't need world models\n\n- 17:15 Finding the beep in the box\n\n- 22:38 Advice for building a game: Three.js, mobile-friendly, and Robot Love\n\n- 28:14 The default moat is gone\n\n- 34:18 Deep Blue: it doesn't get easier, you just get faster\n\n- 37:10 The job is management now\n\n- 40:26 Has any career been upended this quickly?\n\n- 42:19 Mathematicians are having it worse\n\n- 44:33 OpenAI accidentally hacking Hugging Face\n\n- 49:25 The million fridges problem\n\n- 52:59 The Challenger disaster that didn't happen: prompt injection\n\n- 57:58 Predict",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "data": "2026-11-29T22:28:22Z",
+      "tekst": "Release: sqlite-utils 4.2.2\n\nA pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu.\n\nTags: sqlite-utils, sqlite",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "istochnik": "Блог Google",
+      "zagolovok": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "data": "2026-11-30T15:00:00Z",
+      "tekst": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
+      "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+      "data": "2026-11-30T00:00:00Z",
+      "tekst": "This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX. It highlights developer strategies such as combining heavy Fully Sharded Data Parallelism (FSDP) with Expert Parallelism (EP), integrating FP8 quantization to slash communication overhead, and applying custom kernel optimizations like GMM v2 and splash attention to maximize training efficiency.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261130/p35#a261130p35",
+      "istochnik": "Techmeme",
+      "zagolovok": "Researchers: UltraMob, a government spyware tool developed by Italy's Robco remained on Apple's App Store for six months, disguised as a network utility app (Lorenzo Franceschi-Bicchierai/404 Media)",
+      "url": "https://www.techmeme.com/261130/p35#a261130p35",
+      "data": "2026-11-30T18:05:03Z",
+      "tekst": "Статья: https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/\nLorenzo Franceschi-Bicchierai / 404 Media:\n\nResearchers: UltraMob, a government spyware tool developed by Italy's Robco remained on Apple's App Store for six months, disguised as a network utility app — Researchers found what they call “UltraMob,” a piece of government malware, on the Apple App Store.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261130/p34#a261130p34",
+      "istochnik": "Techmeme",
+      "zagolovok": "Google backtracks on its AI training policy, giving users granular controls to decouple their search history from the data that is used for AI training (Sarah Perez/TechCrunch)",
+      "url": "https://www.techmeme.com/261130/p34#a261130p34",
+      "data": "2026-11-30T17:50:03Z",
+      "tekst": "Статья: https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/\nSarah Perez / TechCrunch:\n\nGoogle backtracks on its AI training policy, giving users granular controls to decouple their search history from the data that is used for AI training — Google is backing away from a controversial policy change announced earlier this year that allowed the tech giant to train its AI models …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261130/p33#a261130p33",
+      "istochnik": "Techmeme",
+      "zagolovok": "During a meeting with US Trade Representative Jamieson Greer, EU countries expressed concerns about the Match Act, warning the measure would cause economic harm (Bloomberg)",
+      "url": "https://www.techmeme.com/261130/p33#a261130p33",
+      "data": "2026-11-30T17:35:02Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-11-30/eu-warns-greer-that-bill-to-curb-asml-exports-would-hurt-economy\nBloomberg:\n\nDuring a meeting with US Trade Representative Jamieson Greer, EU countries expressed concerns about the Match Act, warning the measure would cause economic harm — The European Union upped its campaign to kill a US law that would block key tech exports to China from firms like ASML Holding NV …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261130/p32#a261130p32",
+      "istochnik": "Techmeme",
+      "zagolovok": "OpenRouter says users spent more on Google models than on Anthropic's on Nov. 29, for the first time in 2026, and Google was the top model maker by total spend (@openrouter)",
+      "url": "https://www.techmeme.com/261130/p32#a261130p32",
+      "data": "2026-11-30T17:15:01Z",
+      "tekst": "Статья: https://x.com/openrouter\n@openrouter:\n\nOpenRouter says users spent more on Google models than on Anthropic's on Nov. 29, for the first time in 2026, and Google was the top model maker by total spend — Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026. Google was also the top model maker by total spend across the platform. If you'd like to try Gemini 4 Neon, you can get started here: https://openrouter.ai/...",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261130/p31#a261130p31",
+      "istochnik": "Techmeme",
+      "zagolovok": "China plans to impose export controls on certain advanced robots with legs and related components and software, citing the need to safeguard national security (Foster Wong/Bloomberg)",
+      "url": "https://www.techmeme.com/261130/p31#a261130p31",
+      "data": "2026-11-30T16:50:04Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns\nFoster Wong / Bloomberg:\n\nChina plans to impose export controls on certain advanced robots with legs and related components and software, citing the need to safeguard national security — China plans to impose export controls on certain advanced robots with legs and related components and software, citing the need to safeguard national security.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261130/p30#a261130p30",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: as part of publisher deals, Apple will pay them based on how much of their content is used in Siri AI answers, out of a pool of money it has set aside (The Information)",
+      "url": "https://www.techmeme.com/261130/p30#a261130p30",
+      "data": "2026-11-30T16:40:00Z",
+      "tekst": "Статья: https://www.theinformation.com/\nThe Information:\n\nSources: as part of publisher deals, Apple will pay them based on how much of their content is used in Siri AI answers, out of a pool of money it has set aside — Apple has struck deals with several news publishers allowing it to use their reporting in answers from Siri AI, the iPhone maker announced …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261130/p29#a261130p29",
+      "istochnik": "Techmeme",
+      "zagolovok": "Dario Amodei says Anthropic is working \"to replace as many third-party dependencies as we can\" with internally built software (Rebecca Bellan/TechCrunch)",
+      "url": "https://www.techmeme.com/261130/p29#a261130p29",
+      "data": "2026-11-30T16:35:00Z",
+      "tekst": "Статья: https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/\nRebecca Bellan / TechCrunch:\n\nDario Amodei says Anthropic is working “to replace as many third-party dependencies as we can” with internally built software — In his latest essay advocating for pacing the development of AI, Anthropic CEO Dario Amodei said the AI lab has delayed the pre-training of its next model …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261130/p28#a261130p28",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: Nvidia weighs overhauling its board by expanding or replacing current members, in response to criticism about its handling of Huang's ouster and affair (Rohan Goswami/@rogoswami)",
+      "url": "https://www.techmeme.com/261130/p28#a261130p28",
+      "data": "2026-11-30T16:15:00Z",
+      "tekst": "Статья: https://x.com/rogoswami\nRohan Goswami / @rogoswami:\n\nSources: Nvidia weighs overhauling its board by expanding or replacing current members, in response to criticism about its handling of Huang's ouster and affair — News @semafor: Nvidia weighing sweeping changes to board, either expanding or replacing current board members, as response to criticism about company's handling of Jensen's ouster, return, and extramarital affair — sources $NVDA",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261130/p27#a261130p27",
+      "istochnik": "Techmeme",
+      "zagolovok": "UK PM Andy Burnham says a cyber attack on the Department for Work and Pensions last week was \"AI-enabled\" and he is \"drawing a line in the sand\" on AI control (Financial Times)",
+      "url": "https://www.techmeme.com/261130/p27#a261130p27",
+      "data": "2026-11-30T15:40:01Z",
+      "tekst": "Статья: https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f\nFinancial Times:\n\nUK PM Andy Burnham says a cyber attack on the Department for Work and Pensions last week was “AI-enabled” and he is “drawing a line in the sand” on AI control — Prime minister says development of the technology without human controls poses ‘potentially significant consequences for harm’",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261130/p26#a261130p26",
+      "istochnik": "Techmeme",
+      "zagolovok": "UK PM Andy Burnham warns frontier AI capabilities risk outpacing human control, citing an AISI finding that RSI has accelerated significantly in recent months (Reuters)",
+      "url": "https://www.techmeme.com/261130/p26#a261130p26",
+      "data": "2026-11-30T15:35:01Z",
+      "tekst": "Статья: https://www.reuters.com/legal/litigation/uk-pm-burnham-highlight-huge-risks-frontier-ai-2026-11-30/\nReuters:\n\nUK PM Andy Burnham warns frontier AI capabilities risk outpacing human control, citing an AISI finding that RSI has accelerated significantly in recent months — British Prime Minister Andy Burnham warned on Monday that AI capabilities could advance faster than humans' ability to control them …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261130/p25#a261130p25",
+      "istochnik": "Techmeme",
+      "zagolovok": "A look at Substack, as staff worry about its strategic vision and a stagnant tech product and some writers say their subscriptions flatlined in the past year (Charlotte Klein/New York Magazine)",
+      "url": "https://www.techmeme.com/261130/p25#a261130p25",
+      "data": "2026-11-30T15:30:02Z",
+      "tekst": "Статья: https://nymag.com/intelligencer/article/substack-hamish-mckenzie-emily-sundberg-max-stein.html\nCharlotte Klein / New York Magazine:\n\nA look at Substack, as staff worry about its strategic vision and a stagnant tech product and some writers say their subscriptions flatlined in the past year — In mid-November, Substack co-founder Hamish McKenzie celebrated the publication of his book How to Save the Media at the Astor …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261130/p24#a261130p24",
+      "istochnik": "Techmeme",
+      "zagolovok": "Bitcoin is down 23% in November, trading at ~$59,600 and wiping out $350B+ in market value, its steepest fall since June 2022, as institutional sentiment sours (Sidhartha Shukla/Bloomberg)",
+      "url": "https://www.techmeme.com/261130/p24#a261130p24",
+      "data": "2026-11-30T14:30:00Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-11-30/bitcoin-sheds-350-billion-in-worst-month-since-2022-crypto-rout\nSidhartha Shukla / Bloomberg:\n\nBitcoin is down 23% in November, trading at ~$59,600 and wiping out $350B+ in market value, its steepest fall since June 2022, as institutional sentiment sours — Bitcoin headed for its biggest monthly decline in four years, wiping out more than $350 billion in market value in November …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261130/p23#a261130p23",
+      "istochnik": "Techmeme",
+      "zagolovok": "Apple partners with the AP, BBC, CNN, The Guardian, WaPo, Condé, and others to integrate their reporting into Siri AI responses with source attribution links (Apple)",
+      "url": "https://www.techmeme.com/261130/p23#a261130p23",
+      "data": "2026-11-30T14:15:01Z",
+      "tekst": "Статья: http://www.apple.com/newsroom/\nApple:\n\nApple partners with the AP, BBC, CNN, The Guardian, WaPo, Condé, and others to integrate their reporting into Siri AI responses with source attribution links — Apple today announced commercial partnerships with a broad range of news publishers to help deliver news content within Siri AI responses.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261130/p22#a261130p22",
+      "istochnik": "Techmeme",
+      "zagolovok": "Nvidia expands its national security and export control compliance programs, including requiring non-US neoclouds to deploy verification tool Fleet Intelligence (Nvidia Newsroom)",
+      "url": "https://www.techmeme.com/261130/p22#a261130p22",
+      "data": "2026-11-30T14:12:01Z",
+      "tekst": "Статья: https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs\nNvidia Newsroom:\n\nNvidia expands its national security and export control compliance programs, including requiring non-US neoclouds to deploy verification tool Fleet Intelligence — NVIDIA (NASDAQ: NVDA) today announced an expansion of its national security and export control compliance programs …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261130/p21#a261130p21",
+      "istochnik": "Techmeme",
+      "zagolovok": "Dario Amodei says Anthropic delayed the pretraining of its next model by at least six weeks to January to improve the model's security and alignment (Deborah Sophia/Reuters)",
+      "url": "https://www.techmeme.com/261130/p21#a261130p21",
+      "data": "2026-11-30T14:05:43Z",
+      "tekst": "Статья: https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/\nDeborah Sophia / Reuters:\n\nDario Amodei says Anthropic delayed the pretraining of its next model by at least six weeks to January to improve the model's security and alignment — Anthropic (ANT.O) will adopt a short waiting period before deploying any new frontier models to improve the capabilities of future AI models …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://x.com/trq212/status/2127117052590891357",
+      "istochnik": "X",
+      "zagolovok": "videos like this but for explaining a legacy codebase Цитирует @Helena_Usa1: Why giant dams have ramps that shoot water ",
+      "url": "https://x.com/trq212/status/2127117052590891357",
+      "data": "2026-11-29T19:06:39Z",
+      "tekst": "@trq212: videos like this but for explaining a legacy codebase\n\nЦитирует @Helena_Usa1: Why giant dams have ramps that shoot water into the air",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "trq212"
+    },
+    {
+      "id": "https://x.com/Alibaba_Qwen/status/2127335657353969688",
+      "istochnik": "X",
+      "zagolovok": "🎙️ Meet Qwen-Audio-3.1-Live, a full-duplex real-time speech model for live conversations and task collaboration. It supp",
+      "url": "https://x.com/Alibaba_Qwen/status/2127335657353969688",
+      "data": "2026-11-30T09:35:19Z",
+      "tekst": "@Alibaba_Qwen: 🎙️ Meet Qwen-Audio-3.1-Live, a full-duplex real-time speech model for live conversations and task collaboration. It supports custom backend models and integration with your business agent systems.\n\nMain upgrades:\n- Interleaved dual-stream architecture: User audio and assistant states align on a shared timeline. The model jointly learns what to say and when to say it.\n- Smarter turn-taking: The model corrects barge-ins and false stops as new audio arrives. It follows up on details the user just mentioned.\n- Continuous generation and streaming execution: Interpretation, shadowing, and voice adjustments run alongside incoming speech, while reasoning and tool calls continue without pauses.\n- Real-time task harness: The harness integrates speech, a backend model or custom agent, tools, context, and task management to enable parallel conversation and task execution.\n\nQwen-Audio-3.1-Live is built for customer service, mobile productivity, education, in-vehicle assistants, digital humans, and more. \n\n🙌 Try it on QwenCloud:\nhttps://www.qwencloud.com/models/qwen-audio-3.1-live?region=ap-southeast-1",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "Alibaba_Qwen"
+    },
+    {
+      "id": "https://x.com/MistralAI/status/2127405079850271079",
+      "istochnik": "X",
+      "zagolovok": "Meet Mistral Multimodal Embed, aka Clipstral: a 1.2B-parameter open-weight model that embeds images, videos and multilin",
+      "url": "https://x.com/MistralAI/status/2127405079850271079",
+      "data": "2026-11-30T14:11:10Z",
+      "tekst": "@MistralAI: Meet Mistral Multimodal Embed, aka Clipstral: a 1.2B-parameter open-weight model that embeds images, videos and multilingual text into one shared space.\n\nIt delivers the strongest image and video retrieval performance of any open-weight multimodal model with up to 4B parameters. It runs on a single NVIDIA H100 or H200 GPU, on-premise or in your VPC.\n\nReal collections are messy: images and videos at any resolution, captions from one word to a paragraph, in many languages.\n\nClipstral turns all of it into points in one shared space. Same meaning, same place.\n\nSearch, classification and deduplication become a nearest-neighbour lookup.\n\nWeights, code, tech report: https://mistral.ai/news/mistral-multimodal-embed",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "MistralAI"
+    },
+    {
+      "id": "https://x.com/simonw/status/2127200261739618540",
+      "istochnik": "X",
+      "zagolovok": "This conversation was a ton of fun! We talked coding agents, Deep Blue, vibe game development, AI-assisted security rese",
+      "url": "https://x.com/simonw/status/2127200261739618540",
+      "data": "2026-11-30T00:37:18Z",
+      "tekst": "@simonw: This conversation was a ton of fun! We talked coding agents, Deep Blue, vibe game development, AI-assisted security research, recursive self-improvement, and snuck in an update on kākāpō breeding season\n\nЦитирует @lennysan: Simon Willison (@simonw) has been a software engineer for 27 years. In the last 6 months, 98% of his code was written by AI.\n\nYet he’s never worked harder—or felt more intellectually exhausted.\n\nIn his second visit to the podcast, we discuss:\n🔸 \"Deep Blue\": the existential angst hitting engineers and mathematicians\n🔸 \"AI mania\": the can’t-put-the-AI-down state he’s in right now\n🔸 Why every engineer now needs a marketing co-founder\n🔸 Why prompt injection might actually be solved\n🔸 How AI cracked game development, and the one-line prompt for vibe coding your first game\n\nListen now 👇\nhttps://youtu.be/izuAcwXLDso",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "simonw"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2127462323585761339",
+      "istochnik": "X",
+      "zagolovok": "According to OpenRouter, Google models overtook Anthropic models in usage for the first time in 2026. A good indicator s",
+      "url": "https://x.com/testingcatalog/status/2127462323585761339",
+      "data": "2026-11-30T17:58:38Z",
+      "tekst": "@testingcatalog: According to OpenRouter, Google models overtook Anthropic models in usage for the first time in 2026. \n\nA good indicator showing that Gemini 4 Neon was a move in the right direction. Yet, I am sure that the majority of this usage was \"testing\"!\n\nЦитирует @OpenRouter: Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026.\n\nGoogle was also the top model maker by total spend across the platform.\n\nIf you'd like to try Gemini 4 Neon, you can get started here: https://openrouter.ai/google/gemini-4-neon",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2127457268492898524",
+      "istochnik": "X",
+      "zagolovok": "Anthropic is preparing new enhancements to Claude memory, allowing users to configure which apps can access it. Currentl",
+      "url": "https://x.com/testingcatalog/status/2127457268492898524",
+      "data": "2026-11-30T17:38:33Z",
+      "tekst": "@testingcatalog: Anthropic is preparing new enhancements to Claude memory, allowing users to configure which apps can access it. \n\nCurrently, only Claude Code is on the list, with Duet being a potential future addition. \n\nIn addition, a dedicated button to download memories as Markdown files is in the works.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2127452623531888866",
+      "istochnik": "X",
+      "zagolovok": "Rhem Labs has unveiled Rhosie, a home care robot built to look after a family member. Rhosie is designed to check in on ",
+      "url": "https://x.com/testingcatalog/status/2127452623531888866",
+      "data": "2026-11-30T17:20:06Z",
+      "tekst": "@testingcatalog: Rhem Labs has unveiled Rhosie, a home care robot built to look after a family member.\n\nRhosie is designed to check in on a person in need and get help if necessary. It has six health sensors that keep track of how its user’s health is developing over time. Rhem says Rhosie can do all of this autonomously, with nobody outside the home steering it or accessing its cameras.\n\nIt can also help with chores like dishes and laundry.\nWe are slowly moving towards a future in which appliance robots enter households for certain use cases. Even though it seems distant, it is likely inevitable.\n\nIt's hard to predict how fast it will progress without proper hands-on testing. For robots to enter households, they need to provide an exceptional experience with no maintenance required. Remote control as a backup here feels like a solution tho.\n\nNeeds testing 👀 https://x.com/jacobshenn/status/2127447642456371452/video/1",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2127419703127642136",
+      "istochnik": "X",
+      "zagolovok": "MISTRAL 🔥: Clipstral, a new 1.2B-parameter open-weight model for embedding images, videos, and multilingual text, is now",
+      "url": "https://x.com/testingcatalog/status/2127419703127642136",
+      "data": "2026-11-30T15:09:17Z",
+      "tekst": "@testingcatalog: MISTRAL 🔥: Clipstral, a new 1.2B-parameter open-weight model for embedding images, videos, and multilingual text, is now available on HuggingFace!\n\nMistral Multimodal Embed (Clipstral) was evaluated across 37 benchmarks and ranks on the Pareto frontier for performance and speed on image & video retrieval and classification.\n\nЦитирует @MistralAI: Meet Mistral Multimodal Embed, aka Clipstral: a 1.2B-parameter open-weight model that embeds images, videos and multilingual text into one shared space.\n\nIt delivers the strongest image and video retrieval performance of any open-weight multimodal model with up to 4B parameters. It runs on a single NVIDIA H100 or H200 GPU, on-premise or in your VPC.\n\nReal collections are messy: images and videos at any resolution, captions from one word to a paragraph, in many languages.\n\nClipstral turns all of it into points in one shared space. Same meaning, same place.\n\nSearch, classification and deduplication become a nearest-neighbour lookup.\n\nWeights, code, tech report: https://mistral.ai/news/mistral-multimodal-embed",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2127398318561227167",
+      "istochnik": "X",
+      "zagolovok": "ANTHROPIC 🔥: Pre-training of the next Claude model has been delayed by 6 weeks. > “For example, we’ve delayed pretrainin",
+      "url": "https://x.com/testingcatalog/status/2127398318561227167",
+      "data": "2026-11-30T13:44:18Z",
+      "tekst": "@testingcatalog: ANTHROPIC 🔥: Pre-training of the next Claude model has been delayed by 6 weeks.\n\n> “For example, we’ve delayed pretraining of our next model by at least six weeks to improve its security and alignment.”\n\nThis very likely doesn’t impact 5.6 series tho. \n\nPacing the frontier v2 👀\n\nЦитирует @DarioAmodei: In We Must Pace the Frontier, I argued that we need to slow the pace of AI progress enough for safety to keep up. I’ve now written a second part that lays out five principles for AI legislation, including a speed limit on recursive self-improvement to make sure humans stay in the loop of AI development.\n\nI also describe some of the steps Anthropic has taken on its own, in the hope that they’ll be useful to others. For example, we’ve delayed pretraining of our next model by at least six weeks to improve its security and alignment.\n\nhttps://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2127387803994534340",
+      "istochnik": "X",
+      "zagolovok": "Dreamina has launched SeedAudio1.5, a new AI model that generates audio from a reference video, including dialogue and b",
+      "url": "https://x.com/testingcatalog/status/2127387803994534340",
+      "data": "2026-11-30T13:02:32Z",
+      "tekst": "@testingcatalog: Dreamina has launched SeedAudio1.5, a new AI model that generates audio from a reference video, including dialogue and background music.\n\nEach sound is on its own track, so users can remake a line without regenerating the video, saving over 95% on costs.\n\nSeedAudio1.5 can also dub a video into other languages while keeping the original voice and emotion.\n\nSeedTTS3.0 has also launched for AI voice generation, with over 1,000 voices in more than 100 languages.\n\nIn the official clip, a childhood photo has a full conversation with her grown-up self, with the dialogue synced to the person's lips.\n\n#DreaminaSeedAudio15 #Dreamina #DreaminaPartner #SeedAudio15 #SeedTTS3\n\nЦитирует @dreamina_ai: Dreamina Seed Audio 1.5 is LIVE!\n\n🎬 All-in-one audio generation Upload a reference video and add a text prompt to generate character dialogue, background sound effects, and music that match the visuals—all in one pass.\n\n🎙️ Prompt-guided audio separation Specify what you want to isolate with a prompt. Extract vocals, ambient sounds, music, and other audio tracks from audio or video files for flexible use.\n\n🌍 Video dubbing in 30 languages Create multilingual versions of your videos and bring your content to a wider audience.\n\n🎵 Text-to-Speech Model | SeedTTS 3.0 Is Also Live\nFine-tune emotion and tone with tags, speed up production with rapid voice cloning, and create voiceovers in multiple languages and dialects.\n\n✨ Dreamina Seed Audio 1.5—tell your story beyond the visuals.\n\n🕐 Limited-time offers： \n‣ Limited-time points offer: Up to 33% off.  \n\n🎁 Repost and comment within 12 hours of this post going live. The first 200 people to complete both will receive 1,000 Dreamina credits each. First come, first served(Limited to one claim per user ID)  \n\n#DreaminaAI #DreaminaSeedAudio1_5",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2127374618222587915",
+      "istochnik": "X",
+      "zagolovok": "Anthropic is preparing a separate Google Drive browser window for the potential release. A hidden Google Drive menu item",
+      "url": "https://x.com/testingcatalog/status/2127374618222587915",
+      "data": "2026-11-30T12:10:08Z",
+      "tekst": "@testingcatalog: Anthropic is preparing a separate Google Drive browser window for the potential release. \n\nA hidden Google Drive menu item is now labeled as \"New\" but is still unavailable to users.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2127318706271232223",
+      "istochnik": "X",
+      "zagolovok": "Google has responded to the recent wave of concerns about Google accounts being banned, presumably due to Antigravity us",
+      "url": "https://x.com/testingcatalog/status/2127318706271232223",
+      "data": "2026-11-30T08:27:57Z",
+      "tekst": "@testingcatalog: Google has responded to the recent wave of concerns about Google accounts being banned, presumably due to Antigravity use. \n\n> Google confirmed that recent reports are related to automated flagging and are not tied to Antigravity usage. \n\n> If Antigravity and Gemini policy is violated, Google will warn the user at first, and if restriction is necessary, only a certain service will be restricted, w/o an impact on the overall Google account. \n\n> Google is also reviewing its flagging system to reduce false positives and plans to expand the SMS verification feature for such cases. \n\nDespite this, many users still report being banned after their activity with Antigravity, and that appeal procedures are not working as intended. \n\nGoogle is a huge ecosystem with dozens of services serving the same purpose, so it won't surprise me that automated flagging and appeals follow the same pattern. \n\nThere is obviously nothing more frustrating than having your Google account banned. It will likely take some time for them to dig into each individual issue tho.\n\nЦитирует @NewsFromGoogle: Your emails, photos, and memories live in your Google account, and we know how much you rely on them. We’ve seen the concerns about Google account suspensions, and we wanted to explain a little bit about our practices and hopefully answer a few of your questions.\n\nFirst, what happened with @itsnoahd's account?\nThis was a mistake on our part, and has nothing to do with AI usage.\n- We have automated systems that look for anomalous signals of potential account hijacking or abuse, the same way a bank monitors for fraudulent account access.\n- In rare cases, these protections trigger a “false positive.”\n- This is what happened in this case. This temporary account suspension was not the result of Antigravity or Gemini usage.\n\nDid it have anything to do with usage of Gemini or Antigravity?\nNo, this particular temporary account suspension had nothing to do with any use of Gemini or Antigravity.\n\nFor Antigravity or Gemini users who do violate prohibited use policies, our standard approach is to disable access to that particular service (and we would warn the user first). If that service is disabled, it would not affect access to the rest of your Google account.\n\nWhy do issues like this happen in the first place?\n- The reason why we suspend accounts in the first place is to prevent real user accounts from being hijacked or abused. We often get reports from people who are concerned that someone has access to their account, and the first thing they want to know is whether Google has restricted their access.\n- False positives are rare. Normally these issues can be resolved by SMS verification — so users can address them directly and quickly. If SMS or other verification steps don’t work, we also have an appeal process.\n\nWhat are you doing about this?\n- We are looking across our entire system and rolling out improvements to ensure fewer false positives and to improve the process",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2127112588613861769",
+      "istochnik": "X",
+      "zagolovok": "Testing time 💪👀👀👀",
+      "url": "https://x.com/testingcatalog/status/2127112588613861769",
+      "data": "2026-11-29T18:48:55Z",
+      "tekst": "@testingcatalog: Testing time 💪👀👀👀",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/btibor91/status/2127343751735718233",
+      "istochnik": "X",
+      "zagolovok": "ChatGPT is celebrating the 4th birthday today, unbelievable how much has happened since back then Keeping AIPRM for Chat",
+      "url": "https://x.com/btibor91/status/2127343751735718233",
+      "data": "2026-11-30T10:07:29Z",
+      "tekst": "@btibor91: ChatGPT is celebrating the 4th birthday today, unbelievable how much has happened since back then\n\nKeeping AIPRM for ChatGPT working meant following GPTs, a new domain, ChatGPT without login, every new composer, the Codex merge, and many other changes\n\nThanks for everything & happy birthday, ChatGPT!\n\nЦитирует @OpenAI: Try talking with ChatGPT, our new AI system which is optimized for dialogue. Your feedback will help us improve it. https://openai.com/blog/chatgpt/",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "btibor91"
+    },
+    {
+      "id": "https://x.com/swyx/status/2127227032551792874",
+      "istochnik": "X",
+      "zagolovok": "tweeting this chart on thanksgiving week is wild. Цитирует @SemioticRivalry: I haven't seen anyone discuss how crazy thi",
+      "url": "https://x.com/swyx/status/2127227032551792874",
+      "data": "2026-11-30T02:23:41Z",
+      "tekst": "@swyx: tweeting this chart on thanksgiving week is wild.\n\nЦитирует @SemioticRivalry: I haven't seen anyone discuss how crazy this graph is.  This capabilities vs revenue trend is pretty consistent over a few years, yet Wall Street buyside thinks that it very suddenly goes horizontal in 2027. If you disagree, you should probably buy AI stocks immediately!",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "swyx"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "embirico",
+      "cursor_ai"
+    ]
+  }
+}

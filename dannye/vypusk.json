@@ -1,0 +1,67 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {
+   "zagolovok": "Google добавила настройку, которая позволяет отказаться от обучения ИИ на истории сервисов Поиска, сохранив персонализацию",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+   "istochnik": "Блог Google",
+   "zvezda": false,
+   "idy": [
+    "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "https://www.techmeme.com/261130/p34#a261130p34"
+   ]
+  },
+  {
+   "zagolovok": "Claude Mythos 5.2, Opus 5.5 и Sonnet 5.5 доступны проверенным госструктурам США для киберзащиты в облаке AWS для госсектора",
+   "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+   "istochnik": "Блог Claude",
+   "zvezda": false,
+   "idy": [
+    "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud"
+   ]
+  },
+  {
+   "zagolovok": "Бенчмарк обучения моделей MoE на 8192 чипах Ironwood: FSDP с экспертным параллелизмом, FP8 и свои ядра",
+   "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+   "istochnik": "Google Developers Blog",
+   "zvezda": false,
+   "idy": [
+    "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Mistral представила Multimodal Embed (Clipstral) — открытую модель на 1,2 млрд параметров, которая переводит изображения, видео и текст на разных языках в одно пространство; работает на одной видеокарте H100 или H200",
+   "url": "https://x.com/MistralAI/status/2127405079850271079",
+   "akkaunt": "MistralAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/MistralAI/status/2127405079850271079",
+    "https://x.com/testingcatalog/status/2127419703127642136"
+   ]
+  },
+  {
+   "zagolovok": "Anthropic отложила предобучение следующей модели минимум на шесть недель, до января, ради безопасности и согласованности; Амодеи опубликовал вторую часть эссе о темпе развития ИИ",
+   "url": "https://x.com/testingcatalog/status/2127398318561227167",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2127398318561227167",
+    "https://www.techmeme.com/261130/p29#a261130p29",
+    "https://www.techmeme.com/261130/p21#a261130p21"
+   ]
+  },
+  {
+   "zagolovok": "Dreamina выпустила SeedAudio1.5: генерирует звук по видео с отдельными дорожками для реплик и музыки и дублирует ролики на другие языки",
+   "url": "https://x.com/testingcatalog/status/2127387803994534340",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2127387803994534340"
+   ]
+  }
+ ],
+ "dengi": [],
+ "github": []
+}
