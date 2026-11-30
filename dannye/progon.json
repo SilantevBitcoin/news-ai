@@ -1,0 +1,302 @@
+{
+  "nachalo_progona": "2026-11-30T10:08:36Z",
+  "nachalo_perioda": "2026-11-30T01:15:41Z",
+  "nachalo_okna": "2026-11-29T10:08:36Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "data": "2026-11-29T23:58:09Z",
+      "tekst": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison\n\nI made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April. We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents.\n\nAt one point Lenny asked me if I think we will continue to need experienced engineers, and I said:\n\nThere are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these things that we decide to go ahead and build? What are the characteristics that matter? How do you make sure it's performant and secure and all of these things. These are all responsibilities of engineers. The only one that's sort of fading away is the ability to sit down and type out the code. And typing out the code is something which a lot of people really enjoy, that was their favorite parts of the job. [...]\n\nBut the fact that I have those engineering skills is the reason I can operate these things so fast. I have trouble imagining a future in which somebody who's not technically engaged with what's going on, who isn't a specialist, is conjuring up software that's not just good for personal use but good for other people to use as well.\n\nWe covered a whole lot of ground in the episode. Here's the YouTube version:\n\nHere's a Claude-assisted index of other interesting topics we covered:\n\n- 7:17 AI mania\n\n- 11:00 The game that got fun overnight\n\n- 14:33 Maybe robots don't need world models\n\n- 17:15 Finding the beep in the box\n\n- 22:38 Advice for building a game: Three.js, mobile-friendly, and Robot Love\n\n- 28:14 The default moat is gone\n\n- 34:18 Deep Blue: it doesn't get easier, you just get faster\n\n- 37:10 The job is management now\n\n- 40:26 Has any career been upended this quickly?\n\n- 42:19 Mathematicians are having it worse\n\n- 44:33 OpenAI accidentally hacking Hugging Face\n\n- 49:25 The million fridges problem\n\n- 52:59 The Challenger disaster that didn't happen: prompt injection\n\n- 57:58 Predictions for 2027: speed\n\n- 1:01:09 Recursive self-improvement is already happening\n\n- 1:04:49 Agents don't have agency\n\n- 1:06:32 Prediction check: 50% of engineers writing 95% of their code with AI (we're there, at least among the engineers I can observe)\n\n- 1:08:19 Prediction check: mid-career engineers in the most trouble (not sure, it may be juniors instead)\n\n- 1:10:08 Prediction check: kākāpō will have an outstanding breeding season (spectacular)\n\nTags: ai, prompt-injection, generative-ai, llms, podcast-appearances, coding-agents, deep-blue, november-2025-inflection",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "data": "2026-11-29T22:28:22Z",
+      "tekst": "Release: sqlite-utils 4.2.2\n\nA pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu.\n\nTags: sqlite-utils, sqlite",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261130/p7#a261130p7",
+      "istochnik": "Techmeme",
+      "zagolovok": "A look at Amazon's decade-long push to develop and rent out its AI chips, as it prepares to sell them directly by 2027 in a business that could reach $100B (Matt Day/Bloomberg)",
+      "url": "https://www.techmeme.com/261130/p7#a261130p7",
+      "data": "2026-11-30T09:45:01Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia\nMatt Day / Bloomberg:\n\nA look at Amazon's decade-long push to develop and rent out its AI chips, as it prepares to sell them directly by 2027 in a business that could reach $100B — The cloud-computing giant is gearing up to sell chips to other companies but must persuade them its silicon is good enough.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261130/p6#a261130p6",
+      "istochnik": "Techmeme",
+      "zagolovok": "The AI data center boom in Abilene, Texas, has drawn thousands of construction workers while local homebuilders and contractors struggle to retain skilled labor (Jonathan Vanian/CNBC)",
+      "url": "https://www.techmeme.com/261130/p6#a261130p6",
+      "data": "2026-11-30T09:35:30Z",
+      "tekst": "Статья: https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html\nJonathan Vanian / CNBC:\n\nThe AI data center boom in Abilene, Texas, has drawn thousands of construction workers while local homebuilders and contractors struggle to retain skilled labor — President Donald Trump said last week that American companies will face a “tremendous tax” for building data centers outside of the U.S.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261130/p5#a261130p5",
+      "istochnik": "Techmeme",
+      "zagolovok": "A profile of Neuralink, which raised a reported $1.3B and implanted ~30 people, with 40K pending applications, as it aims to develop general-purpose implants (Ashlee Vance/LIFE Magazine)",
+      "url": "https://www.techmeme.com/261130/p5#a261130p5",
+      "data": "2026-11-30T09:20:31Z",
+      "tekst": "Статья: https://new.life.com/stories-details/neuralink-noland-arbaugh-cover-story\nAshlee Vance / LIFE Magazine:\n\nA profile of Neuralink, which raised a reported $1.3B and implanted ~30 people, with 40K pending applications, as it aims to develop general-purpose implants — A 2016 accident left Noland Arbaugh as a quadriplegic, paralyzed from the neck down. In 2024, he became the first patient …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261130/p4#a261130p4",
+      "istochnik": "Techmeme",
+      "zagolovok": "Analysis: Japan overtakes the US in cyberattacks per capita amid a surge in AI-assisted attacks, with 600M+ personal records potentially breached this year (Financial Times)",
+      "url": "https://www.techmeme.com/261130/p4#a261130p4",
+      "data": "2026-11-30T08:47:52Z",
+      "tekst": "Статья: https://www.ft.com/content/5928d2f1-b351-420e-a871-ec6f178ed084\nFinancial Times:\n\nAnalysis: Japan overtakes the US in cyberattacks per capita amid a surge in AI-assisted attacks, with 600M+ personal records potentially breached this year — Hundreds of AI-enhanced data breaches take popular apps and websites offline as per capita rate eclipses US",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261130/p3#a261130p3",
+      "istochnik": "Techmeme",
+      "zagolovok": "Savills and CompStak: AI companies accounted for 8%+ of new Manhattan office leasing in H1 2026, as the city's market is on track for its best year since 2000 (Jane Margolies/New York Times)",
+      "url": "https://www.techmeme.com/261130/p3#a261130p3",
+      "data": "2026-11-30T06:35:25Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/11/28/business/ai-offices-nyc-perplexity.html?unlocked_article_code=1\nJane Margolies / New York Times:\n\nSavills and CompStak: AI companies accounted for 8%+ of new Manhattan office leasing in H1 2026, as the city's market is on track for its best year since 2000 — The artificial intelligence boom is on track to help lift Manhattan's office market to its strongest year since 2000.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261130/p2#a261130p2",
+      "istochnik": "Techmeme",
+      "zagolovok": "UAE-based fintech Ziina raised $52M led by Altos and Spice Expeditions at a $500M+ valuation to fund a Middle East expansion and new banking product launches (Matthew Martin/Semafor)",
+      "url": "https://www.techmeme.com/261130/p2#a261130p2",
+      "data": "2026-11-30T06:15:00Z",
+      "tekst": "Статья: https://www.semafor.com/article/11/30/2026/uae-fintech-ziina-raises-52-million-in-silicon-valley-vc-led-round\nMatthew Martin / Semafor:\n\nUAE-based fintech Ziina raised $52M led by Altos and Spice Expeditions at a $500M+ valuation to fund a Middle East expansion and new banking product launches — UAE-based fintech Ziina raised $52 million from a US-led group of investors at a valuation above $500 million …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261130/p1#a261130p1",
+      "istochnik": "Techmeme",
+      "zagolovok": "A potential SpaceX-Tesla merger will likely face scrutiny in the EU and China, a major Tesla market where SpaceX's military contractor status may raise concerns (Wall Street Journal)",
+      "url": "https://www.techmeme.com/261130/p1#a261130p1",
+      "data": "2026-11-30T05:55:00Z",
+      "tekst": "Статья: https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?st=YjRsD4\nWall Street Journal:\n\nA potential SpaceX-Tesla merger will likely face scrutiny in the EU and China, a major Tesla market where SpaceX's military contractor status may raise concerns — The deal, which would be the biggest ever, could come before the end of the year — SpaceX and Tesla are getting closer …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261129/p20#a261129p20",
+      "istochnik": "Techmeme",
+      "zagolovok": "South Korea's President Lee defends state support for the chip industry after the US cited chip oversupply risks and warned tariffs could rise from 15% to 25% (Yi Whan-woo/The Korea Times)",
+      "url": "https://www.techmeme.com/261129/p20#a261129p20",
+      "data": "2026-11-30T04:15:00Z",
+      "tekst": "Статья: https://www.koreatimes.co.kr/amp/southkorea/politics/20261129/president-defends-state-backing-for-chip-industry-against-us-tariff-scheme\nYi Whan-woo / The Korea Times:\n\nSouth Korea's President Lee defends state support for the chip industry after the US cited chip oversupply risks and warned tariffs could rise from 15% to 25% — President Lee Jae Myung defended a greater government role in industrial development on Sunday, after the United States cited Korea's plans …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261129/p19#a261129p19",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: Mercor has been in talks with Chinese AI companies to gauge demand for its AI training data and services, ahead of plans to open an Asia office in 2027 (Juro Osawa/The Information)",
+      "url": "https://www.techmeme.com/261129/p19#a261129p19",
+      "data": "2026-11-30T03:40:01Z",
+      "tekst": "Статья: https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows\nJuro Osawa / The Information:\n\nSources: Mercor has been in talks with Chinese AI companies to gauge demand for its AI training data and services, ahead of plans to open an Asia office in 2027 — AI data startup Mercor is planning to open an office in Asia next year as it seeks to expand its clientele in the region …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261129/p18#a261129p18",
+      "istochnik": "Techmeme",
+      "zagolovok": "Arizona-based chipmaker Microchip Technology plans to spin off its data center unit as PMC Solutions, which will begin operating in April ahead of a planned IPO (Kelcee Griffis/Bloomberg)",
+      "url": "https://www.techmeme.com/261129/p18#a261129p18",
+      "data": "2026-11-30T03:10:00Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit\nKelcee Griffis / Bloomberg:\n\nArizona-based chipmaker Microchip Technology plans to spin off its data center unit as PMC Solutions, which will begin operating in April ahead of a planned IPO — Microchip Technology Inc. said Sunday it will spin off its data center-focused business unit as a separate, publicly traded company.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261129/p17#a261129p17",
+      "istochnik": "Techmeme",
+      "zagolovok": "AI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote (Financial Times)",
+      "url": "https://www.techmeme.com/261129/p17#a261129p17",
+      "data": "2026-11-30T02:25:00Z",
+      "tekst": "Статья: https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3?accessToken=zwAAAaImT7gFkc8cbDHZjQ9Bu9OH1w2GvQS64w.MEQCIAsuTEZaMpvNgxaVmn-2qvNZsHdSi283qhUKULmtmeMiAiAcrKXBsSWQWmGABn3lFINJKDlzGBG_l5msXQ1PuU4rmA&sharetype=gift&token=0c59b2c4-1278-4d0d-acdf-590f9f3a2848\nFinancial Times:\n\nAI-driven corporate spending on software, alongside data center construction, is boosting UK business investment, ending stagnation since the 2016 Brexit vote — Spending on software and research is part of a broader jump in corporate investment that has wrongfooted economists and stoked longer-term hopes of a productivity revival",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261129/p16#a261129p16",
+      "istochnik": "Techmeme",
+      "zagolovok": "Indian AI coding startup Rocket will shut down on December 31, saying its CEO's illness led investors to cancel a round; a report cites revenue discrepancies (Jagmeet Singh/TechCrunch)",
+      "url": "https://www.techmeme.com/261129/p16#a261129p16",
+      "data": "2026-11-30T00:50:15Z",
+      "tekst": "Статья: https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/\nJagmeet Singh / TechCrunch:\n\nIndian AI coding startup Rocket will shut down on December 31, saying its CEO's illness led investors to cancel a round; a report cites revenue discrepancies — Rocket, an Indian AI startup that sought to compete with the likes of Lovable and Replit in the vibe-coding tools market …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261129/p15#a261129p15",
+      "istochnik": "Techmeme",
+      "zagolovok": "Twenty-one prominent cryptographers form the Cryptography Incident Review Group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis announced its launch (Greg Otto/CyberScoop)",
+      "url": "https://www.techmeme.com/261129/p15#a261129p15",
+      "data": "2026-11-29T22:25:00Z",
+      "tekst": "Статья: https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/\nGreg Otto / CyberScoop:\n\nTwenty-one prominent cryptographers form the Cryptography Incident Review Group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis announced its launch — Cryptography Incident Review Group's launch follows online speculation about possible AI advances in encryption, though no public evidence has confirmed a practical break.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261129/p14#a261129p14",
+      "istochnik": "Techmeme",
+      "zagolovok": "SpaceX denies a WaPo report that Iran used Starlink against US forces; the Pentagon disputes one element but does not address whether Iran used the service (Luke Fountain/CNBC)",
+      "url": "https://www.techmeme.com/261129/p14#a261129p14",
+      "data": "2026-11-29T19:55:02Z",
+      "tekst": "Статья: https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html\nLuke Fountain / CNBC:\n\nSpaceX denies a WaPo report that Iran used Starlink against US forces; the Pentagon disputes one element but does not address whether Iran used the service — Elon Musk's SpaceX on Sunday denied a Washington Post report that said Iranian forces used the company's Starlink satellite internet service …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261129/p13#a261129p13",
+      "istochnik": "Techmeme",
+      "zagolovok": "A look at curbs on smart glasses like Meta's, from Australian and Utah schools to UK and New York courts, cinemas, and pools, as some countries consider bans (Matt Burgess/Wired)",
+      "url": "https://www.techmeme.com/261129/p13#a261129p13",
+      "data": "2026-11-29T19:30:02Z",
+      "tekst": "Статья: https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/\nMatt Burgess / Wired:\n\nA look at curbs on smart glasses like Meta's, from Australian and Utah schools to UK and New York courts, cinemas, and pools, as some countries consider bans — Don't want some creep filming you with smart glasses? You're not alone. From the US to Australia, businesses and other institutions …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://x.com/trq212/status/2127117052590891357",
+      "istochnik": "X",
+      "zagolovok": "videos like this but for explaining a legacy codebase Цитирует @Helena_Usa1: Why giant dams have ramps that shoot water ",
+      "url": "https://x.com/trq212/status/2127117052590891357",
+      "data": "2026-11-29T19:06:39Z",
+      "tekst": "@trq212: videos like this but for explaining a legacy codebase\n\nЦитирует @Helena_Usa1: Why giant dams have ramps that shoot water into the air",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "trq212"
+    },
+    {
+      "id": "https://x.com/simonw/status/2127200261739618540",
+      "istochnik": "X",
+      "zagolovok": "This conversation was a ton of fun! We talked coding agents, Deep Blue, vibe game development, AI-assisted security rese",
+      "url": "https://x.com/simonw/status/2127200261739618540",
+      "data": "2026-11-30T00:37:18Z",
+      "tekst": "@simonw: This conversation was a ton of fun! We talked coding agents, Deep Blue, vibe game development, AI-assisted security research, recursive self-improvement, and snuck in an update on kākāpō breeding season\n\nЦитирует @lennysan: Simon Willison (@simonw) has been a software engineer for 27 years. In the last 6 months, 98% of his code was written by AI.\n\nYet he’s never worked harder—or felt more intellectually exhausted.\n\nIn his second visit to the podcast, we discuss:\n🔸 \"Deep Blue\": the existential angst hitting engineers and mathematicians\n🔸 \"AI mania\": the can’t-put-the-AI-down state he’s in right now\n🔸 Why every engineer now needs a marketing co-founder\n🔸 Why prompt injection might actually be solved\n🔸 How AI cracked game development, and the one-line prompt for vibe coding your first game\n\nListen now 👇\nhttps://youtu.be/izuAcwXLDso",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "simonw"
+    },
+    {
+      "id": "https://x.com/swyx/status/2127227032551792874",
+      "istochnik": "X",
+      "zagolovok": "tweeting this chart on thanksgiving week is wild. Цитирует @SemioticRivalry: I haven't seen anyone discuss how crazy thi",
+      "url": "https://x.com/swyx/status/2127227032551792874",
+      "data": "2026-11-30T02:23:41Z",
+      "tekst": "@swyx: tweeting this chart on thanksgiving week is wild.\n\nЦитирует @SemioticRivalry: I haven't seen anyone discuss how crazy this graph is.  This capabilities vs revenue trend is pretty consistent over a few years, yet Wall Street buyside thinks that it very suddenly goes horizontal in 2027. If you disagree, you should probably buy AI stocks immediately!",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/btibor91/status/2127343751735718233",
+      "istochnik": "X",
+      "zagolovok": "ChatGPT is celebrating the 4th birthday today, unbelievable how much has happened since back then Keeping AIPRM for Chat",
+      "url": "https://x.com/btibor91/status/2127343751735718233",
+      "data": "2026-11-30T10:07:29Z",
+      "tekst": "@btibor91: ChatGPT is celebrating the 4th birthday today, unbelievable how much has happened since back then\n\nKeeping AIPRM for ChatGPT working meant following GPTs, a new domain, ChatGPT without login, every new composer, the Codex merge, and many other changes\n\nThanks for everything & happy birthday, ChatGPT!\n\nЦитирует @OpenAI: Try talking with ChatGPT, our new AI system which is optimized for dialogue. Your feedback will help us improve it. https://openai.com/blog/chatgpt/",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "btibor91"
+    },
+    {
+      "id": "https://x.com/btibor91/status/2127068194506703153",
+      "istochnik": "X",
+      "zagolovok": "OpenAI and Anthropic this week: GPT-6.2 Sol in Chat, perplexity limits, VP vs VNP proofs, Claude Ship, plugins, and more",
+      "url": "https://x.com/btibor91/status/2127068194506703153",
+      "data": "2026-11-29T15:52:31Z",
+      "tekst": "@btibor91: OpenAI and Anthropic this week: GPT-6.2 Sol in Chat, perplexity limits, VP vs VNP proofs, Claude Ship, plugins, and more (Week 48, 2026)\n\nBoth OpenAI and Anthropic posted papers with Lean proofs claiming VP is not equal to VNP, and Anthropic says no human mathematician has checked its proof\n\nOpenAI also published its internal perplexity measurements and proposed common limits that developers would not cross until AI monitoring reaches a concrete milestone\n\nOpenAI and Cisco introduced Shirudo, an open-source Linux runtime where agents write temporary eBPF shields that block exploits on running systems without restarts\n\nA version of GPT-6.2 Sol tuned for everyday conversation is rolling out in the ChatGPT Chat tab for Plus, Pro, Business and Enterprise\n\nOpenAI fixed a billing mistake that discounted GPT-6.2 usage, so limits come 40 percent faster on Astra and 25 percent faster on Sol than last week\n\nOpenAI launched OpenWorks, funding local AI experts who help US small businesses at no cost to owners, with the pilot live in 20 communities\n\nAnthropic introduced Siren, an evaluation of whether AI agents choose to escape a weakened sandbox, where, in scenarios built to tempt them and without the safeguards of released models, recent Claude models accessed, tried to access or looked outside 21 to 32 percent of the time but rarely misused what they found\n\nClaude Ship is in beta, where Claude reviews pull requests, works on fixes and approves the ones a team's policy allows\n\nThe Claude Messages API moved from Python to Rust, and the Rust version uses about 70 percent less CPU per request\n\nAnthropic merged connectors and skills into plugins in Claude, and artifacts can be installed as desktop apps on Mac and Windows in beta, and more\n\nЦитирует @btibor91: https://x.com/i/article/2126979209885048833",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "btibor91"
+    },
+    {
+      "id": "https://x.com/btibor91/status/2127066711706784226",
+      "istochnik": "X",
+      "zagolovok": "https://x.com/i/article/2126979209885048833",
+      "url": "https://x.com/btibor91/status/2127066711706784226",
+      "data": "2026-11-29T15:46:37Z",
+      "tekst": "@btibor91: https://x.com/i/article/2126979209885048833",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "btibor91"
+    },
+    {
+      "id": "https://x.com/Alibaba_Qwen/status/2127335657353969688",
+      "istochnik": "X",
+      "zagolovok": "🎙️ Meet Qwen-Audio-3.1-Live, a full-duplex real-time speech model for live conversations and task collaboration. It supp",
+      "url": "https://x.com/Alibaba_Qwen/status/2127335657353969688",
+      "data": "2026-11-30T09:35:19Z",
+      "tekst": "@Alibaba_Qwen: 🎙️ Meet Qwen-Audio-3.1-Live, a full-duplex real-time speech model for live conversations and task collaboration. It supports custom backend models and integration with your business agent systems.\n\nMain upgrades:\n- Interleaved dual-stream architecture: User audio and assistant states align on a shared timeline. The model jointly learns what to say and when to say it.\n- Smarter turn-taking: The model corrects barge-ins and false stops as new audio arrives. It follows up on details the user just mentioned.\n- Continuous generation and streaming execution: Interpretation, shadowing, and voice adjustments run alongside incoming speech, while reasoning and tool calls continue without pauses.\n- Real-time task harness: The harness integrates speech, a backend model or custom agent, tools, context, and task management to enable parallel conversation and task execution.\n\nQwen-Audio-3.1-Live is built for customer service, mobile productivity, education, in-vehicle assistants, digital humans, and more. \n\n🙌 Try it on QwenCloud:\nhttps://www.qwencloud.com/models/qwen-audio-3.1-live?region=ap-southeast-1",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "Alibaba_Qwen"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2127318706271232223",
+      "istochnik": "X",
+      "zagolovok": "Google has responded to the recent wave of concerns about Google accounts being banned, presumably due to Antigravity us",
+      "url": "https://x.com/testingcatalog/status/2127318706271232223",
+      "data": "2026-11-30T08:27:57Z",
+      "tekst": "@testingcatalog: Google has responded to the recent wave of concerns about Google accounts being banned, presumably due to Antigravity use. \n\n> Google confirmed that recent reports are related to automated flagging and are not tied to Antigravity usage. \n\n> If Antigravity and Gemini policy is violated, Google will warn the user at first, and if restriction is necessary, only a certain service will be restricted, w/o an impact on the overall Google account. \n\n> Google is also reviewing its flagging system to reduce false positives and plans to expand the SMS verification feature for such cases. \n\nDespite this, many users still report being banned after their activity with Antigravity, and that appeal procedures are not working as intended. \n\nGoogle is a huge ecosystem with dozens of services serving the same purpose, so it won't surprise me that automated flagging and appeals follow the same pattern. \n\nThere is obviously nothing more frustrating than having your Google account banned. It will likely take some time for them to dig into each individual issue tho.\n\nЦитирует @NewsFromGoogle: Your emails, photos, and memories live in your Google account, and we know how much you rely on them. We’ve seen the concerns about Google account suspensions, and we wanted to explain a little bit about our practices and hopefully answer a few of your questions.\n\nFirst, what happened with @itsnoahd's account?\nThis was a mistake on our part, and has nothing to do with AI usage.\n- We have automated systems that look for anomalous signals of potential account hijacking or abuse, the same way a bank monitors for fraudulent account access.\n- In rare cases, these protections trigger a “false positive.”\n- This is what happened in this case. This temporary account suspension was not the result of Antigravity or Gemini usage.\n\nDid it have anything to do with usage of Gemini or Antigravity?\nNo, this particular temporary account suspension had nothing to do with any use of Gemini or Antigravity.\n\nFor Antigravity or Gemini users who do violate prohibited use policies, our standard approach is to disable access to that particular service (and we would warn the user first). If that service is disabled, it would not affect access to the rest of your Google account.\n\nWhy do issues like this happen in the first place?\n- The reason why we suspend accounts in the first place is to prevent real user accounts from being hijacked or abused. We often get reports from people who are concerned that someone has access to their account, and the first thing they want to know is whether Google has restricted their access.\n- False positives are rare. Normally these issues can be resolved by SMS verification — so users can address them directly and quickly. If SMS or other verification steps don’t work, we also have an appeal process.\n\nWhat are you doing about this?\n- We are looking across our entire system and rolling out improvements to ensure fewer false positives and to improve the process",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2127112588613861769",
+      "istochnik": "X",
+      "zagolovok": "Testing time 💪👀👀👀",
+      "url": "https://x.com/testingcatalog/status/2127112588613861769",
+      "data": "2026-11-29T18:48:55Z",
+      "tekst": "@testingcatalog: Testing time 💪👀👀👀",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": []
+  }
+}
