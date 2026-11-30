@@ -2,111 +2,6 @@
   "github_obhod": true,
   "opublikovannye": [
     {
-      "data": "2026-11-16T10:22:10Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261116/p5#a261116p5",
-      "vid": "dengi",
-      "zagolovok": "Zus Health, ИИ-платформа данных для здравоохранения, привлекла 33 млн долларов в раунде B"
-    },
-    {
-      "data": "2026-11-16T10:22:10Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261116/p4#a261116p4",
-      "vid": "dengi",
-      "zagolovok": "Датская Sumary, ИИ для бухгалтерии, привлекла 25 млн долларов в стартовом раунде"
-    },
-    {
-      "data": "2026-11-16T10:22:10Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261115/p28#a261115p28",
-      "vid": "dengi",
-      "zagolovok": "Kindo, платформа управления ИИ-агентами, привлекла 30 млн долларов"
-    },
-    {
-      "data": "2026-11-16T10:22:10Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261116/p6#a261116p6",
-      "vid": "dengi",
-      "zagolovok": "Индийская Bharat Semi, делающая ИИ-датчики изображения, привлекла 24 млн долларов в стартовом раунде"
-    },
-    {
-      "data": "2026-11-16T18:15:34Z",
-      "oboroty": false,
-      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "vid": "sayty",
-      "zagolovok": "OpenAI расширяет программу ChatGPT для учёных: бесплатный доступ к лучшим моделям для 200 000 исследователей, заявки с 23 ноября"
-    },
-    {
-      "data": "2026-11-16T18:15:34Z",
-      "oboroty": false,
-      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-      "vid": "sayty",
-      "zagolovok": "OpenAI показала агентов, которые работают с компьютером, для клиник, и новые плагины ChatGPT for Healthcare"
-    },
-    {
-      "data": "2026-11-16T18:15:34Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261116/p36#a261116p36",
-      "vid": "sayty",
-      "zagolovok": "Anthropic сократила окно раскрытия уязвимостей с 90 до 30 дней для серьёзных и критических ошибок"
-    },
-    {
-      "data": "2026-11-16T18:15:34Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261116/p30#a261116p30",
-      "vid": "sayty",
-      "zagolovok": "Google: впервые замечены атакующие, у которых автономный ИИ-фреймворк без участия человека превращает патчи безопасности в эксплойты"
-    },
-    {
-      "data": "2026-11-16T18:15:34Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261116/p27#a261116p27",
-      "vid": "sayty",
-      "zagolovok": "Минторг США ограничил удалённый доступ к передовым ИИ-чипам из Сингапура, Малайзии, Таиланда, Индонезии и Бразилии"
-    },
-    {
-      "data": "2026-11-16T18:15:34Z",
-      "oboroty": false,
-      "url": "https://developers.openai.com/api/docs/changelog",
-      "vid": "sayty",
-      "zagolovok": "OpenAI API: бесплатный классификатор omni-moderation-csam-latest для проверенных организаций"
-    },
-    {
-      "data": "2026-11-16T18:15:34Z",
-      "oboroty": false,
-      "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
-      "vid": "sayty",
-      "zagolovok": "Ask Maps в Google Картах: планирование поездок на праздники, советы по маршруту и поиск по сохранённым спискам"
-    },
-    {
-      "data": "2026-11-16T18:15:34Z",
-      "oboroty": false,
-      "url": "https://x.com/OpenAI/status/2122359930628063248",
-      "vid": "x",
-      "zagolovok": "OpenAI заключила договоры с независимыми оценщиками Apollo Research, METR, Transluce и Goodfire: они получат глубокий доступ к внутренним моделям и системам"
-    },
-    {
-      "data": "2026-11-16T18:15:34Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261116/p28#a261116p28",
-      "vid": "dengi",
-      "zagolovok": "Corma, делающая ИИ-агентов для киберзащиты, привлекла 125 млн долларов в раунде A"
-    },
-    {
-      "data": "2026-11-16T18:15:34Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261116/p35#a261116p35",
-      "vid": "dengi",
-      "zagolovok": "Noeri, проверяющая и улучшающая ИИ-модели клиентов, привлекла 110 млн долларов во главе с Menlo Ventures"
-    },
-    {
-      "data": "2026-11-16T18:15:34Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261116/p29#a261116p29",
-      "vid": "dengi",
-      "zagolovok": "Knit Health, оптимизирующая направления пациентов с помощью ИИ, привлекла 35 млн долларов в раунде A"
-    },
-    {
       "data": "2026-11-17T02:14:29Z",
       "oboroty": false,
       "url": "https://code.claude.com/docs/en/changelog#2-1-326",
@@ -1659,10 +1554,52 @@
       "url": "https://x.com/testingcatalog/status/2127318706271232223",
       "vid": "x",
       "zagolovok": "Google ответила на волну блокировок аккаунтов: причина — автоматические проверки, а не Antigravity; при нарушении правил отключат только конкретный сервис, а систему проверок пересматривают"
+    },
+    {
+      "data": "2026-11-30T18:24:05Z",
+      "oboroty": false,
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "vid": "sayty",
+      "zagolovok": "Google добавила настройку, которая позволяет отказаться от обучения ИИ на истории сервисов Поиска, сохранив персонализацию"
+    },
+    {
+      "data": "2026-11-30T18:24:05Z",
+      "oboroty": false,
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "vid": "sayty",
+      "zagolovok": "Claude Mythos 5.2, Opus 5.5 и Sonnet 5.5 доступны проверенным госструктурам США для киберзащиты в облаке AWS для госсектора"
+    },
+    {
+      "data": "2026-11-30T18:24:05Z",
+      "oboroty": false,
+      "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/",
+      "vid": "sayty",
+      "zagolovok": "Бенчмарк обучения моделей MoE на 8192 чипах Ironwood: FSDP с экспертным параллелизмом, FP8 и свои ядра"
+    },
+    {
+      "data": "2026-11-30T18:24:05Z",
+      "oboroty": false,
+      "url": "https://x.com/MistralAI/status/2127405079850271079",
+      "vid": "x",
+      "zagolovok": "Mistral представила Multimodal Embed (Clipstral) — открытую модель на 1,2 млрд параметров, которая переводит изображения, видео и текст на разных языках в одно пространство; работает на одной видеокарте H100 или H200"
+    },
+    {
+      "data": "2026-11-30T18:24:05Z",
+      "oboroty": false,
+      "url": "https://x.com/testingcatalog/status/2127398318561227167",
+      "vid": "x",
+      "zagolovok": "Anthropic отложила предобучение следующей модели минимум на шесть недель, до января, ради безопасности и согласованности; Амодеи опубликовал вторую часть эссе о темпе развития ИИ"
+    },
+    {
+      "data": "2026-11-30T18:24:05Z",
+      "oboroty": false,
+      "url": "https://x.com/testingcatalog/status/2127387803994534340",
+      "vid": "x",
+      "zagolovok": "Dreamina выпустила SeedAudio1.5: генерирует звук по видео с отдельными дорожками для реплик и музыки и дублирует ролики на другие языки"
     }
   ],
-  "posledniy_sbor": "2026-11-30T09:14:28Z",
-  "posledniy_slot": "2026-11-30T10:00:00Z",
+  "posledniy_sbor": "2026-11-30T17:17:18Z",
+  "posledniy_slot": "2026-11-30T18:00:00Z",
   "vidennye": {
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/": "2026-11-24T02:21:47Z",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/": "2026-11-24T18:22:58Z",
@@ -1682,9 +1619,11 @@
     "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/": "2026-11-16T18:15:34Z",
     "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/": "2026-11-13T02:17:22Z",
     "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/": "2026-11-23T18:12:54Z",
+    "https://blog.google/products-and-platforms/products/search/search-services-history-controls/": "2026-11-30T18:24:05Z",
     "https://claude.com/resources/articles/building-always-on-agents": "2026-11-13T20:35:18Z",
     "https://claude.com/resources/articles/claude-for-manufacturing": "2026-11-12T18:10:15Z",
     "https://claude.com/resources/articles/claude-meetings": "2026-11-13T02:17:23Z",
+    "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud": "2026-11-30T18:24:05Z",
     "https://claude.com/resources/articles/claude-tag-guide-for-startups": "2026-11-12T18:10:16Z",
     "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents": "2026-11-24T02:21:47Z",
     "https://claude.com/resources/articles/how-curative-is-building-a-national-provider-network-with-agents-on-claude": "2026-11-10T20:46:17Z",
@@ -1726,6 +1665,7 @@
     "https://developers.googleblog.com/accelerating-development-for-massive-git-repositories/": "2026-11-17T18:16:58Z",
     "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/": "2026-11-21T02:23:15Z",
     "https://developers.googleblog.com/agents-are-sessions-not-requests-size-gke-node-pools-for-ai-agent-sessions/": "2026-11-16T18:15:35Z",
+    "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/": "2026-11-30T18:24:05Z",
     "https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio/": "2026-11-18T02:20:43Z",
     "https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/": "2026-11-13T02:17:24Z",
     "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/": "2026-11-21T02:23:15Z",
@@ -2464,7 +2404,19 @@
     "https://www.techmeme.com/261129/p9#a261129p9": "2026-11-29T18:17:33Z",
     "https://www.techmeme.com/261130/p1#a261130p1": "2026-11-30T10:20:53Z",
     "https://www.techmeme.com/261130/p2#a261130p2": "2026-11-30T10:20:53Z",
+    "https://www.techmeme.com/261130/p22#a261130p22": "2026-11-30T18:24:06Z",
+    "https://www.techmeme.com/261130/p23#a261130p23": "2026-11-30T18:24:06Z",
+    "https://www.techmeme.com/261130/p24#a261130p24": "2026-11-30T18:24:06Z",
+    "https://www.techmeme.com/261130/p25#a261130p25": "2026-11-30T18:24:06Z",
+    "https://www.techmeme.com/261130/p26#a261130p26": "2026-11-30T18:24:06Z",
+    "https://www.techmeme.com/261130/p27#a261130p27": "2026-11-30T18:24:06Z",
+    "https://www.techmeme.com/261130/p28#a261130p28": "2026-11-30T18:24:06Z",
+    "https://www.techmeme.com/261130/p29#a261130p29": "2026-11-30T18:24:05Z",
     "https://www.techmeme.com/261130/p3#a261130p3": "2026-11-30T10:20:53Z",
+    "https://www.techmeme.com/261130/p30#a261130p30": "2026-11-30T18:24:06Z",
+    "https://www.techmeme.com/261130/p31#a261130p31": "2026-11-30T18:24:06Z",
+    "https://www.techmeme.com/261130/p32#a261130p32": "2026-11-30T18:24:06Z",
+    "https://www.techmeme.com/261130/p34#a261130p34": "2026-11-30T18:24:05Z",
     "https://www.techmeme.com/261130/p4#a261130p4": "2026-11-30T10:20:53Z",
     "https://x.com/AIatMeta/status/2119912647034642817": "2026-11-10T20:46:16Z",
     "https://x.com/AIatMeta/status/2123484005089558692": "2026-11-20T02:21:40Z",
@@ -2549,6 +2501,7 @@
     "https://x.com/MistralAI/status/2125915743212761359": "2026-11-26T18:21:42Z",
     "https://x.com/MistralAI/status/2126292459265442028": "2026-11-27T18:17:48Z",
     "https://x.com/MistralAI/status/2126964391413252367": "2026-11-29T10:16:55Z",
+    "https://x.com/MistralAI/status/2127405079850271079": "2026-11-30T18:24:05Z",
     "https://x.com/OfficialLoganK/status/2120024720510984234": "2026-11-10T20:46:17Z",
     "https://x.com/OfficialLoganK/status/2120186016254624039": "2026-11-10T20:46:17Z",
     "https://x.com/OfficialLoganK/status/2120372550354280848": "2026-11-12T18:10:16Z",
@@ -2623,6 +2576,7 @@
     "https://x.com/btibor91/status/2126410343308288420": "2026-11-28T02:19:04Z",
     "https://x.com/btibor91/status/2127066711706784226": "2026-11-29T18:17:33Z",
     "https://x.com/btibor91/status/2127068194506703153": "2026-11-29T18:17:33Z",
+    "https://x.com/btibor91/status/2127343751735718233": "2026-11-30T18:24:06Z",
     "https://x.com/claudeai/status/2119899459761131615": "2026-11-10T20:46:17Z",
     "https://x.com/claudeai/status/2120174844822298730": "2026-11-10T20:46:17Z",
     "https://x.com/claudeai/status/2120206365759094857": "2026-11-10T20:46:17Z",
@@ -2994,6 +2948,10 @@
     "https://x.com/testingcatalog/status/2126690558529732890": "2026-11-28T18:21:36Z",
     "https://x.com/testingcatalog/status/2127112588613861769": "2026-11-30T02:22:16Z",
     "https://x.com/testingcatalog/status/2127318706271232223": "2026-11-30T10:20:53Z",
+    "https://x.com/testingcatalog/status/2127374618222587915": "2026-11-30T18:24:06Z",
+    "https://x.com/testingcatalog/status/2127387803994534340": "2026-11-30T18:24:05Z",
+    "https://x.com/testingcatalog/status/2127398318561227167": "2026-11-30T18:24:05Z",
+    "https://x.com/testingcatalog/status/2127419703127642136": "2026-11-30T18:24:05Z",
     "https://x.com/thsottiaux/status/2120021043876106429": "2026-11-10T20:46:17Z",
     "https://x.com/thsottiaux/status/2120266880963473789": "2026-11-11T00:04:15Z",
     "https://x.com/thsottiaux/status/2120267268517249036": "2026-11-11T00:04:17Z",
