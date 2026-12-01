@@ -1,0 +1,92 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {
+   "zagolovok": "ФБР запускает Countershift — 90-дневную кампанию в 55 отделениях: помочь организациям защищаться от ускорившихся атак с ИИ",
+   "url": "https://www.techmeme.com/261130/p54#a261130p54",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261130/p54#a261130p54"
+   ]
+  },
+  {
+   "zagolovok": "Канада отключила правительственный веб-сервис после кибератаки с ИИ-инструментами и предупредила, что могут последовать другие",
+   "url": "https://www.techmeme.com/261130/p57#a261130p57",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261130/p57#a261130p57"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Глобальный сброс лимитов для ChatGPT Work и Codex — завтра около 16:00 по тихоокеанскому времени",
+   "url": "https://x.com/thsottiaux/status/2127647342405054646",
+   "akkaunt": "thsottiaux",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/thsottiaux/status/2127647342405054646",
+    "https://x.com/testingcatalog/status/2127693968825561410"
+   ]
+  },
+  {
+   "zagolovok": "Google сбросила лимиты Gemini в Antigravity и убирает из выбора модели Gemini 3.8 Flash и Gemini 4 Argon, чтобы сосредоточиться на Neon",
+   "url": "https://x.com/testingcatalog/status/2127679447977599159",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2127679447977599159"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "OpenAI не может закрыть раунд на 20 млрд долларов при оценке 1,25 трлн: цель снижена с 30 млрд, срок для инвесторов продлён",
+   "url": "https://www.techmeme.com/261201/p1#a261201p1",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261201/p1#a261201p1"
+   ]
+  },
+  {
+   "zagolovok": "Aries Global, покупающая корпоративный софт и обновляющая его ИИ, привлекла 500 млн долларов от General Catalyst",
+   "url": "https://www.techmeme.com/261201/p5#a261201p5",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261201/p5#a261201p5"
+   ]
+  },
+  {
+   "zagolovok": "У Nscale аренда вычислений на 3 млрд долларов для китайских клиентов, включая ByteDance и Tencent",
+   "url": "https://www.techmeme.com/261201/p2#a261201p2",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261201/p2#a261201p2"
+   ]
+  },
+  {
+   "zagolovok": "Core Scientific получила мостовой кредит на 1,1 млрд долларов для строительства ИИ-дата-центров",
+   "url": "https://www.techmeme.com/261130/p55#a261130p55",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261130/p55#a261130p55"
+   ]
+  },
+  {
+   "zagolovok": "Reonic, ИИ для установщиков солнечных батарей и тепловых насосов, привлекла более 40 млн евро в раунде B",
+   "url": "https://www.techmeme.com/261201/p8#a261201p8",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261201/p8#a261201p8"
+   ]
+  }
+ ],
+ "github": []
+}
