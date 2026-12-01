@@ -1638,10 +1638,73 @@
       "url": "https://www.techmeme.com/261130/p44#a261130p44",
       "vid": "dengi",
       "zagolovok": "Blackstone и Crux AI от Alphabet просят банки увеличить кредит на чипы с 22 до 29 млрд долларов"
+    },
+    {
+      "data": "2026-12-01T10:15:51Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261130/p54#a261130p54",
+      "vid": "sayty",
+      "zagolovok": "ФБР запускает Countershift — 90-дневную кампанию в 55 отделениях: помочь организациям защищаться от ускорившихся атак с ИИ"
+    },
+    {
+      "data": "2026-12-01T10:15:51Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261130/p57#a261130p57",
+      "vid": "sayty",
+      "zagolovok": "Канада отключила правительственный веб-сервис после кибератаки с ИИ-инструментами и предупредила, что могут последовать другие"
+    },
+    {
+      "data": "2026-12-01T10:15:51Z",
+      "oboroty": false,
+      "url": "https://x.com/thsottiaux/status/2127647342405054646",
+      "vid": "x",
+      "zagolovok": "Глобальный сброс лимитов для ChatGPT Work и Codex — завтра около 16:00 по тихоокеанскому времени"
+    },
+    {
+      "data": "2026-12-01T10:15:51Z",
+      "oboroty": false,
+      "url": "https://x.com/testingcatalog/status/2127679447977599159",
+      "vid": "x",
+      "zagolovok": "Google сбросила лимиты Gemini в Antigravity и убирает из выбора модели Gemini 3.8 Flash и Gemini 4 Argon, чтобы сосредоточиться на Neon"
+    },
+    {
+      "data": "2026-12-01T10:15:51Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261201/p1#a261201p1",
+      "vid": "dengi",
+      "zagolovok": "OpenAI не может закрыть раунд на 20 млрд долларов при оценке 1,25 трлн: цель снижена с 30 млрд, срок для инвесторов продлён"
+    },
+    {
+      "data": "2026-12-01T10:15:51Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261201/p5#a261201p5",
+      "vid": "dengi",
+      "zagolovok": "Aries Global, покупающая корпоративный софт и обновляющая его ИИ, привлекла 500 млн долларов от General Catalyst"
+    },
+    {
+      "data": "2026-12-01T10:15:51Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261201/p2#a261201p2",
+      "vid": "dengi",
+      "zagolovok": "У Nscale аренда вычислений на 3 млрд долларов для китайских клиентов, включая ByteDance и Tencent"
+    },
+    {
+      "data": "2026-12-01T10:15:51Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261130/p55#a261130p55",
+      "vid": "dengi",
+      "zagolovok": "Core Scientific получила мостовой кредит на 1,1 млрд долларов для строительства ИИ-дата-центров"
+    },
+    {
+      "data": "2026-12-01T10:15:51Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261201/p8#a261201p8",
+      "vid": "dengi",
+      "zagolovok": "Reonic, ИИ для установщиков солнечных батарей и тепловых насосов, привлекла более 40 млн евро в раунде B"
     }
   ],
-  "posledniy_sbor": "2026-12-01T01:16:27Z",
-  "posledniy_slot": "2026-12-01T02:00:00Z",
+  "posledniy_sbor": "2026-12-01T09:11:34Z",
+  "posledniy_slot": "2026-12-01T10:00:00Z",
   "vidennye": {
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/": "2026-11-24T02:21:47Z",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/": "2026-11-24T18:22:58Z",
@@ -2483,6 +2546,20 @@
     "https://www.techmeme.com/261130/p51#a261130p51": "2026-12-01T02:23:28Z",
     "https://www.techmeme.com/261130/p52#a261130p52": "2026-12-01T02:23:28Z",
     "https://www.techmeme.com/261130/p53#a261130p53": "2026-12-01T02:23:28Z",
+    "https://www.techmeme.com/261130/p54#a261130p54": "2026-12-01T10:15:51Z",
+    "https://www.techmeme.com/261130/p55#a261130p55": "2026-12-01T10:15:51Z",
+    "https://www.techmeme.com/261130/p56#a261130p56": "2026-12-01T10:15:52Z",
+    "https://www.techmeme.com/261130/p57#a261130p57": "2026-12-01T10:15:51Z",
+    "https://www.techmeme.com/261130/p58#a261130p58": "2026-12-01T10:15:52Z",
+    "https://www.techmeme.com/261130/p59#a261130p59": "2026-12-01T10:15:52Z",
+    "https://www.techmeme.com/261201/p1#a261201p1": "2026-12-01T10:15:51Z",
+    "https://www.techmeme.com/261201/p2#a261201p2": "2026-12-01T10:15:51Z",
+    "https://www.techmeme.com/261201/p3#a261201p3": "2026-12-01T10:15:52Z",
+    "https://www.techmeme.com/261201/p4#a261201p4": "2026-12-01T10:15:52Z",
+    "https://www.techmeme.com/261201/p5#a261201p5": "2026-12-01T10:15:51Z",
+    "https://www.techmeme.com/261201/p6#a261201p6": "2026-12-01T10:15:52Z",
+    "https://www.techmeme.com/261201/p7#a261201p7": "2026-12-01T10:15:52Z",
+    "https://www.techmeme.com/261201/p8#a261201p8": "2026-12-01T10:15:51Z",
     "https://x.com/AIatMeta/status/2119912647034642817": "2026-11-10T20:46:16Z",
     "https://x.com/AIatMeta/status/2123484005089558692": "2026-11-20T02:21:40Z",
     "https://x.com/AIatMeta/status/2123882678332322134": "2026-11-21T02:23:16Z",
@@ -2831,6 +2908,7 @@
     "https://x.com/swyx/status/2126892227586863557": "2026-11-29T10:16:56Z",
     "https://x.com/swyx/status/2126963500304253119": "2026-11-29T10:16:56Z",
     "https://x.com/swyx/status/2127227032551792874": "2026-11-30T10:20:53Z",
+    "https://x.com/swyx/status/2127626224759714115": "2026-12-01T10:15:52Z",
     "https://x.com/testingcatalog/status/2119894220748280190": "2026-11-10T20:46:17Z",
     "https://x.com/testingcatalog/status/2119913217371799774": "2026-11-10T20:46:17Z",
     "https://x.com/testingcatalog/status/2119914321245577334": "2026-11-10T20:46:17Z",
@@ -3039,6 +3117,9 @@
     "https://x.com/testingcatalog/status/2127529539295162514": "2026-12-01T02:23:28Z",
     "https://x.com/testingcatalog/status/2127535791081730104": "2026-12-01T02:23:28Z",
     "https://x.com/testingcatalog/status/2127542577272348882": "2026-12-01T02:23:28Z",
+    "https://x.com/testingcatalog/status/2127666519215636697": "2026-12-01T10:15:52Z",
+    "https://x.com/testingcatalog/status/2127679447977599159": "2026-12-01T10:15:51Z",
+    "https://x.com/testingcatalog/status/2127693968825561410": "2026-12-01T10:15:51Z",
     "https://x.com/thsottiaux/status/2120021043876106429": "2026-11-10T20:46:17Z",
     "https://x.com/thsottiaux/status/2120266880963473789": "2026-11-11T00:04:15Z",
     "https://x.com/thsottiaux/status/2120267268517249036": "2026-11-11T00:04:17Z",
@@ -3070,6 +3151,9 @@
     "https://x.com/thsottiaux/status/2125299248782778588": "2026-11-25T02:21:14Z",
     "https://x.com/thsottiaux/status/2125784147889393806": "2026-11-26T10:22:19Z",
     "https://x.com/thsottiaux/status/2125853628250599730": "2026-11-26T10:22:19Z",
+    "https://x.com/thsottiaux/status/2127630384460668973": "2026-12-01T10:15:52Z",
+    "https://x.com/thsottiaux/status/2127632122823549130": "2026-12-01T10:15:52Z",
+    "https://x.com/thsottiaux/status/2127647342405054646": "2026-12-01T10:15:51Z",
     "https://x.com/trq212/status/2120223476279869875": "2026-11-10T20:46:17Z",
     "https://x.com/trq212/status/2120620900785820143": "2026-11-12T18:10:16Z",
     "https://x.com/trq212/status/2121067561915916575": "2026-11-13T18:16:34Z",
