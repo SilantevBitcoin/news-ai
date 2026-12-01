@@ -1,0 +1,185 @@
+{
+ "krupnye": [
+  {
+   "zagolovok": "Anthropic опубликовала работы по решёточной криптографии: квантовый алгоритм теоретически ускоряет взлом основы стандартов ML-KEM и ML-DSA",
+   "abzacy": [
+    "Anthropic выложила набор теоретических работ по решёточной криптографии — основе постквантовых стандартов шифрования.",
+    "Главный результат: алгоритм для квантового компьютера, который теоретически решает часть математических задач, лежащих в основе ML-KEM и ML-DSA, асимптотически быстрее прежних методов.",
+    "Выигрыш есть только для очень больших размеров ключей, куда больше реально используемых; на практических размерах метод остаётся намного медленнее существующих.",
+    "Anthropic проверила, можно ли превратить алгоритм в практическую угрозу, — не вышло, и компания по-прежнему считает ML-KEM и ML-DSA одними из самых сильных открытых алгоритмов.",
+    "Результат всё же снижает долгосрочную уверенность в структурированных решётках, а три других работы, наоборот, повышают доверие к неструктурированным.",
+    "Результаты нашли с помощью ещё не выпущенных моделей Claude и до публикации показали независимым криптографам и властям США.",
+    "Рекомендация компании: продолжать переход на постквантовую криптографию, использовать гибридные схемы и гибкие системы, которые можно быстро переключить, если в методе найдут изъян.",
+    "Две недели назад идею о том, что ИИ может найти слабость в решёточных схемах, обсуждали на отдельном семинаре криптографов, а новость уже вызвала бурные слухи."
+   ],
+   "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+   "oboroty": false,
+   "idy": [
+    "https://x.com/AnthropicAI/status/2127538548119339339",
+    "https://www.techmeme.com/261130/p49#a261130p49",
+    "https://www.techmeme.com/261130/p50#a261130p50",
+    "https://www.techmeme.com/261130/p51#a261130p51",
+    "https://www.techmeme.com/261130/p45#a261130p45",
+    "https://x.com/testingcatalog/status/2127542577272348882"
+   ]
+  }
+ ],
+ "sayty": [
+  {
+   "zagolovok": "Claude Sonnet 4.5 выведена из эксплуатации в API: запросы к ней теперь возвращают ошибку, нужно переходить на Sonnet 5.5",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-4-5-retirement",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-4-5-retirement"
+   ]
+  },
+  {
+   "zagolovok": "Проекты Claude вышли в бету для тарифов Team и Enterprise: одна беседа сама делит работу на параллельные потоки",
+   "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+   "istochnik": "Блог Claude",
+   "zvezda": false,
+   "idy": [
+    "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+    "https://x.com/claudeai/status/2127510153205608636",
+    "https://x.com/ClaudeDevs/status/2127508383783903626"
+   ]
+  },
+  {
+   "zagolovok": "Claude Code 2.1.333: файл правил ревью в корне репозитория учитывается в /code-review, остановка одного агента воркфлоу при работе остальных",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-333",
+   "istochnik": "Claude Code",
+   "zvezda": false,
+   "idy": [
+    "https://code.claude.com/docs/en/changelog#2-1-333"
+   ]
+  },
+  {
+   "zagolovok": "Analytics API и Compliance API для Claude Enterprise теперь охватывают новый опыт проектов (бета)",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-new-projects-experience",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-new-projects-experience",
+    "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-new-projects-experience"
+   ]
+  },
+  {
+   "zagolovok": "Быстрый режим для Claude Opus 4.8 убран: запросы с ним возвращают ошибку, сама модель остаётся",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-4-8-removal",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-4-8-removal"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Cursor официально стал Grok Build: приложение переписали с нуля, оно в 3–10 раз быстрее и занимает меньше памяти",
+   "url": "https://x.com/testingcatalog/status/2127473421366001760",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261130/p42#a261130p42",
+    "https://x.com/testingcatalog/status/2127473421366001760"
+   ]
+  },
+  {
+   "zagolovok": "Codex в облаке теперь умеет работать в браузере и на рабочем столе: собирает и тестирует функции и воспроизводит баги",
+   "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
+   "akkaunt": "OpenAIDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAIDevs/status/2127535412822659537"
+   ]
+  },
+  {
+   "zagolovok": "Плагин Claude Security для Claude Code запускается как GitHub Action: проверяет pull request'ы на уязвимости и может блокировать слияние",
+   "url": "https://x.com/ClaudeDevs/status/2127487260300079139",
+   "akkaunt": "ClaudeDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/ClaudeDevs/status/2127487260300079139",
+    "https://x.com/testingcatalog/status/2127496934432879101"
+   ]
+  },
+  {
+   "zagolovok": "Embo выпустила Cortex — модель на 35 млрд параметров для домашних задач гуманоидных роботов, обученную на видео из интернета",
+   "url": "https://x.com/testingcatalog/status/2127470976472424455",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2127470976472424455"
+   ]
+  },
+  {
+   "zagolovok": "Belfort выпустила Bel-0 — модель со сквозным шифрованием на базе Llama 3.1 8B: сервер видит только зашифрованные запросы",
+   "url": "https://x.com/testingcatalog/status/2127467743226073370",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2127467743226073370"
+   ]
+  },
+  {
+   "zagolovok": "Amazon на re:Invent представила Quick Docs, Quick Sheets и Quick Slides — офисные инструменты рядом с агентами",
+   "url": "https://x.com/testingcatalog/status/2127535791081730104",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2127535791081730104"
+   ]
+  },
+  {
+   "zagolovok": "Плагин CapCut появился в ChatGPT: генерация и правка видео по ходу беседы, пока в США",
+   "url": "https://x.com/gdb/status/2127498902857236819",
+   "akkaunt": "gdb",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/gdb/status/2127498902857236819"
+   ]
+  },
+  {
+   "zagolovok": "Anthropic закроет Claude Dispatch 7 декабря: управление десктопом с телефона перейдёт в новые проекты",
+   "url": "https://x.com/testingcatalog/status/2127505597075452414",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2127505597075452414"
+   ]
+  },
+  {
+   "zagolovok": "OpenAI предложила принципы человеческого контроля над сверхинтеллектом: растущие со временем пределы его умности и общие стандарты безопасности",
+   "url": "https://x.com/OpenAI/status/2127474840118702200",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261130/p40#a261130p40",
+    "https://x.com/OpenAI/status/2127474840118702200",
+    "https://x.com/sama/status/2127475421830852976"
+   ]
+  },
+  {
+   "zagolovok": "Anthropic готовит настройки памяти Claude: выбор приложений с доступом и выгрузка воспоминаний в Markdown",
+   "url": "https://x.com/testingcatalog/status/2127457268492898524",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2127457268492898524"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Blackstone и Crux AI от Alphabet просят банки увеличить кредит на чипы с 22 до 29 млрд долларов",
+   "url": "https://www.techmeme.com/261130/p44#a261130p44",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261130/p44#a261130p44"
+   ]
+  }
+ ],
+ "github": []
+}
