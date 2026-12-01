@@ -1,0 +1,140 @@
+{
+  "krupnye": [
+    {
+      "zagolovok": "Google DeepMind выпустила CellGemma — открытую модель, которая предсказывает реакцию клеток на лекарства",
+      "abzacy": [
+        "Google DeepMind представила CellGemma — открытую базовую модель для предсказания реакции человеческих клеток на кандидатов в лекарства.",
+        "Модель построена на архитектуре Gemma 4 E4B и обучена более чем на 564 миллионах состояний клеток.",
+        "Она предсказывает отклик клеток на четыре типа воздействий, в том числе на химические препараты, и помогает виртуально отсеивать тысячи лекарств и генных мишеней.",
+        "Раньше исследователи часто опирались на интуицию и вручную проверяли в лаборатории лишь малую долю вариантов; здесь первый отбор переносится в компьютер.",
+        "Модель небольшая: запускать её можно на одной современной рабочей видеокарте, без дорогих облачных кластеров.",
+        "Вместе с академическими партнёрами DeepMind уже проверила предсказания в лаборатории: нашлись препараты, которые делают устойчивые опухолевые клетки чувствительными к CAR-T-иммунотерапии.",
+        "Модель выпущена с открытыми весами под лицензией Apache 2.0 и уже доступна исследователям."
+      ],
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "oboroty": false,
+      "idy": [
+        "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+        "https://www.techmeme.com/261201/p32#a261201p32",
+        "https://x.com/GoogleDeepMind/status/2127810443485851867",
+        "https://x.com/testingcatalog/status/2127814436798730536"
+      ]
+    }
+  ],
+  "sayty": [
+    {
+      "zagolovok": "Amazon показала чип Trainium3SR и открытую модель Ergo: на нём она выдаёт до 2200 токенов в секунду, пока в ограниченном превью",
+      "url": "https://www.techmeme.com/261201/p38#a261201p38",
+      "istochnik": "Techmeme",
+      "zvezda": false,
+      "idy": [
+        "https://www.techmeme.com/261201/p38#a261201p38"
+      ]
+    },
+    {
+      "zagolovok": "Meta назвала цену ИИ-устройства Muse Charm — 299 долларов; заказать можно сразу, попросив агента Muse",
+      "url": "https://www.techmeme.com/261201/p35#a261201p35",
+      "istochnik": "Techmeme",
+      "zvezda": false,
+      "idy": [
+        "https://www.techmeme.com/261201/p36#a261201p36",
+        "https://www.techmeme.com/261201/p35#a261201p35"
+      ]
+    },
+    {
+      "zagolovok": "GPT-6 Astra и GPT-6.2 Astra самостоятельно прошли самый сложный киберполигон Института безопасности ИИ Великобритании — «Zero Energy»",
+      "url": "https://www.techmeme.com/261201/p37#a261201p37",
+      "istochnik": "Techmeme",
+      "zvezda": false,
+      "idy": [
+        "https://www.techmeme.com/261201/p37#a261201p37"
+      ]
+    },
+    {
+      "zagolovok": "В Antigravity появились настройки для научной литературы: статьи превращаются в наборы данных и проверенные рукописи",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "istochnik": "DeepMind",
+      "zvezda": false,
+      "idy": [
+        "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/"
+      ]
+    }
+  ],
+  "x": [
+    {
+      "zagolovok": "Речевая модель Qwen-Audio-3.1-TTS-Plus заняла первое место в обоих рейтингах синтеза речи Artificial Analysis — по готовым голосам и по управляемым",
+      "url": "https://x.com/Alibaba_Qwen/status/2127794931947516291",
+      "akkaunt": "Alibaba_Qwen",
+      "zvezda": false,
+      "idy": [
+        "https://x.com/Alibaba_Qwen/status/2127794931947516291"
+      ]
+    },
+    {
+      "zagolovok": "Obvious вывела AutoBuild в общий доступ: агенты ведут весь цикл разработки сами по заданным правилам, а человек решает, принимать ли результат",
+      "url": "https://x.com/testingcatalog/status/2127804008022634804",
+      "akkaunt": "testingcatalog",
+      "zvezda": false,
+      "idy": [
+        "https://x.com/testingcatalog/status/2127804008022634804"
+      ]
+    },
+    {
+      "zagolovok": "Cerebras и NVIDIA объявили о многолетнем сотрудничестве: стойки GB300 обрабатывают запрос, системы Cerebras быстро генерируют токены",
+      "url": "https://x.com/testingcatalog/status/2127723979154604390",
+      "akkaunt": "testingcatalog",
+      "zvezda": false,
+      "idy": [
+        "https://x.com/testingcatalog/status/2127723979154604390"
+      ]
+    },
+    {
+      "zagolovok": "The Sandbox запустила Studio — приложение, где ИИ-агенты делают и тестируют многопользовательские игры; идея становится играбельной меньше чем за два часа",
+      "url": "https://x.com/testingcatalog/status/2127784795832725669",
+      "akkaunt": "testingcatalog",
+      "zvezda": false,
+      "idy": [
+        "https://x.com/testingcatalog/status/2127784795832725669"
+      ]
+    }
+  ],
+  "dengi": [
+    {
+      "zagolovok": "Hut 8 заключила 18-летнюю аренду дата-центра на 7,2 млрд долларов с неназванной передовой ИИ-лабораторией",
+      "url": "https://www.techmeme.com/261201/p25#a261201p25",
+      "istochnik": "Techmeme",
+      "zvezda": false,
+      "idy": [
+        "https://www.techmeme.com/261201/p25#a261201p25"
+      ]
+    },
+    {
+      "zagolovok": "Amazon выпустит конвертируемые облигации на 13 млрд долларов — впервые со времён пузыря доткомов, на фоне роста расходов на ИИ",
+      "url": "https://www.techmeme.com/261201/p31#a261201p31",
+      "istochnik": "Techmeme",
+      "zvezda": false,
+      "idy": [
+        "https://www.techmeme.com/261201/p31#a261201p31"
+      ]
+    },
+    {
+      "zagolovok": "Eon, облачное резервное копирование с симуляцией компаний клиентов для защиты от рисков ИИ-агентов, привлекла 250 млн долларов при оценке 7 млрд",
+      "url": "https://www.techmeme.com/261201/p24#a261201p24",
+      "istochnik": "Techmeme",
+      "zvezda": false,
+      "idy": [
+        "https://www.techmeme.com/261201/p24#a261201p24"
+      ]
+    },
+    {
+      "zagolovok": "Petual, ИИ-инструменты для финансового соответствия по закону Сарбейнса — Оксли, привлекла 25 млн долларов в раунде A",
+      "url": "https://www.techmeme.com/261201/p26#a261201p26",
+      "istochnik": "Techmeme",
+      "zvezda": false,
+      "idy": [
+        "https://www.techmeme.com/261201/p26#a261201p26"
+      ]
+    }
+  ],
+  "github": []
+}
