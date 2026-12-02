@@ -1,0 +1,121 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {
+   "zagolovok": "Claude Managed Agents вышли в бете на Amazon Bedrock: AWS запускает сервис сам, выставляет счёт за использование и управляет доступом через IAM",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-managed-agents-for-amazon-bedrock",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#claude-managed-agents-for-amazon-bedrock"
+   ]
+  },
+  {
+   "zagolovok": "Claude Code 2.1.334: поиск по списку моделей в /model, строка автосжатия в /config, полноэкранная панель мода, /desktop на Arm-компьютерах с Windows",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-334",
+   "istochnik": "Claude Code",
+   "zvezda": false,
+   "idy": [
+    "https://code.claude.com/docs/en/changelog#2-1-334"
+   ]
+  },
+  {
+   "zagolovok": "AWS запустила Greenlight (превью): сервис переводит бизнес-правила в формальную логику и блокирует действия ИИ-агентов, которые их нарушают",
+   "url": "https://www.techmeme.com/261201/p47#a261201p47",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261201/p47#a261201p47"
+   ]
+  },
+  {
+   "zagolovok": "Декабрьское обновление Android 17: свои оттенки цвета, голосовая трансляция Auracast и новые инструменты безопасности",
+   "url": "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/",
+   "istochnik": "Блог Google",
+   "zvezda": false,
+   "idy": [
+    "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "GPT-6.2 Cyber — новая модель с сильными возможностями в кибербезопасности; ранний доступ у проверенных клиентов через API, Codex и Amazon Bedrock, OpenAI добавляет до 25 млн долларов кредитов AWS",
+   "url": "https://x.com/OpenAI/status/2127922309256388620",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2127922309256388620",
+    "https://x.com/OpenAI/status/2127923202923860274",
+    "https://x.com/gdb/status/2127922680372633952",
+    "https://x.com/testingcatalog/status/2127923378619105617"
+   ]
+  },
+  {
+   "zagolovok": "Приложение Claude вышло на Apple Watch: упор на голосовой режим, чтобы запускать задачи на ходу",
+   "url": "https://x.com/testingcatalog/status/2127876995560181934",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2127876995560181934"
+   ]
+  },
+  {
+   "zagolovok": "Grok Bot научился запускать рутины по событиям; функция раскатывается на всех пользователей",
+   "url": "https://x.com/testingcatalog/status/2127831018233299308",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2127831018233299308"
+   ]
+  },
+  {
+   "zagolovok": "NVIDIA анонсировала Nemotron 4 Super — обещана ускорение в 5 раз, выход в начале 2027 года, — и пост-обучаемую модель решений Nemotron 3.5 Decision",
+   "url": "https://x.com/testingcatalog/status/2127920733674180814",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2127920733674180814"
+   ]
+  },
+  {
+   "zagolovok": "Claude как доверенный издатель для автоподключения плагинов вышел в общий доступ на тарифах Team и Enterprise",
+   "url": "https://x.com/ClaudeDevs/status/2127839008151736748",
+   "akkaunt": "ClaudeDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/ClaudeDevs/status/2127839008151736748"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Marvell: выручка за третий квартал выросла на 52% до 3,16 млрд долларов, как и ожидали аналитики",
+   "url": "https://www.techmeme.com/261201/p51#a261201p51",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261201/p51#a261201p51"
+   ]
+  },
+  {
+   "zagolovok": "Kernel, строящая облачную браузерную инфраструктуру для ИИ-агентов, привлекла 60 млн долларов",
+   "url": "https://www.techmeme.com/261201/p46#a261201p46",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261201/p46#a261201p46"
+   ]
+  },
+  {
+   "zagolovok": "ScaleDown привлекла 5 млн долларов в предпосевном раунде под руководством Menlo Ventures",
+   "url": "https://x.com/testingcatalog/status/2127900776152629564",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2127900776152629564"
+   ]
+  }
+ ],
+ "github": []
+}
