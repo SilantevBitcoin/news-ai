@@ -1,0 +1,147 @@
+{
+ "krupnye": [
+  {
+   "zagolovok": "Google выпустила Gemini 4 Live и Gemini 4 Live Translate — модели для живого голоса и перевода речи",
+   "abzacy": [
+    "Google представила две голосовые модели: Gemini 4 Live для разговора в реальном времени и Gemini 4 Live Translate для перевода речи.",
+    "Gemini 4 Live отвечает по звуку более чем в три раза быстрее прежней версии и умеет регулировать глубину рассуждений в сложных задачах.",
+    "Live Translate заметно сокращает задержку при переводе речи и работает больше чем с 70 языками.",
+    "Разработчикам в Google AI Studio доступны более 2000 готовых голосов, копирование собственного голоса и проактивное видео.",
+    "Модели раскатываются в приложении Gemini, Поиске, Google Translate и Google Meet, а ещё появятся в новых умных очках, которые выходят 10 декабря.",
+    "Попробовать можно уже сегодня, а через API они доступны сразу."
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "oboroty": false,
+   "idy": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "https://www.techmeme.com/261202/p30#a261202p30",
+    "https://x.com/OfficialLoganK/status/2128177250336166383",
+    "https://x.com/testingcatalog/status/2128187674083442868",
+    "https://x.com/testingcatalog/status/2128159254091645394",
+    "https://x.com/testingcatalog/status/2128081966989729847"
+   ]
+  },
+  {
+   "zagolovok": "OpenAI открыла «точки» в ChatGPT Plus по всему миру и в Европе",
+   "abzacy": [
+    "OpenAI открыла «точки» — проактивных персональных помощников в ChatGPT — для подписчиков Plus во всём мире.",
+    "Доступ расширен на Европейскую экономическую зону, Великобританию и Швейцарию, раньше «точек» там не было.",
+    "Теперь они входят в тарифы Plus, Pro, Business Standard и Business Premium и по умолчанию включены в Enterprise.",
+    "«Точка» берёт на себя постоянные дела: следит за ценами и счетами, ищет квартиры, помогает с продажами и ошибками в коде.",
+    "Вход на сайты стал надёжнее: «точка» подставляет логины из 1Password или менеджера паролей ChatGPT.",
+    "В США она оплачивает покупки через кошелёк ChatGPT, а каждую покупку подтверждает пользователь.",
+    "Достучаться до неё можно в ChatGPT, Slack, по звонку и через CarPlay; скоро у неё будет свой адрес почты.",
+    "Для Plus, Pro и Business вышло и обновлённое мобильное приложение с закрепляемыми функциями."
+   ],
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "oboroty": false,
+   "idy": [
+    "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "https://www.techmeme.com/261202/p22#a261202p22",
+    "https://x.com/OpenAI/status/2128136924430991456",
+    "https://x.com/thsottiaux/status/2128180097371021400",
+    "https://x.com/OpenAIDevs/status/2128148538475552819",
+    "https://x.com/testingcatalog/status/2128139741358862811"
+   ]
+  }
+ ],
+ "sayty": [
+  {
+   "zagolovok": "Claude можно запустить в собственном дата-центре компании через AWS AI Factories",
+   "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+   "istochnik": "Блог Claude",
+   "zvezda": false,
+   "idy": [
+    "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+    "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+    "https://www.techmeme.com/261202/p26#a261202p26"
+   ]
+  },
+  {
+   "zagolovok": "Бенчмарк обучения DeepSeek-V3 на 8192 чипах Ironwood: пакетное расписание прячет обмен данными за вычислениями",
+   "url": "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/",
+   "istochnik": "Google Developers Blog",
+   "zvezda": false,
+   "idy": [
+    "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/"
+   ]
+  },
+  {
+   "zagolovok": "Meta расширила правила маркировки: фотореалистичные ИИ-изображения без метки уберут из рекомендаций",
+   "url": "https://www.techmeme.com/261202/p27#a261202p27",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261202/p27#a261202p27"
+   ]
+  },
+  {
+   "zagolovok": "Берни Сандерс объявит ИИ национальной угрозой и в 2027 году предложит мораторий",
+   "url": "https://www.techmeme.com/261202/p19#a261202p19",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261202/p19#a261202p19"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Fish Audio выпустила S3 Pro для синтеза речи и transcribe-stream-2 для распознавания — обе для голосовых агентов на звонках",
+   "url": "https://x.com/testingcatalog/status/2128178998471491606",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2128178998471491606"
+   ]
+  },
+  {
+   "zagolovok": "GLM-5.4 с первого дня доступна в облаке Mistral",
+   "url": "https://x.com/MistralAI/status/2128172448981885077",
+   "akkaunt": "MistralAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/MistralAI/status/2128172448981885077"
+   ]
+  },
+  {
+   "zagolovok": "Seed TTS 3.0 от ByteDance заняла первое место в рейтинге синтеза речи с заданным голосом",
+   "url": "https://x.com/testingcatalog/status/2128094014595371397",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2128094014595371397"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Ora, помогающая сайтам готовить инфраструктуру для ИИ-агентов, вышла из тени с 75 млн долларов при оценке 435 млн",
+   "url": "https://www.techmeme.com/261202/p18#a261202p18",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261202/p18#a261202p18"
+   ]
+  },
+  {
+   "zagolovok": "Discovery Loop Джеффа Дина привлекла посевной раунд на 1,2 млрд долларов под руководством Radical",
+   "url": "https://www.techmeme.com/261202/p24#a261202p24",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261202/p24#a261202p24"
+   ]
+  },
+  {
+   "zagolovok": "Vistra и Diamondback вместе с KKR построят энергетический и дата-центровый комплекс за 2,3 млрд долларов",
+   "url": "https://www.techmeme.com/261202/p23#a261202p23",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261202/p23#a261202p23"
+   ]
+  }
+ ],
+ "github": []
+}
