@@ -1,0 +1,165 @@
+{
+ "krupnye": [
+  {
+   "zagolovok": "Ведущие компании призвали срочно переходить на постквантовую криптографию",
+   "abzacy": [
+    "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI и Oracle выпустили совместное заявление.",
+    "Они поддерживают рекомендацию властей США: организациям нужно как можно скорее перейти на алгоритмы постквантовой криптографии, которые стандартизировал NIST.",
+    "Незадолго до этого АНБ потребовало от владельцев и поставщиков систем национальной безопасности США ускорить такой переход немедленно.",
+    "По данным AINews, в предупреждении АНБ упомянуты открытия, о которых передовые ИИ-лаборатории сообщили властям закрыто.",
+    "Накануне Anthropic опубликовала работу по решёточной криптографии, но глава Cloudflare Мэттью Принс говорит, что эти события не связаны.",
+    "Принс подтвердил, что компании получили закрытый брифинг, назвал дело важным и срочным и не стал раскрывать подробности.",
+    "Криптограф Филиппо Вальсорда по итогам разбора рекомендации считает, что 256-битные эллиптические кривые, скорее всего, взломаны, а RSA и P-384 под угрозой.",
+    "Практический вывод для инженеров: инвентаризировать всё, что держится на RSA и эллиптических кривых, и планировать миграцию."
+   ],
+   "url": "https://x.com/AnthropicAI/status/2128328091781226844",
+   "oboroty": false,
+   "idy": [
+    "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+    "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+    "https://www.techmeme.com/261203/p8#a261203p8",
+    "https://www.techmeme.com/261203/p7#a261203p7",
+    "https://www.techmeme.com/261202/p51#a261202p51",
+    "https://x.com/AnthropicAI/status/2128328091781226844",
+    "https://x.com/OpenAI/status/2128337212819357795"
+   ]
+  }
+ ],
+ "sayty": [
+  {
+   "zagolovok": "Claude Code 2.1.335: подключение удалённых MCP-серверов командой, автодополнение аргументов и просмотр файлов рядом с чатом",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-335",
+   "istochnik": "Claude Code",
+   "zvezda": false,
+   "idy": [
+    "https://code.claude.com/docs/en/changelog#2-1-335"
+   ]
+  },
+  {
+   "zagolovok": "OpenAI API: оповещения о частоте ошибок, попаданиях в кэш и лимитах с уведомлениями по почте и вебхуку",
+   "url": "https://developers.openai.com/api/docs/changelog",
+   "istochnik": "OpenAI API",
+   "zvezda": false,
+   "idy": [
+    "https://developers.openai.com/api/docs/changelog#2026-12-03 Feature: Released Health alerts to monitor error rates, prompt cache hit rates, rate limit utilization, and service tier spillover."
+   ]
+  },
+  {
+   "zagolovok": "Anthropic описала, как находить логические ошибки в коде с помощью языковых моделей: лучше всего работает агентное ревью",
+   "url": "https://www.techmeme.com/261203/p10#a261203p10",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261203/p10#a261203p10"
+   ]
+  },
+  {
+   "zagolovok": "Datasette Charts: новый плагин сам предлагает графики для таблиц",
+   "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+   "istochnik": "Simon Willison",
+   "zvezda": false,
+   "idy": [
+    "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+    "https://x.com/simonw/status/2128284377268515188"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Codex Cloud переделан: плагины, управление компьютером и живой предпросмотр; можно поручить сложную задачу и закрыть ноутбук",
+   "url": "https://x.com/romainhuet/status/2128283985193402508",
+   "akkaunt": "romainhuet",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/romainhuet/status/2128283985193402508"
+   ]
+  },
+  {
+   "zagolovok": "Модели OpenAI, включая Astra, остаются в Cursor, теперь Grok Build: стороны договорились о новом соглашении",
+   "url": "https://x.com/OpenAI/status/2128275305320399293",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2128275305320399293",
+    "https://x.com/romainhuet/status/2128279476954169602"
+   ]
+  },
+  {
+   "zagolovok": "Модели OpenAI можно запускать в собственных дата-центрах через AWS AI Factories и Amazon Bedrock",
+   "url": "https://x.com/OpenAI/status/2128193948124619259",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2128193948124619259",
+    "https://x.com/gdb/status/2128227206942146744"
+   ]
+  },
+  {
+   "zagolovok": "Плагин Salesforce для ChatGPT расширен: продажи и маркетинг в ChatGPT, Codex для всех сотрудников Salesforce, GPT-Live в Slack Voice",
+   "url": "https://x.com/OpenAI/status/2128235894683648028",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2128235894683648028",
+    "https://x.com/gdb/status/2128346455891222668"
+   ]
+  },
+  {
+   "zagolovok": "Mistral включила маркировку и детектор ИИ-текстов и файлов во все продукты, по умолчанию она включена в Vibe",
+   "url": "https://x.com/MistralAI/status/2128416994567348586",
+   "akkaunt": "MistralAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/MistralAI/status/2128416994567348586"
+   ]
+  },
+  {
+   "zagolovok": "Плагин OpenAI Developers получил навык для переноса приложений на Responses API",
+   "url": "https://x.com/OpenAIDevs/status/2128203645791641664",
+   "akkaunt": "OpenAIDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAIDevs/status/2128203645791641664"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Salesforce в третьем квартале не назвала выручку Agentforce, но сообщила об 7,2 млрд «агентных рабочих единиц» против 4 млрд",
+   "url": "https://www.techmeme.com/261202/p49#a261202p49",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261202/p49#a261202p49"
+   ]
+  },
+  {
+   "zagolovok": "Кредит на 3,1 млрд долларов под гарантию Nvidia для индонезийской Zankore застопорился",
+   "url": "https://www.techmeme.com/261203/p9#a261203p9",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261203/p9#a261203p9"
+   ]
+  },
+  {
+   "zagolovok": "Инвестподразделение CXMT вложит около 135 млн долларов в разработчика ИИ-чипов ASR Microelectronics",
+   "url": "https://www.techmeme.com/261203/p6#a261203p6",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261203/p6#a261203p6"
+   ]
+  },
+  {
+   "zagolovok": "Aikido Security привлекла 370 млн долларов при оценке в 4 млрд",
+   "url": "https://www.techmeme.com/261203/p2#a261203p2",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261203/p2#a261203p2"
+   ]
+  }
+ ],
+ "github": []
+}
