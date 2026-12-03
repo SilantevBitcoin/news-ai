@@ -1,0 +1,149 @@
+{
+ "krupnye": [
+  {
+   "zagolovok": "OpenAI и SpaceX договорились вернуть модели OpenAI в Grok Build, бывший Cursor",
+   "abzacy": [
+    "OpenAI и SpaceX заключили соглашение, по которому модели OpenAI снова станут доступны в Grok Build — так теперь называется бывший Cursor.",
+    "Среди моделей названа Astra; в подборке новостей о запуске также упоминаются GPT 6.2 Sol и Astra.",
+    "Раньше, как напоминает Reuters, OpenAI заявляла, что в августе планировала прекратить поставки моделей в Cursor.",
+    "В OpenAI говорят, что стороны добились важного технического прогресса, который позволит сохранить модели в инструменте, которым разработчики пользуются каждый день.",
+    "Для разработчиков это значит, что привычный редактор не лишится моделей OpenAI, а сообщество Cursor может продолжать работать с ними.",
+    "Сроки и условия доступа компании подробно не раскрыли."
+   ],
+   "url": "https://x.com/OpenAI/status/2128275305320399293",
+   "oboroty": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2128275305320399293",
+    "https://x.com/romainhuet/status/2128279476954169602",
+    "https://x.com/testingcatalog/status/2128277602653847580",
+    "https://www.techmeme.com/261202/p44#a261202p44"
+   ]
+  }
+ ],
+ "sayty": [
+  {
+   "zagolovok": "Claude Code 2.1.335: подключение удалённых MCP-серверов командой в терминале, автодополнение настроек и клик по пути файла",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-335",
+   "istochnik": "Claude Code",
+   "zvezda": false,
+   "idy": [
+    "https://code.claude.com/docs/en/changelog#2-1-335"
+   ]
+  },
+  {
+   "zagolovok": "Datasette Charts — плагин, который сам подбирает графики по форме данных",
+   "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+   "istochnik": "Simon Willison",
+   "zvezda": false,
+   "idy": [
+    "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+    "https://x.com/simonw/status/2128284377268515188"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Codex Cloud перестроили: плагины, управление компьютером и живые превью — можно поручить сложную задачу и закрыть ноутбук",
+   "url": "https://x.com/romainhuet/status/2128283985193402508",
+   "akkaunt": "romainhuet",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/romainhuet/status/2128283985193402508"
+   ]
+  },
+  {
+   "zagolovok": "Модели OpenAI можно запускать в собственных дата-центрах через AWS AI Factories и Amazon Bedrock",
+   "url": "https://x.com/OpenAI/status/2128193948124619259",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2128193948124619259",
+    "https://x.com/gdb/status/2128227206942146744"
+   ]
+  },
+  {
+   "zagolovok": "Subquadratic выпустила SubQ Savant — модель с контекстом 4 млн токенов, заявлена как в 20 раз дешевле Sonnet",
+   "url": "https://x.com/testingcatalog/status/2128283120763912342",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2128283120763912342"
+   ]
+  },
+  {
+   "zagolovok": "OpenAI расширяет партнёрство с Salesforce: плагин для ChatGPT, ChatGPT Enterprise и Codex для сотрудников Salesforce",
+   "url": "https://x.com/OpenAI/status/2128235894683648028",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2128235894683648028"
+   ]
+  },
+  {
+   "zagolovok": "В плагин OpenAI Developers добавили навык миграции приложений на Responses API",
+   "url": "https://x.com/OpenAIDevs/status/2128203645791641664",
+   "akkaunt": "OpenAIDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAIDevs/status/2128203645791641664"
+   ]
+  },
+  {
+   "zagolovok": "Zapier позволяет агентам в Claude, ChatGPT и Cursor собирать и запускать автоматизации прямо из чата",
+   "url": "https://x.com/testingcatalog/status/2128252100975231273",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2128252100975231273"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Databricks ведёт переговоры о раунде на 2–3 млрд долларов под руководством TPG при оценке 232 млрд",
+   "url": "https://www.techmeme.com/261202/p40#a261202p40",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261202/p40#a261202p40"
+   ]
+  },
+  {
+   "zagolovok": "Meta близка к сделкам об аренде около 375 МВт мощностей на TPU Google, каждая может стоить десятки миллиардов",
+   "url": "https://www.techmeme.com/261202/p35#a261202p35",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261202/p35#a261202p35"
+   ]
+  },
+  {
+   "zagolovok": "Google вложит 17 млрд долларов в новый кампус дата-центров в Джорджии",
+   "url": "https://www.techmeme.com/261202/p37#a261202p37",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261202/p37#a261202p37"
+   ]
+  },
+  {
+   "zagolovok": "Snowflake: выручка за третий квартал выросла на 43% до 1,74 млрд долларов, прогноз на год повышен",
+   "url": "https://www.techmeme.com/261202/p41#a261202p41",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261202/p41#a261202p41"
+   ]
+  },
+  {
+   "zagolovok": "Narrative, делающая ИИ-агентов для проверок в банках, вышла из тени с 30 млн долларов",
+   "url": "https://www.techmeme.com/261202/p42#a261202p42",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261202/p42#a261202p42"
+   ]
+  }
+ ],
+ "github": []
+}
