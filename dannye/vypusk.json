@@ -1,0 +1,225 @@
+{
+ "krupnye": [
+  {
+   "zagolovok": "Восемь технологических компаний призвали ускорить переход на постквантовую криптографию",
+   "abzacy": [
+    "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI и Oracle выпустили совместное заявление о переходе на постквантовую криптографию.",
+    "Компании поддерживают рекомендации правительства США: организациям нужно перейти на алгоритмы, утверждённые в стандартах NIST для постквантовой криптографии.",
+    "Переход, по их словам, нужно ускорить как можно сильнее, не откладывая.",
+    "Компании обещают помогать организациям и правительствам внедрять изменения во всём интернете.",
+    "Глава Cloudflare Мэтью Принс назвал ситуацию серьёзной и срочной: его компанию уже проинформировали, но всех подробностей пока раскрыть нельзя.",
+    "Принс призвал переводить зашифрованные системы на новые стандарты, не недооценивая угрозу.",
+    "Заявление вышло вскоре после работ Anthropic по решёточной криптографии, где говорилось об ускорении взлома основы стандартов ML-KEM."
+   ],
+   "url": "https://x.com/AnthropicAI/status/2128328091781226844",
+   "oboroty": false,
+   "idy": [
+    "https://x.com/AnthropicAI/status/2128328091781226844",
+    "https://x.com/OpenAI/status/2128337212819357795",
+    "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+    "https://simonwillison.net/2026/Dec/3/matthew-prince/"
+   ]
+  }
+ ],
+ "sayty": [
+  {
+   "zagolovok": "Codex убрал GPT-5.6 Sol и Terra из выбора моделей; с 23 декабря старые диалоги переключатся на GPT-6.2 Sol и GPT-6.1 Terra",
+   "url": "https://developers.openai.com/codex/changelog/#codex-2026-12-02-gpt-56-retirement",
+   "istochnik": "Codex",
+   "zvezda": false,
+   "idy": [
+    "https://developers.openai.com/codex/changelog/#codex-2026-12-02-gpt-56-retirement"
+   ]
+  },
+  {
+   "zagolovok": "Gemini API позволяет менять системные инструкции и инструменты посреди диалога, не теряя кеш промпта",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/",
+   "istochnik": "Блог Google",
+   "zvezda": false,
+   "idy": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/"
+   ]
+  },
+  {
+   "zagolovok": "Claude Code 2.1.335: добавление удалённого сервера MCP как коннектора Claude из терминала, автодополнение аргументов, просмотр файла по клику",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-335",
+   "istochnik": "Claude Code",
+   "zvezda": false,
+   "idy": [
+    "https://code.claude.com/docs/en/changelog#2-1-335"
+   ]
+  },
+  {
+   "zagolovok": "MiniMax выпустила M4 на 2,74 трлн параметров, рассчитанную на китайские чипы Huawei Ascend",
+   "url": "https://www.techmeme.com/261203/p42#a261203p42",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261203/p42#a261203p42"
+   ]
+  },
+  {
+   "zagolovok": "DeepSeek допустила, что перестанет открывать свои лучшие модели, ссылаясь на риски кибератак, биологической опасности и манипуляций",
+   "url": "https://www.techmeme.com/261203/p44#a261203p44",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261203/p44#a261203p44"
+   ]
+  },
+  {
+   "zagolovok": "Google Antigravity появился в Eclipse: ИИ-агенты на Gemini доступны через магазин расширений",
+   "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
+   "istochnik": "Google Developers Blog",
+   "zvezda": false,
+   "idy": [
+    "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/"
+   ]
+  },
+  {
+   "zagolovok": "В API OpenAI появились оповещения о здоровье: ошибки, попадания в кеш, лимиты и переполнение уровней сервиса",
+   "url": "https://developers.openai.com/api/docs/changelog",
+   "istochnik": "OpenAI API",
+   "zvezda": false,
+   "idy": [
+    "https://developers.openai.com/api/docs/changelog#2026-12-03 Feature: Released Health alerts to monitor error rates, prompt cache hit rates, rate limit utilization, and service tier spillover."
+   ]
+  },
+  {
+   "zagolovok": "OpenAI: исследование показывает, как растёт бизнес-использование передовых моделей рассуждения и чем оно отличается по ролям",
+   "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+   "istochnik": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://openai.com/index/the-demand-for-frontier-intelligence"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Mistral представила Crashtral — первую физическую модель на 1,5 млрд параметров: предсказывает полную траекторию аварии за секунды вместо суток",
+   "url": "https://x.com/MistralAI/status/2128490064321679480",
+   "akkaunt": "MistralAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/MistralAI/status/2128490064321679480"
+   ]
+  },
+  {
+   "zagolovok": "MedGemma 2 — самая сильная открытая мультимодальная модель Google для медицины на базе Gemma 4, с цитированием проверяемых рекомендаций",
+   "url": "https://x.com/GoogleDeepMind/status/2128536778009108496",
+   "akkaunt": "GoogleDeepMind",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/GoogleDeepMind/status/2128536778009108496"
+   ]
+  },
+  {
+   "zagolovok": "Клиенты могут запускать модели OpenAI в собственных дата-центрах через AWS AI Factories",
+   "url": "https://x.com/OpenAI/status/2128193948124619259",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2128193948124619259"
+   ]
+  },
+  {
+   "zagolovok": "Dots доступны подписчикам Plus и в ЕС, приложение ChatGPT получило новый дизайн",
+   "url": "https://x.com/sama/status/2128248766792618217",
+   "akkaunt": "sama",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/sama/status/2128248766792618217",
+    "https://x.com/thsottiaux/status/2128395632465576043",
+    "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "https://x.com/thsottiaux/status/2128180097371021400"
+   ]
+  },
+  {
+   "zagolovok": "Codex Cloud переделан: плагины, управление компьютером и живой предпросмотр, тяжёлые задачи можно оставить и закрыть ноутбук",
+   "url": "https://x.com/romainhuet/status/2128283985193402508",
+   "akkaunt": "romainhuet",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/romainhuet/status/2128283985193402508"
+   ]
+  },
+  {
+   "zagolovok": "Mistral включила маркировку и проверку ИИ-текстов и файлов во всех продуктах; по умолчанию она работает в Vibe",
+   "url": "https://x.com/MistralAI/status/2128416994567348586",
+   "akkaunt": "MistralAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/MistralAI/status/2128416994567348586"
+   ]
+  },
+  {
+   "zagolovok": "OpenAI и SpaceX договорились: модели OpenAI, включая Astra, остаются доступны в Grok Build (бывший Cursor)",
+   "url": "https://x.com/OpenAI/status/2128275305320399293",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2128275305320399293",
+    "https://x.com/romainhuet/status/2128279476954169602"
+   ]
+  },
+  {
+   "zagolovok": "В плагин OpenAI Developers для ChatGPT и Codex встроен навык переноса приложений на Responses API",
+   "url": "https://x.com/OpenAIDevs/status/2128203645791641664",
+   "akkaunt": "OpenAIDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAIDevs/status/2128203645791641664"
+   ]
+  },
+  {
+   "zagolovok": "OpenAI расширила партнёрство с Salesforce: плагин для продаж и маркетинга обновлён",
+   "url": "https://x.com/OpenAI/status/2128235894683648028",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2128235894683648028",
+    "https://x.com/gdb/status/2128346455891222668"
+   ]
+  },
+  {
+   "zagolovok": "OpenAI рассказала, как измеряет согласованность моделей: фиксированные задачи, мониторинг и состязательный аудит",
+   "url": "https://x.com/OpenAI/status/2128551052429635794",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2128551052429635794"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Baseten привлекла 3 млрд долларов двумя траншами при оценке 26 и 30 млрд",
+   "url": "https://www.techmeme.com/261203/p40#a261203p40",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261203/p40#a261203p40"
+   ]
+  },
+  {
+   "zagolovok": "Nscale отложила IPO до 2027 года, вероятно до марта",
+   "url": "https://www.techmeme.com/261203/p39#a261203p39",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261203/p39#a261203p39"
+   ]
+  },
+  {
+   "zagolovok": "Method Security, чьи инженеры защищают ключевые институты с помощью ИИ, привлекла 140 млн долларов",
+   "url": "https://www.techmeme.com/261203/p36#a261203p36",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261203/p36#a261203p36"
+   ]
+  }
+ ],
+ "github": []
+}
