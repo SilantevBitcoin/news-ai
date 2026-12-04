@@ -1,0 +1,209 @@
+{
+ "krupnye": [
+  {
+   "zagolovok": "Крупнейшие ИИ-компании и АНБ призвали срочно перейти на постквантовое шифрование",
+   "abzacy": [
+    "Anthropic, OpenAI, Google, Microsoft, Amazon, Apple, Cloudflare и Oracle выпустили совместное заявление: организациям нужно как можно скорее перейти на постквантовые алгоритмы шифрования по стандартам NIST.",
+    "Поводом стало предупреждение Агентства национальной безопасности США: владельцам и поставщикам систем национальной безопасности велено ускорить переход немедленно.",
+    "По данным Financial Times, в АНБ встревожили не опубликованные статьи Anthropic, а закрытые результаты, которые передали OpenAI и Anthropic. Они показали, что угроза для шифрования со стороны ИИ наступит раньше ожидаемого, но шифрование RSA-2048 эти результаты не взломали.",
+    "New York Times пишет, что АНБ попросило обе лаборатории приостановить исследования по криптографии и оставить их небольшой команде, тесно связанной с ведомством.",
+    "Глава Cloudflare Мэттью Принс подтвердил, что компании получили закрытый брифинг, назвал дело важным и срочным и предложил называть переход «постИИ-стандартами».",
+    "Официальная оценка АНБ, CISA и Белого дома пока такова: немедленной и массовой угрозы нет. На новости о взломе шифрования курс биткоина и других криптовалют просел.",
+    "Это продолжение истории о работах Anthropic по решёточной криптографии, о которых канал писал 1 декабря."
+   ],
+   "url": "https://x.com/AnthropicAI/status/2128328091781226844",
+   "oboroty": false,
+   "idy": [
+    "https://x.com/AnthropicAI/status/2128328091781226844",
+    "https://x.com/OpenAI/status/2128337212819357795",
+    "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+    "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+    "https://www.techmeme.com/261203/p58#a261203p58",
+    "https://www.techmeme.com/261203/p57#a261203p57"
+   ]
+  }
+ ],
+ "sayty": [
+  {
+   "zagolovok": "GPT-5.6 Sol и Terra убраны из выбора моделей в Codex: с 23 декабря потоки переключатся на GPT-6.2 Sol и GPT-6.1 Terra",
+   "url": "https://developers.openai.com/codex/changelog/#codex-2026-12-02-gpt-56-retirement",
+   "istochnik": "Codex",
+   "zvezda": false,
+   "idy": [
+    "https://developers.openai.com/codex/changelog/#codex-2026-12-02-gpt-56-retirement"
+   ]
+  },
+  {
+   "zagolovok": "Claude Code 2.1.335: команда добавления удалённого MCP-сервера как коннектора Claude, автодополнение моделей и режимов, просмотр файла по клику",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-335",
+   "istochnik": "Claude Code",
+   "zvezda": false,
+   "idy": [
+    "https://code.claude.com/docs/en/changelog#2-1-335"
+   ]
+  },
+  {
+   "zagolovok": "Провайдер Terraform для Claude Platform вышел в бету: рабочие пространства, сервисные аккаунты и агенты описываются кодом",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#terraform-provider",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#terraform-provider",
+    "https://x.com/ClaudeDevs/status/2128621163396088106"
+   ]
+  },
+  {
+   "zagolovok": "Gemini API: системные инструкции и инструменты можно менять посреди беседы без потери кэша промпта",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "istochnik": "Блог Google",
+   "zvezda": false,
+   "idy": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+   ]
+  },
+  {
+   "zagolovok": "Google Antigravity появился в магазине расширений Eclipse: автономные агенты на Gemini в этой IDE",
+   "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
+   "istochnik": "Google Developers Blog",
+   "zvezda": false,
+   "idy": [
+    "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/"
+   ]
+  },
+  {
+   "zagolovok": "Claude Code 2.1.336: хуки и строка состояния в настройках организации через консоль администратора Enterprise",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-336",
+   "istochnik": "Claude Code",
+   "zvezda": false,
+   "idy": [
+    "https://code.claude.com/docs/en/changelog#2-1-336"
+   ]
+  },
+  {
+   "zagolovok": "OpenAI API: оповещения о здоровье платформы сообщат, когда метрики выходят за пороги",
+   "url": "https://developers.openai.com/api/docs/changelog",
+   "istochnik": "OpenAI API",
+   "zvezda": false,
+   "idy": [
+    "https://developers.openai.com/api/docs/changelog#2026-12-03 Feature: Released Health alerts which allows platform users to get notified when certain metrics violate thresholds or when certain events are triggered, through the configured notification mechanisms"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "MedGemma 2 — открытая мультимодальная модель Google для медицины на базе Gemma 4: вызов медицинских инструментов, опора на клинические рекомендации (26 млрд MoE и E4B)",
+   "url": "https://x.com/GoogleDeepMind/status/2128536778009108496",
+   "akkaunt": "GoogleDeepMind",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/GoogleDeepMind/status/2128536778009108496",
+    "https://www.techmeme.com/261203/p53#a261203p53"
+   ]
+  },
+  {
+   "zagolovok": "Mistral представила Crashtral — первую физическую модель на 1,5 млрд параметров: предсказывает аварийный удар автомобиля за секунды вместо суток расчёта",
+   "url": "https://x.com/MistralAI/status/2128490064321679480",
+   "akkaunt": "MistralAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/MistralAI/status/2128490064321679480"
+   ]
+  },
+  {
+   "zagolovok": "MiniMax M4 — флагман с открытыми весами на 3 трлн параметров и контекстом 1 млн токенов: уже в API и MiniMax Code, веса позже",
+   "url": "https://x.com/testingcatalog/status/2128478171578175507",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2128478171578175507"
+   ]
+  },
+  {
+   "zagolovok": "Qwen4-35B-A3B — открытая мультимодальная MoE-модель (3 млрд активных), контекст 1 млн токенов, лицензия Apache 2.0, на одной видеокарте в квантованном виде",
+   "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+   "akkaunt": "Alibaba_Qwen",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/Alibaba_Qwen/status/2128672205282435077"
+   ]
+  },
+  {
+   "zagolovok": "Личные финансы в Claude вышли в бету для всех подписчиков Pro, Max и Ultra в США",
+   "url": "https://x.com/claudeai/status/2128554320027066723",
+   "akkaunt": "claudeai",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/claudeai/status/2128554320027066723"
+   ]
+  },
+  {
+   "zagolovok": "Модели OpenAI теперь можно запускать в собственных дата-центрах клиента через AWS AI Factories и Amazon Bedrock",
+   "url": "https://x.com/OpenAI/status/2128193948124619259",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2128193948124619259",
+    "https://x.com/gdb/status/2128227206942146744"
+   ]
+  },
+  {
+   "zagolovok": "Microsoft открыла MAI Transcribe 2.5 в Foundry, OpenRouter и Vercel",
+   "url": "https://x.com/testingcatalog/status/2128557584122581209",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2128557584122581209"
+   ]
+  },
+  {
+   "zagolovok": "Mistral включила маркировку и проверку ИИ-текстов и файлов в своих продуктах и API; в Vibe она включена по умолчанию",
+   "url": "https://x.com/MistralAI/status/2128416994567348586",
+   "akkaunt": "MistralAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/MistralAI/status/2128416994567348586"
+   ]
+  },
+  {
+   "zagolovok": "OpenAI и Salesforce расширяют партнёрство: плагин Salesforce в ChatGPT, ChatGPT Enterprise и Codex для сотрудников Salesforce",
+   "url": "https://x.com/OpenAI/status/2128235894683648028",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2128235894683648028",
+    "https://x.com/gdb/status/2128346455891222668"
+   ]
+  },
+  {
+   "zagolovok": "Модели OpenAI, включая Astra, вернутся в Build (бывший Cursor) по новому соглашению с SpaceX",
+   "url": "https://x.com/OpenAI/status/2128275305320399293",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2128275305320399293",
+    "https://x.com/romainhuet/status/2128279476954169602"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Cognition привлекла более 3 млрд долларов при оценке 78 млрд — в мае было 26 млрд, в сентябре 48",
+   "url": "https://www.techmeme.com/261203/p54#a261203p54",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261203/p54#a261203p54"
+   ]
+  },
+  {
+   "zagolovok": "CoreWeave снижает стоимость займа на 4,3 млрд долларов на шесть лет с инвестиционным рейтингом",
+   "url": "https://www.techmeme.com/261203/p60#a261203p60",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261203/p60#a261203p60"
+   ]
+  }
+ ],
+ "github": []
+}
