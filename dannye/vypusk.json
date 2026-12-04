@@ -1,0 +1,235 @@
+{
+ "krupnye": [
+  {
+   "zagolovok": "Восемь техногигантов призвали ускорить переход на постквантовую криптографию",
+   "abzacy": [
+    "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI и Oracle выступили с совместным заявлением о переходе на постквантовую криптографию.",
+    "Компании поддержали рекомендации правительства США: организациям нужно перейти на алгоритмы из стандартов NIST и сделать это как можно скорее.",
+    "Они обещают помогать бизнесу и государствам с этой миграцией по всему интернету.",
+    "Поводом стало предупреждение АНБ: владельцам и поставщикам систем нацбезопасности США велели ускорить переход немедленно.",
+    "В нём ссылаются на открытия, о которых передовые ИИ-лаборатории сообщили в частном порядке, а накануне Anthropic выпустила работу по решёточной криптографии.",
+    "По оценке АНБ, CISA и Белого дома, непосредственной массовой угрозы нынешней криптографии нет, но темп развития ИИ требует срочного обновления инфраструктуры.",
+    "Глава Cloudflare советует считать уязвимым всё, что держится на RSA и эллиптических кривых, но говорит, что время у отрасли есть.",
+    "Какие именно алгоритмы затронуты, не называется; руководство Coinbase уже объявило внутреннюю тревогу и приоритет на постквантовую защиту."
+   ],
+   "url": "https://x.com/AnthropicAI/status/2128328091781226844",
+   "oboroty": false,
+   "idy": [
+    "https://x.com/AnthropicAI/status/2128328091781226844",
+    "https://x.com/OpenAI/status/2128337212819357795",
+    "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+    "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+    "https://www.techmeme.com/261203/p71#a261203p71",
+    "https://x.com/testingcatalog/status/2128410645049508135",
+    "https://x.com/testingcatalog/status/2128394298177532260"
+   ]
+  }
+ ],
+ "sayty": [
+  {
+   "zagolovok": "Codex убрал GPT-5.6 Sol и Terra из выбора модели; с 23 декабря старые диалоги переключатся на GPT-6.2 Sol и GPT-6.1 Terra",
+   "url": "https://developers.openai.com/codex/changelog/#codex-2026-12-02-gpt-56-retirement",
+   "istochnik": "Codex",
+   "zvezda": false,
+   "idy": [
+    "https://developers.openai.com/codex/changelog/#codex-2026-12-02-gpt-56-retirement"
+   ]
+  },
+  {
+   "zagolovok": "Terraform-провайдер для Claude Platform вышел в бете: воркспейсы, сервисные аккаунты и Managed Agents как код",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#terraform-provider",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#terraform-provider",
+    "https://x.com/ClaudeDevs/status/2128621163396088106",
+    "https://x.com/testingcatalog/status/2128774525080719472"
+   ]
+  },
+  {
+   "zagolovok": "В Gemini API можно менять системные инструкции и инструменты посреди диалога, не теряя кэш промпта",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+   "istochnik": "Блог Google",
+   "zvezda": false,
+   "idy": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "https://x.com/testingcatalog/status/2128774525080719472"
+   ]
+  },
+  {
+   "zagolovok": "Google Antigravity появился в магазине расширений Eclipse: агенты Gemini для Java, C/C++ и облачных бэкендов",
+   "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
+   "istochnik": "Google Developers Blog",
+   "zvezda": false,
+   "idy": [
+    "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/"
+   ]
+  },
+  {
+   "zagolovok": "Claude Code 2.1.335: подключение удалённых MCP-серверов из терминала, автодополнение команд, просмотр файлов по клику",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-335",
+   "istochnik": "Claude Code",
+   "zvezda": false,
+   "idy": [
+    "https://code.claude.com/docs/en/changelog#2-1-335"
+   ]
+  },
+  {
+   "zagolovok": "Claude Code 2.1.336: хуки и строка статуса из консоли администратора, адрес-прокси для Bedrock и Foundry в организациях Enterprise",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-336",
+   "istochnik": "Claude Code",
+   "zvezda": false,
+   "idy": [
+    "https://code.claude.com/docs/en/changelog#2-1-336"
+   ]
+  },
+  {
+   "zagolovok": "OpenAI API: оповещения о состоянии — уведомления, когда метрики выходят за пороги или происходят события",
+   "url": "https://developers.openai.com/api/docs/changelog",
+   "istochnik": "OpenAI API",
+   "zvezda": false,
+   "idy": [
+    "https://developers.openai.com/api/docs/changelog#2026-12-03 Feature: Released Health alerts which allows platform users to get notified when certain metrics violate thresholds or when certain events are triggered, through the configured notification mechanisms"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "MedGemma 2 — самая продвинутая открытая мультимодальная модель Google для медицины, построена на Gemma 4",
+   "url": "https://x.com/GoogleDeepMind/status/2128536778009108496",
+   "akkaunt": "GoogleDeepMind",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/GoogleDeepMind/status/2128536778009108496"
+   ]
+  },
+  {
+   "zagolovok": "Mistral выпустила Crashtral — первую физическую модель, которая за секунды предсказывает ход лобового удара автомобиля",
+   "url": "https://x.com/MistralAI/status/2128490064321679480",
+   "akkaunt": "MistralAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/MistralAI/status/2128490064321679480",
+    "https://x.com/testingcatalog/status/2128774525080719472"
+   ]
+  },
+  {
+   "zagolovok": "Qwen4-35B-A3B: открытая мультимодальная MoE-модель с контекстом 1 млн токенов, Apache 2.0, работает на одной видеокарте",
+   "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+   "akkaunt": "Alibaba_Qwen",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+    "https://x.com/testingcatalog/status/2128774525080719472",
+    "https://x.com/testingcatalog/status/2128742982429872452"
+   ]
+  },
+  {
+   "zagolovok": "Модели OpenAI, включая Astra, вернулись в Grok Build, бывший Cursor, по новому соглашению с SpaceX",
+   "url": "https://x.com/OpenAI/status/2128275305320399293",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2128275305320399293",
+    "https://x.com/romainhuet/status/2128279476954169602",
+    "https://x.com/testingcatalog/status/2128277602653847580"
+   ]
+  },
+  {
+   "zagolovok": "ChatGPTforce: плагин Salesforce в ChatGPT и dots, а Salesforce откроет сотрудникам ChatGPT Enterprise и Codex",
+   "url": "https://x.com/OpenAI/status/2128235894683648028",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2128235894683648028",
+    "https://x.com/gdb/status/2128346455891222668"
+   ]
+  },
+  {
+   "zagolovok": "Codex Cloud переписан: плагины, управление компьютером и живые предпросмотры, задачи работают без открытого ноутбука",
+   "url": "https://x.com/romainhuet/status/2128283985193402508",
+   "akkaunt": "romainhuet",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/romainhuet/status/2128283985193402508"
+   ]
+  },
+  {
+   "zagolovok": "Mistral включила маркировку и распознавание ИИ-текстов и файлов во всех продуктах; в Vibe она включена по умолчанию",
+   "url": "https://x.com/MistralAI/status/2128416994567348586",
+   "akkaunt": "MistralAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/MistralAI/status/2128416994567348586"
+   ]
+  },
+  {
+   "zagolovok": "Модели OpenAI можно запускать в дата-центрах клиентов через AWS AI Factories и Amazon Bedrock",
+   "url": "https://x.com/OpenAI/status/2128193948124619259",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2128193948124619259",
+    "https://x.com/gdb/status/2128227206942146744"
+   ]
+  },
+  {
+   "zagolovok": "В плагине OpenAI Developers появился навык переноса приложений на Responses API",
+   "url": "https://x.com/OpenAIDevs/status/2128203645791641664",
+   "akkaunt": "OpenAIDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAIDevs/status/2128203645791641664"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Anthropic войдёт в индекс Nasdaq 100 перед открытием торгов 21 декабря",
+   "url": "https://www.techmeme.com/261203/p67#a261203p67",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261203/p67#a261203p67"
+   ]
+  },
+  {
+   "zagolovok": "WSJ: годовая выручка OpenAI в ноябре осталась около 50 млрд долларов, на 20% ниже внутреннего плана на квартал",
+   "url": "https://www.techmeme.com/261203/p70#a261203p70",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261203/p70#a261203p70",
+    "https://x.com/testingcatalog/status/2128774525080719472"
+   ]
+  },
+  {
+   "zagolovok": "Cognition привлекла больше 3 млрд долларов при оценке 78 млрд, Baseten — 3 млрд при оценке 30 млрд",
+   "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+   "istochnik": "AINews",
+   "zvezda": false,
+   "idy": [
+    "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
+   ]
+  },
+  {
+   "zagolovok": "TeraWulf просит около 5 млрд долларов долга под руководством Morgan Stanley",
+   "url": "https://www.techmeme.com/261204/p4#a261204p4",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261204/p4#a261204p4"
+   ]
+  },
+  {
+   "zagolovok": "Австралийская AirTrunk вложит около 19 млрд долларов в новые дата-центры в Японии",
+   "url": "https://www.techmeme.com/261204/p3#a261204p3",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261204/p3#a261204p3"
+   ]
+  }
+ ],
+ "github": []
+}
