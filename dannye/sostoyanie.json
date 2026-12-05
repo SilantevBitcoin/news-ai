@@ -2,118 +2,6 @@
   "github_obhod": true,
   "opublikovannye": [
     {
-      "data": "2026-11-21T02:23:15Z",
-      "oboroty": false,
-      "url": "https://code.claude.com/docs/en/changelog#2-1-330",
-      "vid": "sayty",
-      "zagolovok": "Claude Code 2.1.330: встроенный мод easel рисует графики по запросу, вход в организации через консоль администратора"
-    },
-    {
-      "data": "2026-11-21T02:23:15Z",
-      "oboroty": false,
-      "url": "https://openai.com/index/introducing-medchembench",
-      "vid": "sayty",
-      "zagolovok": "MedChemBench: OpenAI представила бенчмарк рассуждений ИИ в медицинской химии"
-    },
-    {
-      "data": "2026-11-21T02:23:15Z",
-      "oboroty": false,
-      "url": "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/",
-      "vid": "sayty",
-      "zagolovok": "Google: Agent Anomaly Detection теперь следит за агентами в AWS, Azure и локальных средах"
-    },
-    {
-      "data": "2026-11-21T02:23:15Z",
-      "oboroty": false,
-      "url": "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/",
-      "vid": "sayty",
-      "zagolovok": "Google: политики семантического контроля проверяют каждый вызов инструмента агентом до выполнения"
-    },
-    {
-      "data": "2026-11-21T02:23:15Z",
-      "oboroty": false,
-      "url": "https://x.com/testingcatalog/status/2123876288586727906",
-      "vid": "x",
-      "zagolovok": "Thinking Machines выпустила открытую модель Inkling 2 Mini: 26,4 млрд параметров, цикл по средним слоям"
-    },
-    {
-      "data": "2026-11-21T02:23:15Z",
-      "oboroty": false,
-      "url": "https://x.com/gdb/status/2123855521996570772",
-      "vid": "x",
-      "zagolovok": "ChatGPT Space открыт подписчикам Plus: совместные страницы, слайды и сайты, правка с телефона"
-    },
-    {
-      "data": "2026-11-21T02:23:15Z",
-      "oboroty": false,
-      "url": "https://x.com/testingcatalog/status/2123932281693724890",
-      "vid": "x",
-      "zagolovok": "Google готовит Loop — самообучающегося агента, который сам работает над заданной целью"
-    },
-    {
-      "data": "2026-11-21T02:23:15Z",
-      "oboroty": false,
-      "url": "https://x.com/testingcatalog/status/2123845089495515621",
-      "vid": "x",
-      "zagolovok": "Подписчики Google AI могут создавать GIF в Gemini"
-    },
-    {
-      "data": "2026-11-21T02:23:15Z",
-      "oboroty": false,
-      "url": "https://x.com/romainhuet/status/2123924316110966824",
-      "vid": "x",
-      "zagolovok": "Dot в ChatGPT теперь можно вызвать из Apple CarPlay"
-    },
-    {
-      "data": "2026-11-21T02:23:15Z",
-      "oboroty": false,
-      "url": "https://x.com/OpenAI/status/2123899406550528422",
-      "vid": "x",
-      "zagolovok": "OpenAI: GPT-Rosalind нашла новую зацепку для понимания нейродегенеративных болезней"
-    },
-    {
-      "data": "2026-11-21T02:23:15Z",
-      "oboroty": false,
-      "url": "https://x.com/OpenAI/status/2123862344422088794",
-      "vid": "x",
-      "zagolovok": "OpenAI рассказала, как борется с дистилляцией своих моделей без защитных ограничений"
-    },
-    {
-      "data": "2026-11-21T02:23:15Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261120/p36#a261120p36",
-      "vid": "dengi",
-      "zagolovok": "Cognition ведёт переговоры о раунде от 2 млрд долларов при оценке в 75 млрд"
-    },
-    {
-      "data": "2026-11-21T02:23:15Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261120/p40#a261120p40",
-      "vid": "dengi",
-      "zagolovok": "Databricks в ранних переговорах о раунде в несколько миллиардов при оценке около 225 млрд"
-    },
-    {
-      "data": "2026-11-21T02:23:15Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261120/p43#a261120p43",
-      "vid": "dengi",
-      "zagolovok": "Oracle заявила, что обеспечила финансирование контракта с OpenAI"
-    },
-    {
-      "data": "2026-11-21T10:20:40Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261121/p4#a261121p4",
-      "vid": "sayty",
-      "zagolovok": "Профессор Нью-Йоркского университета и математик Anthropic опубликовали доказательство взрыва решений уравнений Навье — Стокса с помощью ИИ; говорят, что оно закрывает лазейку в решении OpenAI"
-    },
-    {
-      "data": "2026-11-21T10:20:40Z",
-      "oboroty": false,
-      "url": "https://x.com/gdb/status/2123953589882413337",
-      "vid": "x",
-      "zagolovok": "GPT-6.2 Astra хорошо проявляет себя в робототехнике: за день сотни очных сравнений вывели её на первое место в рейтинге Elo соревнования SO-101"
-    },
-    {
       "data": "2026-11-21T18:15:58Z",
       "oboroty": false,
       "url": "https://x.com/testingcatalog/status/2124091275011821845",
@@ -1521,8 +1409,8 @@
       "zagolovok": "Nvidia не успевает подать квартальный отчёт 10-Q и просит у SEC отсрочку: найдены существенные слабости внутреннего контроля, совет директоров проверяет связи Хуанга; акции упали на 7,8%"
     }
   ],
-  "posledniy_sbor": "2026-12-05T01:15:29Z",
-  "posledniy_slot": "2026-12-05T02:00:00Z",
+  "posledniy_sbor": "2026-12-05T09:14:03Z",
+  "posledniy_slot": "2026-12-05T10:00:00Z",
   "vidennye": {
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/": "2026-11-24T02:21:47Z",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/": "2026-12-02T18:26:08Z",
@@ -1707,6 +1595,7 @@
     "https://github.com/anthropics/claude-code/issues/9424": "2026-11-13T02:17:24Z",
     "https://github.com/anthropics/claude-code/releases/tag/v2.1.322": "2026-11-10T20:46:17Z",
     "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/": "2026-12-02T02:22:12Z",
+    "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/": "2026-12-05T10:21:00Z",
     "https://latent.space/p/ainews-anthropic-successfully-completes-largest-ipo-in-history-valued-at-1-5t/": "2026-11-20T10:22:56Z",
     "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/": "2026-12-04T18:24:20Z",
     "https://latent.space/p/ainews-d-day-decision-models-day/": "2026-11-12T18:10:15Z",
@@ -1770,6 +1659,7 @@
     "https://simonwillison.net/2026/Dec/4/datasette-lite/": "2026-12-05T02:18:53Z",
     "https://simonwillison.net/2026/Dec/4/november/": "2026-12-05T02:18:53Z",
     "https://simonwillison.net/2026/Dec/4/talk-python/": "2026-12-05T02:18:53Z",
+    "https://simonwillison.net/2026/Dec/5/lawrence-lessig/": "2026-12-05T10:21:00Z",
     "https://simonwillison.net/2026/Nov/10/llm-gemini/": "2026-11-11T00:04:17Z",
     "https://simonwillison.net/2026/Nov/10/muse-ember/": "2026-11-10T20:46:17Z",
     "https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/": "2026-11-10T20:46:17Z",
@@ -2503,7 +2393,17 @@
     "https://www.techmeme.com/261204/p44#a261204p44": "2026-12-05T02:18:53Z",
     "https://www.techmeme.com/261204/p45#a261204p45": "2026-12-05T02:18:53Z",
     "https://www.techmeme.com/261204/p46#a261204p46": "2026-12-05T02:18:53Z",
+    "https://www.techmeme.com/261204/p47#a261204p47": "2026-12-05T10:21:00Z",
+    "https://www.techmeme.com/261204/p48#a261204p48": "2026-12-05T10:21:00Z",
+    "https://www.techmeme.com/261204/p49#a261204p49": "2026-12-05T10:21:00Z",
     "https://www.techmeme.com/261204/p9#a261204p9": "2026-12-04T18:24:20Z",
+    "https://www.techmeme.com/261205/p1#a261205p1": "2026-12-05T10:21:00Z",
+    "https://www.techmeme.com/261205/p2#a261205p2": "2026-12-05T10:21:00Z",
+    "https://www.techmeme.com/261205/p3#a261205p3": "2026-12-05T10:21:00Z",
+    "https://www.techmeme.com/261205/p4#a261205p4": "2026-12-05T10:21:00Z",
+    "https://www.techmeme.com/261205/p5#a261205p5": "2026-12-05T10:21:00Z",
+    "https://www.techmeme.com/261205/p6#a261205p6": "2026-12-05T10:21:00Z",
+    "https://www.techmeme.com/261205/p7#a261205p7": "2026-12-05T10:21:00Z",
     "https://x.com/AIatMeta/status/2119912647034642817": "2026-11-10T20:46:16Z",
     "https://x.com/AIatMeta/status/2123484005089558692": "2026-11-20T02:21:40Z",
     "https://x.com/AIatMeta/status/2123882678332322134": "2026-11-21T02:23:16Z",
@@ -2807,6 +2707,7 @@
     "https://x.com/gdb/status/2128346455891222668": "2026-12-04T18:24:20Z",
     "https://x.com/gdb/status/2128421415821173115": "2026-12-04T18:24:20Z",
     "https://x.com/gdb/status/2128605632261697772": "2026-12-04T18:24:20Z",
+    "https://x.com/gdb/status/2129099499910140160": "2026-12-05T10:21:00Z",
     "https://x.com/jackclarkSF/status/2120162750660026481": "2026-11-10T20:46:17Z",
     "https://x.com/jackclarkSF/status/2121715797974479100": "2026-11-15T02:20:29Z",
     "https://x.com/jackclarkSF/status/2123767332187386143": "2026-11-20T18:23:08Z",
@@ -2822,6 +2723,7 @@
     "https://x.com/kevinweil/status/2123798040339419484": "2026-11-20T18:23:08Z",
     "https://x.com/kevinweil/status/2124606602888274311": "2026-11-23T02:16:35Z",
     "https://x.com/kevinweil/status/2128537939336696153": "2026-12-04T18:24:20Z",
+    "https://x.com/kevinweil/status/2129037313569382739": "2026-12-05T10:21:00Z",
     "https://x.com/mikeyk/status/2120254420105806188": "2026-11-10T20:46:17Z",
     "https://x.com/mikeyk/status/2124874974561452397": "2026-11-23T18:12:55Z",
     "https://x.com/romainhuet/status/2121416122637615319": "2026-11-14T10:17:27Z",
@@ -2871,6 +2773,7 @@
     "https://x.com/simonw/status/2128189454158582210": "2026-12-04T18:24:20Z",
     "https://x.com/simonw/status/2128284377268515188": "2026-12-04T18:24:20Z",
     "https://x.com/simonw/status/2128653093068042563": "2026-12-04T18:24:20Z",
+    "https://x.com/simonw/status/2129039046647415044": "2026-12-05T10:21:00Z",
     "https://x.com/swyx/status/2119935240202539147": "2026-11-10T20:46:17Z",
     "https://x.com/swyx/status/2120187167901372559": "2026-11-10T20:46:17Z",
     "https://x.com/swyx/status/2120208862221684809": "2026-11-10T20:46:17Z",
