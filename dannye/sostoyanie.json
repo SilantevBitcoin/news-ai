@@ -2,20 +2,6 @@
   "github_obhod": true,
   "opublikovannye": [
     {
-      "data": "2026-11-21T18:15:58Z",
-      "oboroty": false,
-      "url": "https://x.com/testingcatalog/status/2124091275011821845",
-      "vid": "x",
-      "zagolovok": "В Antigravity сброшена квота использования для всех пользователей, кеширование даёт примерно на 22% больше работы в рамках квоты"
-    },
-    {
-      "data": "2026-11-21T18:15:58Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261121/p8#a261121p8",
-      "vid": "dengi",
-      "zagolovok": "Amazon близка к сделке на 7,5 млрд долларов по покупке ИИ-стартапа Decart, по данным источников FT"
-    },
-    {
       "data": "2026-11-22T02:22:29Z",
       "oboroty": false,
       "url": "https://www.techmeme.com/261121/p10#a261121p10",
@@ -1407,10 +1393,45 @@
       "url": "https://www.techmeme.com/261204/p36#a261204p36",
       "vid": "dengi",
       "zagolovok": "Nvidia не успевает подать квартальный отчёт 10-Q и просит у SEC отсрочку: найдены существенные слабости внутреннего контроля, совет директоров проверяет связи Хуанга; акции упали на 7,8%"
+    },
+    {
+      "data": "2026-12-05T18:19:24Z",
+      "oboroty": false,
+      "url": "https://x.com/AnthropicAI/status/2129264898932899987",
+      "vid": "krupnaya",
+      "zagolovok": "Anthropic и OpenAI нашли слабые места в части криптографии, защищающей интернет"
+    },
+    {
+      "data": "2026-12-05T18:19:24Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261205/p10#a261205p10",
+      "vid": "sayty",
+      "zagolovok": "Глава MI6 призвал создать «кризисные горячие линии» между Западом и Китаем по ИИ и готовиться к периоду сложных кибернарушений"
+    },
+    {
+      "data": "2026-12-05T18:19:24Z",
+      "oboroty": false,
+      "url": "https://x.com/testingcatalog/status/2129235044203962757",
+      "vid": "x",
+      "zagolovok": "Google тестирует более мощного Flow Agent с полноэкранным чатом и созданием длинных видео"
+    },
+    {
+      "data": "2026-12-05T18:19:24Z",
+      "oboroty": false,
+      "url": "https://x.com/testingcatalog/status/2129181186702328254",
+      "vid": "x",
+      "zagolovok": "Meta открывает поддержку Muse Spark в очках Meta в ЕС вместе с обновлением безопасности — раньше там работала Llama 4"
+    },
+    {
+      "data": "2026-12-05T18:19:24Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261205/p11#a261205p11",
+      "vid": "dengi",
+      "zagolovok": "Рекламный бизнес OpenAI вышел на годовой темп 3 млрд долларов после Киберпонедельника — меньше чем через месяц после отметки в 2 млрд"
     }
   ],
-  "posledniy_sbor": "2026-12-05T09:14:03Z",
-  "posledniy_slot": "2026-12-05T10:00:00Z",
+  "posledniy_sbor": "2026-12-05T17:14:38Z",
+  "posledniy_slot": "2026-12-05T18:00:00Z",
   "vidennye": {
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/": "2026-11-24T02:21:47Z",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/": "2026-12-02T18:26:08Z",
@@ -2398,12 +2419,17 @@
     "https://www.techmeme.com/261204/p49#a261204p49": "2026-12-05T10:21:00Z",
     "https://www.techmeme.com/261204/p9#a261204p9": "2026-12-04T18:24:20Z",
     "https://www.techmeme.com/261205/p1#a261205p1": "2026-12-05T10:21:00Z",
+    "https://www.techmeme.com/261205/p10#a261205p10": "2026-12-05T18:19:24Z",
+    "https://www.techmeme.com/261205/p11#a261205p11": "2026-12-05T18:19:24Z",
+    "https://www.techmeme.com/261205/p12#a261205p12": "2026-12-05T18:19:24Z",
     "https://www.techmeme.com/261205/p2#a261205p2": "2026-12-05T10:21:00Z",
     "https://www.techmeme.com/261205/p3#a261205p3": "2026-12-05T10:21:00Z",
     "https://www.techmeme.com/261205/p4#a261205p4": "2026-12-05T10:21:00Z",
     "https://www.techmeme.com/261205/p5#a261205p5": "2026-12-05T10:21:00Z",
     "https://www.techmeme.com/261205/p6#a261205p6": "2026-12-05T10:21:00Z",
     "https://www.techmeme.com/261205/p7#a261205p7": "2026-12-05T10:21:00Z",
+    "https://www.techmeme.com/261205/p8#a261205p8": "2026-12-05T18:19:24Z",
+    "https://www.techmeme.com/261205/p9#a261205p9": "2026-12-05T18:19:24Z",
     "https://x.com/AIatMeta/status/2119912647034642817": "2026-11-10T20:46:16Z",
     "https://x.com/AIatMeta/status/2123484005089558692": "2026-11-20T02:21:40Z",
     "https://x.com/AIatMeta/status/2123882678332322134": "2026-11-21T02:23:16Z",
@@ -2451,6 +2477,7 @@
     "https://x.com/AnthropicAI/status/2125627317263466739": "2026-11-25T18:21:33Z",
     "https://x.com/AnthropicAI/status/2127538548119339339": "2026-12-01T02:23:28Z",
     "https://x.com/AnthropicAI/status/2128932614069444731": "2026-12-05T02:18:52Z",
+    "https://x.com/AnthropicAI/status/2129264898932899987": "2026-12-05T18:19:24Z",
     "https://x.com/ClaudeDevs/status/2119898687803621427": "2026-11-10T20:46:17Z",
     "https://x.com/ClaudeDevs/status/2120227979041341943": "2026-11-10T20:46:17Z",
     "https://x.com/ClaudeDevs/status/2120275296637321476": "2026-11-11T00:04:16Z",
@@ -2575,6 +2602,7 @@
     "https://x.com/OpenAI/status/2128337212819357795": "2026-12-04T18:24:20Z",
     "https://x.com/OpenAI/status/2128551052429635794": "2026-12-04T18:24:20Z",
     "https://x.com/OpenAI/status/2128580034936087028": "2026-12-04T18:24:20Z",
+    "https://x.com/OpenAI/status/2129265016436334731": "2026-12-05T18:19:24Z",
     "https://x.com/OpenAIDevs/status/2120212596850663712": "2026-11-10T20:46:17Z",
     "https://x.com/OpenAIDevs/status/2120258357533749755": "2026-11-11T00:04:16Z",
     "https://x.com/OpenAIDevs/status/2120669165283680644": "2026-11-12T18:10:16Z",
@@ -3101,6 +3129,12 @@
     "https://x.com/testingcatalog/status/2128983523398709405": "2026-12-05T02:18:53Z",
     "https://x.com/testingcatalog/status/2128996329070428635": "2026-12-05T02:18:53Z",
     "https://x.com/testingcatalog/status/2129001323773178073": "2026-12-05T02:18:53Z",
+    "https://x.com/testingcatalog/status/2129181186702328254": "2026-12-05T18:19:24Z",
+    "https://x.com/testingcatalog/status/2129189825697702108": "2026-12-05T18:19:24Z",
+    "https://x.com/testingcatalog/status/2129207672251543903": "2026-12-05T18:19:24Z",
+    "https://x.com/testingcatalog/status/2129223221987647889": "2026-12-05T18:19:24Z",
+    "https://x.com/testingcatalog/status/2129235044203962757": "2026-12-05T18:19:24Z",
+    "https://x.com/testingcatalog/status/2129276631000723476": "2026-12-05T18:19:24Z",
     "https://x.com/thsottiaux/status/2120021043876106429": "2026-11-10T20:46:17Z",
     "https://x.com/thsottiaux/status/2120266880963473789": "2026-11-11T00:04:15Z",
     "https://x.com/thsottiaux/status/2120267268517249036": "2026-11-11T00:04:17Z",
