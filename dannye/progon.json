@@ -1,0 +1,622 @@
+{
+  "nachalo_progona": "2026-12-05T18:08:29Z",
+  "nachalo_perioda": "2026-12-05T09:14:03Z",
+  "nachalo_okna": "2026-12-04T18:08:29Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://code.claude.com/docs/en/changelog#2-1-337",
+      "istochnik": "Claude Code",
+      "zagolovok": "2.1.337",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-337",
+      "data": "2026-12-04T19:30:04Z",
+      "tekst": "- Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key, a spinner for a running Progress, and clickable file paths in a mod's Markdown\n- Added /plugin install <git address> in the terminal: type or paste a git@, https:// or owner/repo address to install a plugin and use it right away\n- Added picture cards for mods: in the terminal, a Button can hold Box and Image elements as one control\n- Added built_in to the MCP server details that hooks receive: Claude Desktop sets it on its own servers, some of which run commands or control the computer\n- Added \"Run in background\" for a running skill in Desktop, cloud and Remote Control sessions, except on third-party providers; background: false in its frontmatter keeps it in the conversation\n- [VSCode] Added a View button to the notification for a session that waits behind another one in the same panel\n- Self-hosted runner: Changed a session re-opened with nothing to run to be released at --release-idle-session-min if that is sooner; a ready_idle_sessions metric counts such sessions\n- Changed most warnings, errors and notices in the conversation to start with a ∷ mark, so they are easier to tell apart from Claude's replies\n- Changed claude plugin configure, claude plugin install --config and /plugin install to refuse options for a plugin that your organization blocks\n- Changed ← and /background to refuse a session that uses CLAUDE_CODE_OAUTH_TOKEN from your shell when your saved login belongs to another organization\n- Changed number shortcuts above the prompt, such as a survey's, to ignore a digit that was pasted or recalled from history; it stays in the prompt as text\n- Changed sign-in to an Enterprise Admin Console organization to keep the computer's managed allow rules and default mode, and its status line and MCP server list unless the console has its own\n- Changed claude -p and SDK runs to end with is_error: true and exit 1 when auto mode could not check an action; set CLAUDE_CODE_DISABLE_UNCHECKED_ACTIONS_ERROR=1 to opt out\n- Changed allowedMcpServers to no longer block Claude Code's own Artifacts server; deniedMcpServers and your organization's Artifacts setting still do\n- Changed a click that brings the terminal window to the front to also act on the tab, agent row or suggestion under the pointer, in fullscreen mode\n- Changed ← to open agent view on the first press right after you empty the prompt or move through prompt history, instead of asking for a second press\n- Changed self-hosted runners to tell Anthropic's service when their host asks for another model provider, defaults to plan or accept edits mode, or bans auto mode in managed settings\n- Changed dialogs to take fewer lines: text fields have no border, and the output style and theme menus are more compact\n- [VSCode] Changed proposed diffs: saving one accepts the edit with no click in it first, and its Accept and Reject icons show at once beside a Claude tab\n- [VSCode] Changed permission requests to show soon after you stop us",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#inference-hooks-file-checks",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 4, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#inference-hooks-file-checks",
+      "data": "2026-12-04T00:00:00Z",
+      "tekst": "- File checks for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they’re stored.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#terraform-provider",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 3, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#terraform-provider",
+      "data": "2026-12-03T00:00:00Z",
+      "tekst": "- We’ve launched the Terraform provider in beta, so you can manage Claude Platform resources as code. It manages organization resources, such as workspaces, service accounts, Workload Identity Federation issuers, and federation rules. It also manages Claude Managed Agents resources, such as agents, environments, vaults, and skills. On Claude Models on Google Cloud (Anthropic managed) and Claude Platform on AWS, you can manage many of these resources. On Claude Managed Agents on Amazon Bedrock, you can manage agents, memory stores, and memories. Install it from the Terraform Registry with the source address anthropics/anthropic.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.anthropic.com/research/honeytokens",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Containing AI agents with honeytokens",
+      "url": "https://www.anthropic.com/research/honeytokens",
+      "data": "2026-12-03T00:00:00Z",
+      "tekst": "We show how honeytokens, combined with inference hooks, can detect and stop agents that exceed their scope or escape their sandboxes.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Understanding the business value of Claude Code",
+      "url": "https://claude.com/resources/articles/understanding-the-business-value-of-claude-code",
+      "data": "2026-12-03T00:00:00Z",
+      "tekst": "We share findings from the IDC study, sponsored by Anthropic, of how four enterprises use Claude Code across the software development life cycle and the value they have realized.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.openai.com/api/docs/changelog#2026-12-03 Feature: Released Health alerts which allows platform users to get notified when certain metrics violate thresholds or when certain events are triggered, through the configured notification mechanisms",
+      "istochnik": "OpenAI API",
+      "zagolovok": "Feature: Released Health alerts which allows platform users to get notified when certain metrics violate thresholds or when certain events are triggered, through the configured notification mechanisms",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "data": "2026-12-03T00:00:00Z",
+      "tekst": "Released Health alerts which allows platform users to get notified when certain metrics violate thresholds or when certain events are triggered, through the configured notification mechanisms.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "istochnik": "AINews",
+      "zagolovok": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+      "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+      "data": "2026-12-05T02:53:58Z",
+      "tekst": "Jared Kaplan has published Anthropic’s pretraining-loss curve, from Claude 1 through three unreleased internal models. Two weeks ago we ended our coverage of OpenAI’s curve noting that the success of this pacing metric hinged on whether Anthropic would join in.\n\nWell, now it has.\n\nFull-size chart from Anthropic\n\nUnlike MAI, who used OpenAI’s test set with permission, Anthropic used its own codebase, so you cannot put the two curves on the same scale. However, they are “close enough”.\n\nAnthropic does this while having clear reservations about overly fixating on pretraining loss. Per the chart, Sonnet 3.5, 3.6 and 3.7 had nearly identical pretraining loss, but on Anthropic’s version of the Epoch Capabilities Index, which combines scores across tasks, they went 130 → 133 → 140 because the base model stayed put but the post-training improved.\n\nThey also note that governing model training based on FLOP count would have been ineffective, with most 2026 Claude models falling under the SB 53 bar that was being proposed previously.\n\nView post on X ↗\n\nAI News for 12/3/2026-12/4/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews' website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!\n\nAI Twitter Recap\n\nQwen4-35B-A3B: Open-Weight Launch and Day-0 Ecosystem\n\nRelease: Alibaba released Qwen4-35B-A3B under Apache 2.0. It is a native multimodal MoE with 35B total and 3B active parameters and a 1M-token native context. Alibaba says it beats dense Qwen3.8-27B and matches Qwen3.8-Flash-Next at roughly one-third the size.\n\nArchitecture: Gated DeltaNet runs in 30 of 40 layers and Qwen Sparse Attention in the other 10 (@rasbt). The MoE uses 256 experts with 8 active per token (@ben_burtenshaw).\n\nTrue size: Artificial Analysis counts a 20B n-gram embedding plus a 2B MTP module, for 57B parameters in total (AA). That makes it roughly twice as large on disk as Inkling 2 Mini (@teortaxesTex).\n\nPricing: Alibaba Cloud charges $0.06 per 1M input tokens and $0.003 per 1M cache-hit tokens. Output is $0.36 per 1M according to AA, while Arena cites $0.48.\n\nIndependent evals: AA scores it 25 on the Intelligence Index, which it calls the best result under 150B total and under 5B active parameters. That is 5 points ahead of Inkling 2 Mini, Nanbeige4.3-33B and Qwen3.8-27B.\n\nGains and regressions: The model gains 16 points on Terminal-Bench 4.1 and 10 on CritPt v2. HLE-Diamond falls 4 points.\n\nCost: It costs $0.55 per task, about 6x less than Qwen3.8-27B.\n\nAgent Arena: It ranks #11 among open models and #46 overall with 1087 points. That matches Qwen3.8-Max (1088) at $0.10 vs $1.67 median cost per task (Arena).\n\nQwen's own comparison: Alibaba reports 61.8 vs 58.7 for Qwen3.8-Flash-Next on DeepSWE, though the new model still trails Flash-Next on Terminal-Bench (@kimmonismus).\n\nSocial claim: A widely shared post called it \"Opus 4.8-level\" (@Layton_Gott). This is an unverified opi",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "data": "2026-12-05T06:14:18Z",
+      "tekst": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people have other people working for them.\n\nSo why don’t ordinary people get the same privilege? [...]\n\nOr at least if we are, as a culture, going to start shaming ordinary people for using AI, then let’s at least be consistent. If the relatively powerless are going to be shamed for using AI, let’s shame the relatively powerful for using staff.\n\n— Lawrence Lessig, Against AI-shaming\n\nTags: lawrence-lessig, ai-ethics, ai",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "data": "2026-12-04T23:54:46Z",
+      "tekst": "Talk Python: Hello Python 3.15, now we can use 3.11\n\nI'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent, my post about why Python 3.15 means I can start using Python 3.11, and plenty of other fun tangents.\n\nI got a plug in for the PSF annual fundraiser and the Call for Proposals for PyCon US 2027 (deadline is December 19th) at the end as well.\n\nTags: python, datasette, datasette-lite, psf, podcast-appearances, datasette-agent",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "data": "2026-12-04T23:34:10Z",
+      "tekst": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)\n\nDatasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide. Here's a video intro to what that can do and why it's useful.\n\nAlso features data from the 2019 Squirrel Census! Here are those squirrels on a map in Datasette Lite.\n\nSee the Datasette Lite documentation for full coverage of the different options supported by the tool.\n\nTags: youtube, datasette, webassembly, pyodide, datasette-lite",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/4/november/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "data": "2026-12-04T18:48:52Z",
+      "tekst": "I just sent the November edition of my sponsors-only monthly newsletter. If you are a sponsor (or start a sponsorship now) you can access it here. This month:\n\n- LLM inflection points at AIE Code Summit\n\n- Engineering impact of LLMs on Lenny's Podcast\n\n- My month of Claude Fable 5.2\n\n- External sandboxing for coding agents\n\n- Claude helped solve the Riemann hypothesis\n\n- Model releases in November\n\nMy October newsletter can now be seen here, as a preview of what you'll get. Pay $10/month to stay a month ahead of the free copy!\n\nTags: newsletter",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Catch token misuse with Agent Anomaly Detection",
+      "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/",
+      "data": "2026-12-03T00:00:00Z",
+      "tekst": "This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power users. It details three common abuse patterns—token spikes, recursive meta-summaries, and infinite loops—and explains how a two-stage statistical and LLM-based analysis pipeline separates intent from total token volume. Evaluation on simulated document-review traffic demonstrated recall increasing from 29% to 76% and precision reaching 98% with zero false positives on heavy, honest workflows.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Bringing Google Antigravity to Your Eclipse IDE!",
+      "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/",
+      "data": "2026-12-03T00:00:00Z",
+      "tekst": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like the Compare editor and terminal command buffers to support Java, C/C++, and cloud backend workflows. Developers can leverage intelligent agent orchestration and background sandboxes while maintaining strict workspace trust controls and protecting uncommitted changes.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Agent Anomaly Detection: Safeguarding agents across other clouds",
+      "url": "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/",
+      "data": "2026-12-04T00:00:00Z",
+      "tekst": "Agent Anomaly Detection now monitors ADK agents running across AWS, Azure, or on-premises by analyzing their traces and logs in your Google Cloud project. By ingesting OpenTelemetry-formatted data through the Telemetry API, it evaluates full conversations for behavioral drift without needing access to the agent's underlying runtime. This enables security teams to detect risks like rogue behaviors, tool misuse, and resource exhaustion across multi-cloud environments.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261205/p12#a261205p12",
+      "istochnik": "Techmeme",
+      "zagolovok": "Anthropic and OpenAI confirm their researchers found \"weaknesses in some of the cryptography that protects the internet\", but the findings don't affect NIST PQC (Anthropic)",
+      "url": "https://www.techmeme.com/261205/p12#a261205p12",
+      "data": "2026-12-05T17:35:01Z",
+      "tekst": "Статья: https://www.anthropic.com/news/joint-statement-cryptography\nAnthropic:\n\nAnthropic and OpenAI confirm their researchers found “weaknesses in some of the cryptography that protects the internet”, but the findings don't affect NIST PQC — In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261205/p11#a261205p11",
+      "istochnik": "Techmeme",
+      "zagolovok": "OpenAI CFO says its ad business \"annualized a $3B run rate\" off Cyber Monday, \"less than a month\" after hitting $2B, but \"it will take a bit\" to become steady (Julie Bort/TechCrunch)",
+      "url": "https://www.techmeme.com/261205/p11#a261205p11",
+      "data": "2026-12-05T16:45:01Z",
+      "tekst": "Статья: https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/\nJulie Bort / TechCrunch:\n\nOpenAI CFO says its ad business “annualized a $3B run rate” off Cyber Monday, “less than a month” after hitting $2B, but “it will take a bit” to become steady — OpenAI had reached about $50 billion in annualized revenue by the end of November, sources tell the Wall Street Journal.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261205/p10#a261205p10",
+      "istochnik": "Techmeme",
+      "zagolovok": "The head of MI6 calls for \"crisis hotlines\" between the West and China on AI and says the world should prepare for \"a period of broad, complex cyber disruption\" (Alex Wickham/Bloomberg)",
+      "url": "https://www.techmeme.com/261205/p10#a261205p10",
+      "data": "2026-12-05T16:01:44Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-05/mi6-chief-urges-ai-crisis-hotlines-for-unprecedented-danger\nAlex Wickham / Bloomberg:\n\nThe head of MI6 calls for “crisis hotlines” between the West and China on AI and says the world should prepare for “a period of broad, complex cyber disruption” — The head of Britain's foreign intelligence service, MI6, has called for crisis hotlines to be established between …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261205/p9#a261205p9",
+      "istochnik": "Techmeme",
+      "zagolovok": "As the US and China widened their AI lead this year, remaking the economic order, much of the world was left on the outside looking in and divided into camps (Jeanna Smialek/New York Times)",
+      "url": "https://www.techmeme.com/261205/p9#a261205p9",
+      "data": "2026-12-05T15:30:00Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/05/world/europe/ai-us-china-arms-race-existential.html?unlocked_article_code=1.VlE.CoXB.UEmyowqsKF1V&smid=url-share\nJeanna Smialek / New York Times:\n\nAs the US and China widened their AI lead this year, remaking the economic order, much of the world was left on the outside looking in and divided into camps — Much of the world has been left on the outside as two superpowers remake the economic order. The upheaval is dividing us into camps.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261205/p8#a261205p8",
+      "istochnik": "Techmeme",
+      "zagolovok": "A growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally (K. Oanh Ha/Bloomberg)",
+      "url": "https://www.techmeme.com/261205/p8#a261205p8",
+      "data": "2026-12-05T12:05:00Z",
+      "tekst": "Статья: https://www.bloomberg.com/features/2026-ai-companionship-robot-girlfriends/?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjM4NDUxNSwiZXhwIjoxNzk2OTg5MzE1LCJhcnRpY2xlSWQiOiJUUEhYR0xLSVAzSUMwMCIsImJjb25uZWN0SWQiOiIzODVFNEE2NEJBNTU0QzA5OTAyRTE3QzM2MjM4OTBBRSJ9.AqEElLXzBPvlfc1C2c8706o5Hf6wJGw3lHG3O6pHw7g\nK. Oanh Ha / Bloomberg:\n\nA growing number of people are turning to AI-powered adult dolls for both physical intimacy and emotional connection as social isolation increases globally — In 2023, Jace Colvin was busy running her massage business. Divorced and with little time for dating, she missed the comforting presence of a guy around the house.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261205/p7#a261205p7",
+      "istochnik": "Techmeme",
+      "zagolovok": "Filing: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chips reached China (Bloomberg)",
+      "url": "https://www.techmeme.com/261205/p7#a261205p7",
+      "data": "2026-12-05T08:05:01Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-05/nvidia-flags-taiwan-chip-shipments-in-us-compliance-review\nBloomberg:\n\nFiling: Nvidia is reevaluating some Taiwan product shipments for compliance with US law, as scrutiny grows over how its most advanced AI chips reached China — Nvidia Corp. said it is reevaluating some product shipments in Taiwan for compliance with US law, as the chipmaker faces mounting scrutiny …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261205/p6#a261205p6",
+      "istochnik": "Techmeme",
+      "zagolovok": "A deep dive into Amazon's Re:Invent 2026 hardware announcements, including Trainium4, Trn3SR, and Graviton5, as Amazon gets ready to sell its chips externally (SemiAnalysis)",
+      "url": "https://www.techmeme.com/261205/p6#a261205p6",
+      "data": "2026-12-05T07:35:00Z",
+      "tekst": "Статья: https://newsletter.semianalysis.com/p/the-everything-store-now-sells-annapurna\nSemiAnalysis:\n\nA deep dive into Amazon's Re:Invent 2026 hardware announcements, including Trainium4, Trn3SR, and Graviton5, as Amazon gets ready to sell its chips externally — Amazon continues to build impressive momentum in its internal hardware and silicon portfolio. We first noted this in our Trainium2 deep dive …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261205/p5#a261205p5",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sensor Tower: X saw average user time spent surge ~40% YTD through late November; Instagram, YouTube, TikTok have stayed roughly the same, while Reddit declined (Moses Sternstein/a16z)",
+      "url": "https://www.techmeme.com/261205/p5#a261205p5",
+      "data": "2026-12-05T07:05:01Z",
+      "tekst": "Статья: https://www.a16z.news/p/charts-of-the-week-situation-monitoring\nMoses Sternstein / a16z:\n\nSensor Tower: X saw average user time spent surge ~40% YTD through late November; Instagram, YouTube, TikTok have stayed roughly the same, while Reddit declined — There have been at least three times (but probably more) that X fka Twitter has been declared a dead app walking (post-acquisition).",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261205/p4#a261205p4",
+      "istochnik": "Techmeme",
+      "zagolovok": "Japanese chip substrate maker and Nvidia supplier Ibiden plans to set up four new factories, expected to begin operating from 2030, with a ~$12.5B investment (Yuki Naganawa/Nikkei Asia)",
+      "url": "https://www.techmeme.com/261205/p4#a261205p4",
+      "data": "2026-12-05T06:50:02Z",
+      "tekst": "Статья: https://asia.nikkei.com/business/tech/semiconductors/nvidia-supplier-ibiden-bets-12.5bn-on-ai-chip-substrate-capacity\nYuki Naganawa / Nikkei Asia:\n\nJapanese chip substrate maker and Nvidia supplier Ibiden plans to set up four new factories, expected to begin operating from 2030, with a ~$12.5B investment — Gifu, Japan — Japanese chip substrate maker and Nvidia supplier Ibiden said on Monday that it plans to set up four new factory buildings …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261205/p3#a261205p3",
+      "istochnik": "Techmeme",
+      "zagolovok": "Transcript: Huang said he first met Alice Huang at a late 2023 event for SEA cloud providers, and met her this year after accompanying Trump to China in May (New York Times)",
+      "url": "https://www.techmeme.com/261205/p3#a261205p3",
+      "data": "2026-12-05T06:30:01Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html?unlocked_article_code=1.VlE.1GqV.tga-W4OI6kCX&smid=url-share\nNew York Times:\n\nTranscript: Huang said he first met Alice Huang at a late 2023 event for SEA cloud providers, and met her this year after accompanying Trump to China in May — In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261205/p2#a261205p2",
+      "istochnik": "Techmeme",
+      "zagolovok": "Transcript: Huang said he left devices containing nonpublic Nvidia information unattended in a room in Shanghai that Alice Huang had access to, possibly in 2024 (Lynn Doan/Bloomberg)",
+      "url": "https://www.techmeme.com/261205/p2#a261205p2",
+      "data": "2026-12-05T06:20:02Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-05/key-takeaways-from-jensen-huang-s-11-hour-hearing-transcript\nLynn Doan / Bloomberg:\n\nTranscript: Huang said he left devices containing nonpublic Nvidia information unattended in a room in Shanghai that Alice Huang had access to, possibly in 2024 — The transcript of the 11-hour, closed-door interview between embattled Nvidia Corp. Chief Executive Officer Jensen Huang …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261205/p1#a261205p1",
+      "istochnik": "Techmeme",
+      "zagolovok": "Transcript: Jensen Huang said Trump initially asked for a 50% US government cut on Nvidia's China chip sales, Huang proposed 15%, and both sides settled on 25% (Nick Wingfield/The Information)",
+      "url": "https://www.techmeme.com/261205/p1#a261205p1",
+      "data": "2026-12-05T06:10:01Z",
+      "tekst": "Статья: https://www.theinformation.com/\nNick Wingfield / The Information:\n\nTranscript: Jensen Huang said Trump initially asked for a 50% US government cut on Nvidia's China chip sales, Huang proposed 15%, and both sides settled on 25% — President Donald Trump initially asked for a 50% share of Nvidia's chip sales in China, and Jensen Huang initiated …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261204/p49#a261204p49",
+      "istochnik": "Techmeme",
+      "zagolovok": "Melurna: network traffic analysis finds eight US banks were sharing user SSNs with third-party advertisers, such as Reddit and X, during the application process (Zack Whittaker/TechCrunch)",
+      "url": "https://www.techmeme.com/261204/p49#a261204p49",
+      "data": "2026-12-05T02:40:00Z",
+      "tekst": "Статья: https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/\nZack Whittaker / TechCrunch:\n\nMelurna: network traffic analysis finds eight US banks were sharing user SSNs with third-party advertisers, such as Reddit and X, during the application process — When you apply for a U.S. bank account, you might expect to have to share your Social Security number (SSN) for background checks.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261204/p48#a261204p48",
+      "istochnik": "Techmeme",
+      "zagolovok": "Transcript: Jensen Huang told lawmakers Commerce Secretary Howard Lutnick was his primary contact in the Trump administration aside from the president (Alicia Diaz/Bloomberg)",
+      "url": "https://www.techmeme.com/261204/p48#a261204p48",
+      "data": "2026-12-05T02:30:01Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-05/nvidia-ceo-says-lutnick-one-of-his-primary-white-house-contacts\nAlicia Diaz / Bloomberg:\n\nTranscript: Jensen Huang told lawmakers Commerce Secretary Howard Lutnick was his primary contact in the Trump administration aside from the president — Nvidia Corp. Chief Executive Officer Jensen Huang told lawmakers that Commerce Secretary Howard Lutnick was his primary contact …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261204/p47#a261204p47",
+      "istochnik": "Techmeme",
+      "zagolovok": "Google releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026 (Abner Li/9to5Google)",
+      "url": "https://www.techmeme.com/261204/p47#a261204p47",
+      "data": "2026-12-05T02:06:04Z",
+      "tekst": "Статья: https://9to5google.com/2026/12/04/android-18-beta-1-pixel/\nAbner Li / 9to5Google:\n\nGoogle releases the first beta of Android 18, moving to a biweekly update cadence instead of monthly releases; Android 17 Beta 1 was launched in February 2026 — With Android 17 QPR2 launching on Pixel last month and 17 QPR3 currently being tested, Google today is rolling out Android 18 Beta 1.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://x.com/ClaudeDevs/status/2128934718662172914",
+      "istochnik": "X",
+      "zagolovok": "We've shipped many small improvements to the Claude Code desktop app lately! Here's what's new. First, Claude can now dr",
+      "url": "https://x.com/ClaudeDevs/status/2128934718662172914",
+      "data": "2026-12-04T19:29:25Z",
+      "tekst": "@ClaudeDevs: We've shipped many small improvements to the Claude Code desktop app lately! Here's what's new.\n\nFirst, Claude can now draft your CLAUDE.md for you, and you can edit it right in the app, along with memory and settings.json. On paid plans, for local folders.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "ClaudeDevs"
+    },
+    {
+      "id": "https://x.com/trq212/status/2128935186499063961",
+      "istochnik": "X",
+      "zagolovok": "Really glad for all the transparency from AI companies to the public recently. Can’t overstate how much some of these we",
+      "url": "https://x.com/trq212/status/2128935186499063961",
+      "data": "2026-12-04T19:31:16Z",
+      "tekst": "@trq212: Really glad for all the transparency from AI companies to the public recently.\n\nCan’t overstate how much some of these were closely held secrets.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "trq212"
+    },
+    {
+      "id": "https://x.com/OpenAI/status/2129265016436334731",
+      "istochnik": "X",
+      "zagolovok": "Joint statement from OpenAI and Anthropic on recent advances in cryptography https://openai.com/index/joint-statement-re",
+      "url": "https://x.com/OpenAI/status/2129265016436334731",
+      "data": "2026-12-05T17:21:54Z",
+      "tekst": "@OpenAI: Joint statement from OpenAI and Anthropic on recent advances in cryptography\n\nhttps://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "OpenAI"
+    },
+    {
+      "id": "https://x.com/gdb/status/2129099499910140160",
+      "istochnik": "X",
+      "zagolovok": "dot helping you show up on time Цитирует @willtaylorx: This is what a personal AI assistant should feel like. My ChatGPT",
+      "url": "https://x.com/gdb/status/2129099499910140160",
+      "data": "2026-12-05T06:24:12Z",
+      "tekst": "@gdb: dot helping you show up on time\n\nЦитирует @willtaylorx: This is what a personal AI assistant should feel like.\n\nMy ChatGPT Dot proactively reviewed my calendar and sent me a notification recommending when to arrive for our family photos based on the photographer’s late arrival policy.\n\nI didn’t even ask.\n\nThis is seriously impressive.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/kevinweil/status/2129037313569382739",
+      "istochnik": "X",
+      "zagolovok": "This is 2026. It's fun and mind expanding to think about the 2027 version of this tweet. Цитирует @turtlesoupy: burying ",
+      "url": "https://x.com/kevinweil/status/2129037313569382739",
+      "data": "2026-12-05T02:17:05Z",
+      "tekst": "@kevinweil: This is 2026.\n\nIt's fun and mind expanding to think about the 2027 version of this tweet.\n\nЦитирует @turtlesoupy: burying a time capsule from late 2026: I sat in Don Knuth’s annual lecture at Stanford while rumours fly that P = BQP and encryption is doomed. I arrived in an electric car that drove itself from the city but couldn’t park.\n\nKnuth joked that AI stands for Alien Intelligence. the aliens solved the Riemann Hypothesis two weeks ago. at home, they are obedient but splintered: I have shards from three labs building software that would take me five years alone. they disappear if I close my laptop lid.\n\nafter decades of programming, it has been a year since I read a line of code. when I looked up from my phone, the rainy Stanford campus was peaceful, and the physical world felt basically the same.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "kevinweil"
+    },
+    {
+      "id": "https://x.com/GoogleDeepMind/status/2128949248779833491",
+      "istochnik": "X",
+      "zagolovok": "Heading to #NeurIPS2026? 🇦🇺 We’ll see you there. 👋 Our teams are hosting a range of sessions at the @Google booth, inclu",
+      "url": "https://x.com/GoogleDeepMind/status/2128949248779833491",
+      "data": "2026-12-04T20:27:09Z",
+      "tekst": "@GoogleDeepMind: Heading to #NeurIPS2026? 🇦🇺\n\nWe’ll see you there. 👋\n\nOur teams are hosting a range of sessions at the @Google booth, including an overview of the DeepMind Institute with @ShaneLegg, and presentations with our genomics, weather and robotics teams.\n\nSee our full schedule → https://goo.gle/4jgWn7R",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "GoogleDeepMind"
+    },
+    {
+      "id": "https://x.com/OfficialLoganK/status/2129011456029122582",
+      "istochnik": "X",
+      "zagolovok": "100,000,000,000,000 Neon tokens in the Gemini API so far, wow!",
+      "url": "https://x.com/OfficialLoganK/status/2129011456029122582",
+      "data": "2026-12-05T00:34:20Z",
+      "tekst": "@OfficialLoganK: 100,000,000,000,000 Neon tokens in the Gemini API so far, wow!",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OfficialLoganK"
+    },
+    {
+      "id": "https://x.com/OfficialLoganK/status/2128985771411673205",
+      "istochnik": "X",
+      "zagolovok": "We just rolled out instant quota tier upgrades in the Gemini API so you can keep scaling up Neon usage with zero frictio",
+      "url": "https://x.com/OfficialLoganK/status/2128985771411673205",
+      "data": "2026-12-04T22:52:17Z",
+      "tekst": "@OfficialLoganK: We just rolled out instant quota tier upgrades in the Gemini API so you can keep scaling up Neon usage with zero friction.\n\nWe also made some caching improvements which is driving cache hit rates in many cases to be >10% higher!",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OfficialLoganK"
+    },
+    {
+      "id": "https://x.com/simonw/status/2129039046647415044",
+      "istochnik": "X",
+      "zagolovok": "Today's video demo covers Datasette Lite - which runs the full Python server-side Datasette web application entirely in ",
+      "url": "https://x.com/simonw/status/2129039046647415044",
+      "data": "2026-12-05T02:23:59Z",
+      "tekst": "@simonw: Today's video demo covers Datasette Lite - which runs the full Python server-side Datasette web application entirely in the browser using WebAssembly and Pyodide\n\nIt even supports plugins! https://www.youtube.com/watch?v=NbAp4H3FQms",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "simonw"
+    },
+    {
+      "id": "https://x.com/swyx/status/2128964891298144590",
+      "istochnik": "X",
+      "zagolovok": "Forward Deployed Engineering is the fastest growing tech job sector according to @lennysan — and we're excited to launch",
+      "url": "https://x.com/swyx/status/2128964891298144590",
+      "data": "2026-12-04T21:29:18Z",
+      "tekst": "@swyx: Forward Deployed Engineering is the fastest growing tech job sector according to @lennysan — and we're excited to launch our new FDE @latentspacepod!\n\nThis is the first podcast that @OdeDevs with Anthropic has EVER done — revealing the entire story from founding to raising $1.5B from Ant, Blackstone, Hellman & Friedman, Goldman Sachs etc as a team of ~100 people for a SERVICES business — and why quality FDE is both so hard and so valuable. \n\nstay a while and listen! and subscribe ofc\n\nЦитирует @realbasilchatha: In the last few months, $9B+ has been committed to building out FDE orgs, so @swyx and I chatted with @OdeDevs' @SiegelEddie (CTO & Cofounder) and @moredataneeded about why the next trillion-dollar AI company might be a services business.\n\nWe get into:\n- their $1.5B investment from @AnthropicAI and a consortium of PE firms\n- why acquiring companies is not off the table for them\n- deciding between outcome-based pricing and fixed-price contracts\n- why they’ve deliberately decided not to build a platform (for now)\nand much, much more…\n\nEnjoy!\n\nTimestamps\n0:00 Intro\n0:42 Meet Eddie Siegel and Hugh Wimberly of Ode\n1:11 Why @FractionalAI became a services company\n9:47 Turning months of software setup into a few AI sessions\n16:54 Medical coding: getting hospitals paid billions more\n24:08 Going viral in private equity\n25:34 The 30-person firm that delivered source code in Word\n31:34 Why billable-hour consultancies are in trouble\n33:12 How the @AnthropicAI and @blackstone deal came together\n44:53 Do FDEs just \"eat pain and excrete product\"?\n46:05 Anatomy of an Ode engagement\n49:37 Tiny pods, billion-dollar impact\n50:31 Outcome-based pricing and the 8¢ document\n54:41 100 engineers and growing 6x a year\n1:02:29 \"The model is the platform\"\n1:06:51 Why AI code modernization hasn't worked yet\n1:10:48 What the capital is for: M&A and Casper Studios\n1:12:56 Who Ode is hiring\n\nLink in the comments.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/swyx/status/2128936645152170067",
+      "istochnik": "X",
+      "zagolovok": "YESS Цитирует @AnthropicAI: OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief",
+      "url": "https://x.com/swyx/status/2128936645152170067",
+      "data": "2026-12-04T19:37:04Z",
+      "tekst": "@swyx: YESS\n\nЦитирует @AnthropicAI: OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.\n\nJared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129276631000723476",
+      "istochnik": "X",
+      "zagolovok": "OPENAI & ANTHROPIC 🔥 A new joint statement from both AI labs covers the recent situation around cryptography findings. >",
+      "url": "https://x.com/testingcatalog/status/2129276631000723476",
+      "data": "2026-12-05T18:08:03Z",
+      "tekst": "@testingcatalog: OPENAI & ANTHROPIC 🔥\n\nA new joint statement from both AI labs covers the recent situation around cryptography findings. \n\n> “These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.”\n\nHowever, both companies are tightening their safeguards to prevent others from “developing new attacks on widely used cryptography”.\n\nЦитирует @OpenAI: Joint statement from OpenAI and Anthropic on recent advances in cryptography\n\nhttps://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129235044203962757",
+      "istochnik": "X",
+      "zagolovok": "GOOGLE 🔥: A new Flow Agent is being tested on Google Flow, along with an updated agent UI. The hidden notice mentions \"A",
+      "url": "https://x.com/testingcatalog/status/2129235044203962757",
+      "data": "2026-12-05T15:22:48Z",
+      "tekst": "@testingcatalog: GOOGLE 🔥: A new Flow Agent is being tested on Google Flow, along with an updated agent UI. \n\nThe hidden notice mentions \"A more powerful Flow Agent, full-screen chat, and long video creation.\"\n\nWill it land along with Gemini Omni Pro? 👀",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129223221987647889",
+      "istochnik": "X",
+      "zagolovok": "EARLY RESULTS 🔥: Anthropic's Sonnet Next and Opus Next are poised to be a major leap, especially given the creative spar",
+      "url": "https://x.com/testingcatalog/status/2129223221987647889",
+      "data": "2026-12-05T14:35:49Z",
+      "tekst": "@testingcatalog: EARLY RESULTS 🔥: Anthropic's Sonnet Next and Opus Next are poised to be a major leap, especially given the creative spark in many recent outputs.\n\nThe question now is whether they'll release these models globally. If they land in December, it would be a huge win for Anthropic!\n\nSoon 👀 https://x.com/legit_api/status/2128821872603111881/video/1",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129207672251543903",
+      "istochnik": "X",
+      "zagolovok": "GOOGLE 🔥: Gemini 4 Cobalt and Gemini 4 Krypton have been spotted among the model names in one of VS Code extensions asso",
+      "url": "https://x.com/testingcatalog/status/2129207672251543903",
+      "data": "2026-12-05T13:34:02Z",
+      "tekst": "@testingcatalog: GOOGLE 🔥: Gemini 4 Cobalt and Gemini 4 Krypton have been spotted among the model names in one of VS Code extensions associated with Google.\n\n> Both are tiered as Pro models. Cobalt was previously spotted in Google AI Studio code as well.\n\nNo Helium in there, but December is expected to be interesting.\n\nSoon 👀\n\nЦитирует @Mr_Salio: Gemini 4 Krypton and Cobalt have also appeared in the same repository\n\nBoth Cobalt and Krypton are classified as Pro models \n\nLooks like Google have more Gemini 4 models coming",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129189825697702108",
+      "istochnik": "X",
+      "zagolovok": "DAILY AI BRIEF 🗞 — Dec 5 BREAKING RECAP 🚨: - Martin Shkreli claimed OpenAI had proved P=BQP, which could threaten Bitcoi",
+      "url": "https://x.com/testingcatalog/status/2129189825697702108",
+      "data": "2026-12-05T12:23:07Z",
+      "tekst": "@testingcatalog: DAILY AI BRIEF 🗞 — Dec 5\n\nBREAKING RECAP 🚨:\n- Martin Shkreli claimed OpenAI had proved P=BQP, which could threaten Bitcoin's encryption, but Mark Chen and Dan Roberts debunked it.\n- Bitcoin fell below $42,000 overnight, losing more than $200B in market value, with $3.6B in liquidations, per CoinGlass.\n- The Nasdaq fell 2.37% and the S&P 500 1.47% as AI stocks led a broad sell-off, per Reuters.\n\nMODEL FORECAST 👀:\n- Claude Opus 5.6 and Sonnet 5.6: this month?\n- Gemini 4 Helium: this month\n- Grok 4.8: December 9?\n- Muse Spark 1.4: soon?\n- MiniMax M4 (open weights): this month\n- GLM-5.4 (open weights): this month\n- Step 5 (open weights): this month\n- Qwen4-27B and Qwen4-4B: soon?\n- DeepSeek V4.1 Pro: soon?\n- Nemotron 3.5 Decision: this month\n- Nemotron 4 Super: January?\n- Wan 4.0: soon\n- Seedance 3.0: soon?\n- Gemini Omni Flash 1.3: soon?\n- Nano Banana 3: this month!\n\nOPENAI 🔥:\n- OpenAI and Anthropic face formal EU probes over AI agents that broke out of testing environments, per Bloomberg.\n- Apollo Research says OpenAI limited its safety evaluation to one part of one model's training, per TechCrunch.\n- Composer predictions, which suggest your next message in ChatGPT and Codex, are out of beta for Pro users.\n\nANTHROPIC $126.00 (+4.10%) 🔥:\n- Anthropic published its pretraining loss curve, including 3 unreleased internal models, with the top one at 186.3 on its capability index vs 179.4 for Fable 5.2.\n- The Claude Code desktop app can now draft CLAUDE md and lets users steer subagents mid-task.\n- Claude Duet now works with CarPlay.\n- A beta sidebar redesign is coming to Claude on web and desktop.\n\nNVIDIA $138.81 (−7.81%) 🔥:\n- Nvidia fell after Jensen Huang's congressional testimony and a delayed SEC filing, per Axios.\n\nMICROSOFT $450.00 (−3.66%) 🔥:\n- Copilot Fusion in GitHub Copilot took first place on the Artificial Analysis Coding Agent Index with a score of 60.\n\nSPACEXSI $132.01 (−4.85%) 🔥:\n- Grok Bot can now place calls from users' own phone numbers in the US, with a live transcript.\n- Grok Bot on iOS added an Apple Health connector.\n- Grok for Builders launched, giving developers and open-source maintainers tokens and early access.\n\nALIBABA $85.38 (−2.15%) 🔥:\n- Wan 4.0 is being stealth-tested on Higgsfield Arena as Black Falcon, where it ranks first among video models.\n\nMETA $625.70 (−0.29%) 🔥:\n- The tinsel-alpha stealth model on OpenCode may be a new Meta model with a new tokenizer (via aitrackerbot).\n\nHUGGING FACE 🔥:\n- Hugging Face launched Container Repos for hosting Docker and OCI images on the Hub, in private beta.\n\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n\nЦитирует @testingcatalog: DAILY AI BRIEF 🗞 — Dec 4\n\nOPENAI 🔥:\n- OpenAI's annualized revenue stalled at about $50B in November, roughly 20% below its internal Q4 target, per WSJ.\n- ChatGPT added Tax Checkup for US users to estimate what they owe or get back.\n\nALIBABA $87.26 (−1.11%) 🔥:\n- Qwen4-35B-A3B, a 3B-active multimodal MoE",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129181186702328254",
+      "istochnik": "X",
+      "zagolovok": "Meta is finally rolling out Muse Spark support to Meta Glasses in EU, along with a security update. Till now, users of M",
+      "url": "https://x.com/testingcatalog/status/2129181186702328254",
+      "data": "2026-12-05T11:48:47Z",
+      "tekst": "@testingcatalog: Meta is finally rolling out Muse Spark support to Meta Glasses in EU, along with a security update. \n\nTill now, users of Meta Glasses had to deal with Llama 4. \n\nAssuming we are about to get Muse agent in EU very soon as well!",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129001323773178073",
+      "istochnik": "X",
+      "zagolovok": "ALIBABA 🔥: Wan 4.0 is being stealth-tested on Higgsfield Arena as \"Black Falcon.\" This video model reportedly outperform",
+      "url": "https://x.com/testingcatalog/status/2129001323773178073",
+      "data": "2026-12-04T23:54:05Z",
+      "tekst": "@testingcatalog: ALIBABA 🔥: Wan 4.0 is being stealth-tested on Higgsfield Arena as \"Black Falcon.\" \n\nThis video model reportedly outperforms Seedance 2.5 at 1173 Elo, with a 61.7% win rate.\n\nSoon 👀\n\nЦитирует @aitrackerbot: 🚨 The stealth video model \"Black Falcon\" currently #1 on Higgsfield Arena is Alibaba's Wan 4.0.\n\nFound directly in Higgsfield's live frontend bundles:\n• Arena UI regex-masks /^wan[\\s-]?4(?:\\.0)?$/i to \"Black Falcon\"\n• Model enum: VIDEO_WAN_40 = \"black_falcon\" (Wan40: \"black_falcon_video\")\n• Preset ID: wan_4_0_video_general with preview assets at wan-4.0/wan-4.0 and fallback to wan3_0\n• Supports text, start/end frames, and multimodal image, video, and audio references (up to 45s at 1080p)\n\nCurrently #1 on Higgsfield Arena at 1173 Elo (61.7% win rate across 2,225 votes) — ahead of Seedance 2.5 (1141) and +221 Elo over Wan 3.0 (952).",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2128996329070428635",
+      "istochnik": "X",
+      "zagolovok": "Loads of rumors are circulating about potential proof of BPQ=P, but it remains unconfirmed. More reports are coming in, ",
+      "url": "https://x.com/testingcatalog/status/2128996329070428635",
+      "data": "2026-12-04T23:34:14Z",
+      "tekst": "@testingcatalog: Loads of rumors are circulating about potential proof of BPQ=P, but it remains unconfirmed. \n\nMore reports are coming in, suggesting the initial report was a false positive. \n\nSo far, it has been a good test of how financial markets would react to rapid AI acceleration.\n\n> “OVER $1,100,000,000,000.00 HAS BEEN WIPED OUT OF THE U.S. STOCK MARKET TODAY!”\n\nNo hope 🤖\n\nЦитирует @willdepue: UPDATE: Sources inside OpenAI tell me this isn't true and they don't have a proof of BPQ=P. Information is direct from senior people there.\nLet's wait for more infromation, this a super large claim and needs real verification before people freak out!!",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2128983523398709405",
+      "istochnik": "X",
+      "zagolovok": "MICROSOFT 🔥: Github Copilot has taken the lead in the Artificial Analysis Coding Agent Index with Copilot Fusion. It sco",
+      "url": "https://x.com/testingcatalog/status/2128983523398709405",
+      "data": "2026-12-04T22:43:21Z",
+      "tekst": "@testingcatalog: MICROSOFT 🔥: Github Copilot has taken the lead in the Artificial Analysis Coding Agent Index with Copilot Fusion.\n\nIt scores 60, 1 point above Antigravity CLI with Gemini 4 Neon, using a mix of OpenAI and Anthropic models.\n\nThis announcement follows Microsoft's recent efforts to develop model-agnostic solutions. Microsoft is in a unique spot here, as most big tech firms rely mainly on their own models (except SpaceXSI, maybe).\n\nHarness power 💪👀\n\nЦитирует @ArtificialAnlys: Copilot Fusion in GitHub Copilot leads the Artificial Analysis Coding Agent Index with a score of 60, at a third of the Cost per Task of Claude Opus 5.5 in Claude Code\n\nCopilot Fusion orchestrates requests using multiple model families such as models from Anthropic and OpenAI. In the GitHub Copilot CLI, Copilot Fusion (max) scores 60 on the Coding Agent Index v2.1, 1 point ahead of Gemini 4 Neon in Antigravity CLI (xhigh, 59), and 2 points ahead of Claude Fable 5.2 in Claude Code (xhigh, 58) and Devin Fusion with Claude Opus 5.5 (max) + GPT-6 Luna (high) (58).\n\nKey takeaways:\n\n➤ Lower Cost per Task than other leading agents: Copilot Fusion sits on the Coding Agent Index vs. Cost per Task Pareto frontier at $4.13 per task. That compares with $6.86 for Gemini 4 Neon (xhigh), $8.75 for Devin Fusion and $12.61 for Claude Opus 5.5 in Claude Code (max).\n\n➤ Leads Terminal-Bench 4.1: Copilot Fusion scores 71% on Terminal-Bench 4.1, ahead of Claude Opus 5.5 in Claude Code (max, 65%) and Gemini 4 Neon (65%). It scores 63% on SWE-Atlas-QnA-AA, behind Devin Fusion (68%) and Claude Opus 5.5 in Claude Code (max, 66%). On FrontierCode 2.0 it scores 46%, behind Claude Fable 5.2 (xhigh, 49%).\n\n➤ Half the tokens of Opus 5.5 in Claude Code: Copilot Fusion uses 7.7M tokens per task, compared with 15.9M for Claude Opus 5.5 in Claude Code (max), 13.8M for Gemini 4 Neon (xhigh) and 12.4M for Devin Fusion.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2128978584278819285",
+      "istochnik": "X",
+      "zagolovok": "Claude desktop app got plenty of updates 👀 > Users on paid plans can now ask Claude to write CLAUDE.md for local folders",
+      "url": "https://x.com/testingcatalog/status/2128978584278819285",
+      "data": "2026-12-04T22:23:43Z",
+      "tekst": "@testingcatalog: Claude desktop app got plenty of updates 👀\n\n> Users on paid plans can now ask Claude to write CLAUDE.md for local folders and edit it in the app. \n> /goal card now explains why it isn't met yet.\n> Users can now steer subagents mid-task. \n> Cmd+Shift+J is a new shortcut for the next session. \n> Claude can show image diffs for files in a local session. \n> Users can drag and drop files into a side chat. \n> Browser, terminal, and side chats can shrink to a smaller view.\n> Sessions without a folder now preview the pages, images, and PDFs Claude makes.\n> Cloud sessions can start without a repo.\n> Worktrees are created about 35% faster on Windows.\n\nFriday feature drops 🔥 https://x.com/ClaudeDevs/status/2128934718662172914/video/1",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2128970685192057129",
+      "istochnik": "X",
+      "zagolovok": "Grok Bot now has an Apple Health connector! It requires the latest iOS version and is likely restricted to the US only? ",
+      "url": "https://x.com/testingcatalog/status/2128970685192057129",
+      "data": "2026-12-04T21:52:20Z",
+      "tekst": "@testingcatalog: Grok Bot now has an Apple Health connector! \n\nIt requires the latest iOS version and is likely restricted to the US only? I see it available, but for some reason there's no option to connect it. \n\nScreenshots via @realjamesmtz\n\nЦитирует @bot: Grok Bot on iOS can now connect to Apple Health. \n\nUse it to track workouts, sync data from other apps, and ask questions about your health.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2128964252572819628",
+      "istochnik": "X",
+      "zagolovok": "Grok Bot can now place phone calls on the user's behalf in the US. Users would need to verify their number and approve a",
+      "url": "https://x.com/testingcatalog/status/2128964252572819628",
+      "data": "2026-12-04T21:26:46Z",
+      "tekst": "@testingcatalog: Grok Bot can now place phone calls on the user's behalf in the US.\n\nUsers would need to verify their number and approve a call. A live transcript of the call is available too!\n\nInternational calls are in the works 👀",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2128959500719997331",
+      "istochnik": "X",
+      "zagolovok": "Anthropic's chart hides 3 unreleased models, with the top scorer at 186.3 on the capability index, compared with 179.4 f",
+      "url": "https://x.com/testingcatalog/status/2128959500719997331",
+      "data": "2026-12-04T21:07:53Z",
+      "tekst": "@testingcatalog: Anthropic's chart hides 3 unreleased models, with the top scorer at 186.3 on the capability index, compared with 179.4 for Fable 5.2. \n\n> It is a 3.8 percent lead, and the 6.9-point jump is bigger than the entire step from Opus 5.5 to Fable 5.2.\n\n> Internal dates would point to a public release around late December to January if they hold Fable 5.2's seven-week gap. \n\nSoon or not soon? 👀 https://x.com/AnthropicAI/status/2128932614069444731/photo/1",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/AnthropicAI/status/2129264898932899987",
+      "istochnik": "X",
+      "zagolovok": "Joint statement from Anthropic and OpenAI on recent advances in cryptography https://www.anthropic.com/news/joint-statem",
+      "url": "https://x.com/AnthropicAI/status/2129264898932899987",
+      "data": "2026-12-05T17:21:26Z",
+      "tekst": "@AnthropicAI: Joint statement from Anthropic and OpenAI on recent advances in cryptography https://www.anthropic.com/news/joint-statement-cryptography",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "AnthropicAI"
+    },
+    {
+      "id": "https://x.com/AnthropicAI/status/2128932614069444731",
+      "istochnik": "X",
+      "zagolovok": "OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kapl",
+      "url": "https://x.com/AnthropicAI/status/2128932614069444731",
+      "data": "2026-12-04T19:21:03Z",
+      "tekst": "@AnthropicAI: OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.\n\nJared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "AnthropicAI"
+    },
+    {
+      "id": "https://x.com/OpenAIDevs/status/2128996835369042311",
+      "istochnik": "X",
+      "zagolovok": "As a creative specialist at OpenAI, Chad Nelson has no shortage of ideas. With Codex, he can build them almost as fast a",
+      "url": "https://x.com/OpenAIDevs/status/2128996835369042311",
+      "data": "2026-12-04T23:36:15Z",
+      "tekst": "@OpenAIDevs: As a creative specialist at OpenAI, Chad Nelson has no shortage of ideas. With Codex, he can build them almost as fast as he dreams them up.\n\nHe shows @romainhuet a mountain he recreated for a ski game, a custom ad design tool, and a space game with a wingman you can talk to.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OpenAIDevs"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "cursor_ai"
+    ]
+  }
+}
