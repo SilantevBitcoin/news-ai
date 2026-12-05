@@ -1,0 +1,134 @@
+{
+ "krupnye": [
+  {
+   "zagolovok": "Anthropic показала кривую потерь предобучения своих моделей и ответила на предложение OpenAI о «общих лимитах»",
+   "abzacy": [
+    "Главный научный сотрудник Anthropic Джаред Каплан опубликовал данные о потерях предобучения моделей Claude и разобрал, годится ли эта метрика, чтобы задавать темп развития передовых моделей.",
+    "Поводом стала статья главного учёного OpenAI Якуба Пахоцкого: месяцем раньше он выложил такую же кривую для моделей OpenAI и предложил лабораториям принять «общие лимиты» на её основе.",
+    "Каплан называет шаг OpenAI ценным вкладом, так как лаборатории редко делятся такими данными, и готов вместе работать над общими мерами темпа.",
+    "При этом он видит у потерь три слабости: метрика не отражает прироста от обучения с подкреплением, её легко подогнать под нужное значение, а лимит только на предобучение подтолкнёт лаборатории усиливать обучение с подкреплением, что может быть опаснее.",
+    "Он сравнивает потери с индексом возможностей Epoch и внутренним аналогом Anthropic: лучшие выпущенные модели двух лабораторий держатся в пределах примерно десяти пунктов, хотя кривые потерь у них разной формы.",
+    "Каплан напоминает, что потери всё же лучше суммарных вычислений обучения: большинство моделей Claude этого года обучены на менее чем 1e26 операций.",
+    "Пользователи вроде testingcatalog заметили на графике три невыпущенные модели, лучшая из которых набирает 186,3 против 179,4 у Fable 5.2, и гадают о выходе в конце декабря или январе."
+   ],
+   "url": "https://x.com/AnthropicAI/status/2128932614069444731",
+   "oboroty": false,
+   "idy": [
+    "https://x.com/AnthropicAI/status/2128932614069444731",
+    "https://x.com/testingcatalog/status/2128959500719997331",
+    "https://x.com/swyx/status/2128936645152170067"
+   ]
+  }
+ ],
+ "sayty": [
+  {
+   "zagolovok": "Claude Code 2.1.337: установка плагина по git-адресу прямо в терминале, фоновый запуск навыков и карточки с картинками для модов",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-337",
+   "istochnik": "Claude Code",
+   "zvezda": false,
+   "idy": [
+    "https://code.claude.com/docs/en/changelog#2-1-337"
+   ]
+  },
+  {
+   "zagolovok": "Опубликована стенограмма закрытых показаний Дженсена Хуанга: комитеты Палаты представителей выпустили её полностью",
+   "url": "https://www.techmeme.com/261204/p42#a261204p42",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261204/p42#a261204p42",
+    "https://www.techmeme.com/261204/p44#a261204p44",
+    "https://www.techmeme.com/261204/p45#a261204p45",
+    "https://www.techmeme.com/261204/p46#a261204p46"
+   ]
+  },
+  {
+   "zagolovok": "FT: проверки безопасности показали, что Anthropic и OpenAI недостаточно защищены от кражи весов моделей хакерами уровня государств",
+   "url": "https://www.techmeme.com/261204/p41#a261204p41",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261204/p41#a261204p41"
+   ]
+  },
+  {
+   "zagolovok": "YouTube прекращает выплаты по подписке за ИИ-музыку, ссылаясь на поток низкокачественных треков",
+   "url": "https://www.techmeme.com/261204/p35#a261204p35",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261204/p35#a261204p35"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Приложение Claude Code для компьютера: Claude сам пишет файл правил проекта, можно направлять субагентов по ходу задачи, показывает диффы картинок, сессии в облаке стартуют без репозитория",
+   "url": "https://x.com/ClaudeDevs/status/2128934718662172914",
+   "akkaunt": "ClaudeDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/ClaudeDevs/status/2128934718662172914",
+    "https://x.com/testingcatalog/status/2128978584278819285"
+   ]
+  },
+  {
+   "zagolovok": "Grok Bot может звонить по телефону от имени пользователя в США: нужно подтвердить номер и одобрить звонок, есть живая расшифровка",
+   "url": "https://x.com/testingcatalog/status/2128964252572819628",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2128964252572819628"
+   ]
+  },
+  {
+   "zagolovok": "В Gemini API включили мгновенное повышение уровня квот, а улучшения кеширования подняли долю попаданий в кеш в ряде случаев более чем на 10%",
+   "url": "https://x.com/OfficialLoganK/status/2128985771411673205",
+   "akkaunt": "OfficialLoganK",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OfficialLoganK/status/2128985771411673205"
+   ]
+  },
+  {
+   "zagolovok": "GitHub Copilot с Copilot Fusion вышел на первое место в индексе кодовых агентов Artificial Analysis с 60 баллами, смешивая модели OpenAI и Anthropic",
+   "url": "https://x.com/testingcatalog/status/2128983523398709405",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2128983523398709405"
+   ]
+  },
+  {
+   "zagolovok": "Видеомодель Wan 4.0 от Alibaba, похоже, тайно тестируется на Higgsfield Arena под именем Black Falcon и обходит Seedance 2.5",
+   "url": "https://x.com/testingcatalog/status/2129001323773178073",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2129001323773178073"
+   ]
+  },
+  {
+   "zagolovok": "Grok Bot получил коннектор Apple Health, но пока без видимой кнопки подключения",
+   "url": "https://x.com/testingcatalog/status/2128970685192057129",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2128970685192057129"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Nvidia не успевает подать квартальный отчёт 10-Q и просит у SEC отсрочку: найдены существенные слабости внутреннего контроля, совет директоров проверяет связи Хуанга; акции упали на 7,8%",
+   "url": "https://www.techmeme.com/261204/p36#a261204p36",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261204/p36#a261204p36",
+    "https://www.techmeme.com/261204/p38#a261204p38"
+   ]
+  }
+ ],
+ "github": []
+}
