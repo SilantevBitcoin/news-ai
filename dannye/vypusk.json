@@ -1,0 +1,37 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {
+   "zagolovok": "Datasette Agent — ИИ-помощник для анализа данных в SQLite: умеет строить графики и подписывать их",
+   "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+   "istochnik": "Simon Willison",
+   "zvezda": false,
+   "idy": [
+    "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+    "https://x.com/simonw/status/2129367277577662902"
+   ]
+  }
+ ],
+ "x": [],
+ "dengi": [
+  {
+   "zagolovok": "SoftBank купила американское подразделение дата-центровой компании SkyVault AI, но продала его из-за опасений по связям с Megaspeed",
+   "url": "https://www.techmeme.com/261205/p14#a261205p14",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261205/p14#a261205p14"
+   ]
+  },
+  {
+   "zagolovok": "Citigroup и Barclays ждут, что в 2027 году гиперскейлеры сократят выпуск облигаций на 10–12%",
+   "url": "https://www.techmeme.com/261205/p15#a261205p15",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261205/p15#a261205p15"
+   ]
+  }
+ ],
+ "github": []
+}
