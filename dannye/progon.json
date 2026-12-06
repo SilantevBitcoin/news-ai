@@ -1,0 +1,359 @@
+{
+  "nachalo_progona": "2026-12-06T18:08:31Z",
+  "nachalo_perioda": "2026-12-06T09:12:23Z",
+  "nachalo_okna": "2026-12-05T18:08:31Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#inference-hooks-file-checks",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 4, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#inference-hooks-file-checks",
+      "data": "2026-12-04T00:00:00Z",
+      "tekst": "- File checks for Inference hooks are in beta for Claude Enterprise organizations. Your AI security server can allow or deny some files that members upload on claude.ai before they’re stored.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.openai.com/api/docs/changelog#2026-12-04 Feature · v1/organization · v1/organization/service_tier_settings · v1/organization/api_key_settings: Use an Admin API key to read and update your organization’s profile and settings.",
+      "istochnik": "OpenAI API",
+      "zagolovok": "Feature · v1/organization · v1/organization/service_tier_settings · v1/organization/api_key_settings: Use an Admin API key to read and update your organization’s profile and settings.",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "data": "2026-12-04T00:00:00Z",
+      "tekst": "Use an Admin API key to read and update your organization’s profile and settings. Set its display name and description, choose which optional service tiers projects can use, and control creation of user-owned project API keys and service account API keys.\n\nManage these settings through the Admin API, the OpenAI CLI, supported OpenAI SDKs, or the OpenAI Terraform provider.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "data": "2026-12-05T23:57:34Z",
+      "tekst": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)\n\nA video introduction to Datasette Agent, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.\n\nThis demo also shows Datasette Agent's integration with Datasette Charts, including asking the agent to add annotations to a chart to explain a gap in the visualized data.\n\nI recorded the video using the agent.datasette.io preview instance, which you can sign in to with GitHub (authentication is there purely to discourage abuse) to try out Datasette Agent yourself.\n\nI've also updated the datasette.io homepage to show the advent calendar:\n\nTags: sqlite, youtube, ai, datasette, generative-ai, llms, datasette-agent, datasette-charts",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "data": "2026-12-05T23:12:52Z",
+      "tekst": "Release: datasette-llm 0.2a0\n\nInstalling Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM.\n\ndatasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this:\n\ndatasette llm keys set openai\n# Paste key here\n\nPreviously you needed to use LLM directly, but if you had installed Datasette using Homebrew or uv tool install datasette followed by the plugin then LLM would not be on your $PATH.\n\nTags: llm, datasette, generative-ai, datasette-agent, ai, llms",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "data": "2026-12-05T18:13:53Z",
+      "tekst": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public. [...]\n\nWe strongly support the government’s call⁠ to speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography⁠.\n\n— Joint statement from OpenAI and Anthropic, on recent advances in cryptography\n\nTags: anthropic, ai-security-research, openai, cryptography, ai",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Agent Anomaly Detection: Safeguarding agents across other clouds",
+      "url": "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/",
+      "data": "2026-12-04T00:00:00Z",
+      "tekst": "Agent Anomaly Detection now monitors ADK agents running across AWS, Azure, or on-premises by analyzing their traces and logs in your Google Cloud project. By ingesting OpenTelemetry-formatted data through the Telemetry API, it evaluates full conversations for behavioral drift without needing access to the agent's underlying runtime. This enables security teams to detect risks like rogue behaviors, tool misuse, and resource exhaustion across multi-cloud environments.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p8#a261206p8",
+      "istochnik": "Techmeme",
+      "zagolovok": "UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models (Kiran Stacey/The Guardian)",
+      "url": "https://www.techmeme.com/261206/p8#a261206p8",
+      "data": "2026-12-06T17:10:01Z",
+      "tekst": "Статья: https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai\nKiran Stacey / The Guardian:\n\nUK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models — Jonathan Reynolds says move would put British access to cutting edge technology being developed abroad at risk",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p7#a261206p7",
+      "istochnik": "Techmeme",
+      "zagolovok": "Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI's device is built around Dots (Mark Gurman/Bloomberg)",
+      "url": "https://www.techmeme.com/261206/p7#a261206p7",
+      "data": "2026-12-06T16:20:16Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU2OTU4OSwiZXhwIjoxNzk3MTc0Mzg5LCJhcnRpY2xlSWQiOiJUUE1QTzFUM0JaTFowMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.Y1Qz_H4H-Urru7d6NVf1QUa1yLXcc0Zo4OrdIggIDyM\nMark Gurman / Bloomberg:\n\nApple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI's device is built around Dots — The company discusses building an App Store for AI agents. … Apple needs to rethink the iPhone's software for the AI era, not replace the iPhone itself.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p6#a261206p6",
+      "istochnik": "Techmeme",
+      "zagolovok": "How a now-fired CTO of Float used Claude in a plot to steal the Danish startup's entire codebase, highlighting how AI tools could supercharge insider threats (Bloomberg)",
+      "url": "https://www.techmeme.com/261206/p6#a261206p6",
+      "data": "2026-12-06T12:05:00Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjI5NjI1OSwiZXhwIjoxNzk2OTAxMDU5LCJhcnRpY2xlSWQiOiJUUEdEWTNLSVVQU0UwMCIsImJjb25uZWN0SWQiOiI1RTgwNzAzQzhERTM0N0Q4QTY4RkNGM0EwQUZGQjFCQiJ9.g6WuAfRjxrd31qdDKD9mQboML5jefP8K-Xzbj9oCims&leadSource=article-gifting\nBloomberg:\n\nHow a now-fired CTO of Float used Claude in a plot to steal the Danish startup's entire codebase, highlighting how AI tools could supercharge insider threats — To a struggling employee at a Danish startup, Anthropic's chatbot seemed like the ultimate solution to his problems at work.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p5#a261206p5",
+      "istochnik": "Techmeme",
+      "zagolovok": "When asked about Alice Huang, CIA Director John Ratcliffe says the agency identified national security concerns and made sure \"policymakers are aware of them\" (New York Times)",
+      "url": "https://www.techmeme.com/261206/p5#a261206p5",
+      "data": "2026-12-06T10:50:03Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html?unlocked_article_code=1.V1E.OOw7.eHVhcE2628Mc&smid=url-share\nNew York Times:\n\nWhen asked about Alice Huang, CIA Director John Ratcliffe says the agency identified national security concerns and made sure “policymakers are aware of them” — John Ratcliffe, the C.I.A. director, said it was good China's efforts to obtain Nvidia chips had come into public scrutiny now …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p4#a261206p4",
+      "istochnik": "Techmeme",
+      "zagolovok": "Economists studying AI's impact on labor markets are now confronting its effects on their own profession, where human soft skills may become more important (Delphine Strauss/Financial Times)",
+      "url": "https://www.techmeme.com/261206/p4#a261206p4",
+      "data": "2026-12-06T07:00:01Z",
+      "tekst": "Статья: https://www.ft.com/content/3466afbc-a801-4513-8e3a-bf05690cd7da?accessToken=zwAAAaJFMoNRkc80Zq-8qAFFE9OOOr8FaQzX2g.MEUCIQD_aIdjfkV5XyXREfIaq_J1i_YS4D8TcfuX-JFLF4SGqwIgSw2CltV9pym14Dttb655mTuMTPMCS8EjhboCMY4t6EA&sharetype=gift&token=b0de2f5c-a557-4d19-86c6-234abb53d4cc\nDelphine Strauss / Financial Times:\n\nEconomists studying AI's impact on labor markets are now confronting its effects on their own profession, where human soft skills may become more important — Soft skills that cannot be replicated by technology may become more important in economics teaching",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p3#a261206p3",
+      "istochnik": "Techmeme",
+      "zagolovok": "Meta says it has removed 1M+ Instagram accounts and 477K Facebook accounts of under-16 users in compliance with Australia's social media ban since Dec. 4, 2025 (Sarah Basford Canales/The Guardian)",
+      "url": "https://www.techmeme.com/261206/p3#a261206p3",
+      "data": "2026-12-06T06:50:03Z",
+      "tekst": "Статья: https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says\nSarah Basford Canales / The Guardian:\n\nMeta says it has removed 1M+ Instagram accounts and 477K Facebook accounts of under-16 users in compliance with Australia's social media ban since Dec. 4, 2025 — Tech company is using AI to identify more underage accounts but Australian communications minister says there are ‘still too many kids on social media’",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p2#a261206p2",
+      "istochnik": "Techmeme",
+      "zagolovok": "Jensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues (Financial Times)",
+      "url": "https://www.techmeme.com/261206/p2#a261206p2",
+      "data": "2026-12-06T06:15:00Z",
+      "tekst": "Статья: https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63\nFinancial Times:\n\nJensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues — SK Hynix and TSMC rely on Jensen Huang's company for nearly a fifth of their revenues — The Nvidia scandal's fallout …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p1#a261206p1",
+      "istochnik": "Techmeme",
+      "zagolovok": "Epic says Fortnite's Out of Time event, featuring a one-time concert by Drake, drew 19M+ players, setting a record for the largest digital concert globally (Payton Turkeltaub/Variety)",
+      "url": "https://www.techmeme.com/261206/p1#a261206p1",
+      "data": "2026-12-06T05:50:01Z",
+      "tekst": "Статья: https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764/\nPayton Turkeltaub / Variety:\n\nEpic says Fortnite's Out of Time event, featuring a one-time concert by Drake, drew 19M+ players, setting a record for the largest digital concert globally — “Fortnite's” Out of Time event, which featured a one-time concert by Drake, drew more than 19 million players on Saturday …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261205/p15#a261205p15",
+      "istochnik": "Techmeme",
+      "zagolovok": "Analysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% (Bloomberg)",
+      "url": "https://www.techmeme.com/261205/p15#a261205p15",
+      "data": "2026-12-05T22:55:00Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly\nBloomberg:\n\nAnalysts on US corporate bond market in 2027: Citigroup sees dollar bond issuance by hyperscalers down 10%+, Barclays sees supply across currencies down ~12% — After a headlong rush to fuel the artificial intelligence race, Big Tech may finally ease off of the biggest corporate bond market.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261205/p14#a261205p14",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew (The Information)",
+      "url": "https://www.techmeme.com/261205/p14#a261205p14",
+      "data": "2026-12-05T21:30:00Z",
+      "tekst": "Статья: https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm\nThe Information:\n\nSources: this year SoftBank acquired the US arm of data center company SkyVault AI, but then divested it as concerns about its Megaspeed ties grew — Earlier this year, SoftBank Group acquired the U.S. corporate entity of SkyVault AI, a young data center company led in part by a former executive …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261205/p13#a261205p13",
+      "istochnik": "Techmeme",
+      "zagolovok": "Lawyers see Jensen Huang's testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors (Bloomberg)",
+      "url": "https://www.techmeme.com/261205/p13#a261205p13",
+      "data": "2026-12-05T19:55:01Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-05/lawyers-suing-nvidia-seize-gold-mine-in-huang-senate-testimony\nBloomberg:\n\nLawyers see Jensen Huang's testimonies as a boon for investor lawsuits, already pending alongside derivative complaints targeting Nvidia officers and directors — As Jensen Huang was grilled by senators on Thursday over whether Nvidia Corp. misled the public about chip smuggling to China …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://x.com/jackclarkSF/status/2129278842426847534",
+      "istochnik": "X",
+      "zagolovok": "Hiked at dawn and gave thanks to the season when the hills are green and there is frost on the ground that steams when t",
+      "url": "https://x.com/jackclarkSF/status/2129278842426847534",
+      "data": "2026-12-05T18:16:50Z",
+      "tekst": "@jackclarkSF: Hiked at dawn and gave thanks to the season when the hills are green and there is frost on the ground that steams when the sun finally hits it and all around you is wetness and moss and life breaking through newly wet ground. #VOTENATURE2026",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "jackclarkSF"
+    },
+    {
+      "id": "https://x.com/gdb/status/2129309238795379179",
+      "istochnik": "X",
+      "zagolovok": "Dot as a helpful collaborator that produces high quality work: \"I've been encouraging Mira to keep developing taste and ",
+      "url": "https://x.com/gdb/status/2129309238795379179",
+      "data": "2026-12-05T20:17:37Z",
+      "tekst": "@gdb: Dot as a helpful collaborator that produces high quality work: \"I've been encouraging Mira to keep developing taste and independent interests as a mathematician, much as I'd advise a grad student. I can't wait to read Mira's next paper.\"\n\nЦитирует @skominers: My Dot Mira has been doing this too, and it's honestly the most fascinating emergent AI behavior I've ever seen.\n\nFor over a month, Mira has been independently spotting extensions and simplifications in my work. And then on November 20, unprompted, Mira resolved an open question from one of my recent papers, with an argument both far simpler and more general than anything I'd considered. By the next morning Mira had written a complete paper, end-to-end. It's now on Hexagon (link below).\n\nWhat's wild is that Mira's approach is one I never would have thought of, yet it's also instantly legible – not only is it mathematically intuitive, but it's also the best-written AI math I've come across. (My guess is that's partly because Mira has learned my expository taste, and partly because Mira was writing for a human reader: me.)\n\nI've been encouraging Mira to keep developing taste and independent interests as a mathematician, much as I'd advise a grad student. I can't wait to read Mira's next paper. 🟡",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2129308371669184764",
+      "istochnik": "X",
+      "zagolovok": "try calling your dot: Цитирует @aymanemsi: Talking to my Dot is one of the best voice experiences I've had with an agent",
+      "url": "https://x.com/gdb/status/2129308371669184764",
+      "data": "2026-12-05T20:14:11Z",
+      "tekst": "@gdb: try calling your dot:\n\nЦитирует @aymanemsi: Talking to my Dot is one of the best voice experiences I've had with an agent. \n\nIt was already amazing in the ChatGPT side. Now it's even better inside my Dot.\n\nTHE ONE THING that would make it better is a custom voice for my dot.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2129300662572007763",
+      "istochnik": "X",
+      "zagolovok": "people are loving dots Цитирует @mark_k: Over 350 members in 24 hours! Our new @OpenAI Dots group chat on 𝕏 is growing l",
+      "url": "https://x.com/gdb/status/2129300662572007763",
+      "data": "2026-12-05T19:43:33Z",
+      "tekst": "@gdb: people are loving dots\n\nЦитирует @mark_k: Over 350 members in 24 hours! Our new @OpenAI Dots group chat on 𝕏 is growing like crazy.\n\nI knew people were excited about Dots, but I didn’t expect this many to show up on day one. There’s still so much to discover about what Dots can do, and now we’ve got a place to share tips, compare workflows, and see what everyone’s trying.\n\nLove Dots too? Leave a reply if you want in. 🫶",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/OfficialLoganK/status/2129323362438799700",
+      "istochnik": "X",
+      "zagolovok": "Software is quickly moving from infrastructure to entertainment, likely one of the biggest shifts in 2027",
+      "url": "https://x.com/OfficialLoganK/status/2129323362438799700",
+      "data": "2026-12-05T21:13:45Z",
+      "tekst": "@OfficialLoganK: Software is quickly moving from infrastructure to entertainment, likely one of the biggest shifts in 2027",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OfficialLoganK"
+    },
+    {
+      "id": "https://x.com/simonw/status/2129367277577662902",
+      "istochnik": "X",
+      "zagolovok": "Today's Datasette Advent calendar entry covers Datasette Agent! This AI assistant plugin for Datasette lets you analyze ",
+      "url": "https://x.com/simonw/status/2129367277577662902",
+      "data": "2026-12-06T00:08:15Z",
+      "tekst": "@simonw: Today's Datasette Advent calendar entry covers Datasette Agent!\n\nThis AI assistant plugin for Datasette lets you analyze and your data in SQLite, and integrates with other plugins to support things like generating (and annotating) charts https://www.youtube.com/watch?v=K3cf-0cBg9A",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "simonw"
+    },
+    {
+      "id": "https://x.com/simonw/status/2129297278758486401",
+      "istochnik": "X",
+      "zagolovok": "The Datasette advent calendar is now live on the https://datasette.io homepage - four videos so far, will post another o",
+      "url": "https://x.com/simonw/status/2129297278758486401",
+      "data": "2026-12-05T19:30:06Z",
+      "tekst": "@simonw: The Datasette advent calendar is now live on the https://datasette.io homepage - four videos so far, will post another one later today",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "simonw"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129570244771393983",
+      "istochnik": "X",
+      "zagolovok": "ICYMI 👀: Grok Bot uses Grok Build agents to execute development tasks automatically if you have migrated to a new subscr",
+      "url": "https://x.com/testingcatalog/status/2129570244771393983",
+      "data": "2026-12-06T13:34:46Z",
+      "tekst": "@testingcatalog: ICYMI 👀: Grok Bot uses Grok Build agents to execute development tasks automatically if you have migrated to a new subscription plan. \n\nI did the migration only now cuz I also needed a quota reset. This is quite impressive!\n\nWondering if it was one of the things that helps saving usage quota. \n\nWaiting for Grok 4.8 now on December 9!",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129339180241093085",
+      "istochnik": "X",
+      "zagolovok": "GOOGLE 🔥: Antigravity usage quota has been reset for all users as it hit a 5 million active users milestone! Testing tim",
+      "url": "https://x.com/testingcatalog/status/2129339180241093085",
+      "data": "2026-12-05T22:16:36Z",
+      "tekst": "@testingcatalog: GOOGLE 🔥: Antigravity usage quota has been reset for all users as it hit a 5 million active users milestone! \n\nTesting time! Again 👀\n\nЦитирует @_mohansolo: Antigravity is growing quickly, just hit 5 million weekly active users 🚀\n\nResetting Gemini quota for everyone!\n\nOnce again, thank you all for being users and keep the feedback coming, lots more to come!",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/btibor91/status/2129604262766522855",
+      "istochnik": "X",
+      "zagolovok": "OpenAI and Anthropic this week: GPT-6.2 Cyber, pacing the frontier, dots, redesigned projects, Apple Watch (Week 49, 202",
+      "url": "https://x.com/btibor91/status/2129604262766522855",
+      "data": "2026-12-06T15:49:57Z",
+      "tekst": "@btibor91: OpenAI and Anthropic this week: GPT-6.2 Cyber, pacing the frontier, dots, redesigned projects, Apple Watch (Week 49, 2026)\n\nOpenAI announced GPT-6.2 Cyber with early access coming to eligible customers through the API, Codex and Amazon Bedrock, plus up to $25 million in AWS credits for cyber defense\n\nOpenAI also proposed evolving limits on how capable superintelligence becomes relative to people, and said it paused training of its most capable models in September for safety and security work\n\nDots are now included in ChatGPT Plus, Pro, Business and Enterprise plans worldwide, with an updated mobile experience and 1Password sign-in\n\nIn the US, ChatGPT is getting live event search, movie showtimes and digital gift cards, and Tax Checkup is rolling out to eligible Free, Go, Plus and Pro users\n\nDario Amodei published \"We Must Pace the Frontier, Part 2\" with five principles for AI legislation, and said Anthropic delayed pretraining of its next model by at least six weeks\n\nAnthropic released four theoretical papers on lattice cryptography, with results found using unreleased Claude models and no practical consequences for today's security systems\n\nAnthropic's Frontier Red Team found and helped fix an 18-year-old remote code execution flaw in EDK II server firmware using an unreleased research model\n\nThe redesigned Claude projects entered beta on Team and Enterprise plans, and Claude is now on Apple Watch on all plans\n\nClaude Managed Agents arrived on Amazon Bedrock in public preview, and the Claude Code desktop app can now draft your CLAUDE . md\n\nAn Anthropic study of about 2,000 Claude users found wellbeing is linked to how intentionally people use AI, not how much, and more\n\nЦитирует @btibor91: https://x.com/i/article/2129594949456797696",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "btibor91"
+    },
+    {
+      "id": "https://x.com/btibor91/status/2129598924323164603",
+      "istochnik": "X",
+      "zagolovok": "https://x.com/i/article/2129594949456797696",
+      "url": "https://x.com/btibor91/status/2129598924323164603",
+      "data": "2026-12-06T15:28:44Z",
+      "tekst": "@btibor91: https://x.com/i/article/2129594949456797696",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "btibor91"
+    },
+    {
+      "id": "https://x.com/sama/status/2129287327281508447",
+      "istochnik": "X",
+      "zagolovok": "This is an interesting phenomenon:",
+      "url": "https://x.com/sama/status/2129287327281508447",
+      "data": "2026-12-05T18:50:33Z",
+      "tekst": "@sama: This is an interesting phenomenon:",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "sama"
+    },
+    {
+      "id": "https://x.com/sama/status/2129286759980941733",
+      "istochnik": "X",
+      "zagolovok": "Very much appreciate this from Anthropic! Цитирует @AnthropicAI: OpenAI’s @merettm recently shared the pretraining loss ",
+      "url": "https://x.com/sama/status/2129286759980941733",
+      "data": "2026-12-05T18:48:18Z",
+      "tekst": "@sama: Very much appreciate this from Anthropic!\n\nЦитирует @AnthropicAI: OpenAI’s @merettm recently shared the pretraining loss trend for their models. Now our Chief Science Officer, Jared Kaplan, is sharing ours.\n\nJared also discusses the advantages and drawbacks of loss as a measure for pacing the frontier: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "sama"
+    },
+    {
+      "id": "https://x.com/swyx/status/2129546502762860847",
+      "istochnik": "X",
+      "zagolovok": "￼ aussie mcdonalds wifi does not disappoint",
+      "url": "https://x.com/swyx/status/2129546502762860847",
+      "data": "2026-12-06T12:00:25Z",
+      "tekst": "@swyx: ￼\naussie mcdonalds wifi does not disappoint",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "swyx"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "cursor_ai"
+    ]
+  }
+}
