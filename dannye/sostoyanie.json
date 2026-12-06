@@ -2,34 +2,6 @@
   "github_obhod": true,
   "opublikovannye": [
     {
-      "data": "2026-11-22T10:20:49Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261122/p4#a261122p4",
-      "vid": "sayty",
-      "zagolovok": "Tesla выпустила FSD v15: машина рисует окружение фотореалистично, Маск называет это генерацией видео ИИ в реальном времени без игровых движков"
-    },
-    {
-      "data": "2026-11-22T18:16:29Z",
-      "oboroty": true,
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "vid": "sayty",
-      "zagolovok": "OpenAI опубликовала внутренние замеры перплексии и предлагает сделать её общей метрикой для сравнения разработчиков моделей и общих границ безопасности"
-    },
-    {
-      "data": "2026-11-22T18:16:29Z",
-      "oboroty": false,
-      "url": "https://x.com/testingcatalog/status/2124473529764852190",
-      "vid": "x",
-      "zagolovok": "Подписка Google AI, судя по намёкам, станет доступна в сторонних приложениях-обвязках 2 декабря, среди первых — Hermes"
-    },
-    {
-      "data": "2026-11-22T18:16:29Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261122/p8#a261122p8",
-      "vid": "dengi",
-      "zagolovok": "Anthropic ограничила часть IPO-банков командами по четыре человека и просила шестимесячный запрет на работу с конкурентами, чтобы избежать утечек, сообщают источники"
-    },
-    {
       "data": "2026-11-23T02:16:35Z",
       "oboroty": true,
       "url": "https://openai.com/index/perplexity-and-intelligence",
@@ -1442,10 +1414,24 @@
       "url": "https://www.techmeme.com/261205/p15#a261205p15",
       "vid": "dengi",
       "zagolovok": "Citigroup и Barclays ждут, что в 2027 году гиперскейлеры сократят выпуск облигаций на 10–12%"
+    },
+    {
+      "data": "2026-12-06T18:23:33Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261206/p7#a261206p7",
+      "vid": "sayty",
+      "zagolovok": "Apple, по данным Bloomberg, обсуждает магазин приложений для ИИ-агентов и переосмысляет iOS под эпоху ИИ"
+    },
+    {
+      "data": "2026-12-06T18:23:33Z",
+      "oboroty": false,
+      "url": "https://x.com/testingcatalog/status/2129570244771393983",
+      "vid": "x",
+      "zagolovok": "Grok Bot запускает агентов Grok Build для задач разработки, если перейти на новый тарифный план; Grok 4.8 ждут 9 декабря"
     }
   ],
-  "posledniy_sbor": "2026-12-06T09:12:23Z",
-  "posledniy_slot": "2026-12-06T10:00:00Z",
+  "posledniy_sbor": "2026-12-06T17:16:31Z",
+  "posledniy_slot": "2026-12-06T18:00:00Z",
   "vidennye": {
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/": "2026-11-24T02:21:47Z",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/": "2026-12-02T18:26:08Z",
@@ -2455,6 +2441,10 @@
     "https://www.techmeme.com/261206/p2#a261206p2": "2026-12-06T10:16:27Z",
     "https://www.techmeme.com/261206/p3#a261206p3": "2026-12-06T10:16:27Z",
     "https://www.techmeme.com/261206/p4#a261206p4": "2026-12-06T10:16:27Z",
+    "https://www.techmeme.com/261206/p5#a261206p5": "2026-12-06T18:23:34Z",
+    "https://www.techmeme.com/261206/p6#a261206p6": "2026-12-06T18:23:34Z",
+    "https://www.techmeme.com/261206/p7#a261206p7": "2026-12-06T18:23:33Z",
+    "https://www.techmeme.com/261206/p8#a261206p8": "2026-12-06T18:23:34Z",
     "https://x.com/AIatMeta/status/2119912647034642817": "2026-11-10T20:46:16Z",
     "https://x.com/AIatMeta/status/2123484005089558692": "2026-11-20T02:21:40Z",
     "https://x.com/AIatMeta/status/2123882678332322134": "2026-11-21T02:23:16Z",
@@ -2671,6 +2661,8 @@
     "https://x.com/btibor91/status/2127068194506703153": "2026-11-29T18:17:33Z",
     "https://x.com/btibor91/status/2127343751735718233": "2026-11-30T18:24:06Z",
     "https://x.com/btibor91/status/2128067964268364123": "2026-12-02T10:18:57Z",
+    "https://x.com/btibor91/status/2129598924323164603": "2026-12-06T18:23:34Z",
+    "https://x.com/btibor91/status/2129604262766522855": "2026-12-06T18:23:34Z",
     "https://x.com/claudeai/status/2119899459761131615": "2026-11-10T20:46:17Z",
     "https://x.com/claudeai/status/2120174844822298730": "2026-11-10T20:46:17Z",
     "https://x.com/claudeai/status/2120206365759094857": "2026-11-10T20:46:17Z",
@@ -2899,6 +2891,7 @@
     "https://x.com/swyx/status/2128724609763877013": "2026-12-04T18:24:20Z",
     "https://x.com/swyx/status/2128936645152170067": "2026-12-05T02:18:52Z",
     "https://x.com/swyx/status/2128964891298144590": "2026-12-05T02:18:53Z",
+    "https://x.com/swyx/status/2129546502762860847": "2026-12-06T18:23:34Z",
     "https://x.com/testingcatalog/status/2119894220748280190": "2026-11-10T20:46:17Z",
     "https://x.com/testingcatalog/status/2119913217371799774": "2026-11-10T20:46:17Z",
     "https://x.com/testingcatalog/status/2119914321245577334": "2026-11-10T20:46:17Z",
@@ -3171,6 +3164,7 @@
     "https://x.com/testingcatalog/status/2129235044203962757": "2026-12-05T18:19:24Z",
     "https://x.com/testingcatalog/status/2129276631000723476": "2026-12-05T18:19:24Z",
     "https://x.com/testingcatalog/status/2129339180241093085": "2026-12-06T02:19:43Z",
+    "https://x.com/testingcatalog/status/2129570244771393983": "2026-12-06T18:23:33Z",
     "https://x.com/thsottiaux/status/2120021043876106429": "2026-11-10T20:46:17Z",
     "https://x.com/thsottiaux/status/2120266880963473789": "2026-11-11T00:04:15Z",
     "https://x.com/thsottiaux/status/2120267268517249036": "2026-11-11T00:04:17Z",
