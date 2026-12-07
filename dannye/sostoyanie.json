@@ -2,20 +2,6 @@
   "github_obhod": true,
   "opublikovannye": [
     {
-      "data": "2026-11-23T02:16:35Z",
-      "oboroty": true,
-      "url": "https://openai.com/index/perplexity-and-intelligence",
-      "vid": "krupnaya",
-      "zagolovok": "OpenAI опубликовала свои замеры перплексии и предложила отраслевые лимиты темпа разработки"
-    },
-    {
-      "data": "2026-11-23T02:16:35Z",
-      "oboroty": false,
-      "url": "https://x.com/testingcatalog/status/2124666576263692490",
-      "vid": "x",
-      "zagolovok": "Приложение Grok Bot для macOS скоро получит локальное управление компьютером и диктовку в любом приложении"
-    },
-    {
       "data": "2026-11-23T10:17:50Z",
       "oboroty": false,
       "url": "https://www.techmeme.com/261123/p8#a261123p8",
@@ -1428,10 +1414,45 @@
       "url": "https://x.com/testingcatalog/status/2129570244771393983",
       "vid": "x",
       "zagolovok": "Grok Bot запускает агентов Grok Build для задач разработки, если перейти на новый тарифный план; Grok 4.8 ждут 9 декабря"
+    },
+    {
+      "data": "2026-12-07T02:21:15Z",
+      "oboroty": false,
+      "url": "https://cursor.com/changelog/multiplayer-slack",
+      "vid": "sayty",
+      "zagolovok": "Cursor: облачные агенты стали многопользовательскими — в Slack, Teams, Linear, GitHub и Jira команда может вместе направлять одного агента, а он работает от имени каждого участника"
+    },
+    {
+      "data": "2026-12-07T02:21:15Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261206/p10#a261206p10",
+      "vid": "sayty",
+      "zagolovok": "АНБ просило Google, OpenAI и Anthropic приостановить исследования ИИ в криптографии и взвешивает допуски; лаборатории признали, что при достаточных вычислениях могут вскрыть нынешнее шифрование"
+    },
+    {
+      "data": "2026-12-07T02:21:15Z",
+      "oboroty": false,
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "vid": "sayty",
+      "zagolovok": "Datasette Apps: HTML+JS-приложения внутри Datasette в песочнице с контролируемым доступом к запросам к базам, как артефакты Claude для ваших данных"
+    },
+    {
+      "data": "2026-12-07T02:21:15Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261206/p15#a261206p15",
+      "vid": "sayty",
+      "zagolovok": "Китайская Moore Threads поставила 20 тысяч GPU для кластера обучения ИИ — свою крупнейшую партию; заказчик сообщил, что кластер включён"
+    },
+    {
+      "data": "2026-12-07T02:21:15Z",
+      "oboroty": false,
+      "url": "https://x.com/testingcatalog/status/2129736411863519309",
+      "vid": "x",
+      "zagolovok": "GPT 6.2 Astra в Codex у части тестировщиков, по слухам, направляется на улучшенную версию Astra — быстрее и экономнее по токенам; возможно, GPT 6.3 Astra"
     }
   ],
-  "posledniy_sbor": "2026-12-06T17:16:31Z",
-  "posledniy_slot": "2026-12-06T18:00:00Z",
+  "posledniy_sbor": "2026-12-07T01:15:42Z",
+  "posledniy_slot": "2026-12-07T02:00:00Z",
   "vidennye": {
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/": "2026-11-24T02:21:47Z",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/": "2026-12-02T18:26:08Z",
@@ -1502,6 +1523,7 @@
     "https://code.claude.com/docs/en/changelog#2-1-335": "2026-12-04T18:24:19Z",
     "https://code.claude.com/docs/en/changelog#2-1-336": "2026-12-04T18:24:19Z",
     "https://code.claude.com/docs/en/changelog#2-1-337": "2026-12-05T02:18:53Z",
+    "https://cursor.com/changelog/multiplayer-slack": "2026-12-07T02:21:15Z",
     "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/": "2026-11-12T18:10:16Z",
     "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/": "2026-12-01T18:21:34Z",
     "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/": "2026-11-23T18:12:54Z",
@@ -1685,6 +1707,7 @@
     "https://simonwillison.net/2026/Dec/5/datasette-llm/": "2026-12-06T02:19:43Z",
     "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/": "2026-12-06T02:19:43Z",
     "https://simonwillison.net/2026/Dec/5/lawrence-lessig/": "2026-12-05T10:21:00Z",
+    "https://simonwillison.net/2026/Dec/6/datasette-apps/": "2026-12-07T02:21:15Z",
     "https://simonwillison.net/2026/Nov/10/llm-gemini/": "2026-11-11T00:04:17Z",
     "https://simonwillison.net/2026/Nov/10/muse-ember/": "2026-11-10T20:46:17Z",
     "https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/": "2026-11-10T20:46:17Z",
@@ -2438,6 +2461,12 @@
     "https://www.techmeme.com/261205/p8#a261205p8": "2026-12-05T18:19:24Z",
     "https://www.techmeme.com/261205/p9#a261205p9": "2026-12-05T18:19:24Z",
     "https://www.techmeme.com/261206/p1#a261206p1": "2026-12-06T10:16:27Z",
+    "https://www.techmeme.com/261206/p10#a261206p10": "2026-12-07T02:21:15Z",
+    "https://www.techmeme.com/261206/p11#a261206p11": "2026-12-07T02:21:15Z",
+    "https://www.techmeme.com/261206/p12#a261206p12": "2026-12-07T02:21:15Z",
+    "https://www.techmeme.com/261206/p13#a261206p13": "2026-12-07T02:21:15Z",
+    "https://www.techmeme.com/261206/p14#a261206p14": "2026-12-07T02:21:15Z",
+    "https://www.techmeme.com/261206/p15#a261206p15": "2026-12-07T02:21:15Z",
     "https://www.techmeme.com/261206/p2#a261206p2": "2026-12-06T10:16:27Z",
     "https://www.techmeme.com/261206/p3#a261206p3": "2026-12-06T10:16:27Z",
     "https://www.techmeme.com/261206/p4#a261206p4": "2026-12-06T10:16:27Z",
@@ -2445,6 +2474,7 @@
     "https://www.techmeme.com/261206/p6#a261206p6": "2026-12-06T18:23:34Z",
     "https://www.techmeme.com/261206/p7#a261206p7": "2026-12-06T18:23:33Z",
     "https://www.techmeme.com/261206/p8#a261206p8": "2026-12-06T18:23:34Z",
+    "https://www.techmeme.com/261206/p9#a261206p9": "2026-12-07T02:21:15Z",
     "https://x.com/AIatMeta/status/2119912647034642817": "2026-11-10T20:46:16Z",
     "https://x.com/AIatMeta/status/2123484005089558692": "2026-11-20T02:21:40Z",
     "https://x.com/AIatMeta/status/2123882678332322134": "2026-11-21T02:23:16Z",
@@ -2758,6 +2788,8 @@
     "https://x.com/gdb/status/2129308371669184764": "2026-12-06T02:19:43Z",
     "https://x.com/gdb/status/2129309238795379179": "2026-12-06T02:19:43Z",
     "https://x.com/gdb/status/2129457635930124301": "2026-12-06T10:16:27Z",
+    "https://x.com/gdb/status/2129655829179904381": "2026-12-07T02:21:15Z",
+    "https://x.com/gdb/status/2129711927203098814": "2026-12-07T02:21:15Z",
     "https://x.com/jackclarkSF/status/2120162750660026481": "2026-11-10T20:46:17Z",
     "https://x.com/jackclarkSF/status/2121715797974479100": "2026-11-15T02:20:29Z",
     "https://x.com/jackclarkSF/status/2123767332187386143": "2026-11-20T18:23:08Z",
@@ -2800,6 +2832,7 @@
     "https://x.com/sama/status/2128248766792618217": "2026-12-04T18:24:20Z",
     "https://x.com/sama/status/2129286759980941733": "2026-12-06T02:19:43Z",
     "https://x.com/sama/status/2129287327281508447": "2026-12-06T02:19:43Z",
+    "https://x.com/sama/status/2129644484980085159": "2026-12-07T02:21:15Z",
     "https://x.com/simonw/status/2119945524514328631": "2026-11-10T20:46:17Z",
     "https://x.com/simonw/status/2120029347948220500": "2026-11-10T20:46:17Z",
     "https://x.com/simonw/status/2120258951594037732": "2026-11-11T00:04:17Z",
@@ -2829,6 +2862,7 @@
     "https://x.com/simonw/status/2129039046647415044": "2026-12-05T10:21:00Z",
     "https://x.com/simonw/status/2129297278758486401": "2026-12-06T02:19:43Z",
     "https://x.com/simonw/status/2129367277577662902": "2026-12-06T02:19:43Z",
+    "https://x.com/simonw/status/2129697003789779187": "2026-12-07T02:21:15Z",
     "https://x.com/swyx/status/2119935240202539147": "2026-11-10T20:46:17Z",
     "https://x.com/swyx/status/2120187167901372559": "2026-11-10T20:46:17Z",
     "https://x.com/swyx/status/2120208862221684809": "2026-11-10T20:46:17Z",
@@ -2892,6 +2926,7 @@
     "https://x.com/swyx/status/2128936645152170067": "2026-12-05T02:18:52Z",
     "https://x.com/swyx/status/2128964891298144590": "2026-12-05T02:18:53Z",
     "https://x.com/swyx/status/2129546502762860847": "2026-12-06T18:23:34Z",
+    "https://x.com/swyx/status/2129719320594812968": "2026-12-07T02:21:15Z",
     "https://x.com/testingcatalog/status/2119894220748280190": "2026-11-10T20:46:17Z",
     "https://x.com/testingcatalog/status/2119913217371799774": "2026-11-10T20:46:17Z",
     "https://x.com/testingcatalog/status/2119914321245577334": "2026-11-10T20:46:17Z",
@@ -3165,6 +3200,9 @@
     "https://x.com/testingcatalog/status/2129276631000723476": "2026-12-05T18:19:24Z",
     "https://x.com/testingcatalog/status/2129339180241093085": "2026-12-06T02:19:43Z",
     "https://x.com/testingcatalog/status/2129570244771393983": "2026-12-06T18:23:33Z",
+    "https://x.com/testingcatalog/status/2129720512225927178": "2026-12-07T02:21:15Z",
+    "https://x.com/testingcatalog/status/2129732501686092253": "2026-12-07T02:21:15Z",
+    "https://x.com/testingcatalog/status/2129736411863519309": "2026-12-07T02:21:15Z",
     "https://x.com/thsottiaux/status/2120021043876106429": "2026-11-10T20:46:17Z",
     "https://x.com/thsottiaux/status/2120266880963473789": "2026-11-11T00:04:15Z",
     "https://x.com/thsottiaux/status/2120267268517249036": "2026-11-11T00:04:17Z",
