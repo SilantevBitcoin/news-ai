@@ -1,0 +1,390 @@
+{
+  "nachalo_progona": "2026-12-07T18:09:26Z",
+  "nachalo_perioda": "2026-12-07T09:14:10Z",
+  "nachalo_okna": "2026-12-06T18:09:26Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "istochnik": "Блог Claude",
+      "zagolovok": "How Anthropic's engineers turn ideas into AI agents",
+      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "data": "2026-12-07T00:00:00Z",
+      "tekst": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "data": "2026-12-07T05:33:18Z",
+      "tekst": "LLM UI Smells & How to Avoid Them\n\nEveryone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.\n\nTaylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments:\n\n- Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section.\n\n- Context Leakage in Copy & Headers where the model can't resist adding \"All files processed locally in your browser\" to any tool that uses <input tye=\"file\"> without uploading to a server.\n\n- \"Fingernail\" Cards & Card Inception - Claude loves those cards with a colored curved border on the top!\n\n- Performative Marketing Copy, which Taylor describes as \"Every screen reads like an insecure startup landing page\".\n\nThe Gist is designed to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out.\n\nVia Hacker News\n\nTags: ai, generative-ai, llms, claude",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "data": "2026-12-06T21:40:29Z",
+      "tekst": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)\n\nDatasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.\n\nIn this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data.\n\nRead more about the plugin in the datasette-apps README.\n\nTags: datasette, datasette-apps",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://cursor.com/changelog/multiplayer-slack",
+      "istochnik": "Cursor",
+      "zagolovok": "Multiplayer Agents Everywhere you Work",
+      "url": "https://cursor.com/changelog/multiplayer-slack",
+      "data": "2026-12-07T00:00:00Z",
+      "tekst": "Cloud Agents are now built for multiplayer teamwork and steering by default. Mention `@Build` in any channel, thread, epic, or PR, and teammates can jump in, add context, or steer the agent as it works.\n\nAcross shared surfaces like Slack, Microsoft Teams, Linear, GitHub, and Jira, agents run under team-owned service accounts and use each user's auth, attribution, and billing for the work. Personal credentials and resources are not exposed, allowing safe multiplayer steering by default.\n\nFaster, cleaner collaboration\n\nWorking with Grok Build in Slack and other shared surfaces is now purpose-built for multiplayer collaboration.\n\n- **Multiplayer steering:** Teammates can add context or steer a running agent in the thread instead of interrupting it.\n\n- **Instant replies and live progress:** `@Build` confirms what it's working on right away and posts live status updates as it goes.\n\n- **Concise replies and better channel etiquette:** Responses are shorter and easier to parse. Agents only wake on relevant messages.\n\n- **In-thread permissions:** When an agent needs clarification or permission, it asks the right person in the thread for auth or guidance while notifying the channel what it's waiting on. Agents resume when they get an appropriate answer or permissions.\n\nRunning as team-owned service accounts\n\nAgents started on shared surfaces run under a team-owned service account rather than the creator's account, so personal secrets, files, and other resources never attach onto the cloud agent VM. This allows for safe, secure multiplayer steering by default.\n\nNote that Automation and API service accounts still run on their own using the team credentials and MCP connections configured for that service account.\n\nPer-user auth, attribution, and billing\n\nAgents run as the teammate who is steering their work, not the person who initially started the agent. Agents use the steering individual's auth, route approval prompts privately to them, open pull requests and credit commits under their name, and bill usage to them. Teammates can view or steer an agent only if they belong to the same Cursor team and have their own access to its repository.\n\nBehavior changes to keep in mind\n\nCheck that shared follow-ups are turned on under **Team Followups** in Cloud Agents settings, or ask a team admin to enable them.\n\nMultiplayer agents no longer load personal secrets, personal files, or personal skills. Move any workflow that depends on them to team-level or environment-level configuration.\n\nAgents fall back to running under a personal account when launched on a personal self-hosted machine, a personal environment, or in a team that restricts Cloud Agent access to individual users.\n\nGet started\n\nMention `@Build` in a channel or thread to try it out, or review your settings in the Cloud Agents dashboard. Learn more in the Cloud Agents docs, Slack integration docs, and Team Followups settings docs.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Longitudinal simulations for evaluating AI health agents",
+      "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
+      "data": "2026-12-07T00:00:00Z",
+      "tekst": "Testing personal AI agents across simulated weeks and months with stateful simulated users and agentic judges.\nMeta description: Learn how we evaluate personal AI health agents across simulated weeks and months using virtual clocks, stateful simulated personas, and code-blind agentic judges.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p51#a261207p51",
+      "istochnik": "Techmeme",
+      "zagolovok": "Have I Been Pwned: DoorDash's data breach affects 273M+ customers; the leaked data includes customer names, email ids, phone numbers, and drop-off locations (Zack Whittaker/TechCrunch)",
+      "url": "https://www.techmeme.com/261207/p51#a261207p51",
+      "data": "2026-12-07T18:05:02Z",
+      "tekst": "Статья: https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/\nZack Whittaker / TechCrunch:\n\nHave I Been Pwned: DoorDash's data breach affects 273M+ customers; the leaked data includes customer names, email ids, phone numbers, and drop-off locations — A cyberattack and data theft at food delivery service DoorDash has affected more than 273 million customers, according to breach notification service Have I Been Pwned.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p50#a261207p50",
+      "istochnik": "Techmeme",
+      "zagolovok": "Source: JPMorgan Chase is in talks with AI companies to set up integrations allowing agents to use customers' Chase cards to make purchases on their behalf (Yueqi Yang/The Information)",
+      "url": "https://www.techmeme.com/261207/p50#a261207p50",
+      "data": "2026-12-07T18:00:00Z",
+      "tekst": "Статья: https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents\nYueqi Yang / The Information:\n\nSource: JPMorgan Chase is in talks with AI companies to set up integrations allowing agents to use customers' Chase cards to make purchases on their behalf — JPMorgan Chase is in talks with several leading AI firms about setting up direct integrations to allow agents to use customers' Chase cards …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p49#a261207p49",
+      "istochnik": "Techmeme",
+      "zagolovok": "London-based Arondite, whose AI tools help militaries manage drones, ground robots, and sensors from different manufacturers, raised a $30M Series A (John Reynolds/Tech.eu)",
+      "url": "https://www.techmeme.com/261207/p49#a261207p49",
+      "data": "2026-12-07T17:40:03Z",
+      "tekst": "Статья: https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/\nJohn Reynolds / Tech.eu:\n\nLondon-based Arondite, whose AI tools help militaries manage drones, ground robots, and sensors from different manufacturers, raised a $30M Series A — Arondite has won several contracts with the UK government. — UK AI defence startup Arondite, founded by a former British Army officer …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p48#a261207p48",
+      "istochnik": "Techmeme",
+      "zagolovok": "Israel-based QIZ, which helps companies migrate their security systems to federally recommended standards of protection, raised a $19M Series A led by Team8 (Lucas Ropek/TechCrunch)",
+      "url": "https://www.techmeme.com/261207/p48#a261207p48",
+      "data": "2026-12-07T17:25:00Z",
+      "tekst": "Статья: https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/\nLucas Ropek / TechCrunch:\n\nIsrael-based QIZ, which helps companies migrate their security systems to federally recommended standards of protection, raised a $19M Series A led by Team8 — Cybersecurity is going through a rough patch. In recent months, concerns have mounted over the potential weaponization of AI …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p47#a261207p47",
+      "istochnik": "Techmeme",
+      "zagolovok": "Nvidia, OpenAI, Microsoft, and Notion form a new consortium to expand support for standards that allow for data and context to be shared across different agents (Dina Bass/Bloomberg)",
+      "url": "https://www.techmeme.com/261207/p47#a261207p47",
+      "data": "2026-12-07T17:00:50Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful\nDina Bass / Bloomberg:\n\nNvidia, OpenAI, Microsoft, and Notion form a new consortium to expand support for standards that allow for data and context to be shared across different agents — Nvidia Corp., Microsoft Corp. and OpenAI are forming a new consortium focused on ensuring users can exchange data between various …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p46#a261207p46",
+      "istochnik": "Techmeme",
+      "zagolovok": "Chinese filings detail Nvidia's 2020 \"secret agreement\" with China's government to secure its Mellanox acquisition, including supplying Nvidia chips to China (Josh Boswell/CBS News)",
+      "url": "https://www.techmeme.com/261207/p46#a261207p46",
+      "data": "2026-12-07T16:40:02Z",
+      "tekst": "Статья: https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/\nJosh Boswell / CBS News:\n\nChinese filings detail Nvidia's 2020 “secret agreement” with China's government to secure its Mellanox acquisition, including supplying Nvidia chips to China — Nvidia made a “secret agreement” in 2020 with the Chinese government that helped state-controlled companies circumvent …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p45#a261207p45",
+      "istochnik": "Techmeme",
+      "zagolovok": "An interview with OpenAI's Jakub Pachocki on enforcing a slowdown using \"perplexity\" scores, RSI progress, Anthropic sharing its perplexity scores, and more (Will Douglas Heaven/MIT Technology Review)",
+      "url": "https://www.techmeme.com/261207/p45#a261207p45",
+      "data": "2026-12-07T15:45:00Z",
+      "tekst": "Статья: https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\nWill Douglas Heaven / MIT Technology Review:\n\nAn interview with OpenAI's Jakub Pachocki on enforcing a slowdown using “perplexity” scores, RSI progress, Anthropic sharing its perplexity scores, and more — Each time I speak to OpenAI's chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p44#a261207p44",
+      "istochnik": "Techmeme",
+      "zagolovok": "Poland-based Viktor, which builds an AI agent that operates like a virtual coworker, raised a $100M Series B led by DST at a $2B valuation, up from $450M in May (Iain Martin/Forbes)",
+      "url": "https://www.techmeme.com/261207/p44#a261207p44",
+      "data": "2026-12-07T15:30:02Z",
+      "tekst": "Статья: https://www.forbes.com/sites/iainmartin/2026/12/07/this-2-billion-polish-ai-startup-wants-to-run-your-business/\nIain Martin / Forbes:\n\nPoland-based Viktor, which builds an AI agent that operates like a virtual coworker, raised a $100M Series B led by DST at a $2B valuation, up from $450M in May — Polish agentic startup Viktor's valuation has quadrupled to $2 billion just ten months after its launch.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p43#a261207p43",
+      "istochnik": "Techmeme",
+      "zagolovok": "Kora Security, which builds security AI agents for customers using pre-built integrations, emerges from stealth with a $20M seed led by Team8 and Striker (Tim Keary/Forbes)",
+      "url": "https://www.techmeme.com/261207/p43#a261207p43",
+      "data": "2026-12-07T15:15:01Z",
+      "tekst": "Статья: https://www.forbes.com/sites/timkeary/2026/12/07/kora-security-raises-20-million-for-forward-deployed-ai-engineers/\nTim Keary / Forbes:\n\nKora Security, which builds security AI agents for customers using pre-built integrations, emerges from stealth with a $20M seed led by Team8 and Striker — This voice experience is generated by AI. Learn more. … Agentic security is gaining traction across the enterprise.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p42#a261207p42",
+      "istochnik": "Techmeme",
+      "zagolovok": "Verizon agrees to acquire PE-owned broadband operator Fidium for ~$6.5B and mid-band wireless spectrum licenses across 98 US markets from Array for $1.5B (Kelcee Griffis/Bloomberg)",
+      "url": "https://www.techmeme.com/261207/p42#a261207p42",
+      "data": "2026-12-07T15:00:40Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-07/verizon-agrees-to-buy-fidium-for-about-6-5-billion\nKelcee Griffis / Bloomberg:\n\nVerizon agrees to acquire PE-owned broadband operator Fidium for ~$6.5B and mid-band wireless spectrum licenses across 98 US markets from Array for $1.5B — Verizon Communications Inc. agreed to acquire the broadband operator Fidium Holdings for about $6.5 billion, a move that will expand …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p41#a261207p41",
+      "istochnik": "Techmeme",
+      "zagolovok": "Nasdaq and NYSE Arca launch 23/5 trading, adding an overnight session from 9pm to 4am ET, to cater to global demand driven by crypto and tokenized securities (Tanaya Macheel/CNBC)",
+      "url": "https://www.techmeme.com/261207/p41#a261207p41",
+      "data": "2026-12-07T14:45:00Z",
+      "tekst": "Статья: https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html\nTanaya Macheel / CNBC:\n\nNasdaq and NYSE Arca launch 23/5 trading, adding an overnight session from 9pm to 4am ET, to cater to global demand driven by crypto and tokenized securities — Sunday marks a milestone for U.S. equity markets, as Nasdaq and NYSE Arca transition to 23/5 trading, accelerating the shift …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p40#a261207p40",
+      "istochnik": "Techmeme",
+      "zagolovok": "Meta launches Muse in the EU across iOS, Android, and muse.ai for users aged over 18, and plans to expand availability to Meta's AI glasses in the coming months (Meta Newsroom)",
+      "url": "https://www.techmeme.com/261207/p40#a261207p40",
+      "data": "2026-12-07T14:40:16Z",
+      "tekst": "Статья: https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/\nMeta Newsroom:\n\nMeta launches Muse in the EU across iOS, Android, and muse.ai for users aged over 18, and plans to expand availability to Meta's AI glasses in the coming months — From booking a ski weekend in the French Alps to finding the fashion from your saved Reels in Milan, or sourcing handmade gifts …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p39#a261207p39",
+      "istochnik": "Techmeme",
+      "zagolovok": "Jensen Huang's ouster stems from his support for open-source AI, which threatens AI labs; Anthropic and the EA movement \"did the dirty work by spreading rumors\" (Eric S. Raymond/@esrtweet)",
+      "url": "https://www.techmeme.com/261207/p39#a261207p39",
+      "data": "2026-12-07T13:50:03Z",
+      "tekst": "Статья: https://x.com/esrtweet\nEric S. Raymond / @esrtweet:\n\nJensen Huang's ouster stems from his support for open-source AI, which threatens AI labs; Anthropic and the EA movement “did the dirty work by spreading rumors” — The secret is that taking down Jensen Huang wasn't about national security or chips smuggling at all. That was a blind. Credentials, since you almost certainly don't know who I am. I'm one of the few people who is famous for being a programmer - co-founder of the open sourc...",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p38#a261207p38",
+      "istochnik": "Techmeme",
+      "zagolovok": "Alphabet's Wing expands its drone delivery partnership with DoorDash to launch in US cities including Houston, Detroit, Kansas City, and Philadelphia in 2027 (Esther Fung/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261207/p38#a261207p38",
+      "data": "2026-12-07T13:45:02Z",
+      "tekst": "Статья: https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3?st=wgTeNe&reflink=desktopwebshare_permalink\nEsther Fung / Wall Street Journal:\n\nAlphabet's Wing expands its drone delivery partnership with DoorDash to launch in US cities including Houston, Detroit, Kansas City, and Philadelphia in 2027 — The companies are locked in an intensifying competition to deliver food, groceries and other items in ever-shorter times",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p37#a261207p37",
+      "istochnik": "Techmeme",
+      "zagolovok": "Jane Street invests $3B more in CoreWeave to fund its backlog of operations through the end of 2027, after investing $1B in April; CoreWeave also raises ~$650M (Aaron Weinman/Bloomberg)",
+      "url": "https://www.techmeme.com/261207/p37#a261207p37",
+      "data": "2026-12-07T13:35:01Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave\nAaron Weinman / Bloomberg:\n\nJane Street invests $3B more in CoreWeave to fund its backlog of operations through the end of 2027, after investing $1B in April; CoreWeave also raises ~$650M — Jane Street Group invested an additional $3 billion in CoreWeave Inc., in a deal the AI cloud-services provider said will fund …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://x.com/sama/status/2129644484980085159",
+      "istochnik": "X",
+      "zagolovok": "If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligi",
+      "url": "https://x.com/sama/status/2129644484980085159",
+      "data": "2026-12-06T18:29:46Z",
+      "tekst": "@sama: If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "sama"
+    },
+    {
+      "id": "https://x.com/gdb/status/2129711927203098814",
+      "istochnik": "X",
+      "zagolovok": "Astra for embeddings Цитирует @jxmnop: I asked GPT 6.2 Astra to write raw embeddings from scratch. It hand-wrote vectors",
+      "url": "https://x.com/gdb/status/2129711927203098814",
+      "data": "2026-12-06T22:57:46Z",
+      "tekst": "@gdb: Astra for embeddings\n\nЦитирует @jxmnop: I asked GPT 6.2 Astra to write raw embeddings from scratch.\n\nIt hand-wrote vectors that outperformed prior state-of-the-art embedding models (including my own!).\n\nAstra read each set of documents and fiddled with the vectors until it was satisfied. This beats training an embedding model from scratch, like my CDE in the table below.\n\ncrazy times we live in",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2129655829179904381",
+      "istochnik": "X",
+      "zagolovok": "dot can save you more money than the subscription price Цитирует @sama: If you get a plus subscription, and ask your dot",
+      "url": "https://x.com/gdb/status/2129655829179904381",
+      "data": "2026-12-06T19:14:51Z",
+      "tekst": "@gdb: dot can save you more money than the subscription price\n\nЦитирует @sama: If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/MistralAI/status/2129962768455389488",
+      "istochnik": "X",
+      "zagolovok": "Mistral Multimodal Embed, aka Clipstral, our new Forged model for visual search, in action for crop diagnosis. Which pla",
+      "url": "https://x.com/MistralAI/status/2129962768455389488",
+      "data": "2026-12-07T15:34:31Z",
+      "tekst": "@MistralAI: Mistral Multimodal Embed, aka Clipstral, our new Forged model for visual search, in action for crop diagnosis.\n\nWhich plants are sick? Checking photos by eye is slow.\n\nDescribe it: “a tomato plant with late blight: dark brown blotches on the leaves and stems.”\n\nIn 75 photos, Clipstral’s top 3 are all late blight. The first healthy tomato comes at #27.\n\nForged models are domain-specialized models built on Mistral Forge that outperform frontier models on specific tasks at much lower cost and compute.\n\nMore here: http://mistral.ai/news/mistral-multimodal-embed",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "MistralAI"
+    },
+    {
+      "id": "https://x.com/simonw/status/2129697003789779187",
+      "istochnik": "X",
+      "zagolovok": "Here's my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTML-JS apps inside Dat",
+      "url": "https://x.com/simonw/status/2129697003789779187",
+      "data": "2026-12-06T21:58:28Z",
+      "tekst": "@simonw: Here's my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTML-JS apps inside Datasette that can run queries against your data\nhttps://www.youtube.com/watch?v=nOL3aDkAjZg",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "simonw"
+    },
+    {
+      "id": "https://x.com/swyx/status/2129719320594812968",
+      "istochnik": "X",
+      "zagolovok": "🆕 The Case for AI Systems Engineering https://latent.space/p/aisys/ \"Software is solved\" \"Taste is the bottleneck\" \"Ambi",
+      "url": "https://x.com/swyx/status/2129719320594812968",
+      "data": "2026-12-06T23:27:08Z",
+      "tekst": "@swyx: 🆕 The Case for AI Systems Engineering\n\nhttps://latent.space/p/aisys/\n\n\"Software is solved\"\n\"Taste is the bottleneck\"\n\"Ambition is the bottleneck\"\n\"Try my skill, it changes everything\"\n\"Introducing NewModel, our most powerful model yet\"\n\nCool... but fundamentally unserious!\n\nAI Engineering needs a systems approach, the way ML Engineering has built up a lot of real credibility over time. \n\nnew talk livestreaming now at @aiDotEngineer Sydney! https://www.youtube.com/watch?v=foA3Iio0Uzs\n\nthanks for having me!\n\nЦитирует @adlinzainal: packed house for @swyx’s keynote at @aiDotEngineer sydney! 🇦🇺🐨",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129994457323872469",
+      "istochnik": "X",
+      "zagolovok": "ALIBABA 🔥: HappyWan, a new video generation model, has been announced! > HappyWan supports up to 70 omni-modal reference",
+      "url": "https://x.com/testingcatalog/status/2129994457323872469",
+      "data": "2026-12-07T17:40:26Z",
+      "tekst": "@testingcatalog: ALIBABA 🔥: HappyWan, a new video generation model, has been announced! \n\n> HappyWan supports up to 70 omni-modal references and can generate up to 45 seconds of video in one shot. \n\n> Earlier, this model was tested under the name \"Black Falcon\" and reportedly outperformed Seedance 2.5. \n\nHappy testing time! 👀\n\nЦитирует @AlibabaGroup: Introducing HappyWan, the world’s first video model capable of generating 45-second clips in a single pass! 🎥\n\nWith up to 70 omni-modal reference inputs, cinematic visuals, frame-accurate editing, and native multilingual support, it’s storytelling reimagined for creators.\n\n#AlibabaAI #HappyWan",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129985611717067253",
+      "istochnik": "X",
+      "zagolovok": "BREAKING 🔥: Neon Banana is coming to Antigravity! A new animated banana mascot has been added to the latest Antigravity ",
+      "url": "https://x.com/testingcatalog/status/2129985611717067253",
+      "data": "2026-12-07T17:05:17Z",
+      "tekst": "@testingcatalog: BREAKING 🔥: Neon Banana is coming to Antigravity!\n\nA new animated banana mascot has been added to the latest Antigravity build (still hidden). \n\nA native Image generation capability may be added there, too. Does it mean that the new image generation model will be named Neon Banana instead? As we already know, it is based on Gemini 4. \n\nThat's a real Neon Banana there! 👀",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129914506054672547",
+      "istochnik": "X",
+      "zagolovok": "ANTHROPIC 🔥: Some Claude Enterprise accounts are getting access to a new Auto model router in private beta. Does this me",
+      "url": "https://x.com/testingcatalog/status/2129914506054672547",
+      "data": "2026-12-07T12:22:44Z",
+      "tekst": "@testingcatalog: ANTHROPIC 🔥: Some Claude Enterprise accounts are getting access to a new Auto model router in private beta. \n\nDoes this mean Anthropic is developing its own decision model?!\n\nFeature description 👀\n\n> Let Claude pick the model - Auto routes each new chat to Opus, Sonnet, or Haiku, so your members don’t have to choose.\n\n> Auto is in private beta for select Claude Enterprise organizations, where admins can turn it on. To learn more, ask your admin or your Anthropic account team.\n\n> Roughly cost neutral overall, but varies by organization: In our testing, total spend across organizations came out about even, though ones that defaulted or tended to select less intelligent models tended to pay slightly more. Your cost may go up or down with your mix of work: up when Auto picks a larger model than you’d normally use, down when it picks a smaller one.\n\n> Opus - Multi-step or high-stakes work, Visual design and slides, Coding, Data analysis, some other work.\n\n> Sonnet - Everyday writing and documents, Document drafting, mark-up, and contract work, Finance and accounting, Math and statistics, Actions in work tools, Web look-up and tool help, Image, video, and PDF edits.\n\n> Haiku - Short, simple tasks, Data extraction from documents, Short summaries, Labels and tags, Typo and grammar fixes, Training and learning materials, Chat.\n\n> Members can pick Opus, Sonnet, and Haiku even without role or organization entitlements. Fable and Claude Code keep their entitlements.\n\nShould we also expect Auto mode to arrive for all users eventually? That would be a big question.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129901659069305146",
+      "istochnik": "X",
+      "zagolovok": "A new UI design for Claude will have a dedicated toggle to switch back and forth. Besides that, the Artifact Library on ",
+      "url": "https://x.com/testingcatalog/status/2129901659069305146",
+      "data": "2026-12-07T11:31:41Z",
+      "tekst": "@testingcatalog: A new UI design for Claude will have a dedicated toggle to switch back and forth. \n\nBesides that, the Artifact Library on Claude will have a new Artifact browser with tabs (which look like a real browser). \n\nDid you get it yet? 👀\n\nЦитирует @testingcatalog: ANTHROPIC 🔥: A new sidebar redesign is coming to Claude on the web and desktop app!\n\nIt's labeled as \"Beta\", and you can revert to the old look from the account menu.\n\n> Pinned chats stay at the top, and Scheduled gets its own pin if you have tasks set up. \n\n> New sections (Work, Saved for later, Ideas, Personal) to group chats and docs by dragging them in. \n\n> Recents shows only the last day or your last 3 chats, and the rest live in Library.\n\n> Artifacts and older chats moved to Library, Plugins and connectors moved to Explore, Projects sits above Library, and Search moved to the bottom.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129849096051601865",
+      "istochnik": "X",
+      "zagolovok": "META 🔥: Muse AI agent is now available in EU, including its mobile apps for iOS and Android! If you are new to Muse, use",
+      "url": "https://x.com/testingcatalog/status/2129849096051601865",
+      "data": "2026-12-07T08:02:49Z",
+      "tekst": "@testingcatalog: META 🔥: Muse AI agent is now available in EU, including its mobile apps for iOS and Android! \n\nIf you are new to Muse, use this invite code to get 1 billion Muse tokens extra.\n\nTesting time! 👀\n\nЦитирует @oncescuradu: 💠 Meta just launched Muse in the European Union. \n\n🇷🇴 Posting from Romania.\n\n@mark_k @btibor91 @testingcatalog",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129736411863519309",
+      "istochnik": "X",
+      "zagolovok": "OPENAI 🔥: GPT 6.2 Astra on Codex is reportedly routing to an upgraded version of the Astra model (Astra Next, potentiall",
+      "url": "https://x.com/testingcatalog/status/2129736411863519309",
+      "data": "2026-12-07T00:35:03Z",
+      "tekst": "@testingcatalog: OPENAI 🔥: GPT 6.2 Astra on Codex is reportedly routing to an upgraded version of the Astra model (Astra Next, potentially GPT 6.3 Astra) for some testers.\n\nAccording to initial tests, this new model is significantly faster and more token-efficient. \n\nSoon? 👀 https://x.com/legit_api/status/2129699680875610463/video/1",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129732501686092253",
+      "istochnik": "X",
+      "zagolovok": "All 200 PixelBot avatars (Google's upcoming AI agents for Antigravity). Each has its own name, avatar, and background tr",
+      "url": "https://x.com/testingcatalog/status/2129732501686092253",
+      "data": "2026-12-07T00:19:31Z",
+      "tekst": "@testingcatalog: All 200 PixelBot avatars (Google's upcoming AI agents for Antigravity). \n\nEach has its own name, avatar, and background trait (either Ember, Ice, or Aurora). \n\nScreenshot to pick yours 👀\n\nЦитирует @testingcatalog: GOOGLE 🔥: PixelBots with custom animated avatars have been added to the latest Antigravity build. \n\n> The current build includes 200 PixelBot design variants, plus sidebar implementation logic, status animations, labels, and other details. \n\n> Earlier, Antigravity also got agent creation logic, letting users configure the agent's avatar, name, and goal. \n\n> It is still unclear whether \"PixelBots\" will remain the production name for Antigravity agents, but it seems like this solution may aim to compete with Dots, Grok Bot, and similar agents. \n\nMogg 👀",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129720512225927178",
+      "istochnik": "X",
+      "zagolovok": "GOOGLE 🔥: PixelBots with custom animated avatars have been added to the latest Antigravity build. > The current build in",
+      "url": "https://x.com/testingcatalog/status/2129720512225927178",
+      "data": "2026-12-06T23:31:53Z",
+      "tekst": "@testingcatalog: GOOGLE 🔥: PixelBots with custom animated avatars have been added to the latest Antigravity build. \n\n> The current build includes 200 PixelBot design variants, plus sidebar implementation logic, status animations, labels, and other details. \n\n> Earlier, Antigravity also got agent creation logic, letting users configure the agent's avatar, name, and goal. \n\n> It is still unclear whether \"PixelBots\" will remain the production name for Antigravity agents, but it seems like this solution may aim to compete with Dots, Grok Bot, and similar agents. \n\nMogg 👀\n\nЦитирует @auricxofficial: 👀PixelBot",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "OpenAI",
+      "cursor_ai"
+    ]
+  }
+}

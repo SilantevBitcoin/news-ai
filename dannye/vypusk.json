@@ -1,0 +1,101 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {
+   "zagolovok": "Meta запустила ИИ-агента Muse в Евросоюзе на iOS, Android и в вебе для пользователей старше 18 лет, очки Meta получат его позже",
+   "url": "https://www.techmeme.com/261207/p40#a261207p40",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261207/p40#a261207p40",
+    "https://x.com/testingcatalog/status/2129849096051601865"
+   ]
+  },
+  {
+   "zagolovok": "Nvidia, OpenAI, Microsoft и Notion создают консорциум по стандартам обмена данными и контекстом между ИИ-агентами",
+   "url": "https://www.techmeme.com/261207/p47#a261207p47",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261207/p47#a261207p47"
+   ]
+  },
+  {
+   "zagolovok": "Блог Claude: как инженеры Anthropic доводят агентов от идеи до продакшена в крупных компаниях",
+   "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+   "istochnik": "Блог Claude",
+   "zvezda": false,
+   "idy": [
+    "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Mistral представила Multimodal Embed (Clipstral) — модель для визуального поиска по описанию, например по фото больных растений",
+   "url": "https://x.com/MistralAI/status/2129962768455389488",
+   "akkaunt": "MistralAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/MistralAI/status/2129962768455389488"
+   ]
+  },
+  {
+   "zagolovok": "Alibaba анонсировала видеомодель HappyWan: до 70 референсов разных типов и ролики до 45 секунд за один проход",
+   "url": "https://x.com/testingcatalog/status/2129994457323872469",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2129994457323872469"
+   ]
+  },
+  {
+   "zagolovok": "Claude Enterprise: у части организаций в закрытой бете появился маршрутизатор Auto, сам выбирающий Opus, Sonnet или Haiku",
+   "url": "https://x.com/testingcatalog/status/2129914506054672547",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2129914506054672547"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Jane Street вложила в CoreWeave ещё 3 млрд долларов, компания также привлекла около 650 млн",
+   "url": "https://www.techmeme.com/261207/p37#a261207p37",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261207/p37#a261207p37"
+   ]
+  },
+  {
+   "zagolovok": "Польский ИИ-стартап Viktor привлёк 100 млн долларов раунда B при оценке в 2 млрд",
+   "url": "https://www.techmeme.com/261207/p44#a261207p44",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261207/p44#a261207p44"
+   ]
+  },
+  {
+   "zagolovok": "Британский оборонный ИИ-стартап Arondite привлёк 30 млн долларов раунда A",
+   "url": "https://www.techmeme.com/261207/p49#a261207p49",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261207/p49#a261207p49"
+   ]
+  },
+  {
+   "zagolovok": "Kora Security, делающая ИИ-агентов для безопасности, вышла из тени с seed-раундом в 20 млн долларов",
+   "url": "https://www.techmeme.com/261207/p43#a261207p43",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261207/p43#a261207p43"
+   ]
+  }
+ ],
+ "github": []
+}
