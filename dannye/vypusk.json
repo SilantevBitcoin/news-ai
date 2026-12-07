@@ -1,0 +1,14 @@
+{
+  "krupnye": [],
+  "sayty": [
+    {"zagolovok": "Cursor: облачные агенты стали многопользовательскими — в Slack, Teams, Linear, GitHub и Jira команда может вместе направлять одного агента, а он работает от имени каждого участника", "url": "https://cursor.com/changelog/multiplayer-slack", "istochnik": "Cursor", "zvezda": false, "idy": ["https://cursor.com/changelog/multiplayer-slack"]},
+    {"zagolovok": "АНБ просило Google, OpenAI и Anthropic приостановить исследования ИИ в криптографии и взвешивает допуски; лаборатории признали, что при достаточных вычислениях могут вскрыть нынешнее шифрование", "url": "https://www.techmeme.com/261206/p10#a261206p10", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261206/p10#a261206p10", "https://www.techmeme.com/261206/p12#a261206p12"]},
+    {"zagolovok": "Datasette Apps: HTML+JS-приложения внутри Datasette в песочнице с контролируемым доступом к запросам к базам, как артефакты Claude для ваших данных", "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/", "istochnik": "Simon Willison", "zvezda": false, "idy": ["https://simonwillison.net/2026/Dec/6/datasette-apps/", "https://x.com/simonw/status/2129697003789779187"]},
+    {"zagolovok": "Китайская Moore Threads поставила 20 тысяч GPU для кластера обучения ИИ — свою крупнейшую партию; заказчик сообщил, что кластер включён", "url": "https://www.techmeme.com/261206/p15#a261206p15", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261206/p15#a261206p15"]}
+  ],
+  "x": [
+    {"zagolovok": "GPT 6.2 Astra в Codex у части тестировщиков, по слухам, направляется на улучшенную версию Astra — быстрее и экономнее по токенам; возможно, GPT 6.3 Astra", "url": "https://x.com/testingcatalog/status/2129736411863519309", "akkaunt": "testingcatalog", "zvezda": false, "idy": ["https://x.com/testingcatalog/status/2129736411863519309"]}
+  ],
+  "dengi": [],
+  "github": []
+}

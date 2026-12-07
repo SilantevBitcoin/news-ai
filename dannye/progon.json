@@ -1,0 +1,337 @@
+{
+  "nachalo_progona": "2026-12-07T02:08:11Z",
+  "nachalo_perioda": "2026-12-06T17:16:31Z",
+  "nachalo_okna": "2026-12-06T02:08:11Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "data": "2026-12-06T21:40:29Z",
+      "tekst": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)\n\nDatasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.\n\nIn this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data.\n\nRead more about the plugin in the datasette-apps README.\n\nTags: datasette, datasette-apps",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://cursor.com/changelog/multiplayer-slack",
+      "istochnik": "Cursor",
+      "zagolovok": "Multiplayer Agents Everywhere you Work",
+      "url": "https://cursor.com/changelog/multiplayer-slack",
+      "data": "2026-12-07T00:00:00Z",
+      "tekst": "Cloud Agents are now built for multiplayer teamwork and steering by default. Mention `@Build` in any channel, thread, epic, or PR, and teammates can jump in, add context, or steer the agent as it works.\n\nAcross shared surfaces like Slack, Microsoft Teams, Linear, GitHub, and Jira, agents run under team-owned service accounts and use each user's auth, attribution, and billing for the work. Personal credentials and resources are not exposed, allowing safe multiplayer steering by default.\n\nFaster, cleaner collaboration\n\nWorking with Grok Build in Slack and other shared surfaces is now purpose-built for multiplayer collaboration.\n\n- **Multiplayer steering:** Teammates can add context or steer a running agent in the thread instead of interrupting it.\n\n- **Instant replies and live progress:** `@Build` confirms what it's working on right away and posts live status updates as it goes.\n\n- **Concise replies and better channel etiquette:** Responses are shorter and easier to parse. Agents only wake on relevant messages.\n\n- **In-thread permissions:** When an agent needs clarification or permission, it asks the right person in the thread for auth or guidance while notifying the channel what it's waiting on. Agents resume when they get an appropriate answer or permissions.\n\nRunning as team-owned service accounts\n\nAgents started on shared surfaces run under a team-owned service account rather than the creator's account, so personal secrets, files, and other resources never attach onto the cloud agent VM. This allows for safe, secure multiplayer steering by default.\n\nNote that Automation and API service accounts still run on their own using the team credentials and MCP connections configured for that service account.\n\nPer-user auth, attribution, and billing\n\nAgents run as the teammate who is steering their work, not the person who initially started the agent. Agents use the steering individual's auth, route approval prompts privately to them, open pull requests and credit commits under their name, and bill usage to them. Teammates can view or steer an agent only if they belong to the same Cursor team and have their own access to its repository.\n\nBehavior changes to keep in mind\n\nCheck that shared follow-ups are turned on under **Team Followups** in Cloud Agents settings, or ask a team admin to enable them.\n\nMultiplayer agents no longer load personal secrets, personal files, or personal skills. Move any workflow that depends on them to team-level or environment-level configuration.\n\nAgents fall back to running under a personal account when launched on a personal self-hosted machine, a personal environment, or in a team that restricts Cloud Agent access to individual users.\n\nGet started\n\nMention `@Build` in a channel or thread to try it out, or review your settings in the Cloud Agents dashboard. Learn more in the Cloud Agents docs, Slack integration docs, and Team Followups settings docs.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p16#a261206p16",
+      "istochnik": "Techmeme",
+      "zagolovok": "Micron CEO Sanjay Mehrotra says the company is \"pretty much out of\" NAND storage for smartphones after de-emphasizing it last year to focus on data center SSDs (Anton Shilov/Tom's Hardware)",
+      "url": "https://www.techmeme.com/261206/p16#a261206p16",
+      "data": "2026-12-07T01:55:01Z",
+      "tekst": "Статья: https://www.tomshardware.com/pc-components/ssds/micron-exits-mobile-nand-after-dropping-its-crucial-retail-business-ceo-shifts-3d-nand-output-to-high-margin-data-center-ssds-keeps-lpddr5x-and-lpddr6\nAnton Shilov / Tom's Hardware:\n\nMicron CEO Sanjay Mehrotra says the company is “pretty much out of” NAND storage for smartphones after de-emphasizing it last year to focus on data center SSDs — Now way back? … In an attempt to maximize its earnings and profitability, Micron has been gradually pivoting production …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p15#a261206p15",
+      "istochnik": "Techmeme",
+      "zagolovok": "Filing: China's Moore Threads delivered 20K GPUs for an AI training cluster, its largest such batch; the unnamed customer says the cluster is powered on (Bloomberg)",
+      "url": "https://www.techmeme.com/261206/p15#a261206p15",
+      "data": "2026-12-07T00:55:02Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-06/china-s-moore-threads-delivers-20-000-gpus-for-ai-cluster\nBloomberg:\n\nFiling: China's Moore Threads delivered 20K GPUs for an AI training cluster, its largest such batch; the unnamed customer says the cluster is powered on — Moore Threads Technology Co. said it completed delivery of 20,000 graphics processing units for a single artificial intelligence computing cluster …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p14#a261206p14",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: the DOJ is investigating Alice Huang for possibly violating the Foreign Agents Registration Act or acting as an undisclosed foreign government agent (Sarah N. Lynch/CBS News)",
+      "url": "https://www.techmeme.com/261206/p14#a261206p14",
+      "data": "2026-12-06T23:55:00Z",
+      "tekst": "Статья: https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/\nSarah N. Lynch / CBS News:\n\nSources: the DOJ is investigating Alice Huang for possibly violating the Foreign Agents Registration Act or acting as an undisclosed foreign government agent — Alice Huang, the former Megaspeed executive who became the focus of a national security controversy involving Nvidia CEO Jensen Huang …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p13#a261206p13",
+      "istochnik": "Techmeme",
+      "zagolovok": "AI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence (Satya Nadella/sn scratchpad)",
+      "url": "https://www.techmeme.com/261206/p13#a261206p13",
+      "data": "2026-12-06T22:10:01Z",
+      "tekst": "Статья: https://snscratchpad.com/\nSatya Nadella / sn scratchpad:\n\nAI models are already capable enough for everyday office work, so companies can win by maximizing outcomes relative to the cost of intelligence — There are two frontiers we need to pursue: the frontier of building intelligence, and the frontier of building with intelligence.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p12#a261206p12",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research (Raphael Satter/Reuters)",
+      "url": "https://www.techmeme.com/261206/p12#a261206p12",
+      "data": "2026-12-06T20:40:01Z",
+      "tekst": "Статья: https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/\nRaphael Satter / Reuters:\n\nSources: the NSA is weighing security clearances and a first look at AI cryptography findings after asking Google, OpenAI, and Anthropic to pause such research — The US National Security Agency is weighing sweeping restrictions on AI-powered cryptography research by AI companies …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p11#a261206p11",
+      "istochnik": "Techmeme",
+      "zagolovok": "A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech (Emily Shugerman/The San Francisco ...)",
+      "url": "https://www.techmeme.com/261206/p11#a261206p11",
+      "data": "2026-12-06T19:35:36Z",
+      "tekst": "Статья: https://sfstandard.com/2026/12/06/ron-conway-project-blueprint-democrats-silicon-valley/\nEmily Shugerman / The San Francisco Standard:\n\nA profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech — When Jensen Huang was reinstated as CEO of Nvidia after a brief yet eventful 11-day ouster, Democrats in Congress were incensed.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p10#a261206p10",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases (Jim VandeHei/Axios)",
+      "url": "https://www.techmeme.com/261206/p10#a261206p10",
+      "data": "2026-12-06T18:35:22Z",
+      "tekst": "Статья: https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models\nJim VandeHei / Axios:\n\nSources: Anthropic, OpenAI, and Google told the NSA they could plausibly crack current encryption with enough compute; the NSA at times slows new model releases — I spent the week bouncing between D.C. and San Francisco and picked up some very illuminating insight into the encryption firestorm.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p9#a261206p9",
+      "istochnik": "Techmeme",
+      "zagolovok": "AI labs profit from panics like the one over Anthropic's lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals (Zeynep Tufekci/New York Times)",
+      "url": "https://www.techmeme.com/261206/p9#a261206p9",
+      "data": "2026-12-06T18:20:27Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/05/opinion/anthropic-ai-panic-research.html?unlocked_article_code=1.VlE.vZWC.1XlFfS9UC-KB&smid=nytcore-ios-share\nZeynep Tufekci / New York Times:\n\nAI labs profit from panics like the one over Anthropic's lattice findings; we need standards, liability, and transparency, not rules that hobble their rivals — As I sat in a medical waiting room early Monday morning, I was startled to see the local TV news move from the Thanksgiving parade …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p8#a261206p8",
+      "istochnik": "Techmeme",
+      "zagolovok": "UK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models (Kiran Stacey/The Guardian)",
+      "url": "https://www.techmeme.com/261206/p8#a261206p8",
+      "data": "2026-12-06T17:10:01Z",
+      "tekst": "Статья: https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai\nKiran Stacey / The Guardian:\n\nUK business secretary rejects calls for a new AI law after warnings from the PM, the king, and MI6's head, saying it could cost the UK access to frontier models — Jonathan Reynolds says move would put British access to cutting edge technology being developed abroad at risk",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p7#a261206p7",
+      "istochnik": "Techmeme",
+      "zagolovok": "Apple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI's device is built around Dots (Mark Gurman/Bloomberg)",
+      "url": "https://www.techmeme.com/261206/p7#a261206p7",
+      "data": "2026-12-06T16:20:16Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU2OTU4OSwiZXhwIjoxNzk3MTc0Mzg5LCJhcnRpY2xlSWQiOiJUUE1QTzFUM0JaTFowMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.Y1Qz_H4H-Urru7d6NVf1QUa1yLXcc0Zo4OrdIggIDyM\nMark Gurman / Bloomberg:\n\nApple needs to reinvent iOS for AI era; sources: Apple weighs an App Store for AI agents, explores TechWoven replacement; OpenAI's device is built around Dots — The company discusses building an App Store for AI agents. … Apple needs to rethink the iPhone's software for the AI era, not replace the iPhone itself.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p6#a261206p6",
+      "istochnik": "Techmeme",
+      "zagolovok": "How a now-fired CTO of Float used Claude in a plot to steal the Danish startup's entire codebase, highlighting how AI tools could supercharge insider threats (Bloomberg)",
+      "url": "https://www.techmeme.com/261206/p6#a261206p6",
+      "data": "2026-12-06T12:05:00Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjI5NjI1OSwiZXhwIjoxNzk2OTAxMDU5LCJhcnRpY2xlSWQiOiJUUEdEWTNLSVVQU0UwMCIsImJjb25uZWN0SWQiOiI1RTgwNzAzQzhERTM0N0Q4QTY4RkNGM0EwQUZGQjFCQiJ9.g6WuAfRjxrd31qdDKD9mQboML5jefP8K-Xzbj9oCims&leadSource=article-gifting\nBloomberg:\n\nHow a now-fired CTO of Float used Claude in a plot to steal the Danish startup's entire codebase, highlighting how AI tools could supercharge insider threats — To a struggling employee at a Danish startup, Anthropic's chatbot seemed like the ultimate solution to his problems at work.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p5#a261206p5",
+      "istochnik": "Techmeme",
+      "zagolovok": "When asked about Alice Huang, CIA Director John Ratcliffe says the agency identified national security concerns and made sure \"policymakers are aware of them\" (New York Times)",
+      "url": "https://www.techmeme.com/261206/p5#a261206p5",
+      "data": "2026-12-06T10:50:03Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/05/us/politics/ratcliffe-cia-alice-huang-chinese-intelligence.html?unlocked_article_code=1.V1E.OOw7.eHVhcE2628Mc&smid=url-share\nNew York Times:\n\nWhen asked about Alice Huang, CIA Director John Ratcliffe says the agency identified national security concerns and made sure “policymakers are aware of them” — John Ratcliffe, the C.I.A. director, said it was good China's efforts to obtain Nvidia chips had come into public scrutiny now …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p4#a261206p4",
+      "istochnik": "Techmeme",
+      "zagolovok": "Economists studying AI's impact on labor markets are now confronting its effects on their own profession, where human soft skills may become more important (Delphine Strauss/Financial Times)",
+      "url": "https://www.techmeme.com/261206/p4#a261206p4",
+      "data": "2026-12-06T07:00:01Z",
+      "tekst": "Статья: https://www.ft.com/content/3466afbc-a801-4513-8e3a-bf05690cd7da?accessToken=zwAAAaJFMoNRkc80Zq-8qAFFE9OOOr8FaQzX2g.MEUCIQD_aIdjfkV5XyXREfIaq_J1i_YS4D8TcfuX-JFLF4SGqwIgSw2CltV9pym14Dttb655mTuMTPMCS8EjhboCMY4t6EA&sharetype=gift&token=b0de2f5c-a557-4d19-86c6-234abb53d4cc\nDelphine Strauss / Financial Times:\n\nEconomists studying AI's impact on labor markets are now confronting its effects on their own profession, where human soft skills may become more important — Soft skills that cannot be replicated by technology may become more important in economics teaching",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p3#a261206p3",
+      "istochnik": "Techmeme",
+      "zagolovok": "Meta says it has removed 1M+ Instagram accounts and 477K Facebook accounts of under-16 users in compliance with Australia's social media ban since Dec. 4, 2025 (Sarah Basford Canales/The Guardian)",
+      "url": "https://www.techmeme.com/261206/p3#a261206p3",
+      "data": "2026-12-06T06:50:03Z",
+      "tekst": "Статья: https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says\nSarah Basford Canales / The Guardian:\n\nMeta says it has removed 1M+ Instagram accounts and 477K Facebook accounts of under-16 users in compliance with Australia's social media ban since Dec. 4, 2025 — Tech company is using AI to identify more underage accounts but Australian communications minister says there are ‘still too many kids on social media’",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261206/p2#a261206p2",
+      "istochnik": "Techmeme",
+      "zagolovok": "Jensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues (Financial Times)",
+      "url": "https://www.techmeme.com/261206/p2#a261206p2",
+      "data": "2026-12-06T06:15:00Z",
+      "tekst": "Статья: https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63\nFinancial Times:\n\nJensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues — SK Hynix and TSMC rely on Jensen Huang's company for nearly a fifth of their revenues — The Nvidia scandal's fallout …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://x.com/sama/status/2129644484980085159",
+      "istochnik": "X",
+      "zagolovok": "If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligi",
+      "url": "https://x.com/sama/status/2129644484980085159",
+      "data": "2026-12-06T18:29:46Z",
+      "tekst": "@sama: If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "sama"
+    },
+    {
+      "id": "https://x.com/gdb/status/2129711927203098814",
+      "istochnik": "X",
+      "zagolovok": "Astra for embeddings Цитирует @jxmnop: I asked GPT 6.2 Astra to write raw embeddings from scratch. It hand-wrote vectors",
+      "url": "https://x.com/gdb/status/2129711927203098814",
+      "data": "2026-12-06T22:57:46Z",
+      "tekst": "@gdb: Astra for embeddings\n\nЦитирует @jxmnop: I asked GPT 6.2 Astra to write raw embeddings from scratch.\n\nIt hand-wrote vectors that outperformed prior state-of-the-art embedding models (including my own!).\n\nAstra read each set of documents and fiddled with the vectors until it was satisfied. This beats training an embedding model from scratch, like my CDE in the table below.\n\ncrazy times we live in",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2129655829179904381",
+      "istochnik": "X",
+      "zagolovok": "dot can save you more money than the subscription price Цитирует @sama: If you get a plus subscription, and ask your dot",
+      "url": "https://x.com/gdb/status/2129655829179904381",
+      "data": "2026-12-06T19:14:51Z",
+      "tekst": "@gdb: dot can save you more money than the subscription price\n\nЦитирует @sama: If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/simonw/status/2129697003789779187",
+      "istochnik": "X",
+      "zagolovok": "Here's my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTML-JS apps inside Dat",
+      "url": "https://x.com/simonw/status/2129697003789779187",
+      "data": "2026-12-06T21:58:28Z",
+      "tekst": "@simonw: Here's my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTML-JS apps inside Datasette that can run queries against your data\nhttps://www.youtube.com/watch?v=nOL3aDkAjZg",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "simonw"
+    },
+    {
+      "id": "https://x.com/swyx/status/2129719320594812968",
+      "istochnik": "X",
+      "zagolovok": "🆕 The Case for AI Systems Engineering https://latent.space/p/aisys/ \"Software is solved\" \"Taste is the bottleneck\" \"Ambi",
+      "url": "https://x.com/swyx/status/2129719320594812968",
+      "data": "2026-12-06T23:27:08Z",
+      "tekst": "@swyx: 🆕 The Case for AI Systems Engineering\n\nhttps://latent.space/p/aisys/\n\n\"Software is solved\"\n\"Taste is the bottleneck\"\n\"Ambition is the bottleneck\"\n\"Try my skill, it changes everything\"\n\"Introducing NewModel, our most powerful model yet\"\n\nCool... but fundamentally unserious!\n\nAI Engineering needs a systems approach, the way ML Engineering has built up a lot of real credibility over time. \n\nnew talk livestreaming now at @aiDotEngineer Sydney! https://www.youtube.com/watch?v=foA3Iio0Uzs\n\nthanks for having me!\n\nЦитирует @adlinzainal: packed house for @swyx’s keynote at @aiDotEngineer sydney! 🇦🇺🐨",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/swyx/status/2129546502762860847",
+      "istochnik": "X",
+      "zagolovok": "￼ aussie mcdonalds wifi does not disappoint",
+      "url": "https://x.com/swyx/status/2129546502762860847",
+      "data": "2026-12-06T12:00:25Z",
+      "tekst": "@swyx: ￼\naussie mcdonalds wifi does not disappoint",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129736411863519309",
+      "istochnik": "X",
+      "zagolovok": "OPENAI 🔥: GPT 6.2 Astra on Codex is reportedly routing to an upgraded version of the Astra model (Astra Next, potentiall",
+      "url": "https://x.com/testingcatalog/status/2129736411863519309",
+      "data": "2026-12-07T00:35:03Z",
+      "tekst": "@testingcatalog: OPENAI 🔥: GPT 6.2 Astra on Codex is reportedly routing to an upgraded version of the Astra model (Astra Next, potentially GPT 6.3 Astra) for some testers.\n\nAccording to initial tests, this new model is significantly faster and more token-efficient. \n\nSoon? 👀 https://x.com/legit_api/status/2129699680875610463/video/1",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129732501686092253",
+      "istochnik": "X",
+      "zagolovok": "All 200 PixelBot avatars (Google's upcoming AI agents for Antigravity). Each has its own name, avatar, and background tr",
+      "url": "https://x.com/testingcatalog/status/2129732501686092253",
+      "data": "2026-12-07T00:19:31Z",
+      "tekst": "@testingcatalog: All 200 PixelBot avatars (Google's upcoming AI agents for Antigravity). \n\nEach has its own name, avatar, and background trait (either Ember, Ice, or Aurora). \n\nScreenshot to pick yours 👀\n\nЦитирует @testingcatalog: GOOGLE 🔥: PixelBots with custom animated avatars have been added to the latest Antigravity build. \n\n> The current build includes 200 PixelBot design variants, plus sidebar implementation logic, status animations, labels, and other details. \n\n> Earlier, Antigravity also got agent creation logic, letting users configure the agent's avatar, name, and goal. \n\n> It is still unclear whether \"PixelBots\" will remain the production name for Antigravity agents, but it seems like this solution may aim to compete with Dots, Grok Bot, and similar agents. \n\nMogg 👀",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129720512225927178",
+      "istochnik": "X",
+      "zagolovok": "GOOGLE 🔥: PixelBots with custom animated avatars have been added to the latest Antigravity build. > The current build in",
+      "url": "https://x.com/testingcatalog/status/2129720512225927178",
+      "data": "2026-12-06T23:31:53Z",
+      "tekst": "@testingcatalog: GOOGLE 🔥: PixelBots with custom animated avatars have been added to the latest Antigravity build. \n\n> The current build includes 200 PixelBot design variants, plus sidebar implementation logic, status animations, labels, and other details. \n\n> Earlier, Antigravity also got agent creation logic, letting users configure the agent's avatar, name, and goal. \n\n> It is still unclear whether \"PixelBots\" will remain the production name for Antigravity agents, but it seems like this solution may aim to compete with Dots, Grok Bot, and similar agents. \n\nMogg 👀\n\nЦитирует @auricxofficial: 👀PixelBot",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129570244771393983",
+      "istochnik": "X",
+      "zagolovok": "ICYMI 👀: Grok Bot uses Grok Build agents to execute development tasks automatically if you have migrated to a new subscr",
+      "url": "https://x.com/testingcatalog/status/2129570244771393983",
+      "data": "2026-12-06T13:34:46Z",
+      "tekst": "@testingcatalog: ICYMI 👀: Grok Bot uses Grok Build agents to execute development tasks automatically if you have migrated to a new subscription plan. \n\nI did the migration only now cuz I also needed a quota reset. This is quite impressive!\n\nWondering if it was one of the things that helps saving usage quota. \n\nWaiting for Grok 4.8 now on December 9!",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/btibor91/status/2129604262766522855",
+      "istochnik": "X",
+      "zagolovok": "OpenAI and Anthropic this week: GPT-6.2 Cyber, pacing the frontier, dots, redesigned projects, Apple Watch (Week 49, 202",
+      "url": "https://x.com/btibor91/status/2129604262766522855",
+      "data": "2026-12-06T15:49:57Z",
+      "tekst": "@btibor91: OpenAI and Anthropic this week: GPT-6.2 Cyber, pacing the frontier, dots, redesigned projects, Apple Watch (Week 49, 2026)\n\nOpenAI announced GPT-6.2 Cyber with early access coming to eligible customers through the API, Codex and Amazon Bedrock, plus up to $25 million in AWS credits for cyber defense\n\nOpenAI also proposed evolving limits on how capable superintelligence becomes relative to people, and said it paused training of its most capable models in September for safety and security work\n\nDots are now included in ChatGPT Plus, Pro, Business and Enterprise plans worldwide, with an updated mobile experience and 1Password sign-in\n\nIn the US, ChatGPT is getting live event search, movie showtimes and digital gift cards, and Tax Checkup is rolling out to eligible Free, Go, Plus and Pro users\n\nDario Amodei published \"We Must Pace the Frontier, Part 2\" with five principles for AI legislation, and said Anthropic delayed pretraining of its next model by at least six weeks\n\nAnthropic released four theoretical papers on lattice cryptography, with results found using unreleased Claude models and no practical consequences for today's security systems\n\nAnthropic's Frontier Red Team found and helped fix an 18-year-old remote code execution flaw in EDK II server firmware using an unreleased research model\n\nThe redesigned Claude projects entered beta on Team and Enterprise plans, and Claude is now on Apple Watch on all plans\n\nClaude Managed Agents arrived on Amazon Bedrock in public preview, and the Claude Code desktop app can now draft your CLAUDE . md\n\nAn Anthropic study of about 2,000 Claude users found wellbeing is linked to how intentionally people use AI, not how much, and more\n\nЦитирует @btibor91: https://x.com/i/article/2129594949456797696",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "btibor91"
+    },
+    {
+      "id": "https://x.com/btibor91/status/2129598924323164603",
+      "istochnik": "X",
+      "zagolovok": "https://x.com/i/article/2129594949456797696",
+      "url": "https://x.com/btibor91/status/2129598924323164603",
+      "data": "2026-12-06T15:28:44Z",
+      "tekst": "@btibor91: https://x.com/i/article/2129594949456797696",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "btibor91"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "cursor_ai"
+    ]
+  }
+}
