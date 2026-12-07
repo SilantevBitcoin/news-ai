@@ -2,76 +2,6 @@
   "github_obhod": true,
   "opublikovannye": [
     {
-      "data": "2026-11-23T10:17:50Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261123/p8#a261123p8",
-      "vid": "sayty",
-      "zagolovok": "Китайские исследования: ИИ США может сократить время ядерного решения до 90 секунд"
-    },
-    {
-      "data": "2026-11-23T10:17:50Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261123/p7#a261123p7",
-      "vid": "sayty",
-      "zagolovok": "Губернаторы США предлагают разделить регулирование ИИ: проверка моделей — федеральная, защита потребителей — штатная"
-    },
-    {
-      "data": "2026-11-23T10:17:50Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261122/p16#a261122p16",
-      "vid": "sayty",
-      "zagolovok": "GPT-6.2 Astra и Claude Fable 5.2 почти равны на трёх задачах, но Fable обошёлся в 5+ раз дороже"
-    },
-    {
-      "data": "2026-11-23T10:17:51Z",
-      "oboroty": false,
-      "url": "https://x.com/testingcatalog/status/2124797839503225042",
-      "vid": "x",
-      "zagolovok": "Zhipu открыла тестирование GLM-5.4 с новым зрением для подписчиков кодерских тарифов; бенчмарков и открытых весов пока нет"
-    },
-    {
-      "data": "2026-11-23T10:17:51Z",
-      "oboroty": false,
-      "url": "https://x.com/romainhuet/status/2124753204776968615",
-      "vid": "x",
-      "zagolovok": "GPT-6.2 Astra — единственная модель, победившая Сета Блинга в новом тесте KradleBench в Minecraft"
-    },
-    {
-      "data": "2026-11-23T10:17:51Z",
-      "oboroty": false,
-      "url": "https://x.com/romainhuet/status/2124723188097774054",
-      "vid": "dengi",
-      "zagolovok": "Databricks, по слухам, ведёт переговоры о раунде Series N при оценке 225 млрд долларов"
-    },
-    {
-      "data": "2026-11-23T10:17:51Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261123/p4#a261123p4",
-      "vid": "dengi",
-      "zagolovok": "Китайский стартап Simplexity Robotics привлёк 100 млн долларов при оценке 1,6 млрд"
-    },
-    {
-      "data": "2026-11-23T10:17:51Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261123/p3#a261123p3",
-      "vid": "dengi",
-      "zagolovok": "Compute Desk, строящая биржевую инфраструктуру для вычислений, привлекла 45 млн долларов"
-    },
-    {
-      "data": "2026-11-23T10:17:51Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261123/p5#a261123p5",
-      "vid": "dengi",
-      "zagolovok": "Aevius, чьи модели анализируют здоровье пациентов, привлекла 22 млн долларов"
-    },
-    {
-      "data": "2026-11-23T10:17:51Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261122/p18#a261122p18",
-      "vid": "dengi",
-      "zagolovok": "Arva AI, делающая агентов для банковского комплаенса, привлекла 20 млн долларов"
-    },
-    {
       "data": "2026-11-23T18:12:54Z",
       "oboroty": false,
       "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
@@ -1449,10 +1379,45 @@
       "url": "https://x.com/testingcatalog/status/2129736411863519309",
       "vid": "x",
       "zagolovok": "GPT 6.2 Astra в Codex у части тестировщиков, по слухам, направляется на улучшенную версию Astra — быстрее и экономнее по токенам; возможно, GPT 6.3 Astra"
+    },
+    {
+      "data": "2026-12-07T10:19:47Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261207/p14#a261207p14",
+      "vid": "sayty",
+      "zagolovok": "Анализ: 32 из 100 самых изучаемых открытых задач математики решены с мая — больше, чем за 1992–2025 годы вместе; типичное решение ИИ стоило около 100 долларов вычислений"
+    },
+    {
+      "data": "2026-12-07T10:19:47Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261207/p11#a261207p11",
+      "vid": "sayty",
+      "zagolovok": "Дарио Амодеи защищает политику Anthropic по регулированию ИИ: компания добивалась самого сильного закона, а не «разбавленного» SB 53"
+    },
+    {
+      "data": "2026-12-07T10:19:47Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261207/p22#a261207p22",
+      "vid": "sayty",
+      "zagolovok": "Аналитики: американские ИИ-лаборатории могут увеличить отрыв от китайских в 2027 году из-за новых ограничений на чипы и нехватки внутренних поставок"
+    },
+    {
+      "data": "2026-12-07T10:19:47Z",
+      "oboroty": false,
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "vid": "sayty",
+      "zagolovok": "Саймон Уиллисон: типичные «приметы» ИИ-интерфейсов и как их избегать — от мелких заглавных подзаголовков до карточек с цветной кромкой"
+    },
+    {
+      "data": "2026-12-07T10:19:47Z",
+      "oboroty": false,
+      "url": "https://x.com/testingcatalog/status/2129849096051601865",
+      "vid": "x",
+      "zagolovok": "ИИ-агент Meta Muse стал доступен в ЕС, включая мобильные приложения для iOS и Android"
     }
   ],
-  "posledniy_sbor": "2026-12-07T01:15:42Z",
-  "posledniy_slot": "2026-12-07T02:00:00Z",
+  "posledniy_sbor": "2026-12-07T09:14:10Z",
+  "posledniy_slot": "2026-12-07T10:00:00Z",
   "vidennye": {
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/": "2026-11-24T02:21:47Z",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/": "2026-12-02T18:26:08Z",
@@ -1708,6 +1673,7 @@
     "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/": "2026-12-06T02:19:43Z",
     "https://simonwillison.net/2026/Dec/5/lawrence-lessig/": "2026-12-05T10:21:00Z",
     "https://simonwillison.net/2026/Dec/6/datasette-apps/": "2026-12-07T02:21:15Z",
+    "https://simonwillison.net/2026/Dec/7/llm-ui-smells/": "2026-12-07T10:19:47Z",
     "https://simonwillison.net/2026/Nov/10/llm-gemini/": "2026-11-11T00:04:17Z",
     "https://simonwillison.net/2026/Nov/10/muse-ember/": "2026-11-10T20:46:17Z",
     "https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/": "2026-11-10T20:46:17Z",
@@ -2475,6 +2441,19 @@
     "https://www.techmeme.com/261206/p7#a261206p7": "2026-12-06T18:23:33Z",
     "https://www.techmeme.com/261206/p8#a261206p8": "2026-12-06T18:23:34Z",
     "https://www.techmeme.com/261206/p9#a261206p9": "2026-12-07T02:21:15Z",
+    "https://www.techmeme.com/261207/p10#a261207p10": "2026-12-07T10:19:48Z",
+    "https://www.techmeme.com/261207/p11#a261207p11": "2026-12-07T10:19:47Z",
+    "https://www.techmeme.com/261207/p12#a261207p12": "2026-12-07T10:19:48Z",
+    "https://www.techmeme.com/261207/p13#a261207p13": "2026-12-07T10:19:48Z",
+    "https://www.techmeme.com/261207/p14#a261207p14": "2026-12-07T10:19:47Z",
+    "https://www.techmeme.com/261207/p15#a261207p15": "2026-12-07T10:19:48Z",
+    "https://www.techmeme.com/261207/p16#a261207p16": "2026-12-07T10:19:48Z",
+    "https://www.techmeme.com/261207/p17#a261207p17": "2026-12-07T10:19:48Z",
+    "https://www.techmeme.com/261207/p18#a261207p18": "2026-12-07T10:19:48Z",
+    "https://www.techmeme.com/261207/p19#a261207p19": "2026-12-07T10:19:48Z",
+    "https://www.techmeme.com/261207/p20#a261207p20": "2026-12-07T10:19:48Z",
+    "https://www.techmeme.com/261207/p21#a261207p21": "2026-12-07T10:19:48Z",
+    "https://www.techmeme.com/261207/p22#a261207p22": "2026-12-07T10:19:47Z",
     "https://x.com/AIatMeta/status/2119912647034642817": "2026-11-10T20:46:16Z",
     "https://x.com/AIatMeta/status/2123484005089558692": "2026-11-20T02:21:40Z",
     "https://x.com/AIatMeta/status/2123882678332322134": "2026-11-21T02:23:16Z",
@@ -3203,6 +3182,7 @@
     "https://x.com/testingcatalog/status/2129720512225927178": "2026-12-07T02:21:15Z",
     "https://x.com/testingcatalog/status/2129732501686092253": "2026-12-07T02:21:15Z",
     "https://x.com/testingcatalog/status/2129736411863519309": "2026-12-07T02:21:15Z",
+    "https://x.com/testingcatalog/status/2129849096051601865": "2026-12-07T10:19:47Z",
     "https://x.com/thsottiaux/status/2120021043876106429": "2026-11-10T20:46:17Z",
     "https://x.com/thsottiaux/status/2120266880963473789": "2026-11-11T00:04:15Z",
     "https://x.com/thsottiaux/status/2120267268517249036": "2026-11-11T00:04:17Z",
