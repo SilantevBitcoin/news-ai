@@ -1,0 +1,358 @@
+{
+  "nachalo_progona": "2026-12-07T10:08:17Z",
+  "nachalo_perioda": "2026-12-07T01:15:42Z",
+  "nachalo_okna": "2026-12-06T10:08:17Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "data": "2026-12-07T05:33:18Z",
+      "tekst": "LLM UI Smells & How to Avoid Them\n\nEveryone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.\n\nTaylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments:\n\n- Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section.\n\n- Context Leakage in Copy & Headers where the model can't resist adding \"All files processed locally in your browser\" to any tool that uses <input tye=\"file\"> without uploading to a server.\n\n- \"Fingernail\" Cards & Card Inception - Claude loves those cards with a colored curved border on the top!\n\n- Performative Marketing Copy, which Taylor describes as \"Every screen reads like an insecure startup landing page\".\n\nThe Gist is designed to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out.\n\nVia Hacker News\n\nTags: ai, generative-ai, llms, claude",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "data": "2026-12-06T21:40:29Z",
+      "tekst": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)\n\nDatasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.\n\nIn this video demo I use Datasette Apps to build a custom dashboard app against iNaturalist pelican sightings data.\n\nRead more about the plugin in the datasette-apps README.\n\nTags: datasette, datasette-apps",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://cursor.com/changelog/multiplayer-slack",
+      "istochnik": "Cursor",
+      "zagolovok": "Multiplayer Agents Everywhere you Work",
+      "url": "https://cursor.com/changelog/multiplayer-slack",
+      "data": "2026-12-07T00:00:00Z",
+      "tekst": "Cloud Agents are now built for multiplayer teamwork and steering by default. Mention `@Build` in any channel, thread, epic, or PR, and teammates can jump in, add context, or steer the agent as it works.\n\nAcross shared surfaces like Slack, Microsoft Teams, Linear, GitHub, and Jira, agents run under team-owned service accounts and use each user's auth, attribution, and billing for the work. Personal credentials and resources are not exposed, allowing safe multiplayer steering by default.\n\nFaster, cleaner collaboration\n\nWorking with Grok Build in Slack and other shared surfaces is now purpose-built for multiplayer collaboration.\n\n- **Multiplayer steering:** Teammates can add context or steer a running agent in the thread instead of interrupting it.\n\n- **Instant replies and live progress:** `@Build` confirms what it's working on right away and posts live status updates as it goes.\n\n- **Concise replies and better channel etiquette:** Responses are shorter and easier to parse. Agents only wake on relevant messages.\n\n- **In-thread permissions:** When an agent needs clarification or permission, it asks the right person in the thread for auth or guidance while notifying the channel what it's waiting on. Agents resume when they get an appropriate answer or permissions.\n\nRunning as team-owned service accounts\n\nAgents started on shared surfaces run under a team-owned service account rather than the creator's account, so personal secrets, files, and other resources never attach onto the cloud agent VM. This allows for safe, secure multiplayer steering by default.\n\nNote that Automation and API service accounts still run on their own using the team credentials and MCP connections configured for that service account.\n\nPer-user auth, attribution, and billing\n\nAgents run as the teammate who is steering their work, not the person who initially started the agent. Agents use the steering individual's auth, route approval prompts privately to them, open pull requests and credit commits under their name, and bill usage to them. Teammates can view or steer an agent only if they belong to the same Cursor team and have their own access to its repository.\n\nBehavior changes to keep in mind\n\nCheck that shared follow-ups are turned on under **Team Followups** in Cloud Agents settings, or ask a team admin to enable them.\n\nMultiplayer agents no longer load personal secrets, personal files, or personal skills. Move any workflow that depends on them to team-level or environment-level configuration.\n\nAgents fall back to running under a personal account when launched on a personal self-hosted machine, a personal environment, or in a team that restricts Cloud Agent access to individual users.\n\nGet started\n\nMention `@Build` in a channel or thread to try it out, or review your settings in the Cloud Agents dashboard. Learn more in the Cloud Agents docs, Slack integration docs, and Team Followups settings docs.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p24#a261207p24",
+      "istochnik": "Techmeme",
+      "zagolovok": "The mining industry is using AI to accelerate discoveries of key metals, such as lithium and rare earth elements, and improve metal recovery from existing mines (Daniel Thomas/Financial Times)",
+      "url": "https://www.techmeme.com/261207/p24#a261207p24",
+      "data": "2026-12-07T09:45:00Z",
+      "tekst": "Статья: https://www.ft.com/content/629c6fa6-1a4b-4bce-a7bd-680f0094156a\nDaniel Thomas / Financial Times:\n\nThe mining industry is using AI to accelerate discoveries of key metals, such as lithium and rare earth elements, and improve metal recovery from existing mines — The technology is leading to faster discoveries for key metals such as copper, lithium and rare earth elements",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p23#a261207p23",
+      "istochnik": "Techmeme",
+      "zagolovok": "Healthcare's adoption of AI raises questions about clinical accountability and the potential deskilling of doctors and nurses who increasingly rely on AI (Sarah Neville/Financial Times)",
+      "url": "https://www.techmeme.com/261207/p23#a261207p23",
+      "data": "2026-12-07T09:30:01Z",
+      "tekst": "Статья: https://www.ft.com/content/bbf248ce-bf89-4242-b67f-9ff09f9eb90a\nSarah Neville / Financial Times:\n\nHealthcare's adoption of AI raises questions about clinical accountability and the potential deskilling of doctors and nurses who increasingly rely on AI — Doctors and nurses are increasingly using the technology for diagnosing and treating illness — but it has limitations",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p22#a261207p22",
+      "istochnik": "Techmeme",
+      "zagolovok": "Analysts: US AI labs may widen their lead over Chinese rivals in 2027, as Chinese labs face new chip access restrictions and domestic supply constraints (Bloomberg)",
+      "url": "https://www.techmeme.com/261207/p22#a261207p22",
+      "data": "2026-12-07T09:20:00Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-06/china-ai-gap-with-us-likely-to-widen-on-new-chip-curbs-bi-says\nBloomberg:\n\nAnalysts: US AI labs may widen their lead over Chinese rivals in 2027, as Chinese labs face new chip access restrictions and domestic supply constraints — American AI labs will widen their lead over Chinese rivals in 2027, when US chip trade restrictions and escalating competition compress margins …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p21#a261207p21",
+      "istochnik": "Techmeme",
+      "zagolovok": "The Jensen Huang scandal could force Nvidia to reveal the dollar value of its transactions with Megaspeed, a figure the company has so far avoided disclosing (Jonathan Weil/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261207/p21#a261207p21",
+      "data": "2026-12-07T09:10:01Z",
+      "tekst": "Статья: https://www.wsj.com/business/why-jensen-huangs-affair-is-now-an-accounting-nightmare-for-nvidia-4d1b3e27?st=3Tng9t&reflink=article_copyURL_share\nJonathan Weil / Wall Street Journal:\n\nThe Jensen Huang scandal could force Nvidia to reveal the dollar value of its transactions with Megaspeed, a figure the company has so far avoided disclosing — The relationship with an alleged Chinese spy could force the company to admit financial-reporting errors",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p20#a261207p20",
+      "istochnik": "Techmeme",
+      "zagolovok": "Asset managers are hiring specialists to revamp their websites, in an attempt to improve the chances of AI tools recommending their investment products to users (Steve Johnson/Financial Times)",
+      "url": "https://www.techmeme.com/261207/p20#a261207p20",
+      "data": "2026-12-07T09:00:48Z",
+      "tekst": "Статья: https://www.ft.com/content/f2fb16c9-1f39-48ca-966e-923d6db479e1\nSteve Johnson / Financial Times:\n\nAsset managers are hiring specialists to revamp their websites, in an attempt to improve the chances of AI tools recommending their investment products to users — Fund groups including BlackRock and Vanguard are trying to draw traffic as consumers turn to new technology for financial advice",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p19#a261207p19",
+      "istochnik": "Techmeme",
+      "zagolovok": "Nvidia's AI chip dominance highlights the need for the US to reduce its reliance on the company via regulation or competition, not shield it from its mistakes (Greg Ip/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261207/p19#a261207p19",
+      "data": "2026-12-07T08:50:01Z",
+      "tekst": "Статья: https://www.wsj.com/tech/ai/nvidia-should-not-be-too-big-to-fail-d8e8faea?st=QvREC2&reflink=desktopwebshare_permalink\nGreg Ip / Wall Street Journal:\n\nNvidia's AI chip dominance highlights the need for the US to reduce its reliance on the company via regulation or competition, not shield it from its mistakes — Treating Nvidia like a national champion makes the U.S. more vulnerable and the AI industry more fragile",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p18#a261207p18",
+      "istochnik": "Techmeme",
+      "zagolovok": "Bloomberg Intelligence revises neoclouds' capex forecast for 2027 to 2030 down from $1.27T to $754.8B amid financing, permitting, and construction challenges (Dina Bass/Bloomberg)",
+      "url": "https://www.techmeme.com/261207/p18#a261207p18",
+      "data": "2026-12-07T08:40:03Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes\nDina Bass / Bloomberg:\n\nBloomberg Intelligence revises neoclouds' capex forecast for 2027 to 2030 down from $1.27T to $754.8B amid financing, permitting, and construction challenges — Neoclouds that supply artificial intelligence computing power to technology giants such as Microsoft Corp., Meta Platforms Inc …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p17#a261207p17",
+      "istochnik": "Techmeme",
+      "zagolovok": "European carmakers are turning to AI agents and other tools to increase productivity and shorten vehicle development cycles to keep pace with Chinese rivals (Kana Inagaki/Financial Times)",
+      "url": "https://www.techmeme.com/261207/p17#a261207p17",
+      "data": "2026-12-07T08:30:01Z",
+      "tekst": "Статья: https://www.ft.com/content/57d4a85d-7438-4264-bef8-76f1f81ae5e5\nKana Inagaki / Financial Times:\n\nEuropean carmakers are turning to AI agents and other tools to increase productivity and shorten vehicle development cycles to keep pace with Chinese rivals — Groups including Volkswagen and Renault are using technology to increase productivity and match the speed of development of their Chinese rivals",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p16#a261207p16",
+      "istochnik": "Techmeme",
+      "zagolovok": "Latin America is seeing a rapid data center build-out, with 80+ facilities planned or being built in Brazil, where ~90% of power comes from renewable sources (Samantha Pearson/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261207/p16#a261207p16",
+      "data": "2026-12-07T08:20:01Z",
+      "tekst": "Статья: https://www.wsj.com/tech/ai/eager-latin-america-is-a-world-away-from-the-data-center-backlash-d2f50308?st=WX56Tein\nSamantha Pearson / Wall Street Journal:\n\nLatin America is seeing a rapid data center build-out, with 80+ facilities planned or being built in Brazil, where ~90% of power comes from renewable sources — The region is rolling out the welcome mat to the facilities, giving priority to jobs and investment over concerns about their environmental impact",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p15#a261207p15",
+      "istochnik": "Techmeme",
+      "zagolovok": "Bankers resent paying frontier AI labs to patch AI-exposed vulnerabilities; BCG estimates global banks face a $25B cybersecurity overhaul sooner than expected (Financial Times)",
+      "url": "https://www.techmeme.com/261207/p15#a261207p15",
+      "data": "2026-12-07T08:10:01Z",
+      "tekst": "Статья: https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1\nFinancial Times:\n\nBankers resent paying frontier AI labs to patch AI-exposed vulnerabilities; BCG estimates global banks face a $25B cybersecurity overhaul sooner than expected — Frustration mounts over the cost of protecting the world's financial systems from cyber attacks",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p14#a261207p14",
+      "istochnik": "Techmeme",
+      "zagolovok": "Analysis: 32 of the 100 most-studied open math problems were resolved since May, more than in 1992-2025 combined; a typical AI solution cost ~$100 in compute (Damon Binder/Defenses in Depth)",
+      "url": "https://www.techmeme.com/261207/p14#a261207p14",
+      "data": "2026-12-07T08:01:27Z",
+      "tekst": "Статья: https://defensesindepth.bio/quantifying-the-mathocalypse/\nDamon Binder / Defenses in Depth:\n\nAnalysis: 32 of the 100 most-studied open math problems were resolved since May, more than in 1992-2025 combined; a typical AI solution cost ~$100 in compute — Appendix B: AI compute on the top problems — Appendix C: human effort on the top problems — Frontier AI systems …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p13#a261207p13",
+      "istochnik": "Techmeme",
+      "zagolovok": "A profile of Gojek co-founder Nadiem Makarim, the ex-education minister of Indonesia sentenced to 9 years in prison for power abuses over a Chromebook contract (Bloomberg)",
+      "url": "https://www.techmeme.com/261207/p13#a261207p13",
+      "data": "2026-12-07T07:50:11Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/features/2026-12-04/how-gojek-founder-nadiem-makarim-went-from-ceo-to-indonesian-prison?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjM5OTU3NSwiZXhwIjoxNzk3MDA0Mzc1LCJhcnRpY2xlSWQiOiJUUEk4S1BUM0JaTTEwMCIsImJjb25uZWN0SWQiOiJDQjhERDAxRjBGMEU0MkE1QkUyREM4NEU5MUUyRDAwRSJ9.U52fpMKuNP46OfhQipLfc0xXB-weXrtT86KTxk8Fl_U\nBloomberg:\n\nA profile of Gojek co-founder Nadiem Makarim, the ex-education minister of Indonesia sentenced to 9 years in prison for power abuses over a Chromebook contract — Nadiem Makarim founded Gojek, one of Southeast Asia's most successful startups. Now he faces nine years behind bars.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p12#a261207p12",
+      "istochnik": "Techmeme",
+      "zagolovok": "Japanese news aggregation app SmartNews and its backers raised ~$70.3M in a Tokyo IPO, valuing the company at ~$270M; it was valued at $2B after a 2021 raise (Yasutaka Tamura/Bloomberg)",
+      "url": "https://www.techmeme.com/261207/p12#a261207p12",
+      "data": "2026-12-07T07:40:00Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-07/smartnews-ipo-raises-70-million-in-tokyo-with-80-valuation-cut\nYasutaka Tamura / Bloomberg:\n\nJapanese news aggregation app SmartNews and its backers raised ~$70.3M in a Tokyo IPO, valuing the company at ~$270M; it was valued at $2B after a 2021 raise — SmartNews Inc. and its backers raised ¥11.3 billion ($70.3 million) in an initial public offering after the company's valuation cratered 80% …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p11#a261207p11",
+      "istochnik": "Techmeme",
+      "zagolovok": "Dario Amodei defends Anthropic's AI regulation push, rejecting claims it settled for a \"watered-down law\" in SB 53, arguing it \"tried to get the strongest bill\" (Dario Amodei/@darioamodei)",
+      "url": "https://www.techmeme.com/261207/p11#a261207p11",
+      "data": "2026-12-07T07:30:00Z",
+      "tekst": "Статья: https://x.com/darioamodei\nDario Amodei / @darioamodei:\n\nDario Amodei defends Anthropic's AI regulation push, rejecting claims it settled for a “watered-down law” in SB 53, arguing it “tried to get the strongest bill” — I appreciate your efforts (and those of your colleagues) to put strong guardrails on AI, but it is worth stating that I strongly disagree with what you say here. Certainly it is not correct about what Anthropic will do in the future: we will support the five elements I outlined...",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p10#a261207p10",
+      "istochnik": "Techmeme",
+      "zagolovok": "Indeed: US senior-level job listings are up 18% YoY, while entry-level postings dip slightly, as employers value experienced workers who can oversee AI systems (Wall Street Journal)",
+      "url": "https://www.techmeme.com/261207/p10#a261207p10",
+      "data": "2026-12-07T07:25:14Z",
+      "tekst": "Статья: https://www.wsj.com/lifestyle/careers/veteran-workers-are-the-winners-in-americas-ai-economy-5c961698?st=4j37cH&reflink=desktopwebshare_permalink\nWall Street Journal:\n\nIndeed: US senior-level job listings are up 18% YoY, while entry-level postings dip slightly, as employers value experienced workers who can oversee AI systems — Postings for senior roles are up 18% over the past year, helping a cooling U.S. labor market and creating a divide between seasoned and new graduates",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://x.com/sama/status/2129644484980085159",
+      "istochnik": "X",
+      "zagolovok": "If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligi",
+      "url": "https://x.com/sama/status/2129644484980085159",
+      "data": "2026-12-06T18:29:46Z",
+      "tekst": "@sama: If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "sama"
+    },
+    {
+      "id": "https://x.com/gdb/status/2129711927203098814",
+      "istochnik": "X",
+      "zagolovok": "Astra for embeddings Цитирует @jxmnop: I asked GPT 6.2 Astra to write raw embeddings from scratch. It hand-wrote vectors",
+      "url": "https://x.com/gdb/status/2129711927203098814",
+      "data": "2026-12-06T22:57:46Z",
+      "tekst": "@gdb: Astra for embeddings\n\nЦитирует @jxmnop: I asked GPT 6.2 Astra to write raw embeddings from scratch.\n\nIt hand-wrote vectors that outperformed prior state-of-the-art embedding models (including my own!).\n\nAstra read each set of documents and fiddled with the vectors until it was satisfied. This beats training an embedding model from scratch, like my CDE in the table below.\n\ncrazy times we live in",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2129655829179904381",
+      "istochnik": "X",
+      "zagolovok": "dot can save you more money than the subscription price Цитирует @sama: If you get a plus subscription, and ask your dot",
+      "url": "https://x.com/gdb/status/2129655829179904381",
+      "data": "2026-12-06T19:14:51Z",
+      "tekst": "@gdb: dot can save you more money than the subscription price\n\nЦитирует @sama: If you get a plus subscription, and ask your dot to find ways to save you money (cancel unused subscriptions, find eligible refunds, negotiate lower rates, etc) I think you will have a good chance of saving more money than the cost of ChatGPT!",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/swyx/status/2129719320594812968",
+      "istochnik": "X",
+      "zagolovok": "🆕 The Case for AI Systems Engineering https://latent.space/p/aisys/ \"Software is solved\" \"Taste is the bottleneck\" \"Ambi",
+      "url": "https://x.com/swyx/status/2129719320594812968",
+      "data": "2026-12-06T23:27:08Z",
+      "tekst": "@swyx: 🆕 The Case for AI Systems Engineering\n\nhttps://latent.space/p/aisys/\n\n\"Software is solved\"\n\"Taste is the bottleneck\"\n\"Ambition is the bottleneck\"\n\"Try my skill, it changes everything\"\n\"Introducing NewModel, our most powerful model yet\"\n\nCool... but fundamentally unserious!\n\nAI Engineering needs a systems approach, the way ML Engineering has built up a lot of real credibility over time. \n\nnew talk livestreaming now at @aiDotEngineer Sydney! https://www.youtube.com/watch?v=foA3Iio0Uzs\n\nthanks for having me!\n\nЦитирует @adlinzainal: packed house for @swyx’s keynote at @aiDotEngineer sydney! 🇦🇺🐨",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/swyx/status/2129546502762860847",
+      "istochnik": "X",
+      "zagolovok": "￼ aussie mcdonalds wifi does not disappoint",
+      "url": "https://x.com/swyx/status/2129546502762860847",
+      "data": "2026-12-06T12:00:25Z",
+      "tekst": "@swyx: ￼\naussie mcdonalds wifi does not disappoint",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129849096051601865",
+      "istochnik": "X",
+      "zagolovok": "META 🔥: Muse AI agent is now available in EU, including its mobile apps for iOS and Android! If you are new to Muse, use",
+      "url": "https://x.com/testingcatalog/status/2129849096051601865",
+      "data": "2026-12-07T08:02:49Z",
+      "tekst": "@testingcatalog: META 🔥: Muse AI agent is now available in EU, including its mobile apps for iOS and Android! \n\nIf you are new to Muse, use this invite code to get 1 billion Muse tokens extra.\n\nTesting time! 👀\n\nЦитирует @oncescuradu: 💠 Meta just launched Muse in the European Union. \n\n🇷🇴 Posting from Romania.\n\n@mark_k @btibor91 @testingcatalog",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129736411863519309",
+      "istochnik": "X",
+      "zagolovok": "OPENAI 🔥: GPT 6.2 Astra on Codex is reportedly routing to an upgraded version of the Astra model (Astra Next, potentiall",
+      "url": "https://x.com/testingcatalog/status/2129736411863519309",
+      "data": "2026-12-07T00:35:03Z",
+      "tekst": "@testingcatalog: OPENAI 🔥: GPT 6.2 Astra on Codex is reportedly routing to an upgraded version of the Astra model (Astra Next, potentially GPT 6.3 Astra) for some testers.\n\nAccording to initial tests, this new model is significantly faster and more token-efficient. \n\nSoon? 👀 https://x.com/legit_api/status/2129699680875610463/video/1",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129732501686092253",
+      "istochnik": "X",
+      "zagolovok": "All 200 PixelBot avatars (Google's upcoming AI agents for Antigravity). Each has its own name, avatar, and background tr",
+      "url": "https://x.com/testingcatalog/status/2129732501686092253",
+      "data": "2026-12-07T00:19:31Z",
+      "tekst": "@testingcatalog: All 200 PixelBot avatars (Google's upcoming AI agents for Antigravity). \n\nEach has its own name, avatar, and background trait (either Ember, Ice, or Aurora). \n\nScreenshot to pick yours 👀\n\nЦитирует @testingcatalog: GOOGLE 🔥: PixelBots with custom animated avatars have been added to the latest Antigravity build. \n\n> The current build includes 200 PixelBot design variants, plus sidebar implementation logic, status animations, labels, and other details. \n\n> Earlier, Antigravity also got agent creation logic, letting users configure the agent's avatar, name, and goal. \n\n> It is still unclear whether \"PixelBots\" will remain the production name for Antigravity agents, but it seems like this solution may aim to compete with Dots, Grok Bot, and similar agents. \n\nMogg 👀",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129720512225927178",
+      "istochnik": "X",
+      "zagolovok": "GOOGLE 🔥: PixelBots with custom animated avatars have been added to the latest Antigravity build. > The current build in",
+      "url": "https://x.com/testingcatalog/status/2129720512225927178",
+      "data": "2026-12-06T23:31:53Z",
+      "tekst": "@testingcatalog: GOOGLE 🔥: PixelBots with custom animated avatars have been added to the latest Antigravity build. \n\n> The current build includes 200 PixelBot design variants, plus sidebar implementation logic, status animations, labels, and other details. \n\n> Earlier, Antigravity also got agent creation logic, letting users configure the agent's avatar, name, and goal. \n\n> It is still unclear whether \"PixelBots\" will remain the production name for Antigravity agents, but it seems like this solution may aim to compete with Dots, Grok Bot, and similar agents. \n\nMogg 👀\n\nЦитирует @auricxofficial: 👀PixelBot",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129570244771393983",
+      "istochnik": "X",
+      "zagolovok": "ICYMI 👀: Grok Bot uses Grok Build agents to execute development tasks automatically if you have migrated to a new subscr",
+      "url": "https://x.com/testingcatalog/status/2129570244771393983",
+      "data": "2026-12-06T13:34:46Z",
+      "tekst": "@testingcatalog: ICYMI 👀: Grok Bot uses Grok Build agents to execute development tasks automatically if you have migrated to a new subscription plan. \n\nI did the migration only now cuz I also needed a quota reset. This is quite impressive!\n\nWondering if it was one of the things that helps saving usage quota. \n\nWaiting for Grok 4.8 now on December 9!",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/btibor91/status/2129604262766522855",
+      "istochnik": "X",
+      "zagolovok": "OpenAI and Anthropic this week: GPT-6.2 Cyber, pacing the frontier, dots, redesigned projects, Apple Watch (Week 49, 202",
+      "url": "https://x.com/btibor91/status/2129604262766522855",
+      "data": "2026-12-06T15:49:57Z",
+      "tekst": "@btibor91: OpenAI and Anthropic this week: GPT-6.2 Cyber, pacing the frontier, dots, redesigned projects, Apple Watch (Week 49, 2026)\n\nOpenAI announced GPT-6.2 Cyber with early access coming to eligible customers through the API, Codex and Amazon Bedrock, plus up to $25 million in AWS credits for cyber defense\n\nOpenAI also proposed evolving limits on how capable superintelligence becomes relative to people, and said it paused training of its most capable models in September for safety and security work\n\nDots are now included in ChatGPT Plus, Pro, Business and Enterprise plans worldwide, with an updated mobile experience and 1Password sign-in\n\nIn the US, ChatGPT is getting live event search, movie showtimes and digital gift cards, and Tax Checkup is rolling out to eligible Free, Go, Plus and Pro users\n\nDario Amodei published \"We Must Pace the Frontier, Part 2\" with five principles for AI legislation, and said Anthropic delayed pretraining of its next model by at least six weeks\n\nAnthropic released four theoretical papers on lattice cryptography, with results found using unreleased Claude models and no practical consequences for today's security systems\n\nAnthropic's Frontier Red Team found and helped fix an 18-year-old remote code execution flaw in EDK II server firmware using an unreleased research model\n\nThe redesigned Claude projects entered beta on Team and Enterprise plans, and Claude is now on Apple Watch on all plans\n\nClaude Managed Agents arrived on Amazon Bedrock in public preview, and the Claude Code desktop app can now draft your CLAUDE . md\n\nAn Anthropic study of about 2,000 Claude users found wellbeing is linked to how intentionally people use AI, not how much, and more\n\nЦитирует @btibor91: https://x.com/i/article/2129594949456797696",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "btibor91"
+    },
+    {
+      "id": "https://x.com/btibor91/status/2129598924323164603",
+      "istochnik": "X",
+      "zagolovok": "https://x.com/i/article/2129594949456797696",
+      "url": "https://x.com/btibor91/status/2129598924323164603",
+      "data": "2026-12-06T15:28:44Z",
+      "tekst": "@btibor91: https://x.com/i/article/2129594949456797696",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "btibor91"
+    },
+    {
+      "id": "https://x.com/simonw/status/2129697003789779187",
+      "istochnik": "X",
+      "zagolovok": "Here's my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTML-JS apps inside Dat",
+      "url": "https://x.com/simonw/status/2129697003789779187",
+      "data": "2026-12-06T21:58:28Z",
+      "tekst": "@simonw: Here's my video demo of Datasette Apps - think Claude Artifacts for Datasette, it lets you build HTML-JS apps inside Datasette that can run queries against your data\nhttps://www.youtube.com/watch?v=nOL3aDkAjZg",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "simonw"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "cursor_ai"
+    ]
+  }
+}
