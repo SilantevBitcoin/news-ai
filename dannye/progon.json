@@ -1,0 +1,712 @@
+{
+  "nachalo_progona": "2026-12-08T18:07:52Z",
+  "nachalo_perioda": "2026-12-08T09:13:43Z",
+  "nachalo_okna": "2026-12-07T18:07:52Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "istochnik": "claude.dev",
+      "zagolovok": "Unhobbling agent harnesses",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "data": "2026-12-08T12:00:00Z",
+      "tekst": "Common anti-patterns to avoid.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://code.claude.com/docs/en/changelog#2-1-339",
+      "istochnik": "Claude Code",
+      "zagolovok": "2.1.339",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-339",
+      "data": "2026-12-07T21:28:23Z",
+      "tekst": "- Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry\n- Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy\n- Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to turn the dialog off (anthropics/claude-code#113656)\n- Added Remote Control, /background and /fork to Code Mode\n- Added View live output to running commands in Remote Control sessions\n- Added a warning that auto mode's built-in safety check is ending, in sessions that connect to Anthropic directly or through a gateway and don't get the server-side check that replaces it\n- Added a warning about what will change for hooks that edit tool input after auto mode's built-in safety check ends, for sessions that connect to Anthropic directly or through a gateway\n- Mods: Added messages, tools and a from option to $.model.complete and $.model.stream; from continues a conversation from its cached prefix\n- Self-hosted runner: Added a startup warning when the host config can't be copied; fix the cause before you next update\n- [VSCode] Added suggested tasks in the new look: Claude can suggest a follow-up, and one click starts it in a new session\n- [VSCode] Added Find to the chat in the new look, with Ctrl+F (Cmd+F on macOS)\n- [VSCode] Added a way for Claude to rename its session in the new look, when you ask or when the topic has clearly changed\n- [VSCode] Added forms to the new look for answering MCP servers that ask for your input\n- [VSCode] Added commands to the new look that switch to the next or previous session, and go to your next or previous prompt\n- [Claude Code on the web] Added Copy session ID to the session menu for cloud and Remote Control sessions\n- [Remote Control] Added a folder picker for new sessions at claude.ai/code, to start in a subfolder of the one claude remote-control runs in (requires Claude Code v2.1.334 or later)\n- Reverted the 2.1.337 fix for repeated refused requests in cloud sessions at a usage limit, because it could make Claude start again after you pressed Stop\n- Changed the binaries for every platform to be compiled ahead of time; they ignore BUN_INSPECT and most BUN_OPTIONS flags, and on Linux and macOS need a stack limit of at least 540 KB\n- Linux: Changed what Claude Code needs to start: it may fail to start with vm.overcommit_memory=2, at some ulimit -d values under 7 GB, or as x64 under Rosetta with its cache on\n- Changed permission prompts and questions to wait while you have an unsent message: send, clear or stash it (Ctrl+S) to answer\n- Changed Remote Control to ask in the terminal before it turns on by default; admins can still turn it on with remoteControlAtStartup in MDM or managed-settings.json\n- Changed how disableRemoteControl is read: to get Remote Control back where it's now off, remove disableRemoteControl: true from your settings files\n- Cha",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#centralized-management",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 8, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#centralized-management",
+      "data": "2026-12-08T00:00:00Z",
+      "tekst": "- Centralized Management is out of beta. Once your parent organization is enrolled and includes a Claude Enterprise organization, you can create Admin API keys at admin.claude.com that work across all its organizations. New Admin API keys from claude.ai and the Claude Console cover one organization. Existing keys keep their access. See Keys under Centralized Management.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#compliance-organization-activity-copies",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 8, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#compliance-organization-activity-copies",
+      "data": "2026-12-08T00:00:00Z",
+      "tekst": "- Compliance API keys restricted to one organization can read more of the Activity Feed. They return sign-ins, sign-outs, and changes to the parent organization’s security settings. The change reaches parent organizations gradually. Keys for the parent organization return the same activities as before. A page can hold fewer than limit activities, so keep paging until has_more is false. See Activities copied to each organization.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#managed-agents-workload-authorization-grants",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 8, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#managed-agents-workload-authorization-grants",
+      "data": "2026-12-08T00:00:00Z",
+      "tekst": "- We’ve launched workload authorization grants in beta for Claude Managed Agents on the Claude API, as part of agent identity. An agent can call an OAuth-protected MCP server as itself, with no secret for you to store. To use them, request access.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://claude.com/resources/articles/workload-authorization-grant",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Workload Authorization Grant: an open standard for secure agent access",
+      "url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "data": "2026-12-08T00:00:00Z",
+      "tekst": "",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Bringing QuickBooks Financial Platform into Claude",
+      "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+      "data": "2026-12-08T00:00:00Z",
+      "tekst": "Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "istochnik": "Блог Claude",
+      "zagolovok": "How Anthropic's engineers turn ideas into AI agents",
+      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "data": "2026-12-07T00:00:00Z",
+      "tekst": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.openai.com/api/docs/changelog#2026-12-06 Update: Released OpenAI Java SDK 5.0 with improved extensibility, updated runtime dependencies, a standalone Responses API package, and removal of retired APIs.",
+      "istochnik": "OpenAI API",
+      "zagolovok": "Update: Released OpenAI Java SDK 5.0 with improved extensibility, updated runtime dependencies, a standalone Responses API package, and removal of retired APIs.",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "data": "2026-12-06T00:00:00Z",
+      "tekst": "Released OpenAI Java SDK 5.0 with improved extensibility, updated runtime dependencies, a standalone Responses API package, and removal of retired APIs.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "istochnik": "AINews",
+      "zagolovok": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+      "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+      "data": "2026-12-08T04:26:52Z",
+      "tekst": "The largest AI conference in the world is in full swing in Sydney, with 30,709 main-track submissions, up 42% from last year.\n\nOn our best-papers episode with alphaXiv, we asked everyone for the one paper they’d send a friend from this year’s reading. Five people, four picks.\n\nRehaan Ahmad picked Finetuning with Sampling. The authors adapt expert examples to look more like what the model would produce, then use those examples for supervised fine-tuning.\n\nLino Le Van picked LeJEPA. It learns representations by predicting one view of an input from another in embedding space and gives those embeddings a simple Gaussian target distribution.\n\nDaniel Kim and I both picked Recursive Language Models. Give the model a REPL and it can write code to inspect a long input and call itself on smaller pieces.\n\nVibhu Sapra picked Xiaomi’s MiMo-V2.6 for the chance to see the training curves from a large reinforcement learning run.\n\nThe episode notes collect the papers by topic. If you’re in Sydney, alphaXiv’s conference index is handy for finding posters.\n\nAs for the rest of the NeurIPS papers, Han Xiao’s photo from the ICC’s Vista Point gives you a sense of the scale of poster sessions.\n\nView post on X ↗\n\nOur read from AIE and NeurIPS Sydney is that the research conversation has swung back toward how models are built and trained. Diffusion architectures, pretraining and midtraining, and interpretability kept coming up. So did continual learning, looped transformers, recursive agents, and the Platonic Representation Hypothesis.\n\nView post on X ↗\n\nWhile there is lots of pretrain/midtrain discussions, there are plenty of quant trading and post-training and RL-environment vendors.\n\nNemotron-Cascade picked up a Best Paper award for staging RL one domain at a time. The Sejnowski–Hinton Prize went to the 2017 elastic weight consolidation paper, a way to learn a new task while retaining what a network learned before.\n\nAI News for 12/6/2026-12/7/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews' website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!\n\nAI Twitter Recap\n\nAI Cryptanalysis Collides with Web PKI, Pacing Proposals and Regulation\n\nLab-confirmed cryptographic weaknesses: According to a Turing Post summary, Anthropic and OpenAI confirmed that unreleased models independently found weaknesses in the mathematical foundations of existing cryptosystems, not just implementation bugs.\n\nScope: Neither lab named the algorithm. Both said NIST's post-quantum standards are unaffected and that there is no immediate public threat.\n\nBrowser response: Chrome and Edge plan to stop trusting ECDSA P-256 CA chains on March 15, 2027, and Windows plans to drop P-256 roots on February 23. No official link to the lab disclosures has been made.\n\nDeployment exposure: P-256 appears in 43% of recently issued certificates. About a quarter of Chrome-trusted TLS certificates chain to aff",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/7/llm/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "data": "2026-12-07T23:57:32Z",
+      "tekst": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)\n\nI've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM.\n\nI demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August.\n\nThe first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well.\n\nThe second is the llm openai endpoint command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to uvx you don't even need to install LLM first. Here's the command I use in the video to have Qwen 4 35B-A3B running locally via llama-server describe a photograph I took of some pelicans:\n\nuvx llm openai endpoint http://localhost:8080/v1 \\\n--model Qwen4-35B-A3B \\\n'describe this photo' -a pelicans.jpg --responses\n\nThe video also includes a demo of a feature I added to datasette-llm today: an interface for managing with models are available within LLM for which purposes.\n\nTags: youtube, ai, datasette, openai, generative-ai, llms, llm, datasette-agent",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "data": "2026-12-07T21:46:56Z",
+      "tekst": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.\n\nThe new models score well on the Hugging Face OpenASR leaderboard. The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here.\n\nI read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it.\n\nAfter some iteration - almost all of it through my phone, previewing the app via Tailscale - I had something that worked really well.\n\nThe code is at simonw/cohere-transcribe-ui. The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once).\n\nThe best feature is the live transcription mode, which displays results directly as you talk.\n\nLive transcription isn't supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds.\n\nHere's a video demo showing that in action. The UI occasionally has to replace a word - \"ocean\" becoming \"oceonography\" for example - when the extended audio clip reveals that the original guess was incorrect.\n\nTags: projects, youtube, ai, generative-ai, llms, cohere, vibe-coding, claude-code, speech-to-text",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.bensbites.com/p/i-dunno-why-i-make-some-things",
+      "istochnik": "Ben's Bites",
+      "zagolovok": "I dunno why I make some things",
+      "url": "https://www.bensbites.com/p/i-dunno-why-i-make-some-things",
+      "data": "2026-12-08T14:02:42Z",
+      "tekst": "I love Christmas. One game I take part in is ‘Whamageddon’. Those not familiar, it’s simple, you have to avoid hearing Last Christmas by Wham before the big day.\n\nWhich is tricky.\n\nP.s. The full interactive version of this post is here.\n\nWhy am I telling you this?\n\nWell I recently followed Jess who’s an ‘internet jester’ - she builds all sorts of fun things. She just built a GTA themed map where you can add ‘missions’ for your other half.\n\nI then thought, what if I built a GTA-style map of where people are getting ‘Whammed’ (or Wham’d)? I found a site that shows who’s playing and where/when they got Whammed.\n\nI like random, weird stuff like this. I build things like this all the time.\n\nTo find more weird stuff, I recently built my own StumbleUpon - which, if you forgot, shows you random websites. Mine takes topics or sites I like and randomly shows ones with a similar vibe. I love it - I’ll release it for others at some point (or just ask AI to make your own one).\n\nWhile stumbling around I came across eelslap.\n\nDrag your mouse over the image and an eel slaps the guy as you move. Fun enough for me to make my own...I asked for a blobfish and AI founders.\n\nWhilst doing that, AI made 3 different textures for the characters - clay, latex, and felt.\n\nSo that led to founder material. Pick a character and material they’re made from.\n\nI don’t know where butter came from...\n\nThen last week my wife decided we’re going to do elf on the shelf this year, which means I’m in charge of their antics. It’s harder to think of than it looks, so I made myself a little app to help.\n\nThese are all ‘toys’, sort of. They serve no purpose except they’re silly. But by doing things like this I follow my curiosity and think about new ideas.\n\nI like to call this procrastination creative exercise.\n\nQuick Bites\n\nTranscribe 2.0 by Cohere - open speech recognition model\n\nMeta released Muse Charm - an Apple watch sized device for your personal agent.\n\nThe two frontiers of intelligence.\n\nA skill to help extract ‘taste’ from anything visual and apply it.\n\nThe slop machine is a great editor - using AI to spot problems in writing.\n\nInteroperable Context - a letter committing to extending standards like shared docs, instructions and skills across agents.\n\nJuice - a model trained to work like a designer (from someone I highly respect)\n\nThe fastest growing companies of 2026\n\nsub?",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://cursor.com/changelog/multiplayer-slack",
+      "istochnik": "Cursor",
+      "zagolovok": "Multiplayer Agents Everywhere you Work",
+      "url": "https://cursor.com/changelog/multiplayer-slack",
+      "data": "2026-12-07T00:00:00Z",
+      "tekst": "Cloud Agents are now built for multiplayer teamwork and steering by default. Mention `@Build` in any Slack or Microsoft Teams channel or thread, or `@cursor` on GitHub PRs, and teammates can jump in, add context, or steer the agent as it works.\n\nAcross shared surfaces like Slack, Microsoft Teams, Linear, GitHub, and Jira, agents run under team-owned service accounts and use each user's auth, attribution, and billing for the work. Personal credentials and resources are not exposed, allowing safe multiplayer steering by default.\n\nFaster, cleaner collaboration\n\nWorking with Grok Build in Slack and other shared surfaces is now purpose-built for multiplayer collaboration.\n\n- **Multiplayer steering:** Teammates can add context or steer a running agent in the thread instead of interrupting it.\n\n- **Instant replies and live progress:** `@Build` confirms what it's working on right away and posts live status updates as it goes.\n\n- **Concise replies and better channel etiquette:** Responses are shorter and easier to parse. Agents only wake on relevant messages.\n\n- **In-thread permissions:** When an agent needs clarification or permission, it asks the right person in the thread for auth or guidance while notifying the channel what it's waiting on. Agents resume when they get an appropriate answer or permissions.\n\nRunning as team-owned service accounts\n\nAgents started on shared surfaces run under a team-owned service account rather than the creator's account, so personal secrets, files, and other resources never attach onto the cloud agent VM. This allows for safe, secure multiplayer steering by default.\n\nNote that Automation and API service accounts still run on their own using the team credentials and MCP connections configured for that service account.\n\nPer-user auth, attribution, and billing\n\nAgents run as the teammate who is steering their work, not the person who initially started the agent. Agents use the steering individual's auth, route approval prompts privately to them, open pull requests and credit commits under their name, and bill usage to them. Teammates can view or steer an agent only if they belong to the same Cursor team and have their own access to its repository.\n\nBehavior changes to keep in mind\n\nCheck that shared follow-ups are turned on under **Team Followups** in Cloud Agents settings, or ask a team admin to enable them.\n\nMultiplayer agents no longer load personal secrets, personal files, or personal skills. Move any workflow that depends on them to team-level or environment-level configuration.\n\nAgents fall back to running under a personal account when launched on a personal self-hosted machine, a personal environment, or in a team that restricts Cloud Agent access to individual users.\n\nGet started\n\nMention `@Build` in a channel or thread to try it out, or review your settings in the Cloud Agents dashboard. Learn more in the Cloud Agents docs, Slack integration docs, and Team Followups settings docs.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "istochnik": "DeepMind",
+      "zagolovok": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "data": "2026-12-08T14:20:38Z",
+      "tekst": "",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "istochnik": "Блог Google",
+      "zagolovok": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "data": "2026-12-08T17:00:00Z",
+      "tekst": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "istochnik": "Блог Google",
+      "zagolovok": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "data": "2026-12-08T17:00:00Z",
+      "tekst": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+      "istochnik": "Блог Google",
+      "zagolovok": "Bringing Nano Banana 3 to Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+      "data": "2026-12-08T17:00:00Z",
+      "tekst": "Today we're bringing Nano Banana 3 into Google Flow alongside a new image editor and dedicated image editing Flow Tools, helping creators and visual designers refine the…",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "istochnik": "Блог Google",
+      "zagolovok": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "data": "2026-12-08T17:00:00Z",
+      "tekst": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Securing machine-to-machine access to Gemini Enterprise agents",
+      "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+      "data": "2026-12-08T00:00:00Z",
+      "tekst": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Direct Google Identity, Direct Workload Identity Federation (WIF), and WIF with Service Account impersonation—allowing developers to restrict programmatic callers without relying on static keys. Practical code samples and verification scripts are available via the companion GitHub repository.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Bringing Health AI to the Edge with MedGemma 2",
+      "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/",
+      "data": "2026-12-08T00:00:00Z",
+      "tekst": "MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 quantization (~4–5 GB active RAM). Developers can quickly prototype using pre-converted .litertlm checkpoints via LiteRT-LM or fine-tune and convert custom weights across mobile, desktop, and web environments. Additionally, a new Biosafety Docs Demo showcases on-device RAG using EmbeddingGemma 2 for verifiable, line-level document citations.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)",
+      "url": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/",
+      "data": "2026-12-08T00:00:00Z",
+      "tekst": "This post explores how to optimize Splash Attention on Ironwood (TPU v7x) using standard JAX primitives and targeted XLA compiler co-design instead of custom low-level kernels. By leveraging declarative layout constraints, user-guided fusions, and multi-buffering, we achieved up to a 1.10x speedup over specialized kernels on benchmark MHA configurations and a 1.15x geomean speedup across 20 attention workloads.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Longitudinal simulations for evaluating AI health agents",
+      "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
+      "data": "2026-12-07T00:00:00Z",
+      "tekst": "This post explores an evaluation framework for personal AI health agents that runs unmodified production code across simulated weeks and months using virtual clocks and stateful simulated users. Developers can leverage code-blind agentic judges guided by product guidelines to audit multi-week agent behavior, catch complex regressions, and link findings directly to saved timeline snapshots.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261208/p35#a261208p35",
+      "istochnik": "Techmeme",
+      "zagolovok": "NSA says it is working with AI labs to fend off foreign intelligence services \"actively targeting\" them, denies reports it asked labs to pause cryptography work (Financial Times)",
+      "url": "https://www.techmeme.com/261208/p35#a261208p35",
+      "data": "2026-12-08T17:55:04Z",
+      "tekst": "Статья: https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df\nFinancial Times:\n\nNSA says it is working with AI labs to fend off foreign intelligence services “actively targeting” them, denies reports it asked labs to pause cryptography work — Statement comes amid growing concerns over cyber security — The US government has said foreign actors are …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261208/p34#a261208p34",
+      "istochnik": "Techmeme",
+      "zagolovok": "Formal, which enforces least-privilege access at the network layer of companies to manage AI agent permissions and more, raised a $35M Series A led by a16z (Julie Bort/TechCrunch)",
+      "url": "https://www.techmeme.com/261208/p34#a261208p34",
+      "data": "2026-12-08T17:35:02Z",
+      "tekst": "Статья: https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/\nJulie Bort / TechCrunch:\n\nFormal, which enforces least-privilege access at the network layer of companies to manage AI agent permissions and more, raised a $35M Series A led by a16z — At age 16, Mokhtar Bacha met Ethereum co-founder Joseph Lubin. By 17, Lubin hired the self-taught French teen developer to work at his blockchain startup ConsenSys.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261208/p33#a261208p33",
+      "istochnik": "Techmeme",
+      "zagolovok": "Google updates the Gemini app with a template gallery and the ability to reuse styles; Nano Banana 3 costs the same via its API as Nano Banana 2.1 (David Gewirtz/ZDNET)",
+      "url": "https://www.techmeme.com/261208/p33#a261208p33",
+      "data": "2026-12-08T17:21:15Z",
+      "tekst": "Статья: https://www.zdnet.com/innovation/google-nano-banana-3-release/\nDavid Gewirtz / ZDNET:\n\nGoogle updates the Gemini app with a template gallery and the ability to reuse styles; Nano Banana 3 costs the same via its API as Nano Banana 2.1 — Nano Banana 3 is a full professional design tool now with a new trick. It can pull apart an image so you can edit it piece by piece.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261208/p32#a261208p32",
+      "istochnik": "Techmeme",
+      "zagolovok": "The UK AISI says Kimi K3.1 Pro matches Claude Mythos 5 on three new cyber ranges, the first time an open-weight model hit this level of offensive capability (AI Security Institute)",
+      "url": "https://www.techmeme.com/261208/p32#a261208p32",
+      "data": "2026-12-08T17:15:02Z",
+      "tekst": "Статья: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges\nAI Security Institute:\n\nThe UK AISI says Kimi K3.1 Pro matches Claude Mythos 5 on three new cyber ranges, the first time an open-weight model hit this level of offensive capability — Kimi K3.1 Pro matches the performance of Claude Mythos 5 on our new cyber ranges - the first open weight model to reach this capability level.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261208/p31#a261208p31",
+      "istochnik": "Techmeme",
+      "zagolovok": "Google launches Nano Banana 3, offering precise object-level editing and enhanced typographic control, with the ability to generate up to four images at once (Google)",
+      "url": "https://www.techmeme.com/261208/p31#a261208p31",
+      "data": "2026-12-08T17:07:32Z",
+      "tekst": "Статья: https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/\nGoogle:\n\nGoogle launches Nano Banana 3, offering precise object-level editing and enhanced typographic control, with the ability to generate up to four images at once — Nano Banana 3 unlocks all new image generation and editing capabilities in Gemini. We also reimagined how you create and edit images, with a new gallery and custom styles.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261208/p30#a261208p30",
+      "istochnik": "Techmeme",
+      "zagolovok": "Ceres, which is building silicon photonic chips that can deliver up to 100x greater energy efficiency than conventional chips for AI inference, raised $65M (Mike Wheatley/SiliconANGLE)",
+      "url": "https://www.techmeme.com/261208/p30#a261208p30",
+      "data": "2026-12-08T16:55:06Z",
+      "tekst": "Статья: https://siliconangle.com/2026/12/08/silicon-photonics-startup-ceres-wants-to-accelerate-ai-inference-to-light-speed-after-raising-65m-in-funding/\nMike Wheatley / SiliconANGLE:\n\nCeres, which is building silicon photonic chips that can deliver up to 100x greater energy efficiency than conventional chips for AI inference, raised $65M — Computing artificial intelligence workloads with light instead of electricity might sound like a pretty far-out concept …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261208/p29#a261208p29",
+      "istochnik": "Techmeme",
+      "zagolovok": "Nothing launches $199 Ear (note) earbuds whose case doubles as a meeting recorder, with 300 free transcription minutes/month and paid tiers at $70 and $150/year (Igor Bonifacic/Engadget)",
+      "url": "https://www.techmeme.com/261208/p29#a261208p29",
+      "data": "2026-12-08T16:45:01Z",
+      "tekst": "Статья: https://www.engadget.com/2339306/nothing-ear-note-earbuds-cost-199-and-come-with-300-monthly-minutes-of-free-transcription/\nIgor Bonifacic / Engadget:\n\nNothing launches $199 Ear (note) earbuds whose case doubles as a meeting recorder, with 300 free transcription minutes/month and paid tiers at $70 and $150/year — Nothing will also offer subscription bundles with additional minutes. — Following one tease after another …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261208/p28#a261208p28",
+      "istochnik": "Techmeme",
+      "zagolovok": "Unsealed indictment: the DOJ adds Chinese CEO Shuwei Shao to a prosecution alleging $2.5B in Nvidia-powered servers were diverted to China on Megaspeed's behalf (Associated Press)",
+      "url": "https://www.techmeme.com/261208/p28#a261208p28",
+      "data": "2026-12-08T16:40:03Z",
+      "tekst": "Статья: https://apnews.com/article/nvidia-megaspeed-justice-department-chips-china-67fe564c3127ff479cc61f6b170ee8e5\nAssociated Press:\n\nUnsealed indictment: the DOJ adds Chinese CEO Shuwei Shao to a prosecution alleging $2.5B in Nvidia-powered servers were diverted to China on Megaspeed's behalf — A Chinese electronics executive working on behalf of Megaspeed conspired with other businessmen to divert computer servers …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261208/p27#a261208p27",
+      "istochnik": "Techmeme",
+      "zagolovok": "Meta launches Muse Ember 1.1, saying it is smarter across agents, coding, and multimodal work, at $0.07/1M input and $0.35/1M output tokens, 30% below Ember 1.0 (Meta AI Research)",
+      "url": "https://www.techmeme.com/261208/p27#a261208p27",
+      "data": "2026-12-08T16:21:14Z",
+      "tekst": "Статья: https://research.meta.ai/blog/muse-ember-1-1\nMeta AI Research:\n\nMeta launches Muse Ember 1.1, saying it is smarter across agents, coding, and multimodal work, at $0.07/1M input and $0.35/1M output tokens, 30% below Ember 1.0 — Before release, we evaluated Muse Ember 1.1 under our Meta Superintelligence Scaling Framework, the same framework we apply …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261208/p26#a261208p26",
+      "istochnik": "Techmeme",
+      "zagolovok": "Israel-based Lynxight, which uses AI to help pool operators improve swimmer safety and manage their facilities, raised $15M, bringing its total funding to ~$40M (Meir Orbach/CTech)",
+      "url": "https://www.techmeme.com/261208/p26#a261208p26",
+      "data": "2026-12-08T16:00:54Z",
+      "tekst": "Статья: https://www.calcalistech.com/ctechnews/article/r1x50drgql\nMeir Orbach / CTech:\n\nIsrael-based Lynxight, which uses AI to help pool operators improve swimmer safety and manage their facilities, raised $15M, bringing its total funding to ~$40M — The Israeli company uses computer vision and artificial intelligence to identify swimmers at risk and alert pool operators in real time.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261208/p25#a261208p25",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: Blackstone and Coatue passed on investing in Lambda's pre-IPO round, which the WSJ reported in October they would lead at a $14.5B pre-money valuation (Dakin Campbell/The Information)",
+      "url": "https://www.techmeme.com/261208/p25#a261208p25",
+      "data": "2026-12-08T15:40:02Z",
+      "tekst": "Статья: https://www.theinformation.com/articles/blackstone-coatue-passed-lambda-investment-highlighting-wider-neocloud-woes\nDakin Campbell / The Information:\n\nSources: Blackstone and Coatue passed on investing in Lambda's pre-IPO round, which the WSJ reported in October they would lead at a $14.5B pre-money valuation — For neoclouds that provide computing capacity to big AI companies, major cloud providers and startups, the last few months have been a tough time to raise money.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261208/p24#a261208p24",
+      "istochnik": "Techmeme",
+      "zagolovok": "Epana, which uses AI and proprietary data to search for \"durable remissions\" for autoimmune and inflammatory conditions, raised a $118M Series A (Brian Gormley/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261208/p24#a261208p24",
+      "data": "2026-12-08T15:15:01Z",
+      "tekst": "Статья: https://www.wsj.com/pro/venture-capital/ai-biotech-gets-118-million-aiming-to-arrest-autoimmune-diseases-08e62da4\nBrian Gormley / Wall Street Journal:\n\nEpana, which uses AI and proprietary data to search for “durable remissions” for autoimmune and inflammatory conditions, raised a $118M Series A — With its Series A, Epana hopes to find treatments for a range of autoimmune diseases in a way that leaves healthy immune cells alone",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261208/p23#a261208p23",
+      "istochnik": "Techmeme",
+      "zagolovok": "US officials: current and former Megaspeed executives, not just Alice Huang, maintained contact with China's MSS, and some may have been working as its assets (New York Times)",
+      "url": "https://www.techmeme.com/261208/p23#a261208p23",
+      "data": "2026-12-08T15:06:06Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html?unlocked_article_code=1.WVE.zu88.KfFj0ktxvlkT&smid=url-share\nNew York Times:\n\nUS officials: current and former Megaspeed executives, not just Alice Huang, maintained contact with China's MSS, and some may have been working as its assets — U.S. intelligence shows multiple people at Megaspeed, not just Alice Huang, were in contact with China's Ministry of State Security …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261208/p22#a261208p22",
+      "istochnik": "Techmeme",
+      "zagolovok": "Inco AI, which runs customers' AI workloads on its servers and optimizes them as a service, claiming that it processes 4T tokens per day, raised a $45M seed (Ram Iyer/TechCrunch)",
+      "url": "https://www.techmeme.com/261208/p22#a261208p22",
+      "data": "2026-12-08T14:51:00Z",
+      "tekst": "Статья: https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/\nRam Iyer / TechCrunch:\n\nInco AI, which runs customers' AI workloads on its servers and optimizes them as a service, claiming that it processes 4T tokens per day, raised a $45M seed — Optimization is often likened to a rabbit hole for good reason: there's a wide variety of levers to push and pull to make any given system run faster and cheaper.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261208/p21#a261208p21",
+      "istochnik": "Techmeme",
+      "zagolovok": "Amazon expands same-day fresh grocery delivery to 3,000+ US cities and towns, with one- and three-hour windows in select areas, to better compete with Walmart (Connor Hart/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261208/p21#a261208p21",
+      "data": "2026-12-08T14:45:01Z",
+      "tekst": "Статья: https://www.wsj.com/business/retail/amazon-expands-same-day-delivery-to-more-than-3-000-u-s-cities-ae54e317?st=6kG14s&reflink=desktopwebshare_permalink\nConnor Hart / Wall Street Journal:\n\nAmazon expands same-day fresh grocery delivery to 3,000+ US cities and towns, with one- and three-hour windows in select areas, to better compete with Walmart — Retailer looks to better compete with rival Walmart — Amazon continues to invest in its grocery business …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://x.com/claudeai/status/2130290328305565878",
+      "istochnik": "X",
+      "zagolovok": "With QuickBooks in Claude, you can now categorize your business's transactions, reconcile your accounts, and manage your",
+      "url": "https://x.com/claudeai/status/2130290328305565878",
+      "data": "2026-12-08T13:16:07Z",
+      "tekst": "@claudeai: With QuickBooks in Claude, you can now categorize your business's transactions, reconcile your accounts, and manage your bills. You review and approve changes before they're saved.\n\nAvailable on all Claude plans in the US.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "claudeai"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2130209164953841732",
+      "istochnik": "X",
+      "zagolovok": "Someone said \"big\" on slack, and I agree",
+      "url": "https://x.com/thsottiaux/status/2130209164953841732",
+      "data": "2026-12-08T07:53:36Z",
+      "tekst": "@thsottiaux: Someone said \"big\" on slack, and I agree",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/kevinweil/status/2130169929974632781",
+      "istochnik": "X",
+      "zagolovok": "This is such a cool idea Цитирует @lexifinadotcom: We formalised US federal law in Lean. 302,443 sections of the Constit",
+      "url": "https://x.com/kevinweil/status/2130169929974632781",
+      "data": "2026-12-08T05:17:42Z",
+      "tekst": "@kevinweil: This is such a cool idea\n\nЦитирует @lexifinadotcom: We formalised US federal law in Lean.\n\n302,443 sections of the Constitution, the US Code and the Code of Federal Regulations. 1.2 million cross-references and 2.2 million rules were used to identify logical errors, each traced to the law that introduced it.\n\nWe also demonstrated how a bill could be linted before Congress, to catch similar errors before they become law. Full writeup below.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "kevinweil"
+    },
+    {
+      "id": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+      "istochnik": "X",
+      "zagolovok": "Nano Banana 3 is here. 🍌 Our most precise image model yet is built for step-by-step editing - letting you isolate object",
+      "url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+      "data": "2026-12-08T17:02:42Z",
+      "tekst": "@GoogleDeepMind: Nano Banana 3 is here. 🍌\n\nOur most precise image model yet is built for step-by-step editing - letting you isolate objects, split scenes into layers, and create transparent backgrounds.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "GoogleDeepMind"
+    },
+    {
+      "id": "https://x.com/OfficialLoganK/status/2130348107565293715",
+      "istochnik": "X",
+      "zagolovok": "Introducing Nano Banana 3 🍌, our new frontier image model featuring: - editable layers (via SVG) - transparent backgroun",
+      "url": "https://x.com/OfficialLoganK/status/2130348107565293715",
+      "data": "2026-12-08T17:05:43Z",
+      "tekst": "@OfficialLoganK: Introducing Nano Banana 3 🍌, our new frontier image model featuring:\n\n- editable layers (via SVG)\n- transparent background support\n- multi-turn edit consistency\n- color and font control\n- adaptive scene effects\n\nAnd so much more! Nano Banana is back : )",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "OfficialLoganK"
+    },
+    {
+      "id": "https://x.com/OfficialLoganK/status/2130088951138427261",
+      "istochnik": "X",
+      "zagolovok": "",
+      "url": "https://x.com/OfficialLoganK/status/2130088951138427261",
+      "data": "2026-12-07T23:55:55Z",
+      "tekst": "@OfficialLoganK: ",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OfficialLoganK"
+    },
+    {
+      "id": "https://x.com/MistralAI/status/2130349267562946579",
+      "istochnik": "X",
+      "zagolovok": "All you need for Christmas is Mistral Apps. Hosting, auth, a database and no API keys hiding in your app. @megaconfidenc",
+      "url": "https://x.com/MistralAI/status/2130349267562946579",
+      "data": "2026-12-08T17:10:20Z",
+      "tekst": "@MistralAI: All you need for Christmas is Mistral Apps.\nHosting, auth, a database and no API keys hiding in your app.\n\n@megaconfidence walks you through it: https://www.youtube.com/watch?v=VymKH26-_8g",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "MistralAI"
+    },
+    {
+      "id": "https://x.com/AIatMeta/status/2130332900449001661",
+      "istochnik": "X",
+      "zagolovok": "Today we're releasing Muse Ember 1.1, an update to our smallest, most efficient model. Muse Ember 1.1 pushes the intelli",
+      "url": "https://x.com/AIatMeta/status/2130332900449001661",
+      "data": "2026-12-08T16:05:17Z",
+      "tekst": "@AIatMeta: Today we're releasing Muse Ember 1.1, an update to our smallest, most efficient model.\n\nMuse Ember 1.1 pushes the intelligence-efficiency frontier even further, delivering stronger performance across agents, coding, and multimodal evaluations at roughly half the cost per task compared to Muse Ember 1.0. It works especially well as a subagent, with a larger model like Muse Wonder handling planning while Muse Ember takes on repeated tasks.\n\nFree through December 15. Muse Ember 1.1 is available today on Muse Code and the Meta Model API as muse-ember-1.1. After a week, it’s priced at $0.07 per million input tokens and $0.35 per million output tokens, 30% below Muse Ember 1.0, with no premium for long prompts.\n\nLearn more on our research blog: https://go.meta.me/ember",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "AIatMeta"
+    },
+    {
+      "id": "https://x.com/simonw/status/2130114071387369931",
+      "istochnik": "X",
+      "zagolovok": "I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-comp",
+      "url": "https://x.com/simonw/status/2130114071387369931",
+      "data": "2026-12-08T01:35:44Z",
+      "tekst": "@simonw: I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint support and deeper integration with Datasette https://www.youtube.com/watch?v=Sseapp4W3yk",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "simonw"
+    },
+    {
+      "id": "https://x.com/simonw/status/2130056958887780487",
+      "istochnik": "X",
+      "zagolovok": "Two new open weight text-to-speech models - I ran both of them on my Mac and had Claude knock up a UI that includes a li",
+      "url": "https://x.com/simonw/status/2130056958887780487",
+      "data": "2026-12-07T21:48:48Z",
+      "tekst": "@simonw: Two new open weight text-to-speech models - I ran both of them on my Mac and had Claude knock up a UI that includes a live transcription mode, details here: https://simonwillison.net/2026/Dec/7/transcribe-2/\n\nЦитирует @cohere: Introducing Transcribe 2.0.\n\nThe world’s best open speech recognition model, giving a new meaning to state-of-the-art. Now also available in Nano size.\n\nReleased under Apache 2.0",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "simonw"
+    },
+    {
+      "id": "https://x.com/simonw/status/2130008832923570687",
+      "istochnik": "X",
+      "zagolovok": "The copyright refusals are such a pain. Claude often refuses to quote text back to me when I ask it for direct quotes to",
+      "url": "https://x.com/simonw/status/2130008832923570687",
+      "data": "2026-12-07T18:37:34Z",
+      "tekst": "@simonw: The copyright refusals are such a pain. Claude often refuses to quote text back to me when I ask it for direct quotes to support claims it is making about the document!\n\nDirect quotes are the best defense against hallucination\n\nЦитирует @GergelyOrosz: Wanted to read a 1989 scanned PDF which is hard to do. So asked AI to transcribe it.\n\nClaude refused on the basis of copyright violation.\n\nI mean WTH - why does my tool talk back? And next, will it file a report that I’m trying to read a PDF?\n\nI am souring on Claude big time",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "simonw"
+    },
+    {
+      "id": "https://x.com/swyx/status/2130021565748429019",
+      "istochnik": "X",
+      "zagolovok": "personal field notes from aie + neurips sydney 2026 0. 42% more submissions than neurips 2025. insane. somehow they mana",
+      "url": "https://x.com/swyx/status/2130021565748429019",
+      "data": "2026-12-07T19:28:09Z",
+      "tekst": "@swyx: personal field notes from aie + neurips sydney 2026\n\n0. 42% more submissions than neurips 2025. insane. somehow they managed to scale reviewers\n1.  between 20-30% of papers flagged as P(AI)>90% by @pangram\n2. huge move from RL papers back to fundamentals : architectures (esp diffusion), pretraining/midtraining/SFT, interpretability\n3. other trending topics: continual learning, looped transformers and recursive LMs/agents, world models\n4. DeepSeek complete dominance: Dspark/Dflash/DeepInfer\n5. @NVIDIA research doing remarkably well: best paper for nemo cascade, gated deltanet\n6.  DOWN: GNNs/Tabular, benchmarks/datasets (renamed to evals, buuuuut subjectively this year was least exciting benchmark year in recent memory - as per our @ArtificialAnlys v5 pod benchmarks are moving from public to private now, so no papers)\n7.  paper awards/recognition system is as broken as ever\n8. new Sejnowski-Hinton Prize nice win for @RaiaHadsell EWC!\n9. cruise party meta is now overplayed since @jordanschneider @natolambert @dylan522p and @FanaHOVA crushed it at last year's goat boat\n\ntopics everyone is asking everyone else:\n- \"does {lab} have RSI\" - stupid question but it gets asked\n- \"is NVIDIA still cooked\" - workload portability/altsilicon real story\n- semis: w/ end of dennard, packaging is next frontier\n- security: how long until bitcoin falls? RSA?\n- llm infra: fixed point in time web search is finally productizing beyond the labs. @ricmac working on a cool piece here for @latentspacepod\n- \"whats next for agents\" - to me very clear: bots and engines. listen to our recent @mattyp @poteto pod\n- nextgen gemini, oai, and ant models. most excitement for gemini, neon was enormous cultural victory. meta/spacexsi/mistral/thinky still not really in the conversation here yet\n- AI systems thinking - see my keynote on AIE Sydney\n\nЦитирует @latentspacepod: 🆕 NeurIPS 2026 Preview: @askalphaxiv’s Top 100 Papers of 2026!\n\nWe asked everyone on the pod to pick ONE paper of the year. Five people, four answers, and one paper that got picked twice.\n\nWatch the full episode → https://youtu.be/w-qJVSKI0zk\n\nOur picks for @NeurIPSConf week:\n\n• Rehaan Ahmad (@rehaanahmad171) — Finetuning with Sampling. How far can you push supervised finetuning just by changing how you sample?\n• Lino Le Van — LeJEPA. What should a good learned representation look like?\n• Daniel Kim (@sox8502) AND @swyx — Recursive Language Models. Give the model a REPL and let it write code to inspect its own context.\n• @vibhusapra — Xiaomi MiMo-V2.6. A rare look at the training curves from a large RL run.\n\nThe alphaXiv team started with what people actually read this year, then asked researchers which papers the rankings missed.\n\nAlso on the pod:\n\n• Hawkeye and the race to automate GPU kernel engineering\n• DFlash and DSpark: using diffusion to speed up autoregressive decoding\n• How many times should you loop a transformer?\n• Did DeepSeek-V4.1-Flash deserve to be called DeepSeek V5?\n• The dead salmon problem in ",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/swyx/status/2130238474905346080",
+      "istochnik": "X",
+      "zagolovok": "guys anthropic is ddosing math the worst part is it is just two dudes and claude mogging the past century of mathematici",
+      "url": "https://x.com/swyx/status/2130238474905346080",
+      "data": "2026-12-08T09:50:04Z",
+      "tekst": "@swyx: guys anthropic is ddosing math\n\nthe worst part is it is just two dudes and claude mogging the past century of mathematicians\n\nЦитирует @__alpoge__: a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude.\n1. abc (over number fields, uniform, optimal to first order, Szpiro, …)\n2. effective Roth (subspace, …)\n3. effective Mordell (Shafarevich, …)\n4. Vojta (Bombieri-Lang, …)\n5. effective Zilber-Pink for all mixed Shimura varieties\n6. a plausible candidate notion of absolute shtuki\n7. a new proof of erh, artin, dedekind (i’ve a line towards rh for motives which i believe has worked for E/\\Q, like with artin i expect automorphy via a particular converse theorem and continuing over the line)\n8. [lots of corollaries further afield, e.g. Skolem decidability etc.]\n\nthe key thing searched for and eventually found was the right definition, at which point everything was ready. in number theory we all felt some such thing must be behind the scenes somewhere, but i think it’s reasonable to say it’s quite sci-fi to actually have in hand. personally it feels like finally being able to meet the integers for the first time. certainly i think next year people will have fun revisiting all definitions and flying through the theory building! (I’ve been careful about contamination e.g. I don’t know the work but with things like 6. and perhaps a number of others I am certain Scholze and collaborators were there first!)\n\nthe first hard-fought proof of grh i expect to teach us lots, but i think this one will be the one of the two that lasts, and certainly when i give talks im hoping to use this one, if i can fit stuff. (it’s also via stepanov, yes i love it, more weil-like ideas aren’t quite there yet)\n\nwith respect to advances of this type in number theory, it’s a lot. clearly we’ve taken our time since last month ignoring rumour-and-then-repro potential, but it’ll be out soon. for now i’ve got http://alpo.ge/statements_only.tar.gz (less than last time but some garbage still in there, i am sorry, yes this is driving me fully crazy).",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/swyx/status/2130236546469253209",
+      "istochnik": "X",
+      "zagolovok": "guys the @latentspacepod catfishing has escalated we are NOT organizers of the neurips drinks event tonight called “Late",
+      "url": "https://x.com/swyx/status/2130236546469253209",
+      "data": "2026-12-08T09:42:25Z",
+      "tekst": "@swyx: guys\n\nthe @latentspacepod catfishing has escalated\n\nwe are NOT organizers of the neurips drinks event tonight called “Latent Space”\n\nidk who these people even are wtf\n\nЦитирует @swyx: this person is a real former employee that we parted ways with\n\nthat email domain is not one we use",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/swyx/status/2130149628951793938",
+      "istochnik": "X",
+      "zagolovok": "i think it is interesting how codex suddenly stopped reporting daily growth numbers one day and nobody complained or mis",
+      "url": "https://x.com/swyx/status/2130149628951793938",
+      "data": "2026-12-08T03:57:02Z",
+      "tekst": "@swyx: i think it is interesting how codex suddenly stopped reporting daily growth numbers one day and nobody complained or missed it\n\nlast updated chart from @petergostev \n\nmeanwhile @_mohansolo now reports 5m antigravity users, where Codex was in May.\n\nЦитирует @latentspacepod: Did... Codex just overtake Claude Code?\n\n24.5 hours ago Tibo announced 6M active users.\n\nthis means Codex usage jumped 1M in ~ONE DAY.\n\nthe last user number we heard from Claude Code was 2M in Feb: https://www.latent.space/p/ainews-codex-usage-up-10x-in-6-months\n\nmore analysis within, but this is very big if true.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/swyx/status/2130002980074389915",
+      "istochnik": "X",
+      "zagolovok": "this is one of those blogposts that immediately make sense just in the title. https://blog.yossarian.net/2026/12/07/gith",
+      "url": "https://x.com/swyx/status/2130002980074389915",
+      "data": "2026-12-07T18:14:18Z",
+      "tekst": "@swyx: this is one of those blogposts that immediately make sense just in the title.\n\nhttps://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives\n\nimplementing in https://forge.smol.ai if we ever open up to large OSS someday.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/jackclarkSF/status/2130052358235472198",
+      "istochnik": "X",
+      "zagolovok": "Come work with me! Charles helps me run TAI and we are scaling up our ambitions to meet the moment (the singularity!). W",
+      "url": "https://x.com/jackclarkSF/status/2130052358235472198",
+      "data": "2026-12-07T21:30:31Z",
+      "tekst": "@jackclarkSF: Come work with me! Charles helps me run TAI and we are scaling up our ambitions to meet the moment (the singularity!). We get stuff done, are extremely empowered, work super hard, and have global impact.\n\nЦитирует @charlesxjyang: I’m hiring!\n\nCome work with me and @jackclarksf to drive operational excellence at The Anthropic Institute. You’ll help scale our engine of transparency to share research and internal insights with the world, from economics and societal impacts to RSI metrics.\n\nhttps://job-boards.greenhouse.io/anthropic/jobs/5501692008",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "jackclarkSF"
+    },
+    {
+      "id": "https://x.com/OpenAIDevs/status/2130036423755780118",
+      "istochnik": "X",
+      "zagolovok": "Your next PR can come with its own video walkthrough. Sometimes it’s easier to just see what changed. With the new Captu",
+      "url": "https://x.com/OpenAIDevs/status/2130036423755780118",
+      "data": "2026-12-07T20:27:12Z",
+      "tekst": "@OpenAIDevs: Your next PR can come with its own video walkthrough.\n\nSometimes it’s easier to just see what changed. With the new Capture plugin, Codex can record your app or project in action, edit the footage, and create demos ready to share with reviewers, teammates, or the world.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OpenAIDevs"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2130362678866538771",
+      "istochnik": "X",
+      "zagolovok": "Aura has launched its mobile app, which lets users create playable games on their phone. The app builds a game with all ",
+      "url": "https://x.com/testingcatalog/status/2130362678866538771",
+      "data": "2026-12-08T18:03:37Z",
+      "tekst": "@testingcatalog: Aura has launched its mobile app, which lets users create playable games on their phone.\n\nThe app builds a game with all the 3D characters and objects it needs. Users can export their games into Unreal Engine or Unity with one click and keep improving them manually.\n\nThe app runs on Aura's AI agent, which game studios already use to build their games in Unreal and Unity.\n\nЦитирует @Aura_Assistant: We're launching Aura: Build, Share, Play for iOS and soon Android.\n\nBuild games wherever inspiration strikes using the same tools professional game devs use. It's the most powerful game creation tool ever made for your phone.\n\nWith Aura Mobile You Can:\n•⁠  ⁠Make high quality games.\n•⁠  Share with friends instantly. \n•⁠  ⁠Work on Unity and Unreal games from your phone.\n•⁠  ⁠Access powerful tools like Blender without a PC.\n\nWe've also completely rebuilt Aura from the ground up to be faster and more accurate, too.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2130331848635031768",
+      "istochnik": "X",
+      "zagolovok": "META 🔥: Muse Ember 1.1 is rolling out on Meta API Platform! > “Muse Ember is Meta’s small, efficiency-focused multimodal",
+      "url": "https://x.com/testingcatalog/status/2130331848635031768",
+      "data": "2026-12-08T16:01:07Z",
+      "tekst": "@testingcatalog: META 🔥: Muse Ember 1.1 is rolling out on Meta API Platform! \n\n> “Muse Ember is Meta’s small, efficiency-focused multimodal reasoning model, designed to perform the repetitive tasks inside AI-agent workflows.”\n\nIt scores 41 on the AA intelligence index in comparison to 36 for Muse Ember 1.0.\n\nЦитирует @aitrackerbot: META 🚀\n\nmuse-ember-1.1 is out now in the Meta API.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2130320297647603967",
+      "istochnik": "X",
+      "zagolovok": "BREAKING 🔥: Nano Banana 3 started rolling out on Gemini app to some users! > Nano Banana 3 is here - New look, new tools",
+      "url": "https://x.com/testingcatalog/status/2130320297647603967",
+      "data": "2026-12-08T15:15:13Z",
+      "tekst": "@testingcatalog: BREAKING 🔥: Nano Banana 3 started rolling out on Gemini app to some users! \n\n> Nano Banana 3 is here - New look, new tools, new model. Go bananas on your biggest ideas.\n\nBananas testing time! 🍌🍌🍌\n\nЦитирует @SaadhJawwadh: Google Nano Banana 3 is here and now available in the Gemini App.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2130317762203410540",
+      "istochnik": "X",
+      "zagolovok": "ANTHROPIC 🔥: QuickBooks is now available in Claude, letting users to categorize transactions, reconcile accounts and man",
+      "url": "https://x.com/testingcatalog/status/2130317762203410540",
+      "data": "2026-12-08T15:05:08Z",
+      "tekst": "@testingcatalog: ANTHROPIC 🔥: QuickBooks is now available in Claude, letting users to categorize transactions, reconcile accounts and manage bills.\n\n> The new plugin lets Claude read and update the general ledger, catch up on backlogs, match transactions to invoices, chase late payments and check cash flow. \n\n> Users can connect bank accounts, cards and sales from Shopify, PayPal, Stripe and Square.\n\nUS only 👀 https://x.com/claudeai/status/2130290328305565878/video/1",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2130271218787860617",
+      "istochnik": "X",
+      "zagolovok": "Google is working on \"deepagent\" and \"review-agent\" features for Antigravity. > deepagent - Experimental. Invoke the dee",
+      "url": "https://x.com/testingcatalog/status/2130271218787860617",
+      "data": "2026-12-08T12:00:11Z",
+      "tekst": "@testingcatalog: Google is working on \"deepagent\" and \"review-agent\" features for Antigravity.\n\n> deepagent - Experimental. Invoke the deep agent to plan, build, and verify complex coding tasks.\n> review-agent - Experimental. Invoke the review agent to audit code changes, surface bugs, and verify correctness.\n\nThese agents are still in development and may be converted into proper features later.  \n\n/deepagent 👀 \"We need to go deeper\"",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2130257808016707634",
+      "istochnik": "X",
+      "zagolovok": "GOOGLE 🔥: Nano Banana 3 model reference appeared on the Google Cloud Platform quotas page and SKUs. Based on earlier tea",
+      "url": "https://x.com/testingcatalog/status/2130257808016707634",
+      "data": "2026-12-08T11:06:54Z",
+      "tekst": "@testingcatalog: GOOGLE 🔥: Nano Banana 3 model reference appeared on the Google Cloud Platform quotas page and SKUs. \n\nBased on earlier teasers, we'll likely get it today, and the pricing is expected to be similar to Nano Banana 2.1. \n\nBtw, Neon Banana could also be the name of a dedicated subagent on Antigravity, which will operate NB3 (speculation).\n\nSoon! 👀\n\nЦитирует @AiBattle_: Nano Banana 3 does now appear on the Quotas page in Google Cloud\n\nJudging by Logan’s tweet, it might be based on Gemini 4 Neon\n\nNano Banana 2.1 was based on Gemini 3.6 Flash. NB 3 should be signifcantly better",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2130230869168189924",
+      "istochnik": "X",
+      "zagolovok": "DAILY AI BRIEF 🗞 — Dec 8 MODEL FORECAST 👀: - Nano Banana 3: today!? - Gemini 4 Helium, Krypton, or whatever: this month?",
+      "url": "https://x.com/testingcatalog/status/2130230869168189924",
+      "data": "2026-12-08T09:19:51Z",
+      "tekst": "@testingcatalog: DAILY AI BRIEF 🗞 — Dec 8\n\nMODEL FORECAST 👀:\n- Nano Banana 3: today!?\n- Gemini 4 Helium, Krypton, or whatever: this month?\n- Gemini Omni Flash 1.3: this month\n- Claude Opus 5.6 and Sonnet 5.6: this month?\n- GPT 6.3 Astra and GPT 6.3 Sol: this month?\n- Grok 4.8: December 9!?\n- Muse Spark 1.4: soon?\n- MiniMax M4 (open weights): this month\n- GLM-5.4 (open weights): this month\n- Step 5 (open weights): this month\n- Qwen4-27B and Qwen4-4B: soon\n- DeepSeek V4.1 Pro: soon?\n- GLM-5.5: not soon?\n- Nemotron 4 Super: January\n- Seedance 3.0: soon?\n\nOPENAI 🔥:\n- OpenAI, Microsoft, and Nvidia joined Notion's Interoperable Context working group to make agent context portable across platforms.\n- Codex's new Capture plugin records and edits video walkthroughs of your app for pull requests.\n- 1Password now fills logins in ChatGPT Work without exposing your credentials.\n\nGOOGLE $287.75 (+0.83%) 🔥:\n- Neon Banana 3 is confirmed and likely brings 4K output, transparent PNGs and GIF support, possibly as soon as today.\n- A hidden Neon Banana mascot in the latest Antigravity build hints at a new Neon Banana image model name or subagent.\n- Nano Banana 3 is stealth-routing on LMArena as gemini-nano-banana-2.1 (via lyraxana).\n- A gemini-nano-banana-3 entry has appeared on Google Cloud's quota page (via AiBattle_).\n- Google is stealth-routing new models in Antigravity when Neon is set to xhigh (via LuminaBench).\n- Gemini cache hit rates rose more than 10% in many cases, and global cache misses have roughly halved since Nov 29.\n- Pomelli in Google Labs now turns photos and clips into promo videos, highlight reels, and product demos.\n\nANTHROPIC $115.68 (−8.19%) 🔥:\n- Some Claude Enterprise accounts are getting a private-beta Auto router that picks Opus, Sonnet, or Haiku for each chat.\n- A redesigned Claude UI is coming with a toggle to switch back, plus a tabbed Artifact browser.\n- Claude Tag can now get read-only access to GitHub repos on Team and Enterprise plans.\n- Claude Code added Haiku 5.5 to its model picker on Bedrock, Vertex and Foundry.\n\nMETA $650.60 (+3.98%) 🔥:\n- Muse officially launched across the EU and in Switzerland, with Power at €21 and Maximum at €100 a month (via oncescuradu).\n- Muse is now available in CarPlay.\n- WhatsApp is rolling out third-party agents, so users can connect up to five of their own AI agents with an API key.\n\nSPACEXSI $128.20 (−2.89%) 🔥:\n- SpaceX and Tesla ended their merger talks after failing to agree on valuation.\n- Grok Build agents are now multiplayer, so teammates can steer the same agent from Slack, Teams, Linear, Jira, or GitHub.\n- Grok Bot can now edit Pages from your comments, and Pages pull live data from connected apps.\n- Grok University opened in beta with free courses on Grok Bot, Grok Build, and directing agents.\n\nALIBABA $86.44 (+1.24%) 🔥:\n- Alibaba launched HappyWan, a video model that generates 45-second clips in one pass from up to 70 references, and it's already on Runway.\n\nCOHERE 🔥:\n- Cohere released Tran",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2130094977489526946",
+      "istochnik": "X",
+      "zagolovok": "GOOGLE 🔥: Neon Banana 3 confirmed and likely to arrive with 4K support, transparent PNGs and more! Looks like we may eve",
+      "url": "https://x.com/testingcatalog/status/2130094977489526946",
+      "data": "2026-12-08T00:19:52Z",
+      "tekst": "@testingcatalog: GOOGLE 🔥: Neon Banana 3 confirmed and likely to arrive with 4K support, transparent PNGs and more! \n\nLooks like we may even get it tomorrow! \n\nSoon 🍌🍌🍌\n\nЦитирует @testingcatalog: BREAKING 🔥: Neon Banana is coming to Antigravity!\n\nA new animated banana mascot has been added to the latest Antigravity build (still hidden). \n\nA native Image generation capability may be added there, too. Does it mean that the new image generation model will be named Neon Banana instead? As we already know, it is based on Gemini 4. \n\nThat's a real Neon Banana there! 👀",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/ClaudeDevs/status/2130359349377986909",
+      "istochnik": "X",
+      "zagolovok": "Claude Managed Agents and Claude Tag now support Workload Authorization Grants (WAG) in beta. WAG is an open standard, i",
+      "url": "https://x.com/ClaudeDevs/status/2130359349377986909",
+      "data": "2026-12-08T17:50:23Z",
+      "tekst": "@ClaudeDevs: Claude Managed Agents and Claude Tag now support Workload Authorization Grants (WAG) in beta.\n\nWAG is an open standard, initiated and co-authored by Anthropic, that lets agents securely access systems with their own identity. \n\nhttps://claude.com/blog/workload-authorization-grant",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "ClaudeDevs"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "cursor_ai"
+    ]
+  }
+}

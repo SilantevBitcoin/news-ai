@@ -1,0 +1,160 @@
+{
+ "krupnye": [
+  {
+   "zagolovok": "Google выпустила Nano Banana 3 — модель изображений с точным редактированием по слоям",
+   "abzacy": [
+    "Google представила Nano Banana 3 — свою новую модель для создания и редактирования изображений.",
+    "Главная идея — точный контроль: модель распознаёт отдельные объекты на картинке, и по касанию или текстовому описанию можно изменить один из них, не трогая остальную сцену.",
+    "Плоское изображение можно разложить на слои — фон, объекты, текст; скрытые за объектами области модель дорисовывает сама.",
+    "Появились прозрачные фоны для стикеров, значков и логотипов, управление цветом по hex-коду и выбор шрифта по названию.",
+    "Персонажи и освещение лучше сохраняются от правки к правке, поэтому многошаговое редактирование не разваливается.",
+    "Через API и в Google Flow можно получить результат в SVG — с живым редактируемым текстом и адаптивными эффектами: тени и отражения подстраиваются под сцену.",
+    "Модель доступна с сегодняшнего дня в приложении Gemini, Google Flow, Google AI Studio и Gemini API, а также в Adobe и Figma.",
+    "Стоимость через API, по данным ZDNET, такая же, как у Nano Banana 2.1; в приложении Gemini добавили галерею шаблонов и повторное использование стилей."
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "oboroty": false,
+   "idy": [
+    "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+    "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "https://www.techmeme.com/261208/p33#a261208p33",
+    "https://www.techmeme.com/261208/p31#a261208p31",
+    "https://x.com/GoogleDeepMind/status/2130347348953845824",
+    "https://x.com/OfficialLoganK/status/2130348107565293715",
+    "https://x.com/testingcatalog/status/2130320297647603967",
+    "https://x.com/testingcatalog/status/2130257808016707634"
+   ]
+  },
+  {
+   "zagolovok": "Meta выпустила Muse Ember 1.1 — обновление самой компактной модели, на 30% дешевле",
+   "abzacy": [
+    "Meta выпустила Muse Ember 1.1 — обновление своей самой маленькой и экономичной модели.",
+    "По словам компании, она сильнее предшественницы в задачах агентов, кодинга и мультимодальных оценках при примерно вдвое меньшей стоимости задачи.",
+    "Ember особенно хороша как субагент: более крупная модель Muse Wonder планирует работу, а Ember берёт на себя повторяющиеся задачи.",
+    "Модель уже доступна в Muse Code и в Meta Model API под именем muse-ember-1.1.",
+    "До 15 декабря пользоваться ею можно бесплатно.",
+    "Затем цена составит 0,07 доллара за миллион входных токенов и 0,35 доллара за миллион выходных — на 30% ниже, чем у Muse Ember 1.0, без надбавки за длинные запросы.",
+    "По данным testingcatalog, на индексе Artificial Analysis модель набирает 41 балл против 36 у версии 1.0.",
+    "Независимый бенчмарк Vals AI ставит её на первое место в юридическом тесте HLAB-Vals 1.1."
+   ],
+   "url": "https://x.com/AIatMeta/status/2130332900449001661",
+   "oboroty": false,
+   "idy": [
+    "https://www.techmeme.com/261208/p27#a261208p27",
+    "https://x.com/AIatMeta/status/2130332900449001661",
+    "https://x.com/testingcatalog/status/2130331848635031768"
+   ]
+  }
+ ],
+ "sayty": [
+  {
+   "zagolovok": "QuickBooks в Claude: учёт, сверка счетов и платежи с подтверждением изменений вами",
+   "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+   "istochnik": "Блог Claude",
+   "zvezda": false,
+   "idy": [
+    "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+    "https://x.com/claudeai/status/2130290328305565878",
+    "https://x.com/testingcatalog/status/2130317762203410540"
+   ]
+  },
+  {
+   "zagolovok": "Anthropic: открытый стандарт Workload Authorization Grant и бета для Managed Agents — агент ходит в защищённые MCP-серверы без хранимых секретов",
+   "url": "https://claude.com/resources/articles/workload-authorization-grant",
+   "istochnik": "Блог Claude",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#managed-agents-workload-authorization-grants",
+    "https://claude.com/resources/articles/workload-authorization-grant"
+   ]
+  },
+  {
+   "zagolovok": "Claude Platform: централизованное управление вышло из беты — единые ключи Admin API на все организации",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#centralized-management",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#centralized-management"
+   ]
+  },
+  {
+   "zagolovok": "Британский институт безопасности ИИ: открытая Kimi K3.1 Pro сравнялась с Claude Mythos 5 на трёх новых кибер-полигонах",
+   "url": "https://www.techmeme.com/261208/p32#a261208p32",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261208/p32#a261208p32"
+   ]
+  },
+  {
+   "zagolovok": "Gemini Enterprise: три схемы доступа агентов без статических ключей через Cloud IAM",
+   "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/",
+   "istochnik": "Google Developers Blog",
+   "zvezda": false,
+   "idy": [
+    "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Mistral Apps: хостинг, авторизация и база данных для приложений без хранения ключей API в коде",
+   "url": "https://x.com/MistralAI/status/2130349267562946579",
+   "akkaunt": "MistralAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/MistralAI/status/2130349267562946579"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Epana, ИИ-поиск лекарств от аутоиммунных болезней, привлекла 118 млн долларов раунда A",
+   "url": "https://www.techmeme.com/261208/p24#a261208p24",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261208/p24#a261208p24"
+   ]
+  },
+  {
+   "zagolovok": "Inco AI, оптимизирующая ИИ-нагрузки как сервис (4 трлн токенов в день), привлекла 45 млн долларов seed",
+   "url": "https://www.techmeme.com/261208/p22#a261208p22",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261208/p22#a261208p22"
+   ]
+  },
+  {
+   "zagolovok": "Formal, защита доступа ИИ-агентов на сетевом уровне, привлекла 35 млн долларов раунда A во главе с a16z",
+   "url": "https://www.techmeme.com/261208/p34#a261208p34",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261208/p34#a261208p34"
+   ]
+  },
+  {
+   "zagolovok": "Ceres, кремниевые фотонные чипы для ИИ-инференса, привлекла 65 млн долларов",
+   "url": "https://www.techmeme.com/261208/p30#a261208p30",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261208/p30#a261208p30"
+   ]
+  },
+  {
+   "zagolovok": "Blackstone и Coatue отказались вкладываться в предIPO-раунд облака Lambda при оценке 14,5 млрд долларов",
+   "url": "https://www.techmeme.com/261208/p25#a261208p25",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261208/p25#a261208p25"
+   ]
+  }
+ ],
+ "github": []
+}
