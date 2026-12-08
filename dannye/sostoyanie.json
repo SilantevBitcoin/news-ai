@@ -2,41 +2,6 @@
   "github_obhod": true,
   "opublikovannye": [
     {
-      "data": "2026-11-24T10:18:23Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261123/p52#a261123p52",
-      "vid": "sayty",
-      "zagolovok": "OpenAI назначила дату вывода моделей GPT-5.6 из ChatGPT и Codex — 23 декабря"
-    },
-    {
-      "data": "2026-11-24T10:18:23Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261124/p4#a261124p4",
-      "vid": "sayty",
-      "zagolovok": "Meta запустила своего ИИ-агента Muse для взрослых в Великобритании — первой из крупных компаний"
-    },
-    {
-      "data": "2026-11-24T10:18:23Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261123/p55#a261123p55",
-      "vid": "sayty",
-      "zagolovok": "AWS выпустила Strands Decider v2: пять открытых моделей принятия решений на основе Gemma 4, от 2 до 31 млрд параметров, лицензия Apache 2.0"
-    },
-    {
-      "data": "2026-11-24T10:18:23Z",
-      "oboroty": false,
-      "url": "https://x.com/testingcatalog/status/2124962486105280698",
-      "vid": "x",
-      "zagolovok": "Gemini Carbon стала доступна подписчикам Google AI Pro, в Antigravity снова сброшены квоты"
-    },
-    {
-      "data": "2026-11-24T10:18:23Z",
-      "oboroty": false,
-      "url": "https://x.com/testingcatalog/status/2124938733354918133",
-      "vid": "x",
-      "zagolovok": "В Antigravity можно выбрать модели и уровень рассуждения для оркестратора"
-    },
-    {
       "data": "2026-11-24T18:22:58Z",
       "oboroty": false,
       "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
@@ -1365,10 +1330,17 @@
       "url": "https://x.com/OpenAIDevs/status/2130036423755780118",
       "vid": "x",
       "zagolovok": "Плагин Capture для Codex записывает приложение в работе, монтирует видео и делает демо для ревью к pull request"
+    },
+    {
+      "data": "2026-12-08T10:18:30Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261207/p65#a261207p65",
+      "vid": "sayty",
+      "zagolovok": "Сотрудник Anthropic Левент Алпёж заявил, что с коллегой с помощью Claude получил доказательства гипотезы abc, эффективных теорем Морделла и Рота и гипотезы Войты"
     }
   ],
-  "posledniy_sbor": "2026-12-08T01:15:19Z",
-  "posledniy_slot": "2026-12-08T02:00:00Z",
+  "posledniy_sbor": "2026-12-08T09:13:43Z",
+  "posledniy_slot": "2026-12-08T10:00:00Z",
   "vidennye": {
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/": "2026-11-24T02:21:47Z",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/": "2026-12-02T18:26:08Z",
@@ -1578,6 +1550,7 @@
     "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/": "2026-11-21T10:20:40Z",
     "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/": "2026-12-01T02:23:28Z",
     "https://latent.space/p/ainews-the-no-ai-slop-manifesto/": "2026-11-14T10:17:26Z",
+    "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/": "2026-12-08T10:18:30Z",
     "https://openai.com/index/advancing-chip-design-with-our-models": "2026-11-18T18:18:59Z",
     "https://openai.com/index/advancing-computer-use-for-healthcare-teams": "2026-11-16T18:15:34Z",
     "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt": "2026-12-02T18:26:08Z",
@@ -2438,6 +2411,20 @@
     "https://www.techmeme.com/261207/p61#a261207p61": "2026-12-08T02:22:43Z",
     "https://www.techmeme.com/261207/p62#a261207p62": "2026-12-08T02:22:43Z",
     "https://www.techmeme.com/261207/p63#a261207p63": "2026-12-08T02:22:43Z",
+    "https://www.techmeme.com/261207/p65#a261207p65": "2026-12-08T10:18:30Z",
+    "https://www.techmeme.com/261207/p66#a261207p66": "2026-12-08T10:18:30Z",
+    "https://www.techmeme.com/261207/p67#a261207p67": "2026-12-08T10:18:30Z",
+    "https://www.techmeme.com/261207/p68#a261207p68": "2026-12-08T10:18:30Z",
+    "https://www.techmeme.com/261207/p69#a261207p69": "2026-12-08T10:18:30Z",
+    "https://www.techmeme.com/261208/p1#a261208p1": "2026-12-08T10:18:30Z",
+    "https://www.techmeme.com/261208/p2#a261208p2": "2026-12-08T10:18:30Z",
+    "https://www.techmeme.com/261208/p3#a261208p3": "2026-12-08T10:18:30Z",
+    "https://www.techmeme.com/261208/p4#a261208p4": "2026-12-08T10:18:30Z",
+    "https://www.techmeme.com/261208/p5#a261208p5": "2026-12-08T10:18:30Z",
+    "https://www.techmeme.com/261208/p6#a261208p6": "2026-12-08T10:18:30Z",
+    "https://www.techmeme.com/261208/p7#a261208p7": "2026-12-08T10:18:30Z",
+    "https://www.techmeme.com/261208/p8#a261208p8": "2026-12-08T10:18:30Z",
+    "https://www.techmeme.com/261208/p9#a261208p9": "2026-12-08T10:18:30Z",
     "https://x.com/AIatMeta/status/2119912647034642817": "2026-11-10T20:46:16Z",
     "https://x.com/AIatMeta/status/2123484005089558692": "2026-11-20T02:21:40Z",
     "https://x.com/AIatMeta/status/2123882678332322134": "2026-11-21T02:23:16Z",
@@ -2774,6 +2761,7 @@
     "https://x.com/kevinweil/status/2124606602888274311": "2026-11-23T02:16:35Z",
     "https://x.com/kevinweil/status/2128537939336696153": "2026-12-04T18:24:20Z",
     "https://x.com/kevinweil/status/2129037313569382739": "2026-12-05T10:21:00Z",
+    "https://x.com/kevinweil/status/2130169929974632781": "2026-12-08T10:18:30Z",
     "https://x.com/mikeyk/status/2120254420105806188": "2026-11-10T20:46:17Z",
     "https://x.com/mikeyk/status/2124874974561452397": "2026-11-23T18:12:55Z",
     "https://x.com/romainhuet/status/2121416122637615319": "2026-11-14T10:17:27Z",
@@ -2832,6 +2820,7 @@
     "https://x.com/simonw/status/2129697003789779187": "2026-12-07T02:21:15Z",
     "https://x.com/simonw/status/2130008832923570687": "2026-12-08T02:22:43Z",
     "https://x.com/simonw/status/2130056958887780487": "2026-12-08T02:22:43Z",
+    "https://x.com/simonw/status/2130114071387369931": "2026-12-08T10:18:30Z",
     "https://x.com/swyx/status/2119935240202539147": "2026-11-10T20:46:17Z",
     "https://x.com/swyx/status/2120187167901372559": "2026-11-10T20:46:17Z",
     "https://x.com/swyx/status/2120208862221684809": "2026-11-10T20:46:17Z",
@@ -2898,6 +2887,8 @@
     "https://x.com/swyx/status/2129719320594812968": "2026-12-07T02:21:15Z",
     "https://x.com/swyx/status/2130002980074389915": "2026-12-08T02:22:43Z",
     "https://x.com/swyx/status/2130021565748429019": "2026-12-08T02:22:43Z",
+    "https://x.com/swyx/status/2130149628951793938": "2026-12-08T10:18:30Z",
+    "https://x.com/swyx/status/2130238474905346080": "2026-12-08T10:18:30Z",
     "https://x.com/testingcatalog/status/2119894220748280190": "2026-11-10T20:46:17Z",
     "https://x.com/testingcatalog/status/2119913217371799774": "2026-11-10T20:46:17Z",
     "https://x.com/testingcatalog/status/2119914321245577334": "2026-11-10T20:46:17Z",
@@ -3218,6 +3209,7 @@
     "https://x.com/thsottiaux/status/2128180097371021400": "2026-12-02T18:26:08Z",
     "https://x.com/thsottiaux/status/2128395632465576043": "2026-12-04T18:24:20Z",
     "https://x.com/thsottiaux/status/2128718792188703039": "2026-12-04T18:24:20Z",
+    "https://x.com/thsottiaux/status/2130209164953841732": "2026-12-08T10:18:30Z",
     "https://x.com/trq212/status/2120223476279869875": "2026-11-10T20:46:17Z",
     "https://x.com/trq212/status/2120620900785820143": "2026-11-12T18:10:16Z",
     "https://x.com/trq212/status/2121067561915916575": "2026-11-13T18:16:34Z",
