@@ -1,0 +1,47 @@
+{
+  "krupnye": [],
+  "sayty": [
+    {
+      "zagolovok": "Cohere выпустила Transcribe 2: открытая модель распознавания речи на 2 млрд параметров и версия Nano на 450 млн, лицензия Apache 2.0",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "istochnik": "Simon Willison",
+      "zvezda": false,
+      "idy": [
+        "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+        "https://www.techmeme.com/261207/p63#a261207p63",
+        "https://x.com/simonw/status/2130056958887780487"
+      ]
+    },
+    {
+      "zagolovok": "Claude Code 2.1.339: Haiku 5.5 в /model на Bedrock, Vertex и Foundry, Remote Control и /fork в Code Mode, предупреждение об окончании встроенной проверки авто-режима",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-339",
+      "istochnik": "Claude Code",
+      "zvezda": false,
+      "idy": [
+        "https://code.claude.com/docs/en/changelog#2-1-339"
+      ]
+    },
+    {
+      "zagolovok": "Anthropic нашла слабость в криптографии на эллиптических кривых, OpenAI в основном повторила находку — NSA встревожено, пишет NYT",
+      "url": "https://www.techmeme.com/261207/p61#a261207p61",
+      "istochnik": "Techmeme",
+      "zvezda": false,
+      "idy": [
+        "https://www.techmeme.com/261207/p61#a261207p61"
+      ]
+    }
+  ],
+  "x": [
+    {
+      "zagolovok": "Плагин Capture для Codex записывает приложение в работе, монтирует видео и делает демо для ревью к pull request",
+      "url": "https://x.com/OpenAIDevs/status/2130036423755780118",
+      "akkaunt": "OpenAIDevs",
+      "zvezda": false,
+      "idy": [
+        "https://x.com/OpenAIDevs/status/2130036423755780118"
+      ]
+    }
+  ],
+  "dengi": [],
+  "github": []
+}

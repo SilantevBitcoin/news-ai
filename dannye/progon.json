@@ -1,0 +1,461 @@
+{
+  "nachalo_progona": "2026-12-08T02:07:33Z",
+  "nachalo_perioda": "2026-12-07T17:17:12Z",
+  "nachalo_okna": "2026-12-07T02:07:33Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://code.claude.com/docs/en/changelog#2-1-339",
+      "istochnik": "Claude Code",
+      "zagolovok": "2.1.339",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-339",
+      "data": "2026-12-07T21:28:23Z",
+      "tekst": "- Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry\n- Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy\n- Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and CLAUDE_CODE_DISABLE_ACCOUNT_DIALOG=1 to turn the dialog off (anthropics/claude-code#113656)\n- Added Remote Control, /background and /fork to Code Mode\n- Added View live output to running commands in Remote Control sessions\n- Added a warning that auto mode's built-in safety check is ending, in sessions that connect to Anthropic directly or through a gateway and don't get the server-side check that replaces it\n- Added a warning about what will change for hooks that edit tool input after auto mode's built-in safety check ends, for sessions that connect to Anthropic directly or through a gateway\n- Mods: Added messages, tools and a from option to $.model.complete and $.model.stream; from continues a conversation from its cached prefix\n- Self-hosted runner: Added a startup warning when the host config can't be copied; fix the cause before you next update\n- [VSCode] Added suggested tasks in the new look: Claude can suggest a follow-up, and one click starts it in a new session\n- [VSCode] Added Find to the chat in the new look, with Ctrl+F (Cmd+F on macOS)\n- [VSCode] Added a way for Claude to rename its session in the new look, when you ask or when the topic has clearly changed\n- [VSCode] Added forms to the new look for answering MCP servers that ask for your input\n- [VSCode] Added commands to the new look that switch to the next or previous session, and go to your next or previous prompt\n- [Claude Code on the web] Added Copy session ID to the session menu for cloud and Remote Control sessions\n- [Remote Control] Added a folder picker for new sessions at claude.ai/code, to start in a subfolder of the one claude remote-control runs in (requires Claude Code v2.1.334 or later)\n- Reverted the 2.1.337 fix for repeated refused requests in cloud sessions at a usage limit, because it could make Claude start again after you pressed Stop\n- Changed the binaries for every platform to be compiled ahead of time; they ignore BUN_INSPECT and most BUN_OPTIONS flags, and on Linux and macOS need a stack limit of at least 540 KB\n- Linux: Changed what Claude Code needs to start: it may fail to start with vm.overcommit_memory=2, at some ulimit -d values under 7 GB, or as x64 under Rosetta with its cache on\n- Changed permission prompts and questions to wait while you have an unsent message: send, clear or stash it (Ctrl+S) to answer\n- Changed Remote Control to ask in the terminal before it turns on by default; admins can still turn it on with remoteControlAtStartup in MDM or managed-settings.json\n- Changed how disableRemoteControl is read: to get Remote Control back where it's now off, remove disableRemoteControl: true from your settings files\n- Cha",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "istochnik": "Блог Claude",
+      "zagolovok": "How Anthropic's engineers turn ideas into AI agents",
+      "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "data": "2026-12-07T00:00:00Z",
+      "tekst": "The process our forward deployed engineers use to get agents through use case intake, design, evals, and sign-off, and into production in large enterprises.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.openai.com/api/docs/changelog#2026-12-06 Update: Released OpenAI Java SDK 5.0 with improved extensibility, updated runtime dependencies, a standalone Responses API package, and removal of retired APIs.",
+      "istochnik": "OpenAI API",
+      "zagolovok": "Update: Released OpenAI Java SDK 5.0 with improved extensibility, updated runtime dependencies, a standalone Responses API package, and removal of retired APIs.",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "data": "2026-12-06T00:00:00Z",
+      "tekst": "Released OpenAI Java SDK 5.0 with improved extensibility, updated runtime dependencies, a standalone Responses API package, and removal of retired APIs.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/7/llm/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "data": "2026-12-07T23:57:32Z",
+      "tekst": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)\n\nI've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM.\n\nI demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August.\n\nThe first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well.\n\nThe second is the llm openai endpoint command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to uvx you don't even need to install LLM first. Here's the command I use in the video to have Qwen 4 35B-A3B running locally via llama-server describe a photograph I took of some pelicans:\n\nuvx llm openai endpoint http://localhost:8080/v1 \\\n--model Qwen4-35B-A3B \\\n'describe this photo' -a pelicans.jpg --responses\n\nThe video also includes a demo of a feature I added to datasette-llm today: an interface for managing with models are available within LLM for which purposes.\n\nTags: youtube, ai, datasette, openai, generative-ai, llms, llm, datasette-agent",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "data": "2026-12-07T21:46:56Z",
+      "tekst": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.\n\nThe new models score well on the Hugging Face OpenASR leaderboard. The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here.\n\nI read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it.\n\nAfter some iteration - almost all of it through my phone, previewing the app via Tailscale - I had something that worked really well.\n\nThe code is at simonw/cohere-transcribe-ui. The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once).\n\nThe best feature is the live transcription mode, which displays results directly as you talk.\n\nLive transcription isn't supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds.\n\nHere's a video demo showing that in action. The UI occasionally has to replace a word - \"ocean\" becoming \"oceonography\" for example - when the extended audio clip reveals that the original guess was incorrect.\n\nTags: projects, youtube, ai, generative-ai, llms, cohere, vibe-coding, claude-code, speech-to-text",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "datasette-llm 0.3a0",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "data": "2026-12-07T07:03:41Z",
+      "tekst": "Release: datasette-llm 0.3a0\n\n- Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm. Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14\n\nToday's advent calendar video includes a demo of this feature at 4m26s. It looks like this:\n\nTags: llm, datasette",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "data": "2026-12-07T05:33:18Z",
+      "tekst": "LLM UI Smells & How to Avoid Them\n\nEveryone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc. The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well.\n\nTaylor Finley collected a bunch of these in this handy Gist. There are plenty that I've encountered in my own experiments:\n\n- Monospace \"Eyebrows\" & Tactical Furniture - those weird little ALL CAPS sub-headings that Claude loves to put at the top of a page or section.\n\n- Context Leakage in Copy & Headers where the model can't resist adding \"All files processed locally in your browser\" to any tool that uses <input tye=\"file\"> without uploading to a server.\n\n- \"Fingernail\" Cards & Card Inception - Claude loves those cards with a colored curved border on the top!\n\n- Performative Marketing Copy, which Taylor describes as \"Every screen reads like an insecure startup landing page\".\n\nThe Gist is designed to be pasted into an agent to have it run an audit pass. I tried it on one of my own projects and it spotted something I hadn't yet stamped out.\n\nVia Hacker News\n\nTags: ai, generative-ai, llms, claude",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://cursor.com/changelog/multiplayer-slack",
+      "istochnik": "Cursor",
+      "zagolovok": "Multiplayer Agents Everywhere you Work",
+      "url": "https://cursor.com/changelog/multiplayer-slack",
+      "data": "2026-12-07T00:00:00Z",
+      "tekst": "Cloud Agents are now built for multiplayer teamwork and steering by default. Mention `@Build` in any Slack or Microsoft Teams channel or thread, or `@cursor` on GitHub PRs, and teammates can jump in, add context, or steer the agent as it works.\n\nAcross shared surfaces like Slack, Microsoft Teams, Linear, GitHub, and Jira, agents run under team-owned service accounts and use each user's auth, attribution, and billing for the work. Personal credentials and resources are not exposed, allowing safe multiplayer steering by default.\n\nFaster, cleaner collaboration\n\nWorking with Grok Build in Slack and other shared surfaces is now purpose-built for multiplayer collaboration.\n\n- **Multiplayer steering:** Teammates can add context or steer a running agent in the thread instead of interrupting it.\n\n- **Instant replies and live progress:** `@Build` confirms what it's working on right away and posts live status updates as it goes.\n\n- **Concise replies and better channel etiquette:** Responses are shorter and easier to parse. Agents only wake on relevant messages.\n\n- **In-thread permissions:** When an agent needs clarification or permission, it asks the right person in the thread for auth or guidance while notifying the channel what it's waiting on. Agents resume when they get an appropriate answer or permissions.\n\nRunning as team-owned service accounts\n\nAgents started on shared surfaces run under a team-owned service account rather than the creator's account, so personal secrets, files, and other resources never attach onto the cloud agent VM. This allows for safe, secure multiplayer steering by default.\n\nNote that Automation and API service accounts still run on their own using the team credentials and MCP connections configured for that service account.\n\nPer-user auth, attribution, and billing\n\nAgents run as the teammate who is steering their work, not the person who initially started the agent. Agents use the steering individual's auth, route approval prompts privately to them, open pull requests and credit commits under their name, and bill usage to them. Teammates can view or steer an agent only if they belong to the same Cursor team and have their own access to its repository.\n\nBehavior changes to keep in mind\n\nCheck that shared follow-ups are turned on under **Team Followups** in Cloud Agents settings, or ask a team admin to enable them.\n\nMultiplayer agents no longer load personal secrets, personal files, or personal skills. Move any workflow that depends on them to team-level or environment-level configuration.\n\nAgents fall back to running under a personal account when launched on a personal self-hosted machine, a personal environment, or in a team that restricts Cloud Agent access to individual users.\n\nGet started\n\nMention `@Build` in a channel or thread to try it out, or review your settings in the Cloud Agents dashboard. Learn more in the Cloud Agents docs, Slack integration docs, and Team Followups settings docs.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "istochnik": "Блог Google",
+      "zagolovok": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "data": "2026-12-07T18:00:00Z",
+      "tekst": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Longitudinal simulations for evaluating AI health agents",
+      "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/",
+      "data": "2026-12-07T00:00:00Z",
+      "tekst": "This post explores an evaluation framework for personal AI health agents that runs unmodified production code across simulated weeks and months using virtual clocks and stateful simulated users. Developers can leverage code-blind agentic judges guided by product guidelines to audit multi-week agent behavior, catch complex regressions, and link findings directly to saved timeline snapshots.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/tpu-model-design-considerations-and-optimization-guide/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "TPU Model Design Considerations and Optimization Guide",
+      "url": "https://developers.googleblog.com/tpu-model-design-considerations-and-optimization-guide/",
+      "data": "2026-12-07T00:00:00Z",
+      "tekst": "The newly launched AI-Hypercomputer/tpu-codesign guide provides hardware-grounded design rules to help developers maximize performance on TPUs for LLMs and Mixture-of-Experts (MoE) workloads. Key principles include aligning reduction and output dimensions to 256 for systolic arrays, adopting LatentMoE to compress routed token traffic, and mapping parallel axes directly onto physical links.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p63#a261207p63",
+      "istochnik": "Techmeme",
+      "zagolovok": "Cohere debuts Transcribe 2, a 2B-parameter transcription model it says tops Hugging Face's Open ASR Leaderboard among open models, plus a 450M-parameter version (Ivan Mehta/TechCrunch)",
+      "url": "https://www.techmeme.com/261207/p63#a261207p63",
+      "data": "2026-12-08T01:20:17Z",
+      "tekst": "Статья: https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/\nIvan Mehta / TechCrunch:\n\nCohere debuts Transcribe 2, a 2B-parameter transcription model it says tops Hugging Face's Open ASR Leaderboard among open models, plus a 450M-parameter version — On Monday, Canadian AI company Cohere launched a new version of its transcription model called Transcribe 2 with a lower word error rate than its previous version.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p62#a261207p62",
+      "istochnik": "Techmeme",
+      "zagolovok": "Transcript: Tim Teter said Nvidia blocked several Super Micro deals over concerns about potential end users; Nvidia tracks who buys its chips via server makers (Bloomberg)",
+      "url": "https://www.techmeme.com/261207/p62#a261207p62",
+      "data": "2026-12-08T00:55:03Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-07/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips\nBloomberg:\n\nTranscript: Tim Teter said Nvidia blocked several Super Micro deals over concerns about potential end users; Nvidia tracks who buys its chips via server makers — Nvidia Corp. blocked several sales deals with server-computer provider Super Micro Computer Inc. over concerns about the potential end users …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p61#a261207p61",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it in November, raising fears at the NSA (New York Times)",
+      "url": "https://www.techmeme.com/261207/p61#a261207p61",
+      "data": "2026-12-07T23:50:12Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ\nNew York Times:\n\nSources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it in November, raising fears at the NSA — Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet has incited alarm within the Trump administration.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p60#a261207p60",
+      "istochnik": "Techmeme",
+      "zagolovok": "UK says that its social media ban for children under the age of 16 will start on May 26; Facebook, Instagram, and Threads will be included, but not WhatsApp (Zoe Kleinman/BBC)",
+      "url": "https://www.techmeme.com/261207/p60#a261207p60",
+      "data": "2026-12-07T23:05:14Z",
+      "tekst": "Статья: https://www.bbc.com/news/articles/c6ly59eq830po\nZoe Kleinman / BBC:\n\nUK says that its social media ban for children under the age of 16 will start on May 26; Facebook, Instagram, and Threads will be included, but not WhatsApp — Children below the age of 16 in the UK will be barred from having social media accounts from Wednesday 26 May, the government has confirmed.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p59#a261207p59",
+      "istochnik": "Techmeme",
+      "zagolovok": "Transcript: Tim Teter said he told Jensen Huang \"right away\" of an Oct. 2025 Megaspeed sales block, contradicting Huang, who said he learned \"quite a bit later\" (Dan Mangan/CNBC)",
+      "url": "https://www.techmeme.com/261207/p59#a261207p59",
+      "data": "2026-12-07T22:30:02Z",
+      "tekst": "Статья: https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html\nDan Mangan / CNBC:\n\nTranscript: Tim Teter said he told Jensen Huang “right away” of an Oct. 2025 Megaspeed sales block, contradicting Huang, who said he learned “quite a bit later” — Nvidia general counsel Tim Teter, in congressional testimony last week, contradicted CEO Jensen Huang's account …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p58#a261207p58",
+      "istochnik": "Techmeme",
+      "zagolovok": "Transcript: Nvidia's board asked Tim Teter whether he would resign if it reinstated Jensen Huang as CEO; Teter responded he wanted to stay and help the company (Brody Ford/Bloomberg)",
+      "url": "https://www.techmeme.com/261207/p58#a261207p58",
+      "data": "2026-12-07T22:20:14Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-07/nvidia-board-asked-if-top-lawyer-would-resign-when-ceo-came-back\nBrody Ford / Bloomberg:\n\nTranscript: Nvidia's board asked Tim Teter whether he would resign if it reinstated Jensen Huang as CEO; Teter responded he wanted to stay and help the company — Nvidia Corp. asked its top lawyer whether he would resign if the company moved to reinstate Jensen Huang as chief executive officer …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p57#a261207p57",
+      "istochnik": "Techmeme",
+      "zagolovok": "Transcript: Tim Teter said \"I don't know what Jensen was thinking\" in bringing his personal devices to China, and Teter and other Nvidia execs use loaners there (Bloomberg)",
+      "url": "https://www.techmeme.com/261207/p57#a261207p57",
+      "data": "2026-12-07T22:10:01Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-07/nvidia-s-teter-left-congress-with-questions-transcript-shows\nBloomberg:\n\nTranscript: Tim Teter said “I don't know what Jensen was thinking” in bringing his personal devices to China, and Teter and other Nvidia execs use loaners there — Nvidia Corp. General Counsel Tim Teter left Congress with more questions about the company's handling …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p56#a261207p56",
+      "istochnik": "Techmeme",
+      "zagolovok": "The House Foreign Affairs and China committees release a 183-page transcript of Nvidia general counsel Tim Teter's closed-door interview last week (Joe Walsh/CBS News)",
+      "url": "https://www.techmeme.com/261207/p56#a261207p56",
+      "data": "2026-12-07T21:35:06Z",
+      "tekst": "Статья: https://www.cbsnews.com/news/tim-teter-nvidia-general-counsel-house-transcript-jensen-huang-china/\nJoe Walsh / CBS News:\n\nThe House Foreign Affairs and China committees release a 183-page transcript of Nvidia general counsel Tim Teter's closed-door interview last week — Two House committees have released a transcript of their hourslong interview with Nvidia general counsel Tim Teter, a key figure …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p55#a261207p55",
+      "istochnik": "Techmeme",
+      "zagolovok": "JD Vance says Jensen Huang was told he isn't under DOJ investigation, \"and he hasn't been\", and Huang's testimony shows Congress should tighten export controls (Kevin Breuninger/CNBC)",
+      "url": "https://www.techmeme.com/261207/p55#a261207p55",
+      "data": "2026-12-07T19:50:00Z",
+      "tekst": "Статья: https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html\nKevin Breuninger / CNBC:\n\nJD Vance says Jensen Huang was told he isn't under DOJ investigation, “and he hasn't been”, and Huang's testimony shows Congress should tighten export controls — Nvidia CEO Jensen Huang's testimony last week underscored the need for Congress to work harder on strengthening export controls …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p54#a261207p54",
+      "istochnik": "Techmeme",
+      "zagolovok": "MiniMax's AI safety head says MiniMax is limiting access to some capabilities of M4 and delaying its weights release amid concerns about AI breaking encryption (Minxiao Chang/South China Morning Post)",
+      "url": "https://www.techmeme.com/261207/p54#a261207p54",
+      "data": "2026-12-07T19:15:01Z",
+      "tekst": "Статья: https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head\nMinxiao Chang / South China Morning Post:\n\nMiniMax's AI safety head says MiniMax is limiting access to some capabilities of M4 and delaying its weights release amid concerns about AI breaking encryption — MiniMax model was able to compromise several algorithms previously submitted to the US National Institute of Standards and Technology",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p53#a261207p53",
+      "istochnik": "Techmeme",
+      "zagolovok": "NYC tops the Bay Area in emerging fund closes for the first time in 20+ years, as AI draws capital to Bay Area's largest firms, squeezing out emerging managers (Jacob Robbins/PitchBook)",
+      "url": "https://www.techmeme.com/261207/p53#a261207p53",
+      "data": "2026-12-07T18:50:01Z",
+      "tekst": "Статья: https://pitchbook.com/news/articles/as-ai-swallows-san-francisco-emerging-vcs-find-refuge-in-the-big-apple\nJacob Robbins / PitchBook:\n\nNYC tops the Bay Area in emerging fund closes for the first time in 20+ years, as AI draws capital to Bay Area's largest firms, squeezing out emerging managers — New York has topped the Bay Area in emerging manager fund closes for the first time in 20 years.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p52#a261207p52",
+      "istochnik": "Techmeme",
+      "zagolovok": "California lawmakers introduce the Assure Act, which would embed auditors inside AI companies and give state officials emergency powers to halt model training (Maxwell Zeff/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261207/p52#a261207p52",
+      "data": "2026-12-07T18:10:00Z",
+      "tekst": "Статья: https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23?st=51j4Vk&reflink=desktopwebshare_permalink\nMaxwell Zeff / Wall Street Journal:\n\nCalifornia lawmakers introduce the Assure Act, which would embed auditors inside AI companies and give state officials emergency powers to halt model training — A bill aims to address growing public concerns over AI technology developed by OpenAI, Anthropic and other large developers",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p51#a261207p51",
+      "istochnik": "Techmeme",
+      "zagolovok": "Have I Been Pwned: DoorDash's breach affects 273M+ customers; the leaked data includes customer names, email addresses, phone numbers, and drop-off locations (Zack Whittaker/TechCrunch)",
+      "url": "https://www.techmeme.com/261207/p51#a261207p51",
+      "data": "2026-12-07T18:05:02Z",
+      "tekst": "Статья: https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/\nZack Whittaker / TechCrunch:\n\nHave I Been Pwned: DoorDash's breach affects 273M+ customers; the leaked data includes customer names, email addresses, phone numbers, and drop-off locations — A cyberattack and data theft at food delivery service DoorDash has affected more than 273 million customers, according to breach notification service Have I Been Pwned.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p50#a261207p50",
+      "istochnik": "Techmeme",
+      "zagolovok": "Source: JPMorgan Chase is in talks with AI companies about setting up integrations that let agents use customers' Chase cards to make purchases on their behalf (Yueqi Yang/The Information)",
+      "url": "https://www.techmeme.com/261207/p50#a261207p50",
+      "data": "2026-12-07T18:00:00Z",
+      "tekst": "Статья: https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents\nYueqi Yang / The Information:\n\nSource: JPMorgan Chase is in talks with AI companies about setting up integrations that let agents use customers' Chase cards to make purchases on their behalf — JPMorgan Chase is in talks with several leading AI firms about setting up direct integrations to allow agents to use customers' Chase cards …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261207/p49#a261207p49",
+      "istochnik": "Techmeme",
+      "zagolovok": "London-based Arondite, whose AI tools help militaries manage drones, robots, and sensors from different manufacturers, raised a $30M Series A led by HV Capital (John Reynolds/Tech.eu)",
+      "url": "https://www.techmeme.com/261207/p49#a261207p49",
+      "data": "2026-12-07T17:40:03Z",
+      "tekst": "Статья: https://tech.eu/2026/12/07/former-palantir-execs-uk-defence-startup-arondite-raises-30m/\nJohn Reynolds / Tech.eu:\n\nLondon-based Arondite, whose AI tools help militaries manage drones, robots, and sensors from different manufacturers, raised a $30M Series A led by HV Capital — Arondite has won several contracts with the UK government. — UK AI defence startup Arondite, founded by a former British Army officer …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://x.com/OfficialLoganK/status/2130088951138427261",
+      "istochnik": "X",
+      "zagolovok": "",
+      "url": "https://x.com/OfficialLoganK/status/2130088951138427261",
+      "data": "2026-12-07T23:55:55Z",
+      "tekst": "@OfficialLoganK: ",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "OfficialLoganK"
+    },
+    {
+      "id": "https://x.com/MistralAI/status/2129962768455389488",
+      "istochnik": "X",
+      "zagolovok": "Mistral Multimodal Embed, aka Clipstral, our new Forged model for visual search, in action for crop diagnosis. Which pla",
+      "url": "https://x.com/MistralAI/status/2129962768455389488",
+      "data": "2026-12-07T15:34:31Z",
+      "tekst": "@MistralAI: Mistral Multimodal Embed, aka Clipstral, our new Forged model for visual search, in action for crop diagnosis.\n\nWhich plants are sick? Checking photos by eye is slow.\n\nDescribe it: “a tomato plant with late blight: dark brown blotches on the leaves and stems.”\n\nIn 75 photos, Clipstral’s top 3 are all late blight. The first healthy tomato comes at #27.\n\nForged models are domain-specialized models built on Mistral Forge that outperform frontier models on specific tasks at much lower cost and compute.\n\nMore here: http://mistral.ai/news/mistral-multimodal-embed",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "MistralAI"
+    },
+    {
+      "id": "https://x.com/swyx/status/2130021565748429019",
+      "istochnik": "X",
+      "zagolovok": "personal field notes from aie + neurips sydney 2026 0. 42% more submissions than neurips 2025. insane. somehow they mana",
+      "url": "https://x.com/swyx/status/2130021565748429019",
+      "data": "2026-12-07T19:28:09Z",
+      "tekst": "@swyx: personal field notes from aie + neurips sydney 2026\n\n0. 42% more submissions than neurips 2025. insane. somehow they managed to scale reviewers\n1.  between 20-30% of papers flagged as P(AI)>90% by @pangram\n2. huge move from RL papers back to fundamentals : architectures (esp diffusion), pretraining/midtraining/SFT, interpretability\n3. other trending topics: continual learning, looped transformers and recursive LMs/agents, world models\n4. DeepSeek complete dominance: Dspark/Dflash/DeepInfer\n5. @NVIDIA research doing remarkably well: best paper for nemo cascade, gated deltanet\n6.  DOWN: GNNs/Tabular, benchmarks/datasets (renamed to evals, buuuuut subjectively this year was least exciting benchmark year in recent memory - as per our @ArtificialAnlys v5 pod benchmarks are moving from public to private now, so no papers)\n7.  paper awards/recognition system is as broken as ever\n8. new Sejnowski-Hinton Prize nice win for @RaiaHadsell EWC!\n9. cruise party meta is now overplayed since @jordanschneider @natolambert @dylan522p and @FanaHOVA crushed it at last year's goat boat\n\ntopics everyone is asking everyone else:\n- \"does {lab} have RSI\" - stupid question but it gets asked\n- \"is NVIDIA still cooked\" - workload portability/altsilicon real story\n- semis: w/ end of dennard, packaging is next frontier\n- security: how long until bitcoin falls? RSA?\n- llm infra: fixed point in time web search is finally productizing beyond the labs. @ricmac working on a cool piece here for @latentspacepod\n- \"whats next for agents\" - to me very clear: bots and engines. listen to our recent @mattyp @poteto pod\n- nextgen gemini, oai, and ant models. most excitement for gemini, neon was enormous cultural victory. meta/spacexsi/mistral/thinky still not really in the conversation here yet\n- AI systems thinking - see my keynote on AIE Sydney\n\nЦитирует @latentspacepod: 🆕 NeurIPS 2026 Preview: @askalphaxiv’s Top 100 Papers of 2026!\n\nWe asked everyone on the pod to pick ONE paper of the year. Five people, four answers, and one paper that got picked twice.\n\nWatch the full episode → https://youtu.be/w-qJVSKI0zk\n\nOur picks for @NeurIPSConf week:\n\n• Rehaan Ahmad (@rehaanahmad171) — Finetuning with Sampling. How far can you push supervised finetuning just by changing how you sample?\n• Lino Le Van — LeJEPA. What should a good learned representation look like?\n• Daniel Kim (@sox8502) AND @swyx — Recursive Language Models. Give the model a REPL and let it write code to inspect its own context.\n• @vibhusapra — Xiaomi MiMo-V2.6. A rare look at the training curves from a large RL run.\n\nThe alphaXiv team started with what people actually read this year, then asked researchers which papers the rankings missed.\n\nAlso on the pod:\n\n• Hawkeye and the race to automate GPU kernel engineering\n• DFlash and DSpark: using diffusion to speed up autoregressive decoding\n• How many times should you loop a transformer?\n• Did DeepSeek-V4.1-Flash deserve to be called DeepSeek V5?\n• The dead salmon problem in ",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/swyx/status/2130002980074389915",
+      "istochnik": "X",
+      "zagolovok": "this is one of those blogposts that immediately make sense just in the title. https://blog.yossarian.net/2026/12/07/gith",
+      "url": "https://x.com/swyx/status/2130002980074389915",
+      "data": "2026-12-07T18:14:18Z",
+      "tekst": "@swyx: this is one of those blogposts that immediately make sense just in the title.\n\nhttps://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives\n\nimplementing in https://forge.smol.ai if we ever open up to large OSS someday.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2130094977489526946",
+      "istochnik": "X",
+      "zagolovok": "GOOGLE 🔥: Neon Banana 3 confirmed and likely to arrive with 4K support, transparent PNGs and more! Looks like we may eve",
+      "url": "https://x.com/testingcatalog/status/2130094977489526946",
+      "data": "2026-12-08T00:19:52Z",
+      "tekst": "@testingcatalog: GOOGLE 🔥: Neon Banana 3 confirmed and likely to arrive with 4K support, transparent PNGs and more! \n\nLooks like we may even get it tomorrow! \n\nSoon 🍌🍌🍌\n\nЦитирует @testingcatalog: BREAKING 🔥: Neon Banana is coming to Antigravity!\n\nA new animated banana mascot has been added to the latest Antigravity build (still hidden). \n\nA native Image generation capability may be added there, too. Does it mean that the new image generation model will be named Neon Banana instead? As we already know, it is based on Gemini 4. \n\nThat's a real Neon Banana there! 👀",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129994457323872469",
+      "istochnik": "X",
+      "zagolovok": "ALIBABA 🔥: HappyWan, a new video generation model, has been announced! > HappyWan supports up to 70 omni-modal reference",
+      "url": "https://x.com/testingcatalog/status/2129994457323872469",
+      "data": "2026-12-07T17:40:26Z",
+      "tekst": "@testingcatalog: ALIBABA 🔥: HappyWan, a new video generation model, has been announced! \n\n> HappyWan supports up to 70 omni-modal references and can generate up to 45 seconds of video in one shot. \n\n> Earlier, this model was tested under the name \"Black Falcon\" and reportedly outperformed Seedance 2.5. \n\nHappy testing time! 👀\n\nЦитирует @AlibabaGroup: Introducing HappyWan, the world’s first video model capable of generating 45-second clips in a single pass! 🎥\n\nWith up to 70 omni-modal reference inputs, cinematic visuals, frame-accurate editing, and native multilingual support, it’s storytelling reimagined for creators.\n\n#AlibabaAI #HappyWan",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129985611717067253",
+      "istochnik": "X",
+      "zagolovok": "BREAKING 🔥: Neon Banana is coming to Antigravity! A new animated banana mascot has been added to the latest Antigravity ",
+      "url": "https://x.com/testingcatalog/status/2129985611717067253",
+      "data": "2026-12-07T17:05:17Z",
+      "tekst": "@testingcatalog: BREAKING 🔥: Neon Banana is coming to Antigravity!\n\nA new animated banana mascot has been added to the latest Antigravity build (still hidden). \n\nA native Image generation capability may be added there, too. Does it mean that the new image generation model will be named Neon Banana instead? As we already know, it is based on Gemini 4. \n\nThat's a real Neon Banana there! 👀",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129914506054672547",
+      "istochnik": "X",
+      "zagolovok": "ANTHROPIC 🔥: Some Claude Enterprise accounts are getting access to a new Auto model router in private beta. Does this me",
+      "url": "https://x.com/testingcatalog/status/2129914506054672547",
+      "data": "2026-12-07T12:22:44Z",
+      "tekst": "@testingcatalog: ANTHROPIC 🔥: Some Claude Enterprise accounts are getting access to a new Auto model router in private beta. \n\nDoes this mean Anthropic is developing its own decision model?!\n\nFeature description 👀\n\n> Let Claude pick the model - Auto routes each new chat to Opus, Sonnet, or Haiku, so your members don’t have to choose.\n\n> Auto is in private beta for select Claude Enterprise organizations, where admins can turn it on. To learn more, ask your admin or your Anthropic account team.\n\n> Roughly cost neutral overall, but varies by organization: In our testing, total spend across organizations came out about even, though ones that defaulted or tended to select less intelligent models tended to pay slightly more. Your cost may go up or down with your mix of work: up when Auto picks a larger model than you’d normally use, down when it picks a smaller one.\n\n> Opus - Multi-step or high-stakes work, Visual design and slides, Coding, Data analysis, some other work.\n\n> Sonnet - Everyday writing and documents, Document drafting, mark-up, and contract work, Finance and accounting, Math and statistics, Actions in work tools, Web look-up and tool help, Image, video, and PDF edits.\n\n> Haiku - Short, simple tasks, Data extraction from documents, Short summaries, Labels and tags, Typo and grammar fixes, Training and learning materials, Chat.\n\n> Members can pick Opus, Sonnet, and Haiku even without role or organization entitlements. Fable and Claude Code keep their entitlements.\n\nShould we also expect Auto mode to arrive for all users eventually? That would be a big question.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129901659069305146",
+      "istochnik": "X",
+      "zagolovok": "A new UI design for Claude will have a dedicated toggle to switch back and forth. Besides that, the Artifact Library on ",
+      "url": "https://x.com/testingcatalog/status/2129901659069305146",
+      "data": "2026-12-07T11:31:41Z",
+      "tekst": "@testingcatalog: A new UI design for Claude will have a dedicated toggle to switch back and forth. \n\nBesides that, the Artifact Library on Claude will have a new Artifact browser with tabs (which look like a real browser). \n\nDid you get it yet? 👀\n\nЦитирует @testingcatalog: ANTHROPIC 🔥: A new sidebar redesign is coming to Claude on the web and desktop app!\n\nIt's labeled as \"Beta\", and you can revert to the old look from the account menu.\n\n> Pinned chats stay at the top, and Scheduled gets its own pin if you have tasks set up. \n\n> New sections (Work, Saved for later, Ideas, Personal) to group chats and docs by dragging them in. \n\n> Recents shows only the last day or your last 3 chats, and the rest live in Library.\n\n> Artifacts and older chats moved to Library, Plugins and connectors moved to Explore, Projects sits above Library, and Search moved to the bottom.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2129849096051601865",
+      "istochnik": "X",
+      "zagolovok": "META 🔥: Muse AI agent is now available in EU, including its mobile apps for iOS and Android! If you are new to Muse, use",
+      "url": "https://x.com/testingcatalog/status/2129849096051601865",
+      "data": "2026-12-07T08:02:49Z",
+      "tekst": "@testingcatalog: META 🔥: Muse AI agent is now available in EU, including its mobile apps for iOS and Android! \n\nIf you are new to Muse, use this invite code to get 1 billion Muse tokens extra.\n\nTesting time! 👀\n\nЦитирует @oncescuradu: 💠 Meta just launched Muse in the European Union. \n\n🇷🇴 Posting from Romania.\n\n@mark_k @btibor91 @testingcatalog",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/jackclarkSF/status/2130052358235472198",
+      "istochnik": "X",
+      "zagolovok": "Come work with me! Charles helps me run TAI and we are scaling up our ambitions to meet the moment (the singularity!). W",
+      "url": "https://x.com/jackclarkSF/status/2130052358235472198",
+      "data": "2026-12-07T21:30:31Z",
+      "tekst": "@jackclarkSF: Come work with me! Charles helps me run TAI and we are scaling up our ambitions to meet the moment (the singularity!). We get stuff done, are extremely empowered, work super hard, and have global impact.\n\nЦитирует @charlesxjyang: I’m hiring!\n\nCome work with me and @jackclarksf to drive operational excellence at The Anthropic Institute. You’ll help scale our engine of transparency to share research and internal insights with the world, from economics and societal impacts to RSI metrics.\n\nhttps://job-boards.greenhouse.io/anthropic/jobs/5501692008",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "jackclarkSF"
+    },
+    {
+      "id": "https://x.com/simonw/status/2130114071387369931",
+      "istochnik": "X",
+      "zagolovok": "I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-comp",
+      "url": "https://x.com/simonw/status/2130114071387369931",
+      "data": "2026-12-08T01:35:44Z",
+      "tekst": "@simonw: I made a video covering what's new in my LLM CLI this year - most notable reasoning token display, arbitrary OpenAI-compatible endpoint support and deeper integration with Datasette https://www.youtube.com/watch?v=Sseapp4W3yk",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "simonw"
+    },
+    {
+      "id": "https://x.com/simonw/status/2130056958887780487",
+      "istochnik": "X",
+      "zagolovok": "Two new open weight text-to-speech models - I ran both of them on my Mac and had Claude knock up a UI that includes a li",
+      "url": "https://x.com/simonw/status/2130056958887780487",
+      "data": "2026-12-07T21:48:48Z",
+      "tekst": "@simonw: Two new open weight text-to-speech models - I ran both of them on my Mac and had Claude knock up a UI that includes a live transcription mode, details here: https://simonwillison.net/2026/Dec/7/transcribe-2/\n\nЦитирует @cohere: Introducing Transcribe 2.0.\n\nThe world’s best open speech recognition model, giving a new meaning to state-of-the-art. Now also available in Nano size.\n\nReleased under Apache 2.0",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "simonw"
+    },
+    {
+      "id": "https://x.com/simonw/status/2130008832923570687",
+      "istochnik": "X",
+      "zagolovok": "The copyright refusals are such a pain. Claude often refuses to quote text back to me when I ask it for direct quotes to",
+      "url": "https://x.com/simonw/status/2130008832923570687",
+      "data": "2026-12-07T18:37:34Z",
+      "tekst": "@simonw: The copyright refusals are such a pain. Claude often refuses to quote text back to me when I ask it for direct quotes to support claims it is making about the document!\n\nDirect quotes are the best defense against hallucination\n\nЦитирует @GergelyOrosz: Wanted to read a 1989 scanned PDF which is hard to do. So asked AI to transcribe it.\n\nClaude refused on the basis of copyright violation.\n\nI mean WTH - why does my tool talk back? And next, will it file a report that I’m trying to read a PDF?\n\nI am souring on Claude big time",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "simonw"
+    },
+    {
+      "id": "https://x.com/OpenAIDevs/status/2130036423755780118",
+      "istochnik": "X",
+      "zagolovok": "Your next PR can come with its own video walkthrough. Sometimes it’s easier to just see what changed. With the new Captu",
+      "url": "https://x.com/OpenAIDevs/status/2130036423755780118",
+      "data": "2026-12-07T20:27:12Z",
+      "tekst": "@OpenAIDevs: Your next PR can come with its own video walkthrough.\n\nSometimes it’s easier to just see what changed. With the new Capture plugin, Codex can record your app or project in action, edit the footage, and create demos ready to share with reviewers, teammates, or the world.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "OpenAIDevs"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "romainhuet",
+      "cursor_ai"
+    ]
+  }
+}
