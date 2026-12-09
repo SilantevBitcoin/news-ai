@@ -2,69 +2,6 @@
   "github_obhod": true,
   "opublikovannye": [
     {
-      "data": "2026-11-25T10:21:41Z",
-      "oboroty": true,
-      "url": "https://x.com/gdb/status/2125418102049628201",
-      "vid": "x",
-      "zagolovok": "OpenAI опубликовала препринт: показатель степени в умножении матриц равен ровно 9/4 — нижняя оценка найдена моделью, как и верхняя"
-    },
-    {
-      "data": "2026-11-25T10:21:41Z",
-      "oboroty": false,
-      "url": "https://x.com/gdb/status/2125488568101736872",
-      "vid": "x",
-      "zagolovok": "Fujitsu вместе с OpenAI запускает сервис поиска уязвимостей глазами атакующего и вступает в сеть Daybreak Defense Network"
-    },
-    {
-      "data": "2026-11-25T10:21:42Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261125/p1#a261125p1",
-      "vid": "dengi",
-      "zagolovok": "ЕС готов направить до 50 млрд евро в фонд Sovereign Tech Equity Fund для покупки долей в европейских ИИ- и квантовых компаниях"
-    },
-    {
-      "data": "2026-11-25T10:21:42Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261125/p2#a261125p2",
-      "vid": "dengi",
-      "zagolovok": "AidenAI, интегрирующая ИИ в корпоративные приложения и процессы, привлекла 32 млн долларов в раунде A под руководством A91 Partners"
-    },
-    {
-      "data": "2026-11-25T18:21:33Z",
-      "oboroty": false,
-      "url": "https://x.com/sama/status/2125638790593274259",
-      "vid": "x",
-      "zagolovok": "OpenAI тестирует Private Inference — обработку запросов на собственном хостинге клиента в рамках Private Intelligence"
-    },
-    {
-      "data": "2026-11-25T18:21:33Z",
-      "oboroty": false,
-      "url": "https://x.com/AnthropicAI/status/2125627317263466739",
-      "vid": "x",
-      "zagolovok": "Anthropic перевела Messages API с Python на Rust, сверяя новый сервис со старым командами агентов Claude"
-    },
-    {
-      "data": "2026-11-25T18:21:33Z",
-      "oboroty": false,
-      "url": "https://x.com/testingcatalog/status/2125648140455858183",
-      "vid": "x",
-      "zagolovok": "Gemini Live получил ещё 60+ голосов с местными акцентами для США, Великобритании, Индии, Индонезии, Кореи и Бразилии"
-    },
-    {
-      "data": "2026-11-25T18:21:33Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261125/p24#a261125p24",
-      "vid": "dengi",
-      "zagolovok": "Техакции падают: Nasdaq 100 теряет более 4%, Nvidia и Anthropic — свыше 9%"
-    },
-    {
-      "data": "2026-11-25T18:21:33Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261125/p28#a261125p28",
-      "vid": "dengi",
-      "zagolovok": "Медиакомпания Every, консультирующая по внедрению ИИ, привлекла 17,5 млн долларов при оценке 110 млн"
-    },
-    {
       "data": "2026-11-26T02:17:08Z",
       "oboroty": true,
       "url": "https://x.com/gdb/status/2125418102049628201",
@@ -1442,10 +1379,87 @@
       "url": "https://github.com/anthropics/claude-code/issues/69415",
       "vid": "github",
       "zagolovok": "Claude Code: «Connection closed mid-response» — частые обрывы ответа делают инструмент непригодным для работы"
+    },
+    {
+      "data": "2026-12-09T18:24:11Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261209/p31#a261209p31",
+      "vid": "sayty",
+      "zagolovok": "Google Cloud запускает по всему миру агента Gemini в Workspace и «минис» — настраиваемых ИИ-коллег с аватарами для повторяющихся задач"
+    },
+    {
+      "data": "2026-12-09T18:24:11Z",
+      "oboroty": false,
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#self-hosted-pause-an-agent",
+      "vid": "sayty",
+      "zagolovok": "Claude Managed Agents на своих серверах: агента можно поставить на паузу одним запросом, а Claude ежедневно проверяет сессии и помечает рискованное поведение"
+    },
+    {
+      "data": "2026-12-09T18:24:11Z",
+      "oboroty": false,
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-sensitivity-labels",
+      "vid": "sayty",
+      "zagolovok": "Claude Enterprise показывает метки чувствительности Microsoft Purview у загруженных файлов — в ленте действий и в Compliance API (бета)"
+    },
+    {
+      "data": "2026-12-09T18:24:11Z",
+      "oboroty": false,
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#admin-api-ip-allowlist",
+      "vid": "sayty",
+      "zagolovok": "Admin API в бете позволяет читать и заменять список разрешённых IP-адресов организации в Claude Console и Claude Enterprise"
+    },
+    {
+      "data": "2026-12-09T18:24:11Z",
+      "oboroty": false,
+      "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+      "vid": "sayty",
+      "zagolovok": "ADK для Kotlin 2.0: графовые рабочие процессы, потоковый обмен в реальном времени и адаптеры для Claude, OpenAI и Spring AI"
+    },
+    {
+      "data": "2026-12-09T18:24:12Z",
+      "oboroty": false,
+      "url": "https://x.com/testingcatalog/status/2130724038330704098",
+      "vid": "x",
+      "zagolovok": "Perplexity открывает «Командных помощников» для нескольких людей: подписчики Max и корпоративные команды ведут общий проект, у каждого своя роль"
+    },
+    {
+      "data": "2026-12-09T18:24:12Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261209/p34#a261209p34",
+      "vid": "dengi",
+      "zagolovok": "Valkai, ИИ-агенты для ускорения клинических испытаний, привлекла 250 млн долларов при оценке 1,5 млрд"
+    },
+    {
+      "data": "2026-12-09T18:24:12Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261209/p38#a261209p38",
+      "vid": "dengi",
+      "zagolovok": "Brain Co., внедряющая ИИ в страховых и финансовых компаниях, привлекла 150 млн долларов раунда B при оценке 1 млрд"
+    },
+    {
+      "data": "2026-12-09T18:24:12Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261209/p37#a261209p37",
+      "vid": "dengi",
+      "zagolovok": "Astrocade, игры по текстовому описанию, привлекла 60 млн долларов раунда B-1; у сервиса более 15 млн активных пользователей в месяц"
+    },
+    {
+      "data": "2026-12-09T18:24:12Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261209/p40#a261209p40",
+      "vid": "dengi",
+      "zagolovok": "Hercules, ИИ для создания корпоративных приложений, привлекла 41 млн долларов раунда A под руководством General Catalyst"
+    },
+    {
+      "data": "2026-12-09T18:24:12Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261209/p26#a261209p26",
+      "vid": "dengi",
+      "zagolovok": "Giga Energy, модульные дата-центры, привлекла 465 млн долларов раунда B при оценке 1,93 млрд"
     }
   ],
-  "posledniy_sbor": "2026-12-09T09:15:22Z",
-  "posledniy_slot": "2026-12-09T10:00:00Z",
+  "posledniy_sbor": "2026-12-09T17:16:14Z",
+  "posledniy_slot": "2026-12-09T18:00:00Z",
   "vidennye": {
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/": "2026-11-24T02:21:47Z",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/": "2026-12-02T18:26:08Z",
@@ -1455,6 +1469,7 @@
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/": "2026-12-08T18:20:42Z",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/": "2026-11-19T02:19:54Z",
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/": "2026-12-08T18:20:42Z",
+    "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/": "2026-12-09T18:24:12Z",
     "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/": "2026-11-18T18:18:59Z",
     "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/": "2026-12-04T18:24:20Z",
     "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/": "2026-11-17T18:16:58Z",
@@ -1496,6 +1511,7 @@
     "https://claude.com/resources/articles/jpmorganchase-expands-claude-code": "2026-11-10T20:46:17Z",
     "https://claude.com/resources/articles/kpmg-todd-lohr-on-ai-when-your-data-is-also-your-clients-data": "2026-11-24T02:21:47Z",
     "https://claude.com/resources/articles/linked-billing-on-claude-platform": "2026-11-17T18:16:58Z",
+    "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels": "2026-12-09T18:24:11Z",
     "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors": "2026-11-10T20:46:17Z",
     "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws": "2026-12-02T18:26:08Z",
     "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories": "2026-12-02T18:26:08Z",
@@ -1544,6 +1560,7 @@
     "https://developers.googleblog.com/accelerating-development-for-massive-git-repositories/": "2026-11-17T18:16:58Z",
     "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/": "2026-11-21T02:23:15Z",
     "https://developers.googleblog.com/agents-are-sessions-not-requests-size-gke-node-pools-for-ai-agent-sessions/": "2026-11-16T18:15:35Z",
+    "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/": "2026-12-09T18:24:11Z",
     "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-1-scaling-to-8k-chips/": "2026-11-30T18:24:05Z",
     "https://developers.googleblog.com/benchmarking-moe-training-on-ironwood-part-2-pursuing-peak-performance/": "2026-12-02T18:26:08Z",
     "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/": "2026-12-04T18:24:20Z",
@@ -1666,6 +1683,7 @@
     "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/": "2026-11-24T10:18:23Z",
     "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/": "2026-11-26T02:17:08Z",
     "https://latent.space/p/ainews-mercor-750m-series-d-at-20b-valuation-3b-run-rate/": "2026-11-12T18:10:16Z",
+    "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/": "2026-12-09T18:24:12Z",
     "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/": "2026-12-04T18:24:20Z",
     "https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/": "2026-11-17T10:18:56Z",
     "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/": "2026-11-21T10:20:40Z",
@@ -1686,6 +1704,7 @@
     "https://openai.com/index/research-acceleration-jagged-frontier": "2026-11-19T02:19:54Z",
     "https://openai.com/index/science-at-the-frontier": "2026-11-16T18:15:34Z",
     "https://openai.com/index/the-demand-for-frontier-intelligence": "2026-12-04T18:24:20Z",
+    "https://platform.claude.com/docs/en/release-notes/overview#admin-api-ip-allowlist": "2026-12-09T18:24:11Z",
     "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-connector-sign-in-counts": "2026-11-25T02:21:15Z",
     "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-new-projects-experience": "2026-12-01T02:23:28Z",
     "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-project-message-counts": "2026-11-25T02:21:15Z",
@@ -1695,7 +1714,9 @@
     "https://platform.claude.com/docs/en/release-notes/overview#claude-managed-agents-for-amazon-bedrock": "2026-12-02T02:22:11Z",
     "https://platform.claude.com/docs/en/release-notes/overview#claude-opus-4-5-deprecation": "2026-11-24T02:21:46Z",
     "https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-4-5-retirement": "2026-12-01T02:23:28Z",
+    "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-connector-requests": "2026-12-09T18:24:12Z",
     "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-new-projects-experience": "2026-12-01T02:23:28Z",
+    "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-sensitivity-labels": "2026-12-09T18:24:11Z",
     "https://platform.claude.com/docs/en/release-notes/overview#compliance-organization-activity-copies": "2026-12-08T18:20:47Z",
     "https://platform.claude.com/docs/en/release-notes/overview#dreams-claude-fable-5-2": "2026-11-12T18:10:15Z",
     "https://platform.claude.com/docs/en/release-notes/overview#enterprise-frontier-safeguards": "2026-11-23T18:12:54Z",
@@ -1704,7 +1725,10 @@
     "https://platform.claude.com/docs/en/release-notes/overview#inference-hooks-file-checks": "2026-12-04T18:24:19Z",
     "https://platform.claude.com/docs/en/release-notes/overview#linked-billing": "2026-11-17T18:16:58Z",
     "https://platform.claude.com/docs/en/release-notes/overview#managed-agents-workload-authorization-grants": "2026-12-08T18:20:43Z",
+    "https://platform.claude.com/docs/en/release-notes/overview#security-posture-out-of-beta": "2026-12-09T18:24:12Z",
     "https://platform.claude.com/docs/en/release-notes/overview#self-hosted-managed-agents": "2026-11-12T18:10:15Z",
+    "https://platform.claude.com/docs/en/release-notes/overview#self-hosted-pause-an-agent": "2026-12-09T18:24:11Z",
+    "https://platform.claude.com/docs/en/release-notes/overview#self-hosted-workload-authorization-grants": "2026-12-09T18:24:12Z",
     "https://platform.claude.com/docs/en/release-notes/overview#storage-webhook-events": "2026-11-23T18:12:55Z",
     "https://platform.claude.com/docs/en/release-notes/overview#terraform-provider": "2026-12-04T18:24:19Z",
     "https://platform.claude.com/docs/en/release-notes/overview#text-watermark-claude-opus-4-6-and-4-5-models": "2026-11-17T02:14:29Z",
@@ -2591,8 +2615,21 @@
     "https://www.techmeme.com/261209/p13#a261209p13": "2026-12-09T10:20:39Z",
     "https://www.techmeme.com/261209/p14#a261209p14": "2026-12-09T10:20:39Z",
     "https://www.techmeme.com/261209/p2#a261209p2": "2026-12-09T10:20:39Z",
+    "https://www.techmeme.com/261209/p26#a261209p26": "2026-12-09T18:24:12Z",
+    "https://www.techmeme.com/261209/p27#a261209p27": "2026-12-09T18:24:12Z",
+    "https://www.techmeme.com/261209/p28#a261209p28": "2026-12-09T18:24:12Z",
+    "https://www.techmeme.com/261209/p29#a261209p29": "2026-12-09T18:24:12Z",
     "https://www.techmeme.com/261209/p3#a261209p3": "2026-12-09T10:20:38Z",
+    "https://www.techmeme.com/261209/p30#a261209p30": "2026-12-09T18:24:12Z",
+    "https://www.techmeme.com/261209/p31#a261209p31": "2026-12-09T18:24:11Z",
+    "https://www.techmeme.com/261209/p32#a261209p32": "2026-12-09T18:24:12Z",
+    "https://www.techmeme.com/261209/p33#a261209p33": "2026-12-09T18:24:12Z",
+    "https://www.techmeme.com/261209/p34#a261209p34": "2026-12-09T18:24:12Z",
+    "https://www.techmeme.com/261209/p35#a261209p35": "2026-12-09T18:24:12Z",
+    "https://www.techmeme.com/261209/p37#a261209p37": "2026-12-09T18:24:12Z",
+    "https://www.techmeme.com/261209/p38#a261209p38": "2026-12-09T18:24:12Z",
     "https://www.techmeme.com/261209/p4#a261209p4": "2026-12-09T10:20:39Z",
+    "https://www.techmeme.com/261209/p40#a261209p40": "2026-12-09T18:24:12Z",
     "https://www.techmeme.com/261209/p5#a261209p5": "2026-12-09T10:20:39Z",
     "https://www.techmeme.com/261209/p6#a261209p6": "2026-12-09T10:20:39Z",
     "https://www.techmeme.com/261209/p7#a261209p7": "2026-12-09T10:20:39Z",
@@ -2782,6 +2819,7 @@
     "https://x.com/OpenAI/status/2128580034936087028": "2026-12-04T18:24:20Z",
     "https://x.com/OpenAI/status/2129265016436334731": "2026-12-05T18:19:24Z",
     "https://x.com/OpenAI/status/2130429982266843333": "2026-12-09T02:19:01Z",
+    "https://x.com/OpenAI/status/2130698932653363576": "2026-12-09T18:24:12Z",
     "https://x.com/OpenAIDevs/status/2120212596850663712": "2026-11-10T20:46:17Z",
     "https://x.com/OpenAIDevs/status/2120258357533749755": "2026-11-11T00:04:16Z",
     "https://x.com/OpenAIDevs/status/2120669165283680644": "2026-11-12T18:10:16Z",
@@ -2958,6 +2996,7 @@
     "https://x.com/romainhuet/status/2125018853164069337": "2026-11-24T02:21:47Z",
     "https://x.com/romainhuet/status/2128279476954169602": "2026-12-04T18:24:20Z",
     "https://x.com/romainhuet/status/2128283985193402508": "2026-12-04T18:24:20Z",
+    "https://x.com/romainhuet/status/2130676088678539626": "2026-12-09T18:24:12Z",
     "https://x.com/sama/status/2122798039899263456": "2026-11-18T02:20:43Z",
     "https://x.com/sama/status/2123103873166381287": "2026-11-19T02:19:55Z",
     "https://x.com/sama/status/2124551594691932405": "2026-11-22T18:16:29Z",
@@ -3009,6 +3048,7 @@
     "https://x.com/simonw/status/2130114071387369931": "2026-12-08T10:18:30Z",
     "https://x.com/simonw/status/2130396474257309968": "2026-12-09T02:19:01Z",
     "https://x.com/simonw/status/2130486239854047346": "2026-12-09T10:20:39Z",
+    "https://x.com/simonw/status/2130668383368818898": "2026-12-09T18:24:12Z",
     "https://x.com/swyx/status/2119935240202539147": "2026-11-10T20:46:17Z",
     "https://x.com/swyx/status/2120187167901372559": "2026-11-10T20:46:17Z",
     "https://x.com/swyx/status/2120208862221684809": "2026-11-10T20:46:17Z",
@@ -3081,6 +3121,8 @@
     "https://x.com/swyx/status/2130506787489186256": "2026-12-09T10:20:39Z",
     "https://x.com/swyx/status/2130555444825620913": "2026-12-09T10:20:39Z",
     "https://x.com/swyx/status/2130557467268632965": "2026-12-09T10:20:39Z",
+    "https://x.com/swyx/status/2130639720166404205": "2026-12-09T18:24:12Z",
+    "https://x.com/swyx/status/2130672517320949942": "2026-12-09T18:24:12Z",
     "https://x.com/testingcatalog/status/2119894220748280190": "2026-11-10T20:46:17Z",
     "https://x.com/testingcatalog/status/2119913217371799774": "2026-11-10T20:46:17Z",
     "https://x.com/testingcatalog/status/2119914321245577334": "2026-11-10T20:46:17Z",
@@ -3375,6 +3417,11 @@
     "https://x.com/testingcatalog/status/2130403367231050001": "2026-12-09T02:19:01Z",
     "https://x.com/testingcatalog/status/2130410653722529952": "2026-12-09T02:19:01Z",
     "https://x.com/testingcatalog/status/2130433146789490770": "2026-12-09T02:19:01Z",
+    "https://x.com/testingcatalog/status/2130648172586303628": "2026-12-09T18:24:12Z",
+    "https://x.com/testingcatalog/status/2130660353193242868": "2026-12-09T18:24:12Z",
+    "https://x.com/testingcatalog/status/2130680085208289385": "2026-12-09T18:24:12Z",
+    "https://x.com/testingcatalog/status/2130691083558396118": "2026-12-09T18:24:11Z",
+    "https://x.com/testingcatalog/status/2130724038330704098": "2026-12-09T18:24:12Z",
     "https://x.com/thsottiaux/status/2120021043876106429": "2026-11-10T20:46:17Z",
     "https://x.com/thsottiaux/status/2120266880963473789": "2026-11-11T00:04:15Z",
     "https://x.com/thsottiaux/status/2120267268517249036": "2026-11-11T00:04:17Z",
