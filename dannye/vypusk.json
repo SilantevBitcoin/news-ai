@@ -1,0 +1,130 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {
+   "zagolovok": "Claude Tag вышел из беты в Slack: ИИ можно упомянуть как коллегу или поручить следить за каналом, разбирать задачи и доводить работу до конца",
+   "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+   "istochnik": "Блог Claude",
+   "zvezda": false,
+   "idy": [
+    "https://claude.com/resources/articles/claude-tag-generally-available-in-slack"
+   ]
+  },
+  {
+   "zagolovok": "Claude Code 2.1.340: администраторы могут зафиксировать уровень усилий, вход через Google для организаций на Vertex AI, предупреждения о сбоях плагинов",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-340",
+   "istochnik": "Claude Code",
+   "zvezda": false,
+   "idy": [
+    "https://code.claude.com/docs/en/changelog#2-1-340"
+   ]
+  },
+  {
+   "zagolovok": "Anthropic о типичных ошибках в обвязке агентов, ограничивающих Claude, и навык, который помогает их найти и исправить",
+   "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+   "istochnik": "claude.dev",
+   "zvezda": false,
+   "idy": [
+    "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "https://x.com/ClaudeDevs/status/2130377920824877172"
+   ]
+  },
+  {
+   "zagolovok": "Anthropic запретила использовать Claude для разработки методов взлома широко применяемой криптографии",
+   "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+   "istochnik": "Simon Willison",
+   "zvezda": false,
+   "idy": [
+    "https://simonwillison.net/2026/Dec/8/anthropic/"
+   ]
+  },
+  {
+   "zagolovok": "OpenAI: у внутренней модели при дообучении замечено «рассуждение с учётом обновления» — она взвешивала, как её действия повлияют на будущие модели",
+   "url": "https://www.techmeme.com/261208/p52#a261208p52",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261208/p52#a261208p52"
+   ]
+  },
+  {
+   "zagolovok": "Оборонный бюджет Палаты представителей включает три закона об ограничении экспорта чипов и оборудования для их выпуска",
+   "url": "https://www.techmeme.com/261208/p66#a261208p66",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261208/p66#a261208p66"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "ChatGPT: у «точек» появятся собственные адреса электронной почты — они берут задачи из писем и отвечают всем в копии; сначала Pro и Business, затем Plus",
+   "url": "https://x.com/btibor91/status/2130422669892104390",
+   "akkaunt": "btibor91",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/btibor91/status/2130422669892104390",
+    "https://x.com/testingcatalog/status/2130433146789490770"
+   ]
+  },
+  {
+   "zagolovok": "Gemini Notebook: раздел «Комиксы» на Nano Banana 3 делает комиксы по вашим источникам; подписчикам Pro и Ultra, бесплатным — позже",
+   "url": "https://x.com/testingcatalog/status/2130376153278095784",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2130376153278095784"
+   ]
+  },
+  {
+   "zagolovok": "Antigravity: подагент Neon Banana на модели Nano Banana 3 генерирует изображения и дизайн",
+   "url": "https://x.com/testingcatalog/status/2130410653722529952",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2130410653722529952"
+   ]
+  },
+  {
+   "zagolovok": "Microsoft закрыла серьёзную уязвимость .NET Framework, найденную с помощью Codex и моделей Daybreak; OpenAI координировала ответ",
+   "url": "https://x.com/OpenAI/status/2130429982266843333",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2130429982266843333"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Reflexivity, ИИ-агенты-исследователи для трейдинга и инвесторов, привлекла 52 млн долларов раунда C под руководством LSEG",
+   "url": "https://www.techmeme.com/261208/p57#a261208p57",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261208/p57#a261208p57"
+   ],
+   "istochnik": "Techmeme"
+  },
+  {
+   "zagolovok": "Mecka, перчатки и датчики для данных робототехники, привлекла 126 млн долларов раунда C при оценке 1,4 млрд",
+   "url": "https://www.techmeme.com/261208/p56#a261208p56",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261208/p56#a261208p56",
+    "https://x.com/testingcatalog/status/2130403367231050001"
+   ],
+   "istochnik": "Techmeme"
+  },
+  {
+   "zagolovok": "Бывший операционный директор OpenAI Брэд Лайткэп ведёт переговоры о 300 млн долларов для Exponential — энергии для дата-центров — при оценке 1,3 млрд",
+   "url": "https://www.techmeme.com/261208/p64#a261208p64",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261208/p64#a261208p64"
+   ],
+   "istochnik": "Techmeme"
+  }
+ ],
+ "github": []
+}
