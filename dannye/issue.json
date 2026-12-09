@@ -1,20 +1,5 @@
 {
-  "sobrano": "2026-12-09T02:19:03Z",
-  "nachalo_poiska": "2026-12-02T02:19:03Z",
-  "issue": [
-    {
-      "url": "https://github.com/anthropics/claude-code/issues/69415",
-      "zagolovok": "[BUG] API Error: Connection closed mid-response ==> frequent enough to make Claude Code unusable for any task",
-      "obnovleno": "2026-12-09T00:43:57Z",
-      "reakcii": 100,
-      "kommentariev": 58,
-      "sostoyanie": "closed",
-      "tekst": "### Preflight Checklist\n\n- [x] I have searched [existing issues](https://github.com/anthropics/claude-code/issues?q=is%3Aissue%20state%3Aopen%20label%3Abug) and this hasn't been reported yet\n- [x] This is a single bug report (please file separate reports for different bugs)\n- [x] I am using the latest version of Claude Code\n\n### What's Wrong?\n\n## Summary\n\n\"API Error: Connection closed mid-response. The response above may be incomplete.\"\noccurs frequently during normal usage. The response is cut off mid-generation with no way\nto recover it.\n\n## Environment\n\n- OS: Windows 11 / WSL2 (Ubuntu, kernel 6.18.33.1-microsoft-standard-WSL2)\n- RAM: 64 GB\n- Claude Code: latest version\n- IDE: VSCode (latest), Claude Code extension (latest)\n- Proxy: none\n- Network: direct connection, no corporate firewall\n\n## Reproduction\n\nThe error occurs consistently when Claude generates long responses — for example,\nreading multiple large files and producing a structured report. It does NOT require\nany special conditions: no proxy, no low memory, no version mismatch.\n\n## Key observation\n\nThe same task on the same machine with the same network does NOT produce this error\nwith any other AI assistant (e.g., GitHub Copilot, Cursor, GPT-4). This strongly\nsuggests the issue is on Claude Code's streaming layer, not the environment.\n\n## Impact\n\nThe error is frequent enough to make Claude Code unusable for any task that produces\nlong responses. The user has to restart and retry repeatedly, often unsuccessfully.\n\n## Expected behavior\n\nLong responses should complete normally or, at minimum, be resumable after a\nconnection drop.\n\n## Related issues\n\n- #26285\n- #67766\n\n\n### What Should Happen?\n\nI just want that Claude works.\n\n### Error Messages/Logs\n\n```shell\nAPI Error: Connection closed mid-response\n```\n\n### Steps to Reproduce\n\n1. Try to use Claude inside VScode or CLI.\n\n### Claude Model\n\nNot sure / Multiple models\n\n### Is this a regression?\n\nNo, this never worked\n\n### Last Working Version\n\n_No response_\n\n### Claude Code Version\n\n2.1.181\n\n### Platform\n\nAnthropic API\n\n### Operating System\n\nWindows\n\n### Terminal/Shell\n\nWSL (Windows Subsystem for Linux)\n\n### Additional Information\n\n_No response_",
-      "otvet_komandy": {
-        "login": "bcherny",
-        "data": "2026-08-19T21:19:33Z",
-        "tekst": "Closing as a duplicate of #69336 — please follow and 👍 that issue instead so we can track it in one place. If you think this was closed in error, comment here and we'll reopen.\n\n🤖 Generated with [Claude Code](https://claude.ai/code)"
-      }
-    }
-  ]
+  "sobrano": "2026-12-09T10:20:41Z",
+  "nachalo_poiska": "2026-12-02T10:20:41Z",
+  "issue": []
 }
