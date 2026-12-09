@@ -1,0 +1,121 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {
+   "zagolovok": "Google Cloud запускает по всему миру агента Gemini в Workspace и «минис» — настраиваемых ИИ-коллег с аватарами для повторяющихся задач",
+   "url": "https://www.techmeme.com/261209/p31#a261209p31",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261209/p31#a261209p31",
+    "https://x.com/testingcatalog/status/2130691083558396118"
+   ]
+  },
+  {
+   "zagolovok": "Claude Managed Agents на своих серверах: агента можно поставить на паузу одним запросом, а Claude ежедневно проверяет сессии и помечает рискованное поведение",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#self-hosted-pause-an-agent",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#self-hosted-pause-an-agent",
+    "https://x.com/ClaudeDevs/status/2130723893526552608"
+   ]
+  },
+  {
+   "zagolovok": "Claude Enterprise показывает метки чувствительности Microsoft Purview у загруженных файлов — в ленте действий и в Compliance API (бета)",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-sensitivity-labels",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-sensitivity-labels",
+    "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels"
+   ]
+  },
+  {
+   "zagolovok": "Admin API в бете позволяет читать и заменять список разрешённых IP-адресов организации в Claude Console и Claude Enterprise",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#admin-api-ip-allowlist",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#admin-api-ip-allowlist"
+   ]
+  },
+  {
+   "zagolovok": "ADK для Kotlin 2.0: графовые рабочие процессы, потоковый обмен в реальном времени и адаптеры для Claude, OpenAI и Spring AI",
+   "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+   "istochnik": "Google Developers Blog",
+   "zvezda": false,
+   "idy": [
+    "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Nano Banana 3 в Gemini API и Flow возвращает слоистый векторный SVG-файл вместо плоской картинки: можно править текст на месте",
+   "url": "https://x.com/GoogleDeepMind/status/2130701692882534741",
+   "akkaunt": "GoogleDeepMind",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/GoogleDeepMind/status/2130701692882534741"
+   ]
+  },
+  {
+   "zagolovok": "Perplexity открывает «Командных помощников» для нескольких людей: подписчики Max и корпоративные команды ведут общий проект, у каждого своя роль",
+   "url": "https://x.com/testingcatalog/status/2130724038330704098",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2130724038330704098"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Valkai, ИИ-агенты для ускорения клинических испытаний, привлекла 250 млн долларов при оценке 1,5 млрд",
+   "url": "https://www.techmeme.com/261209/p34#a261209p34",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261209/p34#a261209p34"
+   ]
+  },
+  {
+   "zagolovok": "Brain Co., внедряющая ИИ в страховых и финансовых компаниях, привлекла 150 млн долларов раунда B при оценке 1 млрд",
+   "url": "https://www.techmeme.com/261209/p38#a261209p38",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261209/p38#a261209p38"
+   ]
+  },
+  {
+   "zagolovok": "Astrocade, игры по текстовому описанию, привлекла 60 млн долларов раунда B-1; у сервиса более 15 млн активных пользователей в месяц",
+   "url": "https://www.techmeme.com/261209/p37#a261209p37",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261209/p37#a261209p37"
+   ]
+  },
+  {
+   "zagolovok": "Hercules, ИИ для создания корпоративных приложений, привлекла 41 млн долларов раунда A под руководством General Catalyst",
+   "url": "https://www.techmeme.com/261209/p40#a261209p40",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261209/p40#a261209p40"
+   ]
+  },
+  {
+   "zagolovok": "Giga Energy, модульные дата-центры, привлекла 465 млн долларов раунда B при оценке 1,93 млрд",
+   "url": "https://www.techmeme.com/261209/p26#a261209p26",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261209/p26#a261209p26"
+   ]
+  }
+ ],
+ "github": []
+}
