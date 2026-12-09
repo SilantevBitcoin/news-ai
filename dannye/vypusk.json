@@ -1,0 +1,35 @@
+{
+  "krupnye": [],
+  "sayty": [
+    {
+      "zagolovok": "Niantic Spatial представила Vega — базовую ИИ-модель, которая за минуты строит 3D-карты реального мира по фото, съёмке с дронов и данным датчиков",
+      "url": "https://www.techmeme.com/261209/p3#a261209p3",
+      "istochnik": "Techmeme",
+      "zvezda": false,
+      "idy": [
+        "https://www.techmeme.com/261209/p3#a261209p3"
+      ]
+    }
+  ],
+  "x": [],
+  "dengi": [
+    {
+      "zagolovok": "OpenAI заключила многолетнее соглашение с хедж-фондом Millennium",
+      "url": "https://x.com/gdb/status/2130571560499208300",
+      "akkaunt": "gdb",
+      "zvezda": false,
+      "idy": [
+        "https://x.com/gdb/status/2130571560499208300"
+      ]
+    }
+  ],
+  "github": [
+    {
+      "zagolovok": "Claude Code: «Connection closed mid-response» — частые обрывы ответа делают инструмент непригодным для работы",
+      "url": "https://github.com/anthropics/claude-code/issues/69415",
+      "idy": [
+        "https://github.com/anthropics/claude-code/issues/69415"
+      ]
+    }
+  ]
+}
