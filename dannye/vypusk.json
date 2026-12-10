@@ -1,0 +1,55 @@
+{
+  "krupnye": [],
+  "sayty": [
+    {
+      "zagolovok": "Китайские компании ищут способ арендовать ИИ-чипы Nvidia в США, чтобы обойти ужесточённые экспортные правила для удалённого доступа из Юго-Восточной Азии",
+      "url": "https://www.techmeme.com/261210/p3#a261210p3",
+      "istochnik": "Techmeme",
+      "zvezda": false,
+      "idy": [
+        "https://www.techmeme.com/261210/p3#a261210p3"
+      ]
+    }
+  ],
+  "x": [
+    {
+      "zagolovok": "Следы GPT-6.3 Astra с новым уровнем рассуждения «Persistent» заметили в коде и быстро удалили; релиз возможен сегодня или завтра, но это только догадка",
+      "url": "https://x.com/testingcatalog/status/2130963728703041823",
+      "akkaunt": "testingcatalog",
+      "zvezda": false,
+      "idy": [
+        "https://x.com/testingcatalog/status/2130963728703041823"
+      ]
+    }
+  ],
+  "dengi": [
+    {
+      "zagolovok": "DeepSeek, по данным Reuters, целится в оценку 250 млрд долларов при IPO в Шанхае: документы хотят подать до 6 февраля 2027 года, выход — в середине 2027-го",
+      "url": "https://www.techmeme.com/261210/p9#a261210p9",
+      "istochnik": "Techmeme",
+      "zvezda": false,
+      "idy": [
+        "https://www.techmeme.com/261210/p9#a261210p9"
+      ]
+    },
+    {
+      "zagolovok": "Индийская Oolka, делающая ИИ-агента для личных финансов, привлекла 45 млн долларов раунда B под руководством Bessemer",
+      "url": "https://www.techmeme.com/261210/p6#a261210p6",
+      "istochnik": "Techmeme",
+      "zvezda": false,
+      "idy": [
+        "https://www.techmeme.com/261210/p6#a261210p6"
+      ]
+    },
+    {
+      "zagolovok": "World Mechanics, ИИ-лаборатория по интерпретируемости моделей для физического ИИ, вышла из тени с 30 млн долларов пре-сида от a16z",
+      "url": "https://www.techmeme.com/261209/p62#a261209p62",
+      "istochnik": "Techmeme",
+      "zvezda": false,
+      "idy": [
+        "https://www.techmeme.com/261209/p62#a261209p62"
+      ]
+    }
+  ],
+  "github": []
+}
