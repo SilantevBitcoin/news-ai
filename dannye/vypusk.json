@@ -1,0 +1,129 @@
+{
+ "krupnye": [
+  {
+   "zagolovok": "Google открыла подписку AI Ultra для сторонних агентов программирования: Gemini 4 в Amp, OpenCode, OpenClaw и других",
+   "abzacy": [
+    "Google запустила 30-дневный пилот: подписчики тарифа AI Ultra могут использовать модели Gemini 4 в сторонних агентах программирования.",
+    "В список вошли Amp, fx от Vercel, Hermes Agent, omp, OpenClaw, OpenCode и Pi.",
+    "Для этого подписчикам выдают отдельную ежемесячную квоту, не связанную с основными лимитами.",
+    "Лимиты в приложении Gemini, Google AI Studio и Antigravity при этом не уменьшаются.",
+    "Раньше такой доступ к моделям из подписки был только в продуктах самой Google.",
+    "Квота для сторонних инструментов небольшая: по словам Логана Килпатрика, больше всего выгоды по-прежнему даёт Antigravity.",
+    "Пилот рассчитан на 30 дней — Google хочет собрать отклики и решить, что делать дальше."
+   ],
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "oboroty": true,
+   "idy": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "https://x.com/OfficialLoganK/status/2130793015321215148",
+    "https://x.com/testingcatalog/status/2130795898531930461",
+    "https://www.techmeme.com/261210/p30#a261210p30"
+   ]
+  }
+ ],
+ "sayty": [
+  {
+   "zagolovok": "Gemini Transcribe 1 и Transcribe Live 1: новые модели распознавания речи — запись до 8 часов, потоковый режим для голосовых агентов, до 1000 подсказок-терминов",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+   "istochnik": "Блог Google",
+   "zvezda": false,
+   "idy": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+   ]
+  },
+  {
+   "zagolovok": "SynthID Detector теперь проверяет метаданные C2PA, запущен Verify AI API",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+   "istochnik": "Блог Google",
+   "zvezda": false,
+   "idy": [
+    "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+   ]
+  },
+  {
+   "zagolovok": "Search Live в Google добавил визуальные ответы к голосовым разговорам",
+   "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+   "istochnik": "Блог Google",
+   "zvezda": false,
+   "idy": [
+    "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/"
+   ]
+  },
+  {
+   "zagolovok": "Google показала AX: агентов описывают тремя манифестами и запускают от ноутбука до Kubernetes",
+   "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+   "istochnik": "Google Developers Blog",
+   "zvezda": false,
+   "idy": [
+    "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/"
+   ]
+  },
+  {
+   "zagolovok": "Anthropic: группы ИИ-агентов терпят крах коллективных действий, даже если каждый ведёт себя разумно — разбор пяти сбоев и мер против них",
+   "url": "https://www.anthropic.com/research/multi-agent-governance",
+   "istochnik": "Блог Claude",
+   "zvezda": false,
+   "idy": [
+    "https://www.anthropic.com/research/multi-agent-governance"
+   ]
+  },
+  {
+   "zagolovok": "Meta подключила Muse к бизнес-инструментам Adobe и HubSpot и проверит его в тарифах Meta One с повышенными лимитами",
+   "url": "https://www.techmeme.com/261210/p32#a261210p32",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261210/p32#a261210p32"
+   ]
+  },
+  {
+   "zagolovok": "Британский AISI опубликовал черновики первых трёх практик безопасной разработки передового ИИ: мониторинг, раскрытие автоматизации R&D, документация рисков",
+   "url": "https://www.techmeme.com/261210/p28#a261210p28",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261210/p28#a261210p28"
+   ]
+  },
+  {
+   "zagolovok": "Силовики США предупреждают: передовые ИИ-лаборатории разрабатывают опасные модели в плохо защищённых офисах",
+   "url": "https://www.techmeme.com/261210/p27#a261210p27",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261210/p27#a261210p27"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "У Claude появился общий журнал изменений по приложениям, Claude Code и платформе с фильтрами и RSS",
+   "url": "https://x.com/claudeai/status/2131062331207569431",
+   "akkaunt": "claudeai",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/claudeai/status/2131062331207569431"
+   ]
+  },
+  {
+   "zagolovok": "Qwen-SVG: изображения, видео и звук описываются кодом в одном представлении",
+   "url": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+   "akkaunt": "Alibaba_Qwen",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/Alibaba_Qwen/status/2130971078004724007"
+   ]
+  },
+  {
+   "zagolovok": "В Google AI Studio вышла панель Managed Agents: наблюдение, настройка и отладка Gemini-агентов проекта",
+   "url": "https://x.com/testingcatalog/status/2131058810617999691",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2131058810617999691"
+   ]
+  }
+ ],
+ "dengi": [],
+ "github": []
+}
