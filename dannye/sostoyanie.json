@@ -2,41 +2,6 @@
   "github_obhod": true,
   "opublikovannye": [
     {
-      "data": "2026-11-26T10:22:19Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261126/p2#a261126p2",
-      "vid": "sayty",
-      "zagolovok": "Nvidia велела партнёрам-сборщикам остановить поставки ИИ-серверов в Малайзию, Сингапур, Таиланд и Индонезию на фоне ужесточения экспортного контроля США"
-    },
-    {
-      "data": "2026-11-26T10:22:19Z",
-      "oboroty": false,
-      "url": "https://x.com/Alibaba_Qwen/status/2125798914490249411",
-      "vid": "x",
-      "zagolovok": "Qwen-Audio-3.1 расширили по языкам: распознавание речи — 59 языков, синтез — 65, живой режим — 53, с упором на китайские диалекты"
-    },
-    {
-      "data": "2026-11-26T10:22:19Z",
-      "oboroty": false,
-      "url": "https://x.com/thsottiaux/status/2125784147889393806",
-      "vid": "x",
-      "zagolovok": "OpenAI исправила ошибку тарификации GPT-6.2: лимиты Astra расходуются на 40% быстрее, Sol — на 25%, в извинение всем на Go, Plus, Pro и Business добавят накопленный сброс лимитов"
-    },
-    {
-      "data": "2026-11-26T10:22:19Z",
-      "oboroty": false,
-      "url": "https://x.com/testingcatalog/status/2125853297227518069",
-      "vid": "x",
-      "zagolovok": "Google сбросила квоту Gemini в Antigravity для всех пользователей в честь Дня благодарения"
-    },
-    {
-      "data": "2026-11-26T10:22:19Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261125/p48#a261125p48",
-      "vid": "dengi",
-      "zagolovok": "Фонд Леопольда Ашенбреннера Situational Awareness потерял 65% в третьем квартале после комиссий, но с начала года в плюсе на 88,5%"
-    },
-    {
       "data": "2026-11-26T18:21:41Z",
       "oboroty": false,
       "url": "https://www.techmeme.com/261126/p11#a261126p11",
@@ -1438,7 +1403,7 @@
     },
     {
       "data": "2026-12-10T02:21:08Z",
-      "oboroty": false,
+      "oboroty": true,
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "vid": "sayty",
       "zagolovok": "Подписку Google AI Ultra теперь можно использовать с Gemini 4 в сторонних кодовых агентах — Amp, fx, Hermes Agent, OpenCode, Pi и других"
@@ -1575,14 +1540,100 @@
       "url": "https://www.techmeme.com/261209/p62#a261209p62",
       "vid": "dengi",
       "zagolovok": "World Mechanics, ИИ-лаборатория по интерпретируемости моделей для физического ИИ, вышла из тени с 30 млн долларов пре-сида от a16z"
+    },
+    {
+      "data": "2026-12-10T18:20:57Z",
+      "oboroty": true,
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "vid": "krupnaya",
+      "zagolovok": "Google открыла подписку AI Ultra для сторонних агентов программирования: Gemini 4 в Amp, OpenCode, OpenClaw и других"
+    },
+    {
+      "data": "2026-12-10T18:20:58Z",
+      "oboroty": false,
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "vid": "sayty",
+      "zagolovok": "Gemini Transcribe 1 и Transcribe Live 1: новые модели распознавания речи — запись до 8 часов, потоковый режим для голосовых агентов, до 1000 подсказок-терминов"
+    },
+    {
+      "data": "2026-12-10T18:20:58Z",
+      "oboroty": false,
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "vid": "sayty",
+      "zagolovok": "SynthID Detector теперь проверяет метаданные C2PA, запущен Verify AI API"
+    },
+    {
+      "data": "2026-12-10T18:20:58Z",
+      "oboroty": false,
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "vid": "sayty",
+      "zagolovok": "Search Live в Google добавил визуальные ответы к голосовым разговорам"
+    },
+    {
+      "data": "2026-12-10T18:20:58Z",
+      "oboroty": false,
+      "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+      "vid": "sayty",
+      "zagolovok": "Google показала AX: агентов описывают тремя манифестами и запускают от ноутбука до Kubernetes"
+    },
+    {
+      "data": "2026-12-10T18:20:58Z",
+      "oboroty": false,
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "vid": "sayty",
+      "zagolovok": "Anthropic: группы ИИ-агентов терпят крах коллективных действий, даже если каждый ведёт себя разумно — разбор пяти сбоев и мер против них"
+    },
+    {
+      "data": "2026-12-10T18:20:58Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261210/p32#a261210p32",
+      "vid": "sayty",
+      "zagolovok": "Meta подключила Muse к бизнес-инструментам Adobe и HubSpot и проверит его в тарифах Meta One с повышенными лимитами"
+    },
+    {
+      "data": "2026-12-10T18:20:58Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261210/p28#a261210p28",
+      "vid": "sayty",
+      "zagolovok": "Британский AISI опубликовал черновики первых трёх практик безопасной разработки передового ИИ: мониторинг, раскрытие автоматизации R&D, документация рисков"
+    },
+    {
+      "data": "2026-12-10T18:20:58Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261210/p27#a261210p27",
+      "vid": "sayty",
+      "zagolovok": "Силовики США предупреждают: передовые ИИ-лаборатории разрабатывают опасные модели в плохо защищённых офисах"
+    },
+    {
+      "data": "2026-12-10T18:20:58Z",
+      "oboroty": false,
+      "url": "https://x.com/claudeai/status/2131062331207569431",
+      "vid": "x",
+      "zagolovok": "У Claude появился общий журнал изменений по приложениям, Claude Code и платформе с фильтрами и RSS"
+    },
+    {
+      "data": "2026-12-10T18:20:58Z",
+      "oboroty": false,
+      "url": "https://x.com/Alibaba_Qwen/status/2130971078004724007",
+      "vid": "x",
+      "zagolovok": "Qwen-SVG: изображения, видео и звук описываются кодом в одном представлении"
+    },
+    {
+      "data": "2026-12-10T18:20:58Z",
+      "oboroty": false,
+      "url": "https://x.com/testingcatalog/status/2131058810617999691",
+      "vid": "x",
+      "zagolovok": "В Google AI Studio вышла панель Managed Agents: наблюдение, настройка и отладка Gemini-агентов проекта"
     }
   ],
-  "posledniy_sbor": "2026-12-10T09:15:14Z",
-  "posledniy_slot": "2026-12-10T10:00:00Z",
+  "posledniy_sbor": "2026-12-10T17:16:53Z",
+  "posledniy_slot": "2026-12-10T18:00:00Z",
   "vidennye": {
+    "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/": "2026-12-10T18:20:58Z",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/": "2026-11-24T02:21:47Z",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/": "2026-12-02T18:26:08Z",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-neon-builders/": "2026-11-24T18:22:58Z",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/": "2026-12-10T18:20:58Z",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/": "2026-11-13T02:17:22Z",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/": "2026-11-19T02:19:54Z",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/": "2026-12-08T18:20:42Z",
@@ -1594,6 +1645,8 @@
     "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/": "2026-11-17T18:16:58Z",
     "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/": "2026-11-19T18:23:31Z",
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/": "2026-12-04T18:24:20Z",
+    "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/": "2026-12-10T18:20:58Z",
+    "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/": "2026-12-10T18:20:58Z",
     "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-4-hydrogen/": "2026-11-13T02:17:22Z",
     "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2-technical-report/": "2026-11-17T18:16:58Z",
     "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/": "2026-11-23T18:12:55Z",
@@ -1610,10 +1663,12 @@
     "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/": "2026-11-13T02:17:22Z",
     "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/": "2026-11-23T18:12:54Z",
     "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": "2026-12-08T18:20:42Z",
+    "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/": "2026-12-10T18:20:58Z",
     "https://blog.google/products-and-platforms/products/search/search-services-history-controls/": "2026-11-30T18:24:05Z",
     "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/": "2026-12-08T18:20:47Z",
     "https://claude.com/resources/articles/async-tools": "2026-12-10T02:21:08Z",
     "https://claude.com/resources/articles/building-always-on-agents": "2026-11-13T20:35:18Z",
+    "https://claude.com/resources/articles/claude-duet-waitlist-lifted": "2026-12-10T18:20:58Z",
     "https://claude.com/resources/articles/claude-for-manufacturing": "2026-11-12T18:10:15Z",
     "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock": "2026-12-02T18:26:13Z",
     "https://claude.com/resources/articles/claude-meetings": "2026-11-13T02:17:23Z",
@@ -1669,6 +1724,8 @@
     "https://code.claude.com/docs/en/changelog#2-1-340": "2026-12-09T02:19:01Z",
     "https://code.claude.com/docs/en/changelog#2-1-341": "2026-12-10T02:21:08Z",
     "https://cursor.com/changelog/multiplayer-slack": "2026-12-07T02:21:15Z",
+    "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/": "2026-12-10T18:20:58Z",
+    "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/": "2026-12-10T18:20:58Z",
     "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/": "2026-11-12T18:10:16Z",
     "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/": "2026-12-01T18:21:34Z",
     "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/": "2026-11-23T18:12:54Z",
@@ -1704,6 +1761,7 @@
     "https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/": "2026-11-19T18:23:30Z",
     "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/": "2026-12-09T02:19:01Z",
     "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/": "2026-12-08T18:20:47Z",
+    "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/": "2026-12-10T18:20:58Z",
     "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/": "2026-12-08T18:20:43Z",
     "https://developers.googleblog.com/securing-your-agents-a-hands-on-guide-to-agent-anomaly-detection/": "2026-11-16T18:15:35Z",
     "https://developers.googleblog.com/tpu-model-design-considerations-and-optimization-guide/": "2026-11-17T02:14:29Z",
@@ -1949,6 +2007,7 @@
     "https://www.anthropic.com/claude-fable-and-mythos-5-2": "2026-11-10T20:46:14Z",
     "https://www.anthropic.com/research/claude-electronics-design": "2026-11-10T20:46:17Z",
     "https://www.anthropic.com/research/honeytokens": "2026-12-04T18:24:20Z",
+    "https://www.anthropic.com/research/multi-agent-governance": "2026-12-10T18:20:58Z",
     "https://www.bensbites.com/p/commitment-issues-app-edition": "2026-11-24T18:22:58Z",
     "https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai": "2026-12-01T18:21:35Z",
     "https://www.bensbites.com/p/how-i-got-seduced": "2026-11-10T20:46:17Z",
@@ -2791,7 +2850,20 @@
     "https://www.techmeme.com/261209/p9#a261209p9": "2026-12-09T10:20:39Z",
     "https://www.techmeme.com/261210/p1#a261210p1": "2026-12-10T10:18:34Z",
     "https://www.techmeme.com/261210/p2#a261210p2": "2026-12-10T10:18:34Z",
+    "https://www.techmeme.com/261210/p23#a261210p23": "2026-12-10T18:20:58Z",
+    "https://www.techmeme.com/261210/p24#a261210p24": "2026-12-10T18:20:58Z",
+    "https://www.techmeme.com/261210/p25#a261210p25": "2026-12-10T18:20:58Z",
+    "https://www.techmeme.com/261210/p26#a261210p26": "2026-12-10T18:20:58Z",
+    "https://www.techmeme.com/261210/p27#a261210p27": "2026-12-10T18:20:58Z",
+    "https://www.techmeme.com/261210/p28#a261210p28": "2026-12-10T18:20:58Z",
+    "https://www.techmeme.com/261210/p29#a261210p29": "2026-12-10T18:20:58Z",
     "https://www.techmeme.com/261210/p3#a261210p3": "2026-12-10T10:18:34Z",
+    "https://www.techmeme.com/261210/p30#a261210p30": "2026-12-10T18:20:57Z",
+    "https://www.techmeme.com/261210/p31#a261210p31": "2026-12-10T18:20:58Z",
+    "https://www.techmeme.com/261210/p32#a261210p32": "2026-12-10T18:20:58Z",
+    "https://www.techmeme.com/261210/p33#a261210p33": "2026-12-10T18:20:58Z",
+    "https://www.techmeme.com/261210/p34#a261210p34": "2026-12-10T18:20:58Z",
+    "https://www.techmeme.com/261210/p35#a261210p35": "2026-12-10T18:20:58Z",
     "https://www.techmeme.com/261210/p4#a261210p4": "2026-12-10T10:18:34Z",
     "https://www.techmeme.com/261210/p5#a261210p5": "2026-12-10T10:18:34Z",
     "https://www.techmeme.com/261210/p6#a261210p6": "2026-12-10T10:18:34Z",
@@ -2833,6 +2905,7 @@
     "https://x.com/Alibaba_Qwen/status/2128692713763799041": "2026-12-04T18:24:19Z",
     "https://x.com/Alibaba_Qwen/status/2128694591499210952": "2026-12-04T18:24:19Z",
     "https://x.com/Alibaba_Qwen/status/2128696912304062886": "2026-12-04T18:24:19Z",
+    "https://x.com/Alibaba_Qwen/status/2130971078004724007": "2026-12-10T18:20:58Z",
     "https://x.com/AnthropicAI/status/2120117722230968385": "2026-11-10T20:46:17Z",
     "https://x.com/AnthropicAI/status/2120841731302154708": "2026-11-12T18:10:16Z",
     "https://x.com/AnthropicAI/status/2121272083863011714": "2026-11-13T18:16:34Z",
@@ -2909,6 +2982,8 @@
     "https://x.com/GoogleDeepMind/status/2128949248779833491": "2026-12-05T02:18:53Z",
     "https://x.com/GoogleDeepMind/status/2130347348953845824": "2026-12-08T18:20:42Z",
     "https://x.com/GoogleDeepMind/status/2130701692882534741": "2026-12-10T02:21:08Z",
+    "https://x.com/GoogleDeepMind/status/2131026645905551768": "2026-12-10T18:20:58Z",
+    "https://x.com/GoogleDeepMind/status/2131074195765227562": "2026-12-10T18:20:58Z",
     "https://x.com/MistralAI/status/2120489851615084876": "2026-11-12T18:10:16Z",
     "https://x.com/MistralAI/status/2122713540666806397": "2026-11-17T18:16:58Z",
     "https://x.com/MistralAI/status/2122728226531545138": "2026-11-17T18:16:58Z",
@@ -3057,6 +3132,7 @@
     "https://x.com/claudeai/status/2128554320027066723": "2026-12-04T18:24:20Z",
     "https://x.com/claudeai/status/2130290328305565878": "2026-12-08T18:20:43Z",
     "https://x.com/claudeai/status/2130738235211129256": "2026-12-10T10:18:34Z",
+    "https://x.com/claudeai/status/2131062331207569431": "2026-12-10T18:20:58Z",
     "https://x.com/cursor_ai/status/2120193584670580857": "2026-11-10T20:46:17Z",
     "https://x.com/cursor_ai/status/2120295553309565139": "2026-11-11T00:04:16Z",
     "https://x.com/cursor_ai/status/2120944639633211619": "2026-11-13T02:17:22Z",
@@ -3230,6 +3306,7 @@
     "https://x.com/simonw/status/2130668383368818898": "2026-12-09T18:24:12Z",
     "https://x.com/simonw/status/2130768751650054626": "2026-12-10T02:21:08Z",
     "https://x.com/simonw/status/2130831125681693005": "2026-12-10T02:21:08Z",
+    "https://x.com/simonw/status/2131033941788524745": "2026-12-10T18:20:58Z",
     "https://x.com/swyx/status/2119935240202539147": "2026-11-10T20:46:17Z",
     "https://x.com/swyx/status/2120187167901372559": "2026-11-10T20:46:17Z",
     "https://x.com/swyx/status/2120208862221684809": "2026-11-10T20:46:17Z",
@@ -3304,6 +3381,7 @@
     "https://x.com/swyx/status/2130557467268632965": "2026-12-09T10:20:39Z",
     "https://x.com/swyx/status/2130639720166404205": "2026-12-09T18:24:12Z",
     "https://x.com/swyx/status/2130672517320949942": "2026-12-09T18:24:12Z",
+    "https://x.com/swyx/status/2131026948637999429": "2026-12-10T18:20:58Z",
     "https://x.com/testingcatalog/status/2119894220748280190": "2026-11-10T20:46:17Z",
     "https://x.com/testingcatalog/status/2119913217371799774": "2026-11-10T20:46:17Z",
     "https://x.com/testingcatalog/status/2119914321245577334": "2026-11-10T20:46:17Z",
@@ -3608,6 +3686,9 @@
     "https://x.com/testingcatalog/status/2130795898531930461": "2026-12-10T02:21:08Z",
     "https://x.com/testingcatalog/status/2130951301773070629": "2026-12-10T10:18:34Z",
     "https://x.com/testingcatalog/status/2130963728703041823": "2026-12-10T10:18:34Z",
+    "https://x.com/testingcatalog/status/2131044625913704932": "2026-12-10T18:20:58Z",
+    "https://x.com/testingcatalog/status/2131058810617999691": "2026-12-10T18:20:58Z",
+    "https://x.com/testingcatalog/status/2131063737477935249": "2026-12-10T18:20:58Z",
     "https://x.com/thsottiaux/status/2120021043876106429": "2026-11-10T20:46:17Z",
     "https://x.com/thsottiaux/status/2120266880963473789": "2026-11-11T00:04:15Z",
     "https://x.com/thsottiaux/status/2120267268517249036": "2026-11-11T00:04:17Z",
