@@ -1,0 +1,159 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {
+   "zagolovok": "Подписку Google AI Ultra теперь можно использовать с Gemini 4 в сторонних кодовых агентах — Amp, fx, Hermes Agent, OpenCode, Pi и других",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "istochnik": "Блог Google",
+   "zvezda": false,
+   "idy": [
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+    "https://x.com/OfficialLoganK/status/2130793015321215148",
+    "https://x.com/testingcatalog/status/2130795898531930461"
+   ]
+  },
+  {
+   "zagolovok": "Асинхронные инструменты в Claude: на медленный вызов можно ответить сразу, а результат прислать позже — в Messages API и Managed Agents (бета)",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#async-tools",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#async-tools",
+    "https://platform.claude.com/docs/en/release-notes/overview#managed-agents-async-tools",
+    "https://claude.com/resources/articles/async-tools",
+    "https://x.com/ClaudeDevs/status/2130763921577726006"
+   ]
+  },
+  {
+   "zagolovok": "В Claude появилась страница Explore: в ней можно находить артефакты, которыми делятся коллеги, и смотреть публичные идеи",
+   "url": "https://claude.com/resources/articles/explore-artifacts",
+   "istochnik": "Блог Claude",
+   "zvezda": false,
+   "idy": [
+    "https://claude.com/resources/articles/explore-artifacts",
+    "https://x.com/mikeyk/status/2130742276846649370",
+    "https://x.com/testingcatalog/status/2130765870372737194",
+    "https://x.com/claudeai/status/2130738235211129256"
+   ]
+  },
+  {
+   "zagolovok": "Политики разрешений для своих инструментов в Claude Managed Agents: режим auto проверяет вызовы на сервере, always_ask — вручную",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#custom-tool-permission-policies",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#custom-tool-permission-policies",
+    "https://x.com/ClaudeDevs/status/2130819221160431840"
+   ]
+  },
+  {
+   "zagolovok": "OpenAI добавила в ChatGPT вмешательства против вреда: предупреждения в чате, завершение беседы и ограничение доступа к аккаунту",
+   "url": "https://www.techmeme.com/261209/p52#a261209p52",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261209/p52#a261209p52"
+   ]
+  },
+  {
+   "zagolovok": "Claude Code 2.1.341: настройка для заголовков HTTP к модели через команду, улучшения для самохостируемого раннера и облачных сессий",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-341",
+   "istochnik": "Claude Code",
+   "zvezda": false,
+   "idy": [
+    "https://code.claude.com/docs/en/changelog#2-1-341"
+   ]
+  },
+  {
+   "zagolovok": "OpenAI тестирует с небольшой группой исходящие звонки агентов Dots от имени пользователя; агент сообщает, что он ИИ",
+   "url": "https://www.techmeme.com/261209/p51#a261209p51",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261209/p51#a261209p51"
+   ]
+  },
+  {
+   "zagolovok": "Саймон Уиллисон: локальные модели Qwen внутри Datasette — новый плагин datasette-llama-server запускает их через llama.cpp",
+   "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+   "istochnik": "Simon Willison",
+   "zvezda": false,
+   "idy": [
+    "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+    "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+    "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+    "https://x.com/simonw/status/2130831125681693005"
+   ]
+  },
+  {
+   "zagolovok": "TensorFlow 2.22: поддержка Python 3.14 и другие обновления",
+   "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+   "istochnik": "Google Developers Blog",
+   "zvezda": false,
+   "idy": [
+    "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Familiar-1 — модель на 27 млрд параметров с одновременной речью в обе стороны: по тестам не уступает GPT-Live-1.1, ответ за 937 мс против 1250",
+   "url": "https://x.com/testingcatalog/status/2130714241078329445",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2130714241078329445"
+   ]
+  },
+  {
+   "zagolovok": "Anthropic: данные предобучения могут вносить вклад в рассогласование моделей; разработчикам советуют отфильтровывать из них рискованные данные",
+   "url": "https://x.com/AnthropicAI/status/2130790798488994004",
+   "akkaunt": "AnthropicAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/AnthropicAI/status/2130790798488994004"
+   ]
+  },
+  {
+   "zagolovok": "В самохостируемых Claude Managed Agents появилось обнаружение рисков: Claude раз в сутки проверяет сессии и отмечает опасное поведение агентов",
+   "url": "https://x.com/ClaudeDevs/status/2130723893526552608",
+   "akkaunt": "ClaudeDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/ClaudeDevs/status/2130723893526552608"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Broadcom: выручка четвёртого квартала выросла на 97% до 35,4 млрд долларов, выше прогноза аналитиков; растёт доход от ИИ-чипов",
+   "url": "https://www.techmeme.com/261209/p46#a261209p46",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261209/p46#a261209p46"
+   ]
+  },
+  {
+   "zagolovok": "Nvidia подала отложенный квартальный отчёт 10-Q: в нём раскрыты проверки SEC, Минюста, Минторга и властей штатов",
+   "url": "https://www.techmeme.com/261209/p48#a261209p48",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261209/p48#a261209p48",
+    "https://www.techmeme.com/261209/p47#a261209p47",
+    "https://www.techmeme.com/261209/p54#a261209p54"
+   ]
+  },
+  {
+   "zagolovok": "Nscale приостанавливает строительство вычислительного кампуса Monarch в Западной Виргинии, который готовили для Anthropic",
+   "url": "https://www.techmeme.com/261209/p53#a261209p53",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261209/p53#a261209p53"
+   ]
+  }
+ ],
+ "github": []
+}
