@@ -1,0 +1,161 @@
+{
+ "krupnye": [
+  {
+   "zagolovok": "Claude Duet вышел из исследовательского превью: ИИ-агент для работы доступен без листа ожидания",
+   "abzacy": [
+    "Anthropic вывела Claude Duet из исследовательского превью, и теперь лист ожидания не нужен.",
+    "Приложение доступно более чем в 150 странах на тарифах Pro, Max, Ultra и Team; в ЕЭЗ, Великобритании и Швейцарии его обещают добавить позже.",
+    "Duet — проактивный агент для работы: в течение дня он сам проверяет подключённые почту и календарь и берётся за задачи, не дожидаясь просьбы.",
+    "Он может предложить время для звонка, собрать презентацию или сделать прототип обновления сайта по записи встречи, а черновики оставляет на утверждение.",
+    "По умолчанию работает на Claude Opus 5.5, у него есть собственные компьютер и браузер в облаке, а каждое утро он присылает короткую сводку.",
+    "По сравнению с превью он реже переспрашивает: перед работой с почтой, календарём и документами спрашивает примерно на треть реже.",
+    "Теперь из приложения можно запускать проекты и сессии Claude Code, а за браузером агента можно следить и перехватывать управление.",
+    "Приложение работает на iOS, Android, Mac и в вебе; корпоративные тарифы могут запросить закрытую бету через своего менеджера."
+   ],
+   "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+   "oboroty": false,
+   "idy": [
+    "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+    "https://www.techmeme.com/261210/p42#a261210p42",
+    "https://x.com/testingcatalog/status/2131095683625275724"
+   ]
+  }
+ ],
+ "sayty": [
+  {
+   "zagolovok": "Claude Code 2.1.345: возобновление остановленных рабочих процессов, вход через Vertex AI и Entra ID, новые управляемые настройки",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-345",
+   "istochnik": "Claude Code",
+   "zvezda": false,
+   "idy": [
+    "https://code.claude.com/docs/en/changelog#2-1-345"
+   ]
+  },
+  {
+   "zagolovok": "GPT-6.2 Astra вместе с Ligo Biosciences восстанавливала структуры молекул по криоэлектронным снимкам и в простых случаях сравнялась с экспертами",
+   "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+   "istochnik": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+    "https://x.com/OpenAI/status/2131129311134650805",
+    "https://x.com/thsottiaux/status/2131156698006159392"
+   ]
+  },
+  {
+   "zagolovok": "Admin API теперь управляет тегами проектов, по которым Claude Enterprise классифицирует использование и расходы",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#admin-api-project-tags",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#admin-api-project-tags"
+   ]
+  },
+  {
+   "zagolovok": "Apple добавила в HomeView 27.3 поддержку сторонних разговорных приложений: ChatGPT, Claude, Gemini и других",
+   "url": "https://www.techmeme.com/261210/p47#a261210p47",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261210/p47#a261210p47"
+   ]
+  },
+  {
+   "zagolovok": "API Claude отправляет в OpenTelemetry трассы для запросов из пакетов Message Batch",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-message-batch-spans",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-message-batch-spans"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Anthropic обновила августовский отчёт о рисках: новые внутренние модели изменили оценку рисков автоматизации ИИ-исследований и рассогласования",
+   "url": "https://x.com/AnthropicAI/status/2131186019987063040",
+   "akkaunt": "AnthropicAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/AnthropicAI/status/2131186019987063040",
+    "https://x.com/testingcatalog/status/2131157038226866274"
+   ]
+  },
+  {
+   "zagolovok": "В ChatGPT появился «dot» — помощник, который помогает почти с любой задачей",
+   "url": "https://x.com/OpenAI/status/2131102053875544569",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2131102053875544569",
+    "https://x.com/gdb/status/2131110500176113741"
+   ]
+  },
+  {
+   "zagolovok": "Расширяем партнёрство с Lockheed Martin: ChatGPT Desktop придёт во всё предприятие",
+   "url": "https://x.com/gdb/status/2131098252389085307",
+   "akkaunt": "gdb",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/gdb/status/2131098252389085307"
+   ]
+  },
+  {
+   "zagolovok": "В Antigravity появится кнопка сброса для будущей функции накопленных сбросов лимитов",
+   "url": "https://x.com/testingcatalog/status/2131170763038138834",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2131170763038138834"
+   ]
+  },
+  {
+   "zagolovok": "Canva запустила Cora — ИИ-помощника, который создаёт дизайны в чате",
+   "url": "https://x.com/testingcatalog/status/2131132028653318243",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2131132028653318243"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Rogo, делающая ИИ-инструменты для инвестбанков, привлекла 400 млн долларов серией E при оценке 3,75 млрд",
+   "url": "https://www.techmeme.com/261210/p50#a261210p50",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261210/p50#a261210p50"
+   ]
+  },
+  {
+   "zagolovok": "ZaiNar, превращающая беспроводные сети в 3D-датчики для роботов, привлекла 190 млн долларов серией A2 при оценке 3,5 млрд",
+   "url": "https://www.techmeme.com/261210/p46#a261210p46",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261210/p46#a261210p46"
+   ]
+  },
+  {
+   "zagolovok": "Runlayer, делающая инструменты наблюдения за ИИ-агентами, привлекла 90 млн долларов серией B при оценке 850 млн",
+   "url": "https://www.techmeme.com/261210/p44#a261210p44",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261210/p44#a261210p44"
+   ]
+  },
+  {
+   "zagolovok": "Nscale ведёт срочные переговоры о привлечении капитала, включая продажу своей флагманской площадки",
+   "url": "https://www.techmeme.com/261210/p45#a261210p45",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261210/p45#a261210p45"
+   ]
+  }
+ ],
+ "github": []
+}
