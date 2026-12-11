@@ -1,0 +1,681 @@
+{
+  "nachalo_progona": "2026-12-11T18:07:57Z",
+  "nachalo_perioda": "2026-12-11T09:15:26Z",
+  "nachalo_okna": "2026-12-10T18:07:57Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://code.claude.com/docs/en/changelog#2-1-345",
+      "istochnik": "Claude Code",
+      "zagolovok": "2.1.345",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-345",
+      "data": "2026-12-10T22:11:56Z",
+      "tekst": "- Added a way to resume workflows that failed or that you stopped: press p in /workflows. Agents that had finished don't run again\n- Added Shift-click to select text in fullscreen mode without dragging. Click the start, then Shift-click the end. Works in terminals that pass Shift-clicks to Claude Code\n- Added a notice for subscribers that fast mode draws from usage credits: at startup when it's on, and in /fast\n- Added automatic model switching for messages that safeguards flag as cryptanalysis: Fable 5.2 switches to Fable 5.1, and Opus 5.5 to Opus 5\n- Added Workforce Identity (Vertex AI) and Microsoft Entra ID (Foundry) sign-in to /login, for organizations managed in Anthropic's Enterprise Admin Console; it replaces gcloud or az\n- Added permissions.webFetchAllowRulesSkipAsk to managed settings: Claude then fetches the sites that you allow without asking, even if a rule makes it ask about all others\n- Added the managed setting sandbox.allowManagedExcludedCommandsOnly: with it, only admins can exclude commands from the sandbox\n- Added model and context_window.context_window_size to what tool, permission and Stop hooks receive\n- Added to OpenTelemetry: canonical_model, which names a model the same way on every provider, each request's cost and context window size, and an event for plugins that don't load\n- Added warnings on Bedrock and Vertex when your region settings don't fit your model, or when only some of your model settings have [1m]\n- Self-hosted runner: Added log lines and metrics on how long each step of a session's start takes, and on tool calls that a failing PreToolUse hook didn't check\n- Self-hosted runner: Added warnings when Anthropic stops trying to start a runner for a session, and when --exec-path names a file that can't be run\n- [VSCode] Added tools that let Claude see your recent terminal commands with their output, and list your open tabs; permission rules can make each ask, or turn it off\n- [Claude Code on the web] Added a message box to a running subagent's panel in most new cloud and Remote Control sessions (Remote Control needs Claude Code v2.1.339 or later)\n- [Claude Code on the web] Added a \"Retry on any runner\" option for admins when a queued session in a self-hosted environment is being kept off runners that already failed it\n- [Remote Control] Added the Fast mode switch to the model menu at claude.ai/code, shown in sessions where fast mode is available (requires Claude Code v2.1.340 or later)\n- Changed plan mode: Claude now decides whether to use Explore and Plan agents, and suggests plan mode only when the right approach is unclear\n- Changed what happens after Claude asks you a question: other actions that it had planned in the same reply no longer run, and Claude decides again with your answer\n- Changed auto memory: Claude can again act on a go-ahead that you asked it to remember, such as \"always push after you commit\", without asking each time\n- Changed /release-notes to /changelog, which shows what's new since your",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#admin-api-project-tags",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 10, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#admin-api-project-tags",
+      "data": "2026-12-10T00:00:00Z",
+      "tekst": "- You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost. List your tag keys, add values to a tag key’s list, and set the tags on claude.ai projects from your own systems. The Admin API for project tags is in beta. See Classify Claude Enterprise usage and cost with project tags.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-message-batch-spans",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 10, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-message-batch-spans",
+      "data": "2026-12-10T00:00:00Z",
+      "tekst": "- The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them. A large batch can send many spans. With Full content, these spans include the requests’ prompts and replies. To turn off these spans for a batch, send its create request with a traceparent header with the sampled flag off.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#custom-tool-permission-policies",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 9, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#custom-tool-permission-policies",
+      "data": "2026-12-09T00:00:00Z",
+      "tekst": "- We’ve added permission policies to custom tools in Claude Managed Agents. Use auto to have the server check each call or always_ask to approve each one yourself. In your application, run only the calls that are allowed. API responses now show always_allow on custom tools with no policy, so update ant before your next ant apply. See Custom tools.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#admin-api-ip-allowlist",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 9, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#admin-api-ip-allowlist",
+      "data": "2026-12-09T00:00:00Z",
+      "tekst": "- You can now read and replace the IP allowlist of your Claude Console or Claude Enterprise (claude.ai) organization with the Admin API. This capability is in beta. See Manage the IP allowlist with the Admin API for the credentials, the beta header, and the limits.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#async-tools",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 9, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#async-tools",
+      "data": "2026-12-09T00:00:00Z",
+      "tekst": "- We’ve launched async tools on the Messages API. Your application can now answer a slow tool call right away with a tool_result block whose status is \"running\". Claude keeps working, and you send the tool’s result when it’s ready. Declare the new wait tool in tools, and Claude calls it when it has nothing else to do or say until a result arrives. See API support for async tools for the platforms and models that support them. To check a model in code on the Claude API, read its capabilities.async_tools.supported value from the Models API. To get the types, update to the latest version of the SDK.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-connector-requests",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 9, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-connector-requests",
+      "data": "2026-12-09T00:00:00Z",
+      "tekst": "- A Compliance Access Key with the read:compliance_org_data scope can now read your organization’s connectors and connector requests through the Admin API’s Connectors API. The Connectors API is in beta for Claude Enterprise organizations. The Activity Feed records the approvals, denials, and blocks that Enterprise Admin API keys make. See Read connectors and connector requests.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-sensitivity-labels",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 9, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-sensitivity-labels",
+      "data": "2026-12-09T00:00:00Z",
+      "tekst": "- The Compliance API Activity Feed now shows the Microsoft Purview sensitivity labels (MIP labels) of files that members upload to a chat or project. The file metadata and chat messages endpoints can return the labels of files in chats too. Labels are in beta for Claude Enterprise organizations. See Microsoft Purview sensitivity labels (MIP labels).",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#managed-agents-async-tools",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 9, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#managed-agents-async-tools",
+      "data": "2026-12-09T00:00:00Z",
+      "tekst": "- We’ve launched async tools in beta for Claude Managed Agents. With async tools, the agent can keep working and respond to your messages while its tool calls run. To turn them on, set async_tools to {\"type\": \"enabled\"} when you create a session. Async tools change how your client answers tool calls, so read Async tools in Claude Managed Agents first.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-destination-api-key-limits",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 9, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-destination-api-key-limits",
+      "data": "2026-12-09T00:00:00Z",
+      "tekst": "- API keys from the Claude Console, including Admin API keys, can now only view and test telemetry destinations. To add, change, disable, or delete one, use the Console, sign in to the ant CLI as an admin, or use a service account’s org:admin token. With a sign-in or a token, leave ANTHROPIC_API_KEY unset. See Admin API and CLI.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#security-posture-out-of-beta",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 9, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#security-posture-out-of-beta",
+      "data": "2026-12-09T00:00:00Z",
+      "tekst": "- Security center is out of beta for Claude Enterprise organizations. See Security posture in the Compliance API.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#self-hosted-pause-an-agent",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 9, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#self-hosted-pause-an-agent",
+      "data": "2026-12-09T00:00:00Z",
+      "tekst": "- You can now pause an agent in self-hosted Claude Managed Agents. One request interrupts the agent’s running sessions and refuses new work until you unpause the agent. Some work can continue during a pause.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#self-hosted-workload-authorization-grants",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 9, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#self-hosted-workload-authorization-grants",
+      "data": "2026-12-09T00:00:00Z",
+      "tekst": "- We’ve added workload authorization grants in beta to self-hosted Claude Managed Agents, as part of agent identity. Your server can get an OAuth access token for each agent, in place of a token that you supply. Agents can then call MCP servers that an authorization server protects.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/explore-artifacts",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Find and build on artifacts your coworkers share",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "data": "2026-12-09T00:00:00Z",
+      "tekst": "A new Explore page helps your team find what coworkers share, plus a public page for ideas",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Giving defenders the advantage in the AI transition",
+      "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+      "data": "2026-12-11T00:00:00Z",
+      "tekst": "Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Work has a new rhythm with Claude Duet",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "data": "2026-12-10T00:00:00Z",
+      "tekst": "Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/async-tools",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Keep agents working while they wait for tools",
+      "url": "https://claude.com/resources/articles/async-tools",
+      "data": "2026-12-09T00:00:00Z",
+      "tekst": "",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Claude Enterprise supports Microsoft Purview sensitivity labels (MIP)",
+      "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+      "data": "2026-12-09T00:00:00Z",
+      "tekst": "",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.anthropic.com/research/multi-agent-governance",
+      "istochnik": "Блог Claude",
+      "zagolovok": "The political economy of multi-agent governance",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "data": "2026-12-09T00:00:00Z",
+      "tekst": "Groups of AI agents can fail together even when each one acts sensibly. We look at five classic failures of collective action, four of them observed in our own systems, and test potential mitigations drawn from the history of “multi-human systems.”",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.openai.com/codex/changelog/#codex-2026-12-10-app",
+      "istochnik": "Codex",
+      "zagolovok": "Codex app",
+      "url": "https://developers.openai.com/codex/changelog/#codex-2026-12-10-app",
+      "data": "2026-12-10T00:00:00Z",
+      "tekst": "# Codex app\n\n### New features\n\n- Choose **Collapse all projects** from the **Projects** menu in the sidebar\nto hide the chats under each project and keep the project names visible.\n- In **Code Review**, open **Sidebar display options** and turn on\n**Recents** to revisit pull requests you’ve opened.\n- To see test file changes without expanding each diff, turn off **Collapse\ntest files by default** in the pull request’s diff options or in\n**Settings > Code Review**.\n- In a ChatGPT draft, select text and paste a URL to turn the selection into\na link.\n\n### Performance improvements and bug fixes\n\n- If you leave a new comment unfinished under **Summary > Activity**, your\ndraft reappears when you return to that pull request with the same account.\n- When you browse a site in the app and the site reports unsaved changes,\nthe browser asks whether you want to leave the page.\n- Fixed copy and paste shortcuts in the integrated terminal on Windows\nand Linux with Cyrillic keyboard layouts.\n- If a steering message fails to send or stalls, it reappears in the message\nqueue.\n- Codex warns you if a worktree checkout may be incomplete and keeps the\nlast good snapshot.\n- On Windows, the app waits for Codex to restart before reporting that\nsandbox setup is complete.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.openai.com/codex/changelog/#codex-2026-12-10-mobile",
+      "istochnik": "Codex",
+      "zagolovok": "ChatGPT for iOS",
+      "url": "https://developers.openai.com/codex/changelog/#codex-2026-12-10-mobile",
+      "data": "2026-12-10T00:00:00Z",
+      "tekst": "# ChatGPT for iOS\n\n### New features\n\n- Use **Read Aloud** on completed replies in Cloud tasks and on paired computers signed in with ChatGPT.\n- Share files directly from the file viewer.\n- Search for Cloud computers and saved environments in the environment picker.\n\n### Improvements and bug fixes\n\n- Saved chats open sooner, and Cloud transcripts recover missing messages in order after reconnecting.\n- Remote chats stay visible while the app reconnects to your computer.\n- Retrying a prompt that didn't send keeps your unsent draft.\n- Attach photos to Cloud tasks without a saved environment.\n- Change badges on paired hosts count staged, unstaged, and untracked changes in the selected worktree.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "data": "2026-12-11T08:30:19Z",
+      "tekst": "Unpatched critical vulnerabilities in orjson\n\nTrail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version.\n\nIf you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options.\n\nYou should also check that none of the software or libraries you use depend on orjson. According to gitranks it's the 155th most popular package on PyPI, with 227 million monthly downloads. Dependents include vLLM, AutoGPT, Streamlit, DSPy and many more.\n\nTags: json, python, security",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+      "data": "2026-12-10T23:29:13Z",
+      "tekst": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)\n\nI added database migrations to sqlite-utils in version 4 in July, then today I extended them to add CLI commands for creating new migrations in version 4.3. Today's video shows how you can use the CLI tool to create and modify tables, recording those changes in a migrations.py file that can then be applied to other copies of the same database. Here's the relevant documentation.\n\nTags: schema-migrations, sqlite, sqlite-utils",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "sqlite-utils 4.3",
+      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+      "data": "2026-12-10T23:17:18Z",
+      "tekst": "Release: sqlite-utils 4.3\n\nAs is increasingly the case this month, recording an advent calendar video about migrations in sqlite-utils inspired me to add a new feature: you can now create and update migration files using the CLI. Here's an example:\n\nsqlite-utils create-table creatures.db \\\ncreatures id integer name text --pk id -R\nsqlite-utils add-column creatures.db \\\ncreatures weight float --record\n\n-R is short for --record - in both cases it means that instead of applying the specified change to the database that change should instead be written to a migrations.py file.\n\nHaving constructed that file, you can apply those migrations to a database like this:\n\nsqlite-utils migrate creatures.db\n\nTags: sqlite-utils, schema-migrations, sqlite",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.bensbites.com/p/ai-debates-debunked",
+      "istochnik": "Ben's Bites",
+      "zagolovok": "AI debates debunked",
+      "url": "https://www.bensbites.com/p/ai-debates-debunked",
+      "data": "2026-12-11T14:02:23Z",
+      "tekst": "Today’s research powered by friend of the Bites, Parallel.\n\nI know a bit about AI, so at Christmas dinner I’m the one who gets asked about AI. Everyone’s used AI a bit, read a scary headline or two, and wants to know what’s actually going on. So instead of mumbling “it depends” and reaching for more roast potatoes, I prepped the questions we’ll get.\n\nI’ve got pictures. Let’s practise.\n\nP.s. The full interactive version of this post is here.\n\n“It drinks all the water.”\n\nThis seems to always be the first question, or, at least, the loudest one. And it turns out it doesn’t drink much at all. A typical prompt uses about a sesame seed of water.1\n\nCompare that to the water we use at home.2\n\nSkip a bath and that’s a thousand years’ worth of asking it stuff. A hundred prompts a day, every day.\n\nBut that’s technically only the water used at the data centre. The power plant powering the data centre making its electricity uses water too (in case your family decide to be pedantic).1\n\nTaking both into account, a toilet flush is about 5,500 prompts. At 100 a day, that’s two months. Still not a lot of water.\n\nYour kettle, oven and TV all use that water too. So the water argument is really an electricity argument.\n\n“Fine. What about the electricity?”\n\nAlso not a lot. Here’s my Christmas Day for scale.1 3\n\nFor my US audience, UK Christmas dinner is like your Thanksgiving. Hot take - turkey is terrible meat and we should just eat chicken.\n\n“I still don’t want one of those data centres near us.”\n\nFair. The biggest worry is that it drinks the town’s water and puts everyone’s bills up. Geez, you and your water.\n\nBut it all depends on how it keeps cool. Older data centres cool by evaporating water. The newer ones run the same water round a sealed loop, like a car radiator.4\n\nMuch more efficient but the sealed kind does use a bit more electricity.\n\nSo what about the total water use for all of the data centres?5\n\nSo put the clubs down and fix your pipes.\n\nBills are kinda right though. On the east coast, bills did go up, because everyone got a share of the bill for the new power.6 It comes down to who’s made to pay. Virginia now makes a data centre pay for the cables it asked for, whether it uses them or not. And it pays tax. In the county with the most data centres on earth, they cover 39% of what the county spends, and the tax rate on homes has dropped by nearly a third in ten years.7\n\n“Okay, so what do people even use it for?”\n\nMostly boring stuff. Anthropic (the Claude people) sorted their chats by what each one made.8\n\nSo, less robot uprising, more “can you check this email before I send it”.\n\nYou might notice code is pretty small, only about a sixth which stood out to me but this report is for the normal Claude, coding moved into its own tool, Claude Code, which gets counted separately.9\n\nThat's chats, where you ask and it answers. People also hand it tasks now. Anthropic sorted 1.2 million of those too.10\n\nA third of it is the admin nobody wants. Reports, checklis",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "istochnik": "DeepMind",
+      "zagolovok": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "data": "2026-12-11T14:59:34Z",
+      "tekst": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+      "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+      "data": "2026-12-10T00:00:00Z",
+      "tekst": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three AX manifests (a Workspace, a Gateway, and a Task), runs it on a local Kubernetes cluster, checks what its sandbox can see, and copies the same manifests to GKE. It follows the previous post, \"Agents are sessions, not requests\", and the reader can hand the example to their coding agent.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "What's new in TensorFlow 2.22",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "data": "2026-12-09T00:00:00Z",
+      "tekst": "TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 ...",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
+      "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+      "data": "2026-12-09T00:00:00Z",
+      "tekst": "Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNode routing, declarative retries, and human-in-the-loop checkpoints. Alongside workflow graphs, the release includes bidirectional live streaming (Runner.runLive), first-party Claude, OpenAI, and Spring AI adapters, EnvironmentToolset, OpenTelemetry tracing, and Dev UI graph visualization.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p17#a261211p17",
+      "istochnik": "Techmeme",
+      "zagolovok": "Source: Netflix won the US rights to the 2030 and 2034 men's World Cups in a $3.75B-$4B deal, topping the next highest bid by $700M; Fox paid $485M for 2026 (New York Post)",
+      "url": "https://www.techmeme.com/261211/p17#a261211p17",
+      "data": "2026-12-11T18:01:43Z",
+      "tekst": "Статья: https://nypost.com/2026/12/11/business/netflix-wins-rights-to-fifa-world-cup-as-rival-says-deal-puts-us-soccer-momentum-in-jeopardy/\nNew York Post:\n\nSource: Netflix won the US rights to the 2030 and 2034 men's World Cups in a $3.75B-$4B deal, topping the next highest bid by $700M; Fox paid $485M for 2026 — Netflix has won the rights to stream the FIFA World Cup, sources told The Post - in a deal that rival Fox said puts soccer's momentum in the US in “jeopardy.”",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p16#a261211p16",
+      "istochnik": "Techmeme",
+      "zagolovok": "Brazil's Congress approves a 5% digital services tax on companies with €750M+ in global turnover, likely hitting Meta and Google, despite US tariff threats (Financial Times)",
+      "url": "https://www.techmeme.com/261211/p16#a261211p16",
+      "data": "2026-12-11T17:45:01Z",
+      "tekst": "Статья: https://www.ft.com/content/0a6c7a91-a0ea-4120-be26-2bec58f26ca6\nFinancial Times:\n\nBrazil's Congress approves a 5% digital services tax on companies with €750M+ in global turnover, likely hitting Meta and Google, despite US tariff threats — More than a dozen tech titans including Meta and Google are likely to be hit with the levy — Brazil's Congress has voted …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p15#a261211p15",
+      "istochnik": "Techmeme",
+      "zagolovok": "Perfect, which lets users scroll personalized AI shopping videos generated in real time, faces backlash; it raised a $70M seed from Index, Sequoia, and others (Business Insider)",
+      "url": "https://www.techmeme.com/261211/p15#a261211p15",
+      "data": "2026-12-11T17:10:02Z",
+      "tekst": "Статья: https://www.businessinsider.com/ai-shopping-app-perfect-sparks-online-hate-tech-investors-defend-2026-12\nBusiness Insider:\n\nPerfect, which lets users scroll personalized AI shopping videos generated in real time, faces backlash; it raised a $70M seed from Index, Sequoia, and others — It's called Perfect. The internet seems to think it's anything but. — A fledgling startup debuted its new AI video shopping app …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p14#a261211p14",
+      "istochnik": "Techmeme",
+      "zagolovok": "HashiCorp suspends its HCP Terraform cloud service after unauthorized access, days after restricting new releases over malicious activity in its build systems (Sinisa Markovic/Help Net Security)",
+      "url": "https://www.techmeme.com/261211/p14#a261211p14",
+      "data": "2026-12-11T16:35:51Z",
+      "tekst": "Статья: https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/\nSinisa Markovic / Help Net Security:\n\nHashiCorp suspends its HCP Terraform cloud service after unauthorized access, days after restricting new releases over malicious activity in its build systems — Unauthorized access inside HCP Terraform has led IBM subsidiary HashiCorp to suspend the cloud service, days …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p13#a261211p13",
+      "istochnik": "Techmeme",
+      "zagolovok": "Google puts TensorFlow into maintenance mode with version 2.22 and recommends Keras 3, JAX, or TorchTPU, which runs PyTorch on TPUs, for new generative AI work (Joab Jackson/The Register)",
+      "url": "https://www.techmeme.com/261211/p13#a261211p13",
+      "data": "2026-12-11T16:00:14Z",
+      "tekst": "Статья: https://www.theregister.com/ai-and-ml/2026/12/10/pour-one-out-for-tensorflow-as-google-stops-working-on-its-groundbreaking-ml-library/5315937\nJoab Jackson / The Register:\n\nGoogle puts TensorFlow into maintenance mode with version 2.22 and recommends Keras 3, JAX, or TorchTPU, which runs PyTorch on TPUs, for new generative AI work — PyTorch is victorious — In case you need someone to call it: PyTorch just won the decade-long competitive battle with TensorFlow for the future of AI development.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p12#a261211p12",
+      "istochnik": "Techmeme",
+      "zagolovok": "Anthropic's Risk Report update: misalignment risk is still \"low\" but has risen as its more capable \"Model 7\" is harder to assess, AI R&D risk is now \"uncertain\" (Anthropic)",
+      "url": "https://www.techmeme.com/261211/p12#a261211p12",
+      "data": "2026-12-11T15:30:01Z",
+      "tekst": "Статья: https://www.anthropic.com/news/risk-report-updates\nAnthropic:\n\nAnthropic's Risk Report update: misalignment risk is still “low” but has risen as its more capable “Model 7” is harder to assess, AI R&D risk is now “uncertain” — In August 2026, we published our most recent Risk Report, a regular assessment of the level …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p11#a261211p11",
+      "istochnik": "Techmeme",
+      "zagolovok": "Volkswagen plans to develop custom chips to power functions like driver assistance, turning a factory in Dresden, Germany into a semiconductor research hub (William Wilkes/Bloomberg)",
+      "url": "https://www.techmeme.com/261211/p11#a261211p11",
+      "data": "2026-12-11T14:55:01Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-11/vw-pushes-into-chip-design-in-global-race-for-car-computing\nWilliam Wilkes / Bloomberg:\n\nVolkswagen plans to develop custom chips to power functions like driver assistance, turning a factory in Dresden, Germany into a semiconductor research hub — Volkswagen AG plans to develop custom chips with technology partners for its next generation of vehicles, seeking more control …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p10#a261211p10",
+      "istochnik": "Techmeme",
+      "zagolovok": "The FDIC approves a final rule implementing the GENIUS Act, creating a pathway for agency-supervised banks to issue payment stablecoins through subsidiaries (Danny Park/The Block)",
+      "url": "https://www.techmeme.com/261211/p10#a261211p10",
+      "data": "2026-12-11T13:55:01Z",
+      "tekst": "Статья: https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693\nDanny Park / The Block:\n\nThe FDIC approves a final rule implementing the GENIUS Act, creating a pathway for agency-supervised banks to issue payment stablecoins through subsidiaries — The FDIC approved a final rule on Thursday implementing the GENIUS Act, establishing a formal pathway for agency-supervised banks …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p9#a261211p9",
+      "istochnik": "Techmeme",
+      "zagolovok": "A survey of 5,000 Europeans in six countries shows 52% support Tesla's self-driving software and 33% oppose, as the EU prepares to vote to approve its rollout (Reuters)",
+      "url": "https://www.techmeme.com/261211/p9#a261211p9",
+      "data": "2026-12-11T12:55:08Z",
+      "tekst": "Статья: https://www.reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11/\nReuters:\n\nA survey of 5,000 Europeans in six countries shows 52% support Tesla's self-driving software and 33% oppose, as the EU prepares to vote to approve its rollout — Europeans are divided over Tesla's (TSLA.O) self-driving software, according to a new survey, as EU countries prepare to vote …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p8#a261211p8",
+      "istochnik": "Techmeme",
+      "zagolovok": "Karman Industries, which is building a heat processing unit for cooling data centers, raised $320M co-led by Interlagos and Riot Ventures at a $1.6B valuation (Micah Barkley/Bloomberg)",
+      "url": "https://www.techmeme.com/261211/p8#a261211p8",
+      "data": "2026-12-11T12:50:29Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-11/jane-street-backs-data-center-cooling-firm-karman-industries-in-new-round\nMicah Barkley / Bloomberg:\n\nKarman Industries, which is building a heat processing unit for cooling data centers, raised $320M co-led by Interlagos and Riot Ventures at a $1.6B valuation — Karman Industries Inc., a hardware company that builds data center cooling technology, has raised $320 million in a new fundraising round …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p7#a261211p7",
+      "istochnik": "Techmeme",
+      "zagolovok": "Australia says AI is contributing to the wave of cyberattacks hitting the country's banks, government agencies, and more, with authorities struggling to respond (Laura Chung/New York Times)",
+      "url": "https://www.techmeme.com/261211/p7#a261211p7",
+      "data": "2026-12-11T11:45:01Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html\nLaura Chung / New York Times:\n\nAustralia says AI is contributing to the wave of cyberattacks hitting the country's banks, government agencies, and more, with authorities struggling to respond — Prime Minister Anthony Albanese said he would raise concerns with artificial intelligence leaders next week at the Group of 20 after a wave of attacks.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p6#a261211p6",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: Salesforce is in talks to acquire NYC-based Noma Security, which develops a platform to protect enterprise AI systems and agents, for $1.6B to $1.7B (Meir Orbach/CTech)",
+      "url": "https://www.techmeme.com/261211/p6#a261211p6",
+      "data": "2026-12-11T11:25:01Z",
+      "tekst": "Статья: https://www.calcalistech.com/ctechnews/article/ankmtuatz\nMeir Orbach / CTech:\n\nSources: Salesforce is in talks to acquire NYC-based Noma Security, which develops a platform to protect enterprise AI systems and agents, for $1.6B to $1.7B — The company, founded by Unit 8200 veterans, develops technology for securing enterprise AI systems and autonomous agents.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p5#a261211p5",
+      "istochnik": "Techmeme",
+      "zagolovok": "The UK is investigating after a researcher says now-fixed flaws across immigration systems in six countries exposed passports of millions, including Sam Altman (Reuters)",
+      "url": "https://www.techmeme.com/261211/p5#a261211p5",
+      "data": "2026-12-11T11:15:00Z",
+      "tekst": "Статья: https://www.reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11/\nReuters:\n\nThe UK is investigating after a researcher says now-fixed flaws across immigration systems in six countries exposed passports of millions, including Sam Altman — Britain said on Friday it was urgently investigating a potential breach of British nationals' data after security flaws …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p4#a261211p4",
+      "istochnik": "Techmeme",
+      "zagolovok": "OpenAI establishes Aolian, a supply chain management company in Shanghai and its first subsidiary in mainland China, as it expands into consumer electronics (Eduardo Baptista/Reuters)",
+      "url": "https://www.techmeme.com/261211/p4#a261211p4",
+      "data": "2026-12-11T11:05:28Z",
+      "tekst": "Статья: https://www.reuters.com/world/china/openai-sets-up-first-mainland-china-subsidiary-2026-12-11/\nEduardo Baptista / Reuters:\n\nOpenAI establishes Aolian, a supply chain management company in Shanghai and its first subsidiary in mainland China, as it expands into consumer electronics — ChatGPT maker OpenAI has established its first subsidiary in mainland China, as it expands into consumer electronics …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p3#a261211p3",
+      "istochnik": "Techmeme",
+      "zagolovok": "TSMC's expansion in Arizona, from a $12B commitment in 2020 to $265B, is drawing interest from tech, finance, retail, and other investors in the Phoenix area (Cheng Ting-Fang/Nikkei Asia)",
+      "url": "https://www.techmeme.com/261211/p3#a261211p3",
+      "data": "2026-12-11T09:10:00Z",
+      "tekst": "Статья: https://asia.nikkei.com/business/technology/tsmc-housewives-turn-entrepreneurs-in-arizona-makeover\nCheng Ting-Fang / Nikkei Asia:\n\nTSMC's expansion in Arizona, from a $12B commitment in 2020 to $265B, is drawing interest from tech, finance, retail, and other investors in the Phoenix area — PHOENIX, Arizona — Jenny Huang worked as a display industry engineer in Taiwan before quitting to move to Arizona in early 2023 …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://x.com/claudeai/status/2131090969177334183",
+      "istochnik": "X",
+      "zagolovok": "Claude Duet is out of research preview. It's a proactive agent for work that checks connected tools like your email and ",
+      "url": "https://x.com/claudeai/status/2131090969177334183",
+      "data": "2026-12-10T18:17:35Z",
+      "tekst": "@claudeai: Claude Duet is out of research preview.\n\nIt's a proactive agent for work that checks connected tools like your email and calendar and picks up tasks without waiting to be asked.\n\nAvailable in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "claudeai"
+    },
+    {
+      "id": "https://x.com/ClaudeDevs/status/2131425756920304017",
+      "istochnik": "X",
+      "zagolovok": "We're rolling out a new way of sharing the data on the Claude status page. It's now based on the share of requests that ",
+      "url": "https://x.com/ClaudeDevs/status/2131425756920304017",
+      "data": "2026-12-11T16:27:55Z",
+      "tekst": "@ClaudeDevs: We're rolling out a new way of sharing the data on the Claude status page. It's now based on the share of requests that succeed, rather than the incidents we post. You can see it on https://status.claude.com/",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "ClaudeDevs"
+    },
+    {
+      "id": "https://x.com/ClaudeDevs/status/2131114528100237504",
+      "istochnik": "X",
+      "zagolovok": "We've had questions about how to set up Claude Approvals (in beta on Team and Enterprise plans). You can start with a po",
+      "url": "https://x.com/ClaudeDevs/status/2131114528100237504",
+      "data": "2026-12-10T19:51:12Z",
+      "tekst": "@ClaudeDevs: We've had questions about how to set up Claude Approvals (in beta on Team and Enterprise plans).\n\nYou can start with a policy file that sets which PRs Claude can approve and who signs off. Run it in observe mode to see what it would decide on real PRs before you enforce it.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "ClaudeDevs"
+    },
+    {
+      "id": "https://x.com/ClaudeDevs/status/2131092474659541373",
+      "istochnik": "X",
+      "zagolovok": "If you're trying Claude Duet today, it also works with Claude Code! It can start new sessions and message the ones alrea",
+      "url": "https://x.com/ClaudeDevs/status/2131092474659541373",
+      "data": "2026-12-10T18:23:34Z",
+      "tekst": "@ClaudeDevs: If you're trying Claude Duet today, it also works with Claude Code!\n\nIt can start new sessions and message the ones already running, in the cloud or locally through Remote Control. Just tell it to hand a bug report over to Claude Code, or check how your refactor is going.\n\nЦитирует @claudeai: Claude Duet is out of research preview.\n\nIt's a proactive agent for work that checks connected tools like your email and calendar and picks up tasks without waiting to be asked.\n\nAvailable in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "ClaudeDevs"
+    },
+    {
+      "id": "https://x.com/bcherny/status/2131105499487887415",
+      "istochnik": "X",
+      "zagolovok": "I talk through my to-do list with Duet on walks, and by the time I’m back Claude either has a working PR or the code is ",
+      "url": "https://x.com/bcherny/status/2131105499487887415",
+      "data": "2026-12-10T19:15:19Z",
+      "tekst": "@bcherny: I talk through my to-do list with Duet on walks, and by the time I’m back Claude either has a working PR or the code is already landed and ready for me to use. From the same thread, I can start a Project or a Claude Code session, or check on one that’s running on my computer.\n\nReally excited that it’s out of research preview and in many more places today. No waitlist on Pro, Max, Ultra and Team plans where it’s available. Try it and tell me what you’d change.\n\nЦитирует @claudeai: Claude Duet is out of research preview.\n\nIt's a proactive agent for work that checks connected tools like your email and calendar and picks up tasks without waiting to be asked.\n\nAvailable in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "bcherny"
+    },
+    {
+      "id": "https://x.com/alexalbert__/status/2131429731061146017",
+      "istochnik": "X",
+      "zagolovok": "They let me host a podcast If you could ask anyone at Anthropic one question, what would it be? Hard ones welcome Reply ",
+      "url": "https://x.com/alexalbert__/status/2131429731061146017",
+      "data": "2026-12-11T16:43:42Z",
+      "tekst": "@alexalbert__: They let me host a podcast\n\nIf you could ask anyone at Anthropic one question, what would it be? Hard ones welcome\n\nReply here or send a voice note to podcast at anthropic dot com and you might end up on the show\n\nЦитирует @AnthropicAI: We’re making a podcast. On Inside Anthropic, you’ll meet the people researching and building AI here. We’ll share the discoveries we’re making and the debates we’re having along the way.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "alexalbert__"
+    },
+    {
+      "id": "https://x.com/mikeyk/status/2131102117209464953",
+      "istochnik": "X",
+      "zagolovok": "So much of my day runs through Duet — whether it's planning meetings, taking care of errands and orders, helping answer ",
+      "url": "https://x.com/mikeyk/status/2131102117209464953",
+      "data": "2026-12-10T19:01:53Z",
+      "tekst": "@mikeyk: So much of my day runs through Duet — whether it's planning meetings, taking care of errands and orders, helping answer questions from my kids, or keeping my Projects up to date. Excited to graduate it from research preview today!\n\nЦитирует @claudeai: Claude Duet is out of research preview.\n\nIt's a proactive agent for work that checks connected tools like your email and calendar and picks up tasks without waiting to be asked.\n\nAvailable in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "mikeyk"
+    },
+    {
+      "id": "https://x.com/jackclarkSF/status/2131430880895816139",
+      "istochnik": "X",
+      "zagolovok": "We used Claude to survey nearly half a million people about how they feel about AI, and we’re publishing nearly 200,000 ",
+      "url": "https://x.com/jackclarkSF/status/2131430880895816139",
+      "data": "2026-12-11T16:48:16Z",
+      "tekst": "@jackclarkSF: We used Claude to survey nearly half a million people about how they feel about AI, and we’re publishing nearly 200,000 transcripts from those who gave permission for us to share - really excited about the findings here and to see what other scientists do with this dataset!\n\nЦитирует @AnthropicAI: This fall, nearly half a million people in 180 countries told us how AI is changing their lives and what they want from the companies building it.\n\nWe're sharing the results, along with 187,098 transcripts from people who gave us permission. https://institute.anthropic.com/your-thoughts-on-ai/",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "jackclarkSF"
+    },
+    {
+      "id": "https://x.com/OpenAI/status/2131129311134650805",
+      "istochnik": "X",
+      "zagolovok": "GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—",
+      "url": "https://x.com/OpenAI/status/2131129311134650805",
+      "data": "2026-12-10T20:49:56Z",
+      "tekst": "@OpenAI: GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually takes weeks.\n\nIts maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the design of more potent compounds. Accelerating this process could help bring new medicines to patients faster.\n\nWe built CryoAnalysisBench with @ligobiosciences to measure how well AI can help scientists turn microscope data into detailed molecular structures. It covers 100 tasks, from reconstructing 3D maps to building models that show where individual atoms sit.\n\nOver time, faster molecular structure reconstruction could give researchers insights into these dynamic interactions and help our understanding of cellular biological processes to deliver promising drug candidates.\n\nhttps://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OpenAI"
+    },
+    {
+      "id": "https://x.com/OpenAI/status/2131102053875544569",
+      "istochnik": "X",
+      "zagolovok": "Meet your dot in ChatGPT— it can help you with just about anything.",
+      "url": "https://x.com/OpenAI/status/2131102053875544569",
+      "data": "2026-12-10T19:01:38Z",
+      "tekst": "@OpenAI: Meet your dot in ChatGPT— it can help you with just about anything.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OpenAI"
+    },
+    {
+      "id": "https://x.com/gdb/status/2131447309376589941",
+      "istochnik": "X",
+      "zagolovok": "an intelligence in your pocket which is there to help you with anything, big or small Цитирует @derrickcchoi: ChatGPT ma",
+      "url": "https://x.com/gdb/status/2131447309376589941",
+      "data": "2026-12-11T17:53:33Z",
+      "tekst": "@gdb: an intelligence in your pocket which is there to help you with anything, big or small\n\nЦитирует @derrickcchoi: ChatGPT may have saved this man’s life.\n\nHe was asking for help when ChatGPT noticed he was jumbling his words and suggested he call an ambulance.\n\nTurns out he had a mini-stroke.\n\nhttps://www.bbc.com/news/articles/ckpdw3zzvg26o",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2131110500176113741",
+      "istochnik": "X",
+      "zagolovok": "set up your dot! Цитирует @OpenAI: Meet your dot in ChatGPT— it can help you with just about anything.",
+      "url": "https://x.com/gdb/status/2131110500176113741",
+      "data": "2026-12-10T19:35:12Z",
+      "tekst": "@gdb: set up your dot!\n\nЦитирует @OpenAI: Meet your dot in ChatGPT— it can help you with just about anything.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2131098252389085307",
+      "istochnik": "X",
+      "zagolovok": "expanding our partnership with Lockheed Martin Цитирует @LockheedMartin: .@LockheedMartin 🤝 @OpenAI We’re expanding acce",
+      "url": "https://x.com/gdb/status/2131098252389085307",
+      "data": "2026-12-10T18:46:31Z",
+      "tekst": "@gdb: expanding our partnership with Lockheed Martin\n\nЦитирует @LockheedMartin: .@LockheedMartin 🤝 @OpenAI \n\nWe’re expanding access to ChatGPT Desktop across our enterprise and paving the way for future collaborations with OpenAI in cybersecurity, advanced technology and innovation. Read more:",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2131157105940038072",
+      "istochnik": "X",
+      "zagolovok": "What else should we improvel? Цитирует @edbayes: 🧼 lots of simplifications in today's release across chatgpt/codex web a",
+      "url": "https://x.com/thsottiaux/status/2131157105940038072",
+      "data": "2026-12-10T22:40:23Z",
+      "tekst": "@thsottiaux: What else should we improvel?\n\nЦитирует @edbayes: 🧼 lots of simplifications in today's release across chatgpt/codex web and desktop including:\n- simplified visual design and IA\n- recents now includes artifacts like pages and slides\n- fully customizable left sidebar\n- lots of convo cleanup - should feel snappier and smoother\n- more memory and perf improvements\n\nlet us know if you have any feedback!",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2131156698006159392",
+      "istochnik": "X",
+      "zagolovok": "Entering an era of leaps and breakthroughs Цитирует @OpenAI: GPT-6.2 Astra wrote its own software to analyze raw cryo-el",
+      "url": "https://x.com/thsottiaux/status/2131156698006159392",
+      "data": "2026-12-10T22:38:46Z",
+      "tekst": "@thsottiaux: Entering an era of leaps and breakthroughs\n\nЦитирует @OpenAI: GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually takes weeks.\n\nIts maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the design of more potent compounds. Accelerating this process could help bring new medicines to patients faster.\n\nWe built CryoAnalysisBench with @ligobiosciences to measure how well AI can help scientists turn microscope data into detailed molecular structures. It covers 100 tasks, from reconstructing 3D maps to building models that show where individual atoms sit.\n\nOver time, faster molecular structure reconstruction could give researchers insights into these dynamic interactions and help our understanding of cellular biological processes to deliver promising drug candidates.\n\nhttps://openai.com/index/reconstructing-molecular-structures-with-ai/",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/demishassabis/status/2131152413277266196",
+      "istochnik": "X",
+      "zagolovok": "Huge congratulations to @GMJSindarov on becoming the new World Chess Champion! Commiserations to @DGukesh too. It was a ",
+      "url": "https://x.com/demishassabis/status/2131152413277266196",
+      "data": "2026-12-10T22:21:44Z",
+      "tekst": "@demishassabis: Huge congratulations to @GMJSindarov on becoming the new World Chess Champion! Commiserations to @DGukesh too. It was a fantastic and exciting match, full of high quality fighting chess from two incredible players!!\n\nЦитирует @FIDE_chess: 🇺🇿 Javokhir Sindarov becomes the 19th World Champion! 👑\n\nJavokhir wins the Salesforce FIDE World Championship 2026!\n\n#GukeshSindarov",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "demishassabis"
+    },
+    {
+      "id": "https://x.com/demishassabis/status/2131145670371270857",
+      "istochnik": "X",
+      "zagolovok": "This is amazing! So cool... Цитирует @fofrAI: Nano Banana 3 is really good at hiding text in a scene > make a photo with",
+      "url": "https://x.com/demishassabis/status/2131145670371270857",
+      "data": "2026-12-10T21:54:57Z",
+      "tekst": "@demishassabis: This is amazing! So cool...\n\nЦитирует @fofrAI: Nano Banana 3 is really good at hiding text in a scene\n\n> make a photo with a hidden word embedded into it, make the word hard to see until you spot it, then you can't unsee it. use the word \"nano banana\", use [font], set it in [architecture style]",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "demishassabis"
+    },
+    {
+      "id": "https://x.com/AIatMeta/status/2131450635992412449",
+      "istochnik": "X",
+      "zagolovok": "AI can solve incredibly hard math problems, yet struggles with real-life goals over weeks or months. Today we're introdu",
+      "url": "https://x.com/AIatMeta/status/2131450635992412449",
+      "data": "2026-12-11T18:06:46Z",
+      "tekst": "@AIatMeta: AI can solve incredibly hard math problems, yet struggles with real-life goals over weeks or months.\n\nToday we're introducing PSIVal, our North Star for measuring personal superintelligence and Muse over long horizons.\n\nMost agent benchmarks grade a single task. PSIVal measures whether a personal agent creates lasting value amid the messiness of real life, like managing your teen’s soccer team, caring for an aging parent, and more.\n\nAcross the suite of scenarios, agents operate in a dynamic simulated environment spanning messaging, browsers, home systems, and wearables over months of simulated time.\n\nRead more on our research blog: https://go.meta.me/psival",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "AIatMeta"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "AnthropicAI",
+      "_catwu",
+      "embirico",
+      "romainhuet",
+      "kevinweil",
+      "GoogleDeepMind",
+      "cursor_ai",
+      "simonw",
+      "testingcatalog"
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {
+   "zagolovok": "OpenAI открыла в Шанхае компанию Aolian по управлению цепочками поставок — первую дочернюю структуру в материковом Китае; компания расширяется в потребительскую электронику",
+   "url": "https://www.techmeme.com/261211/p4#a261211p4",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261211/p4#a261211p4"
+   ]
+  },
+  {
+   "zagolovok": "Австралия: ИИ способствует волне кибератак на банки и госструктуры, власти не справляются; премьер-министр поднимет вопрос с лидерами ИИ-отрасли на G20",
+   "url": "https://www.techmeme.com/261211/p7#a261211p7",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261211/p7#a261211p7"
+   ]
+  },
+  {
+   "zagolovok": "DeepMind: модели CANOS-PST и CANOS-Switch за миллисекунды помогают операторам разгружать перегруженные участки электросетей",
+   "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+   "istochnik": "DeepMind",
+   "zvezda": false,
+   "idy": [
+    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Claude Approvals (бета на тарифах Team и Enterprise): начать можно с файла политики — какие pull request'ы Claude может одобрять и кто подтверждает; режим наблюдения покажет решения на реальных заявках до включения",
+   "url": "https://x.com/ClaudeDevs/status/2131114528100237504",
+   "akkaunt": "ClaudeDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/ClaudeDevs/status/2131114528100237504"
+   ]
+  },
+  {
+   "zagolovok": "Anthropic с помощью Claude опросила почти полмиллиона человек о том, как они относятся к ИИ, и публикует около 200 тысяч расшифровок от согласившихся участников",
+   "url": "https://x.com/jackclarkSF/status/2131430880895816139",
+   "akkaunt": "jackclarkSF",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/jackclarkSF/status/2131430880895816139"
+   ]
+  },
+  {
+   "zagolovok": "Meta представила PSIVal — тест на долгих горизонтах для личного ИИ-агента: он должен приносить устойчивую пользу в симуляции месяцев обычной жизни, а не решать одну задачу",
+   "url": "https://x.com/AIatMeta/status/2131450635992412449",
+   "akkaunt": "AIatMeta",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/AIatMeta/status/2131450635992412449"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Salesforce, по данным источников, ведёт переговоры о покупке нью-йоркской Noma Security, защищающей корпоративные ИИ-системы и агентов, за 1,6–1,7 млрд долларов",
+   "url": "https://www.techmeme.com/261211/p6#a261211p6",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261211/p6#a261211p6"
+   ]
+  },
+  {
+   "zagolovok": "Perfect, приложение с персональными ИИ-видео для покупок в реальном времени, получило волну критики; ранее стартап привлёк 70 млн долларов seed от Index, Sequoia и других",
+   "url": "https://www.techmeme.com/261211/p15#a261211p15",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261211/p15#a261211p15"
+   ]
+  },
+  {
+   "zagolovok": "Karman Industries, делающая установки охлаждения дата-центров, привлекла 320 млн долларов при оценке 1,6 млрд",
+   "url": "https://www.techmeme.com/261211/p8#a261211p8",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261211/p8#a261211p8"
+   ]
+  }
+ ],
+ "github": []
+}
