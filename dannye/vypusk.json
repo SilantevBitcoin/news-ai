@@ -1,0 +1,164 @@
+{
+ "krupnye": [
+  {
+   "zagolovok": "OpenAI выпустила GPT-6.3 Astra — новую флагманскую модель, которая понимает видео и звук",
+   "abzacy": [
+    "OpenAI представила GPT-6.3 Astra — новую флагманскую модель для сложной работы: программирования, визуального дизайна и профессиональных задач.",
+    "Впервые модель напрямую воспринимает движение и звук: она сопоставляет речь, аудио и действия в видео, а не читает транскрипт или отдельные кадры.",
+    "По данным OpenAI, на Terminal-Bench 4.1 модель обходит Gemini 4 Neon и Claude Fable 5.2, а стоит за задачу примерно в десять раз дешевле, чем Fable.",
+    "Независимая Artificial Analysis ставит Astra на второе место в своём индексе интеллекта — на один пункт позади Claude Fable 5.2 при примерно вчетверо меньшей цене за задачу.",
+    "Для платных планов ChatGPT Plus, Pro и Business лимиты выросли втрое по сравнению с GPT-6.2 Astra, а в API стандартный и быстрый режимы стали быстрее на 25%.",
+    "В API модель доступна в Responses и Chat Completions; в бете — «постоянное рассуждение»: Astra получает цель и до 24 часов на ход, чтобы пользоваться инструментами и проверять себя.",
+    "Сама OpenAI относит модель к критическому порогу по киберспособностям и к высокому порогу по самоулучшению ИИ — это отмечает Techmeme."
+   ],
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "oboroty": false,
+   "idy": [
+    "https://openai.com/index/introducing-gpt-6-3-astra",
+    "https://developers.openai.com/api/docs/changelog#2026-12-11 Feature · gpt-6.3-astra · v1/responses · v1/chat/completions: GPT-6.3 Astra is available in the Responses API and Chat Completions for complex coding, visual design, and research.",
+    "https://developers.openai.com/api/docs/changelog#2026-12-11 Feature · gpt-6.3-astra · v1/responses: Use the video understanding tool (video_read) in the Responses API to let GPT-6.3 Astra choose which parts of a video to inspect.",
+    "https://developers.openai.com/api/docs/changelog#2026-12-11 Feature · gpt-6.3-astra · v1/responses: Persistent reasoning is now in beta in the Responses API.",
+    "https://developers.openai.com/api/docs/changelog#2026-12-11 Feature · gpt-6.3-astra-healthcare · gpt-6.1-terra-healthcare · gpt-6-luna-healthcare · v1/responses: Eligible customers can now use Healthcare model configurations for GPT-6.3 Astra, GPT-6.1 Terra, a",
+    "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+    "https://www.techmeme.com/261211/p29#a261211p29",
+    "https://www.techmeme.com/261211/p28#a261211p28",
+    "https://x.com/trq212/status/2131482656366121032",
+    "https://x.com/OpenAI/status/2131466959531442389",
+    "https://x.com/gdb/status/2131545961357005059",
+    "https://x.com/gdb/status/2131480477508977085",
+    "https://x.com/thsottiaux/status/2131494304573215049",
+    "https://x.com/thsottiaux/status/2131491903376175315",
+    "https://x.com/thsottiaux/status/2131473806346813510",
+    "https://x.com/thsottiaux/status/2131467464085262744",
+    "https://x.com/embirico/status/2131570582982652027",
+    "https://x.com/romainhuet/status/2131568596853928385",
+    "https://x.com/romainhuet/status/2131474861365379307",
+    "https://x.com/romainhuet/status/2131467525213012444"
+   ]
+  }
+ ],
+ "sayty": [
+  {
+   "zagolovok": "Губернатор Мэриленда объявил чрезвычайное положение из-за «скоординированной кибератаки с применением ИИ» на систему пособий по безработице; затронуты не меньше 25 штатов",
+   "url": "https://www.techmeme.com/261211/p35#a261211p35",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261211/p35#a261211p35"
+   ]
+  },
+  {
+   "zagolovok": "OpenAI не покажет своё аппаратное устройство в 2026 году, как планировала: первый показ сдвинут на 2027-й",
+   "url": "https://www.techmeme.com/261211/p40#a261211p40",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261211/p40#a261211p40"
+   ]
+  },
+  {
+   "zagolovok": "Трамп подписал меморандум: федеральные ведомства должны использовать ИИ для усиления кибербезопасности, а Совет нацбезопасности — улучшить реагирование на инциденты",
+   "url": "https://www.techmeme.com/261211/p39#a261211p39",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261211/p39#a261211p39"
+   ]
+  },
+  {
+   "zagolovok": "Белый дом изучает план, по которому технокомпании профинансируют независимый институт, задающий стандарты безопасности ИИ и оценивающий практики компаний",
+   "url": "https://www.techmeme.com/261211/p36#a261211p36",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261211/p36#a261211p36"
+   ]
+  },
+  {
+   "zagolovok": "Криптографы просят Anthropic и OpenAI дать сообществу доступ к продвинутым моделям с узкими мерами защиты от злоупотреблений",
+   "url": "https://www.techmeme.com/261211/p32#a261211p32",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261211/p32#a261211p32"
+   ]
+  },
+  {
+   "zagolovok": "Законопроект TRACE Act потребует удостоверение личности от тех, кто выкладывает и скачивает открытые веса моделей из «опасных» стран или выведенных из них",
+   "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+   "istochnik": "AINews",
+   "zvezda": false,
+   "idy": [
+    "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/"
+   ]
+  },
+  {
+   "zagolovok": "Чиновники Минторга США: влияние Дженсена Хуанга на Трампа заставило ведомство замедлить проверки экспортного контроля по Китаю",
+   "url": "https://www.techmeme.com/261211/p41#a261211p41",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261211/p41#a261211p41"
+   ]
+  },
+  {
+   "zagolovok": "Claude Code 2.1.346: песочница на macOS разрешает создавать репозитории, трассы OpenTelemetry с системными промптами, предупреждения при удалении плагинов",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-346",
+   "istochnik": "Claude Code",
+   "zvezda": false,
+   "idy": [
+    "https://code.claude.com/docs/en/changelog#2-1-346"
+   ]
+  },
+  {
+   "zagolovok": "Compliance API Claude теперь удаляет проекты нового опыта вместе с файлами и удалёнными сессиями — важное нужно выгрузить заранее",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-delete-new-projects",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-delete-new-projects"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Очки с Gemini, сделанные с Gentle Monster, Warby Parker и Samsung, поступают в продажу сегодня: помощь без рук",
+   "url": "https://x.com/demishassabis/status/2131527487356285028",
+   "akkaunt": "demishassabis",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/demishassabis/status/2131527487356285028"
+   ]
+  },
+  {
+   "zagolovok": "Meta представила PSIVal — тест личного агента на долгих задачах: приносит ли он устойчивую пользу в бытовых делах, а не решает ли одну задачу",
+   "url": "https://x.com/AIatMeta/status/2131450635992412449",
+   "akkaunt": "AIatMeta",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/AIatMeta/status/2131450635992412449"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Утечка финансов OpenAI: в ноябре компания отстала от планов выручки за четвёртый квартал почти по всем направлениям, по бизнес-продукту — на 42%",
+   "url": "https://www.techmeme.com/261211/p38#a261211p38",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261211/p38#a261211p38"
+   ]
+  },
+  {
+   "zagolovok": "OpenAI в разговорах с участниками рынка IPO говорит, что рассчитывает выйти на биржу в первой половине 2027 года, ориентируясь на капитализацию Anthropic",
+   "url": "https://www.techmeme.com/261211/p33#a261211p33",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261211/p33#a261211p33"
+   ]
+  }
+ ],
+ "github": []
+}

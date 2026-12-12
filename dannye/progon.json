@@ -1,0 +1,643 @@
+{
+  "nachalo_progona": "2026-12-12T02:07:59Z",
+  "nachalo_perioda": "2026-12-11T17:16:22Z",
+  "nachalo_okna": "2026-12-11T02:07:59Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://code.claude.com/docs/en/changelog#2-1-346",
+      "istochnik": "Claude Code",
+      "zagolovok": "2.1.346",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-346",
+      "data": "2026-12-12T00:09:59Z",
+      "tekst": "- Added sandbox.allowNewRepositories for macOS: with it on, sandboxed commands can clone or create git repositories inside your project\n- Added a warning to claude plugin uninstall and /plugin when a plugin's saved options or secrets may not have been deleted, with what to do next\n- Added OTEL_LOG_SYSTEM_PROMPTS, which puts custom and appended system prompts on OpenTelemetry trace spans in terminal and SDK sessions; off by default\n- Added error.type, request settings and tool names to OpenTelemetry spans. Failed turns now have the status error, so check dashboards and alerts that count it\n- Added cc_entrypoint, the name of the Claude Code app in use, to metadata.user_id in requests through an LLM gateway; CLAUDE_CODE_ATTRIBUTION_HEADER=0 leaves it out\n- Self-hosted runner: Added a daily log warning, from 30 days before the environment secret expires, and a metric with its expiry time\n- Self-hosted runner: Added claude_code_self_hosted_runner_session_queue_wait_seconds, how long sessions waited for a runner, to each runner's /metrics\n- Self-hosted runner: Added a log line that says what to do when a session can't start because git has no credentials\n- [VSCode] Added support for MCP servers that ask you to open a link, such as a sign-in page, and for their forms in the panel's old look\n- Changed auto mode to check Claude's edits to scripts that your PreToolUse and PermissionRequest hooks run\n- Changed claude -p with text or JSON output to exit with status 1, not 0, when a skill or custom command can't build its prompt, such as when its shell command fails\n- Changed claude mcp get to hide secret header and environment values, such as Authorization tokens; scripts that read them now get [REDACTED]\n- Changed results of background MCP tools over 50,000 characters to be saved to a file, to use less context; a tool can raise this with anthropic/maxResultSizeChars\n- Changed the sandbox on macOS and Linux to keep Claude Code's own program read-only; if your project installs Claude Code or the Agent SDK, run npm ci or update that package outside the sandbox\n- Changed OTEL_LOG_TOOL_DETAILS to also put the names of the tools offered to the model on OpenTelemetry trace spans\n- Changed claude plugin validate to report files in a plugin's bin/ folder as a note, not a warning, so --strict no longer fails on them\n- Changed Bedrock on AWS GovCloud, where ANTHROPIC_BEDROCK_BASE_URL names its host, to show long file writes as they're made; CLAUDE_CODE_ENABLE_FINE_GRAINED_TOOL_STREAMING=0 turns it off\n- Linux: Changed (breaking) the sandbox to start your system's bwrap and socat even if others come first on PATH; managed sandbox.bwrapPath and sandbox.socatPath pick others\n- [VSCode] Changed a turn that a window reload interrupts to go on in the mode you sent it in, instead of in Manual\n- [VSCode] Changed the usage bars to warn at the same percentages as claude.ai",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-delete-new-projects",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 11, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-delete-new-projects",
+      "data": "2026-12-11T00:00:00Z",
+      "tekst": "- The Compliance API can delete projects in the new projects experience and their files. Deleting such a project also deletes its remote sessions, which can affect chats that continue in them. Export what you must keep first. See Delete a project or file in the new projects experience.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#admin-api-project-tags",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 10, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#admin-api-project-tags",
+      "data": "2026-12-10T00:00:00Z",
+      "tekst": "- You can now use the Admin API to manage the project tags that classify your Claude Enterprise organization’s usage and cost. List your tag keys, add values to a tag key’s list, and set the tags on claude.ai projects from your own systems. The Admin API for project tags is in beta. See Classify Claude Enterprise usage and cost with project tags.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-message-batch-spans",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 10, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-message-batch-spans",
+      "data": "2026-12-10T00:00:00Z",
+      "tekst": "- The API emits anthropic.messages.create spans for the requests in a Message Batch when it processes them. A large batch can send many spans. With Full content, these spans include the requests’ prompts and replies. To turn off these spans for a batch, send its create request with a traceparent header with the sampled flag off.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Giving defenders the advantage in the AI transition",
+      "url": "https://claude.com/resources/articles/giving-defenders-the-advantage-in-the-ai-transition",
+      "data": "2026-12-11T00:00:00Z",
+      "tekst": "Anthropic Cybersecurity Lead Michael Moore shares steps security teams can take now to defend against AI-enabled attacks, and why he thinks AI will favor defenders in the long run.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Work has a new rhythm with Claude Duet",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "data": "2026-12-10T00:00:00Z",
+      "tekst": "Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and Switzerland next.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "istochnik": "OpenAI",
+      "zagolovok": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "data": "2026-12-11T19:00:00Z",
+      "tekst": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://developers.openai.com/codex/changelog/#codex-2026-12-10-app",
+      "istochnik": "Codex",
+      "zagolovok": "Codex app",
+      "url": "https://developers.openai.com/codex/changelog/#codex-2026-12-10-app",
+      "data": "2026-12-10T00:00:00Z",
+      "tekst": "# Codex app\n\n### New features\n\n- Choose **Collapse all projects** from the **Projects** menu in the sidebar\nto hide the chats under each project and keep the project names visible.\n- In **Code Review**, open **Sidebar display options** and turn on\n**Recents** to revisit pull requests you’ve opened.\n- To see test file changes without expanding each diff, turn off **Collapse\ntest files by default** in the pull request’s diff options or in\n**Settings > Code Review**.\n- In a ChatGPT draft, select text and paste a URL to turn the selection into\na link.\n\n### Performance improvements and bug fixes\n\n- If you leave a new comment unfinished under **Summary > Activity**, your\ndraft reappears when you return to that pull request with the same account.\n- When you browse a site in the app and the site reports unsaved changes,\nthe browser asks whether you want to leave the page.\n- Fixed copy and paste shortcuts in the integrated terminal on Windows\nand Linux with Cyrillic keyboard layouts.\n- If a steering message fails to send or stalls, it reappears in the message\nqueue.\n- Codex warns you if a worktree checkout may be incomplete and keeps the\nlast good snapshot.\n- On Windows, the app waits for Codex to restart before reporting that\nsandbox setup is complete.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.openai.com/codex/changelog/#codex-2026-12-10-mobile",
+      "istochnik": "Codex",
+      "zagolovok": "ChatGPT for iOS",
+      "url": "https://developers.openai.com/codex/changelog/#codex-2026-12-10-mobile",
+      "data": "2026-12-10T00:00:00Z",
+      "tekst": "# ChatGPT for iOS\n\n### New features\n\n- Use **Read Aloud** on completed replies in Cloud tasks and on paired computers signed in with ChatGPT.\n- Share files directly from the file viewer.\n- Search for Cloud computers and saved environments in the environment picker.\n\n### Improvements and bug fixes\n\n- Saved chats open sooner, and Cloud transcripts recover missing messages in order after reconnecting.\n- Remote chats stay visible while the app reconnects to your computer.\n- Retrying a prompt that didn't send keeps your unsent draft.\n- Attach photos to Cloud tasks without a saved environment.\n- Change badges on paired hosts count staged, unstaged, and untracked changes in the selected worktree.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.openai.com/api/docs/changelog#2026-12-11 Feature · gpt-6.3-astra · v1/responses · v1/chat/completions: GPT-6.3 Astra is available in the Responses API and Chat Completions for complex coding, visual design, and research.",
+      "istochnik": "OpenAI API",
+      "zagolovok": "Feature · gpt-6.3-astra · v1/responses · v1/chat/completions: GPT-6.3 Astra is available in the Responses API and Chat Completions for complex coding, visual design, and research.",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "data": "2026-12-11T00:00:00Z",
+      "tekst": "GPT-6.3 Astra is available in the Responses API and Chat Completions for complex coding, visual design, and research. In the Responses API, you can send audio directly and ask about speech or other sounds without transcribing the recording first.\n\nSee how to migrate from GPT-6.2 Astra.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://developers.openai.com/api/docs/changelog#2026-12-11 Feature · gpt-6.3-astra · v1/responses: Use the video understanding tool (video_read) in the Responses API to let GPT-6.3 Astra choose which parts of a video to inspect.",
+      "istochnik": "OpenAI API",
+      "zagolovok": "Feature · gpt-6.3-astra · v1/responses: Use the video understanding tool (video_read) in the Responses API to let GPT-6.3 Astra choose which parts of a video to inspect.",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "data": "2026-12-11T00:00:00Z",
+      "tekst": "Use the video understanding tool (video_read) in the Responses API to let GPT-6.3 Astra choose which parts of a video to inspect. It can revisit a segment to sample more frames or listen to the audio.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://developers.openai.com/api/docs/changelog#2026-12-11 Feature · gpt-6.3-astra · v1/responses: Persistent reasoning is now in beta in the Responses API.",
+      "istochnik": "OpenAI API",
+      "zagolovok": "Feature · gpt-6.3-astra · v1/responses: Persistent reasoning is now in beta in the Responses API.",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "data": "2026-12-11T00:00:00Z",
+      "tekst": "Persistent reasoning is now in beta in the Responses API. Give GPT-6.3 Astra a goal and up to 24 hours per turn to use tools, check its work, and try another approach.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://developers.openai.com/api/docs/changelog#2026-12-11 Feature · gpt-6.3-astra-healthcare · gpt-6.1-terra-healthcare · gpt-6-luna-healthcare · v1/responses: Eligible customers can now use Healthcare model configurations for GPT-6.3 Astra, GPT-6.1 Terra, a",
+      "istochnik": "OpenAI API",
+      "zagolovok": "Feature · gpt-6.3-astra-healthcare · gpt-6.1-terra-healthcare · gpt-6-luna-healthcare · v1/responses: Eligible customers can now use Healthcare model configurations for GPT-6.3 Astra, GPT-6.1 Terra, a",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "data": "2026-12-11T00:00:00Z",
+      "tekst": "Eligible customers can now use Healthcare model configurations for GPT-6.3 Astra, GPT-6.1 Terra, and GPT-6 Luna in the Responses API. When these models use web search, they search a dedicated index of medical sources.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://developers.openai.com/api/docs/changelog#2026-12-11 Feature · v1/organization/text_watermarking · v1/organization/projects/{project_id}/text_watermarking: If your organization has access to text watermarking, you can now use an Admin API key to read an",
+      "istochnik": "OpenAI API",
+      "zagolovok": "Feature · v1/organization/text_watermarking · v1/organization/projects/{project_id}/text_watermarking: If your organization has access to text watermarking, you can now use an Admin API key to read an",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "data": "2026-12-11T00:00:00Z",
+      "tekst": "If your organization has access to text watermarking, you can now use an Admin API key to read and update which models watermark their output. Projects inherit the organization default unless you set a project override.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "istochnik": "AINews",
+      "zagolovok": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "data": "2026-12-12T01:57:00Z",
+      "tekst": "Yesterday we linked the first reports that Congress wants to know who’s downloading open weights. We went looking for the government ID requirement in the TRACE Act introduced Wednesday. It’s on page 2, under uploader.\n\nAn individual uploading a covered model would have to show government ID. To download it, you’d give the platform your name, country, affiliation, verified email and phone number, plus payment information if applicable. Pulling the weights from the command line counts.\n\nThe most consequential word on page 8 is and. The foundation model would have to come from a foreign entity of concern or be derived from one of its models, and clear a parameter threshold, be specifically designated by Commerce, or have an uploader declare a covered use.\n\nCommerce would set the cutoff. It’s based on total parameters. Quantizing to four bits shrinks the file, and routing activates just 3B parameters per token. Neither shrinks the parameter count. Even the 35B in the name leaves something out. Qwen lists another 20B in n-gram embeddings and 2B for multi-token prediction.\n\nThe separate SAFE AI discussion draft also follows the weights back to the original checkpoint. A quant of a frontier model is presumed to be a frontier model too, though its maker can rebut that. The $10M test on the next page concerns the developer’s spending on the derivative. Neither proposal is law yet, but enough people are taking it seriously.\n\nAI Twitter Recap\n\nCongress Moves Against Open-Weight Models\n\nTRACE Act: Reps. Josh Gottheimer and John Moolenaar introduced a bipartisan bill that, per Semafor, would require Hugging Face and GitHub to verify the identity of anyone who uploads or downloads powerful AI models from foreign adversaries (summary).\n\nScope: Chinese models are the main target. The bill would also cover any model above a size or capability bar that Commerce sets (summary).\n\nPenalties: Fines reach $50,000 for platforms and $10,000 for users.\n\nTiming: The bill landed less than 24 hours after Microsoft publicly floated user KYC for open weights (@Conner_Brown).\n\nSAFE AI Act: A widely shared thread describes a second House bill from Reps. Sara Jacobs, Celeste Maloy and Don Beyer (thread).\n\nRelease ban: US weight release would be barred once CAISI issues a findings letter, with fines of $1M–$10M per day.\n\nDerivatives and liability: Quantization, distillation, fine-tuning and merging would count as frontier models above a $10M threshold, and creators would face strict liability.\n\nAttributed claims: The same thread cites FEC donations from Anthropic employees to the TRACE sponsors. That framing comes from the poster and has not been independently verified.\n\nSenate committee: The incoming Senate Democratic caucus voted to create a bipartisan, bicameral Joint Select Committee on AI with legislative power. It is modeled on the 1946 Atomic Energy Committee, and the goal is Republican and House buy-in by early January (@SenatorSlotkin).\n\nPushback: Clement Delangue urged ",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "data": "2026-12-11T23:52:35Z",
+      "tekst": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)\n\nThe datasette-graphql plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.\n\nThe latest release of that plugin adds support for Datasette Agent, so you can get AI assistance constructing your GraphQL queries.\n\nThis video demonstrates datasette-graphql and Datasette Agent in action, including a moment where the new GPT-6.3 Astra comes up with a creative workaround for my mistakenly denormalized pelican data.\n\nTags: sqlite, youtube, graphql, datasette, datasette-agent",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "GPT-6.3 Astra",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "data": "2026-12-11T22:30:41Z",
+      "tekst": "GPT-6.3 Astra\n\nPresumably OpenAI's last flagship model of 2026? It looks like it's a really good one.\n\nOpenAI's self-reported benchmarks are strong:\n\nOn Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.\n\nArtificial Analysis still rate Fable 5.2 Max a point ahead of GPT 6. Astra Max, but with this note about the cost:\n\nGPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead\n\nAnd notably for OpenAI subscribers and API users:\n\nWe’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date.\n\nA 3x usage boost is a really big deal. I expect I'll be getting a whole lot done with the new Astra over the next few weeks.\n\nThe model is also multi-modal beyond just image inputs. From the new model page:\n\nIn the Responses API, you can send audio directly, use the video understanding tool to inspect a recording, or use persistent reasoning to let Astra work toward a goal across multiple tool calls.\n\nVideo understanding is tool-based: you either upload the video to OpenAI first, or you implement your own client-side execution of their new video_read_call tool which then requests e.g. 2fps 768x432 frames from 1-3s and expects you to return four base64-encoded frame images plus the encoded audio/wav audio data.\n\nThat persistent reasoning mode lets you run really long prompts - you can send the following JSON to the Responses API to give the model up to 24 hours to come to a conclusion:\n\nreasoning={\"experimental\": {\"persistent\": {\"deadline\": \"24h\"}}}\n\nI ran some pelicans at low, medium, high, xhigh, and max. Here's xhigh and max:\n\nI really like the illustration style here (previous OpenAI models for comparison). The max pelican messed up the layers a tiny bit - the rear leg and pedal appear in front of the back wheel. Still, a really good effort.\n\nMeanwhile, Twitter is filling up with all sorts of impressive examples of 3D scenes created using the new Astra. My favorite so far is this recreated video of the Sutro Baths in San Francisco, manifested by Sharif Shameem.\n\nVia Hacker News\n\nTags: ai, openai, generative-ai, llms, pelican-riding-a-bicycle, llm-release, gpt",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "datasette-graphql 3.2a0",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "data": "2026-12-11T21:16:05Z",
+      "tekst": "Release: datasette-graphql 3.2a0\n\n- Optional integration with Datasette Agent. If you install datasette-graphql alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. #110\n\nDemonstrated in my latest advent video.\n\nTags: datasette, graphql",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Unpatched critical vulnerabilities in orjson",
+      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+      "data": "2026-12-11T08:30:19Z",
+      "tekst": "Unpatched critical vulnerabilities in orjson\n\nTrail of Bits found critical vulnerabilities in the orjson Python/C JSON parsing library, and were unable to get the maintainer to release a patched version.\n\nIf you use it to handle JSON from untrusted sources (a very common use case for that library) you should act now. Removing it entirely or switching to the new meteorjson fork are two good options.\n\nYou should also check that none of the software or libraries you use depend on orjson. According to gitranks it's the 155th most popular package on PyPI, with 227 million monthly downloads. Dependents include vLLM, AutoGPT, Streamlit, DSPy and many more.\n\nTags: json, python, security",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.bensbites.com/p/ai-debates-debunked",
+      "istochnik": "Ben's Bites",
+      "zagolovok": "AI debates debunked",
+      "url": "https://www.bensbites.com/p/ai-debates-debunked",
+      "data": "2026-12-11T14:02:23Z",
+      "tekst": "Today’s research powered by friend of the Bites, Parallel.\n\nI know a bit about AI, so at Christmas dinner I’m the one who gets asked about AI. Everyone’s used AI a bit, read a scary headline or two, and wants to know what’s actually going on. So instead of mumbling “it depends” and reaching for more roast potatoes, I prepped the questions we’ll get.\n\nI’ve got pictures. Let’s practise.\n\nP.s. The full interactive version of this post is here.\n\n“It drinks all the water.”\n\nThis seems to always be the first question, or, at least, the loudest one. And it turns out it doesn’t drink much at all. A typical prompt uses about a sesame seed of water.1\n\nCompare that to the water we use at home.2\n\nSkip a bath and that’s a thousand years’ worth of asking it stuff. A hundred prompts a day, every day.\n\nBut that’s technically only the water used at the data centre. The power plant powering the data centre making its electricity uses water too (in case your family decide to be pedantic).1\n\nTaking both into account, a toilet flush is about 5,500 prompts. At 100 a day, that’s two months. Still not a lot of water.\n\nYour kettle, oven and TV all use that water too. So the water argument is really an electricity argument.\n\n“Fine. What about the electricity?”\n\nAlso not a lot. Here’s my Christmas Day for scale.1 3\n\nFor my US audience, UK Christmas dinner is like your Thanksgiving. Hot take - turkey is terrible meat and we should just eat chicken.\n\n“I still don’t want one of those data centres near us.”\n\nFair. The biggest worry is that it drinks the town’s water and puts everyone’s bills up. Geez, you and your water.\n\nBut it all depends on how it keeps cool. Older data centres cool by evaporating water. The newer ones run the same water round a sealed loop, like a car radiator.4\n\nMuch more efficient but the sealed kind does use a bit more electricity.\n\nSo what about the total water use for all of the data centres?5\n\nSo put the clubs down and fix your pipes.\n\nBills are kinda right though. On the east coast, bills did go up, because everyone got a share of the bill for the new power.6 It comes down to who’s made to pay. Virginia now makes a data centre pay for the cables it asked for, whether it uses them or not. And it pays tax. In the county with the most data centres on earth, they cover 39% of what the county spends, and the tax rate on homes has dropped by nearly a third in ten years.7\n\n“Okay, so what do people even use it for?”\n\nMostly boring stuff. Anthropic (the Claude people) sorted their chats by what each one made.8\n\nSo, less robot uprising, more “can you check this email before I send it”.\n\nYou might notice code is pretty small, only about a sixth which stood out to me but this report is for the normal Claude, coding moved into its own tool, Claude Code, which gets counted separately.9\n\nThat's chats, where you ask and it answers. People also hand it tasks now. Anthropic sorted 1.2 million of those too.10\n\nA third of it is the admin nobody wants. Reports, checklis",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "istochnik": "DeepMind",
+      "zagolovok": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "data": "2026-12-11T14:59:34Z",
+      "tekst": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+      "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/",
+      "data": "2026-12-10T00:00:00Z",
+      "tekst": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three AX manifests (a Workspace, a Gateway, and a Task), runs it on a local Kubernetes cluster, checks what its sandbox can see, and copies the same manifests to GKE. It follows the previous post, \"Agents are sessions, not requests\", and the reader can hand the example to their coding agent.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p41#a261211p41",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: top Commerce Department officials say Jensen Huang's clout with Trump led the agency to slow export control probes involving China (Josh Boswell/CBS News)",
+      "url": "https://www.techmeme.com/261211/p41#a261211p41",
+      "data": "2026-12-12T01:30:01Z",
+      "tekst": "Статья: https://www.cbsnews.com/news/commerce-officials-nvidia-jensen-huang-trump-china/\nJosh Boswell / CBS News:\n\nSources: top Commerce Department officials say Jensen Huang's clout with Trump led the agency to slow export control probes involving China — Top Commerce Department officials said Nvidia CEO Jensen Huang's clout with President Trump led the agency to move slowly and cautiously …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p40#a261211p40",
+      "istochnik": "Techmeme",
+      "zagolovok": "OpenAI says it will not reveal its hardware device in 2026 as initially planned, delaying the first look until 2027 (Emily Forlini/Fortune)",
+      "url": "https://www.techmeme.com/261211/p40#a261211p40",
+      "data": "2026-12-12T01:00:52Z",
+      "tekst": "Статья: https://fortune.com/2026/12/11/openai-will-not-reveal-hardware-device-in-2026-as-planned-ceo-sam-altman-says-leaks-could-start-to-happen/\nEmily Forlini / Fortune:\n\nOpenAI says it will not reveal its hardware device in 2026 as initially planned, delaying the first look until 2027 — OpenAI will not reveal what its mysterious consumer hardware device is until 2027, rather than provide a first look in 2026 as initially planned—a slight but unexplained delay …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p39#a261211p39",
+      "istochnik": "Techmeme",
+      "zagolovok": "Trump signs a memorandum directing federal agencies to use AI to bolster cybersecurity and the NSC to improve the government's approach to incident response (Eric Geller/Cybersecurity Dive)",
+      "url": "https://www.techmeme.com/261211/p39#a261211p39",
+      "data": "2026-12-12T00:00:14Z",
+      "tekst": "Статья: https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/\nEric Geller / Cybersecurity Dive:\n\nTrump signs a memorandum directing federal agencies to use AI to bolster cybersecurity and the NSC to improve the government's approach to incident response — Many efforts outlined in Trump's directive are already underway and remain mostly unfulfilled. — President Donald Trump wants …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p38#a261211p38",
+      "istochnik": "Techmeme",
+      "zagolovok": "Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42% (Wall Street Journal)",
+      "url": "https://www.techmeme.com/261211/p38#a261211p38",
+      "data": "2026-12-11T23:48:35Z",
+      "tekst": "Статья: https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98?st=fxR5WM&reflink=desktopwebshare_permalink\nWall Street Journal:\n\nLeaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42% — Executives acknowledge poor reception to GPT-6.2 Astra, and hope sales growth will reaccelerate with the launch of a new model",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p37#a261211p37",
+      "istochnik": "Techmeme",
+      "zagolovok": "DHS inspector general finds CISA didn't do required testing on tools that it made available to 96 federal agencies, potentially leaving systems vulnerable (Lindsey Wilkinson/FedScoop)",
+      "url": "https://www.techmeme.com/261211/p37#a261211p37",
+      "data": "2026-12-11T23:30:01Z",
+      "tekst": "Статья: https://fedscoop.com/cisa-cyber-testing-fail-inspector-general-report/\nLindsey Wilkinson / FedScoop:\n\nDHS inspector general finds CISA didn't do required testing on tools that it made available to 96 federal agencies, potentially leaving systems vulnerable — Its Continuous Diagnostics and Mitigation program supports 96 federal agencies by providing asset management, identity management and network security management tools.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p36#a261211p36",
+      "istochnik": "Techmeme",
+      "zagolovok": "Source: the White House is reviewing a plan for tech companies to fund an independent institute that would set AI safety standards and assess company practices (John Hewitt Jones/Politico)",
+      "url": "https://www.techmeme.com/261211/p36#a261211p36",
+      "data": "2026-12-11T23:00:44Z",
+      "tekst": "Статья: https://www.politico.com/news/2026/12/11/white-house-weighs-ai-safety-01207240\nJohn Hewitt Jones / Politico:\n\nSource: the White House is reviewing a plan for tech companies to fund an independent institute that would set AI safety standards and assess company practices — The White House is reviewing a plan for technology companies to fund an independent institute that would set safety standards …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p35#a261211p35",
+      "istochnik": "Techmeme",
+      "zagolovok": "Maryland Governor Wes Moore declares a state of emergency, saying a \"coordinated, AI driven\" cyberattack had caused outages in its unemployment benefits system (New York Times)",
+      "url": "https://www.techmeme.com/261211/p35#a261211p35",
+      "data": "2026-12-11T22:45:02Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html?unlocked_article_code=1.XFE.f0pE.HMkkMHHJzV-A&smid=url-share\nNew York Times:\n\nMaryland Governor Wes Moore declares a state of emergency, saying a “coordinated, AI driven” cyberattack had caused outages in its unemployment benefits system — The number of states affected grew to at least 25 and some attributed the attacks to artificial intelligence.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p34#a261211p34",
+      "istochnik": "Techmeme",
+      "zagolovok": "Source: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing (Wall Street Journal)",
+      "url": "https://www.techmeme.com/261211/p34#a261211p34",
+      "data": "2026-12-11T22:25:02Z",
+      "tekst": "Статья: https://www.wsj.com/politics/national-security/lutnick-slams-bessent-to-senators-ahead-of-nvidia-hearing-next-week-6d0a52cc?st=71S93R\nWall Street Journal:\n\nSource: Howard Lutnick privately told senators to blame Scott Bessent for oversight lapses that let Nvidia chips reach China, ahead of next week's hearing — Commerce secretary has hired outside advisers and told lawmakers to scrutinize Treasury secretary as he prepares for tough questions from committee",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p33#a261211p33",
+      "istochnik": "Techmeme",
+      "zagolovok": "Source: OpenAI is telling people in the IPO industry that it is optimistic it can go public in H1 2027, using Anthropic's market cap as a \"comparable\" (Katie Roof/Business Insider)",
+      "url": "https://www.techmeme.com/261211/p33#a261211p33",
+      "data": "2026-12-11T22:21:11Z",
+      "tekst": "Статья: https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12\nKatie Roof / Business Insider:\n\nSource: OpenAI is telling people in the IPO industry that it is optimistic it can go public in H1 2027, using Anthropic's market cap as a “comparable” — On the heels of Anthropic's public debut last month, ChatGPT-maker OpenAI is now telling people in the IPO industry …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p32#a261211p32",
+      "istochnik": "Techmeme",
+      "zagolovok": "Cryptography researchers urge Anthropic and OpenAI to provide the cryptography community with access to advanced models under narrow safeguards against misuse (Adam Kovac/Scientific American)",
+      "url": "https://www.techmeme.com/261211/p32#a261211p32",
+      "data": "2026-12-11T21:55:03Z",
+      "tekst": "Статья: https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/\nAdam Kovac / Scientific American:\n\nCryptography researchers urge Anthropic and OpenAI to provide the cryptography community with access to advanced models under narrow safeguards against misuse — A group of cryptography experts say preventing researchers from using models such as Claude to crack codes makes it harder to find new vulnerabilities",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p31#a261211p31",
+      "istochnik": "Techmeme",
+      "zagolovok": "A stopgap funding bill has a provision giving Trump the power to appoint the US Copyright Office director, paving the way for an AI-friendly copyright policy (Reuters)",
+      "url": "https://www.techmeme.com/261211/p31#a261211p31",
+      "data": "2026-12-11T21:25:03Z",
+      "tekst": "Статья: https://www.reuters.com/legal/litigation/potential-boon-ai-firms-funding-bill-would-give-trump-control-over-us-copyright-2026-12-11/\nReuters:\n\nA stopgap funding bill has a provision giving Trump the power to appoint the US Copyright Office director, paving the way for an AI-friendly copyright policy — A provision in the government funding bill being rushed through the US Congress could pave the way for a more AI-friendly copyright policy …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p30#a261211p30",
+      "istochnik": "Techmeme",
+      "zagolovok": "The US Commerce Department imposes export restrictions on quantum computing software and equipment, including large-scale helium refrigeration systems (Maggie Eastland/Bloomberg)",
+      "url": "https://www.techmeme.com/261211/p30#a261211p30",
+      "data": "2026-12-11T21:10:01Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-11/us-to-impose-export-curbs-on-technology-for-quantum-computing\nMaggie Eastland / Bloomberg:\n\nThe US Commerce Department imposes export restrictions on quantum computing software and equipment, including large-scale helium refrigeration systems — The Trump administration is imposing export restrictions on software and other equipment needed for quantum computing …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p29#a261211p29",
+      "istochnik": "Techmeme",
+      "zagolovok": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement (OpenAI)",
+      "url": "https://www.techmeme.com/261211/p29#a261211p29",
+      "data": "2026-12-11T20:55:02Z",
+      "tekst": "Статья: https://openai.com/index/introducing-gpt-6-3-astra/\nOpenAI:\n\nOpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement — We're introducing GPT-6.3 Astra, our new flagship model for your hardest work. It's smarter, faster, and a better collaborator.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p28#a261211p28",
+      "istochnik": "Techmeme",
+      "zagolovok": "Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task (Artificial Analysis)",
+      "url": "https://www.techmeme.com/261211/p28#a261211p28",
+      "data": "2026-12-11T20:51:02Z",
+      "tekst": "Статья: https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence\nArtificial Analysis:\n\nArtificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task — OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261211/p27#a261211p27",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: lawmakers sought billions for the NSA after AI and encryption briefings rattled them; the House's stopgap bill gives DOD $2B for cybersecurity and AI (Politico)",
+      "url": "https://www.techmeme.com/261211/p27#a261211p27",
+      "data": "2026-12-11T20:21:03Z",
+      "tekst": "Статья: https://www.politico.com/news/2026/12/10/nsa-congress-briefings-ai-encryption-billions-01206043\nPolitico:\n\nSources: lawmakers sought billions for the NSA after AI and encryption briefings rattled them; the House's stopgap bill gives DOD $2B for cybersecurity and AI — Lawmakers on Capitol Hill left classified briefings on artificial intelligence and its ability to crack encryption so rattled …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://x.com/alexalbert__/status/2131429731061146017",
+      "istochnik": "X",
+      "zagolovok": "They let me host a podcast If you could ask anyone at Anthropic one question, what would it be? Hard ones welcome Reply ",
+      "url": "https://x.com/alexalbert__/status/2131429731061146017",
+      "data": "2026-12-11T16:43:42Z",
+      "tekst": "@alexalbert__: They let me host a podcast\n\nIf you could ask anyone at Anthropic one question, what would it be? Hard ones welcome\n\nReply here or send a voice note to podcast at anthropic dot com and you might end up on the show\n\nЦитирует @AnthropicAI: We’re making a podcast. On Inside Anthropic, you’ll meet the people researching and building AI here. We’ll share the discoveries we’re making and the debates we’re having along the way.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "alexalbert__"
+    },
+    {
+      "id": "https://x.com/trq212/status/2131522625906282682",
+      "istochnik": "X",
+      "zagolovok": "I think supporting new, innovative non-profits is one of the highest ROI way to spend new AI money (over say angel inves",
+      "url": "https://x.com/trq212/status/2131522625906282682",
+      "data": "2026-12-11T22:52:50Z",
+      "tekst": "@trq212: I think supporting new, innovative non-profits is one of the highest ROI way to spend new AI money (over say angel investing)\n\nInvesting in community, artists, gathering spaces, etc. helps make public life more lively and interesting.\n\nЦитирует @aadilpickle: I'm starting a non-profit called the New Alexandria Foundation. \n\nMy goal is to highlight and support the most interesting young people of our generation, so their stories can inspire the next. \n\nRead more:\nhttps://sfalexandria.com/donate/",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "trq212"
+    },
+    {
+      "id": "https://x.com/trq212/status/2131482656366121032",
+      "istochnik": "X",
+      "zagolovok": "6.3 is a really great model. I'm particularly excited about native video and audio, it unlocks whole new ways of working",
+      "url": "https://x.com/trq212/status/2131482656366121032",
+      "data": "2026-12-11T20:14:00Z",
+      "tekst": "@trq212: 6.3 is a really great model. I'm particularly excited about native video and audio, it unlocks whole new ways of working.\n\nFor example, I recorded a video of me drawing mockups on a whiteboard and talking over the user flow. Astra made it into a fully interactive mockup.\n\nЦитирует @OpenAIDevs: GPT-6.3 Astra is our new flagship model for coding, professional work, and design.\n\nIt’s better at understanding what you want, following your instructions, and explaining its work. It also natively understands audio and video.\n\nGPT-6.3 Astra is our fastest frontier model to date, and is available in Codex and the API today.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "trq212"
+    },
+    {
+      "id": "https://x.com/OpenAI/status/2131466959531442389",
+      "istochnik": "X",
+      "zagolovok": "GPT-6.3 Astra can build things end to end that no model could before. Including this video. It sets the frontier across ",
+      "url": "https://x.com/OpenAI/status/2131466959531442389",
+      "data": "2026-12-11T19:11:38Z",
+      "tekst": "@OpenAI: GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs https://t.co/HaLQeKcltK",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "OpenAI"
+    },
+    {
+      "id": "https://x.com/gdb/status/2131545961357005059",
+      "istochnik": "X",
+      "zagolovok": "\"Nothing else comes close in competency of design, speed, or token efficiency.\" ❤️ Цитирует @BackplaneWorks: We compared",
+      "url": "https://x.com/gdb/status/2131545961357005059",
+      "data": "2026-12-12T00:25:34Z",
+      "tekst": "@gdb: \"Nothing else comes close in competency of design, speed, or token efficiency.\" ❤️\n\nЦитирует @BackplaneWorks: We compared GPT-6.3 Astra to the other models near the SotA. \n\nNothing else comes close in competency of design, speed, or token efficiency. \n\nWe tasked Astra, Neon, and Fable to design a keychain CO2 sensor in Backplane... 1/4",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2131480477508977085",
+      "istochnik": "X",
+      "zagolovok": "we've been listening to the feedback, we will always work hard to iterate and improve: Цитирует @theo: GPT-6.3 Astra is ",
+      "url": "https://x.com/gdb/status/2131480477508977085",
+      "data": "2026-12-11T20:05:21Z",
+      "tekst": "@gdb: we've been listening to the feedback, we will always work hard to iterate and improve:\n\nЦитирует @theo: GPT-6.3 Astra is the best model ever made. It fixed my complaints and also broke my brain.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2131476130180010003",
+      "istochnik": "X",
+      "zagolovok": "openai launched 11 years ago today. lots of progress towards our mission but so much more ahead of us. Цитирует @OpenAI:",
+      "url": "https://x.com/gdb/status/2131476130180010003",
+      "data": "2026-12-11T19:48:05Z",
+      "tekst": "@gdb: openai launched 11 years ago today. lots of progress towards our mission but so much more ahead of us.\n\nЦитирует @OpenAI: Hello, world: https://openai.com/blog/introducing-openai/",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2131455337228313051",
+      "istochnik": "X",
+      "zagolovok": "chatgpt is an intelligence in your pocket which is there to help you with anything, big or small Цитирует @derrickcchoi:",
+      "url": "https://x.com/gdb/status/2131455337228313051",
+      "data": "2026-12-11T18:25:27Z",
+      "tekst": "@gdb: chatgpt is an intelligence in your pocket which is there to help you with anything, big or small\n\nЦитирует @derrickcchoi: ChatGPT may have saved this man’s life.\n\nHe was asking for help when ChatGPT noticed he was jumbling his words and suggested he call an ambulance.\n\nTurns out he had a mini-stroke.\n\nhttps://www.bbc.com/news/articles/ckpdw3zzvg26o",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2131494304573215049",
+      "istochnik": "X",
+      "zagolovok": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 Another fun fact, today is OpenAI's 11th birt",
+      "url": "https://x.com/thsottiaux/status/2131494304573215049",
+      "data": "2026-12-11T21:00:18Z",
+      "tekst": "@thsottiaux: Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2131491903376175315",
+      "istochnik": "X",
+      "zagolovok": "When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one o",
+      "url": "https://x.com/thsottiaux/status/2131491903376175315",
+      "data": "2026-12-11T20:50:45Z",
+      "tekst": "@thsottiaux: When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one of the most fun launches to work on in a while.\n\nEveryone internally also got quite distracted making games.\n\nЦитирует @davis7: Thread of some of the many things I've been doing with GPT-6.3 Astra\n\nYou can do pretty much anything with this model, I have been having way too much fun with it\n\nFirst, this is a very early concept for something much bigger I'm working on\n\n1/7",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2131473806346813510",
+      "istochnik": "X",
+      "zagolovok": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models. Update the desktop app or",
+      "url": "https://x.com/thsottiaux/status/2131473806346813510",
+      "data": "2026-12-11T19:38:50Z",
+      "tekst": "@thsottiaux: We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, where GPT-6.3 Astra will go further, explore more and potentially work for days on your hardest tasks.\n\nЦитирует @OpenAIDevs: GPT-6.3 Astra is our new flagship model for coding, professional work, and design.\n\nIt’s better at understanding what you want, following your instructions, and explaining its work. It also natively understands audio and video.\n\nGPT-6.3 Astra is our fastest frontier model to date, and is available in Codex and the API today.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2131467464085262744",
+      "istochnik": "X",
+      "zagolovok": "GPT-6.3 Astra This one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video a",
+      "url": "https://x.com/thsottiaux/status/2131467464085262744",
+      "data": "2026-12-11T19:13:38Z",
+      "tekst": "@thsottiaux: GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also incredibly affordable on task / cost basis. I cannot wait for you all to try it.\n\nAnd with 3X usage in the paid plans compared to previous Astra models so that you can use this all day.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/embirico/status/2131570582982652027",
+      "istochnik": "X",
+      "zagolovok": "Incredible reception to today’s launch(es). Thanks for the support everyone ❤️",
+      "url": "https://x.com/embirico/status/2131570582982652027",
+      "data": "2026-12-12T02:03:24Z",
+      "tekst": "@embirico: Incredible reception to today’s launch(es). Thanks for the support everyone ❤️",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "embirico"
+    },
+    {
+      "id": "https://x.com/embirico/status/2131465824070463623",
+      "istochnik": "X",
+      "zagolovok": "Personal news: We have a son! Now I'm back from leave... Thrilled to be fully focused on Codex again. Cooking up an incr",
+      "url": "https://x.com/embirico/status/2131465824070463623",
+      "data": "2026-12-11T19:07:07Z",
+      "tekst": "@embirico: Personal news: We have a son! Now I'm back from leave...\nThrilled to be fully focused on Codex again. Cooking up an incredible roadmap. Let me know your feedback & ideas.\nLastly, try GPT-6.3 Astra. We're so back.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "embirico"
+    },
+    {
+      "id": "https://x.com/romainhuet/status/2131568596853928385",
+      "istochnik": "X",
+      "zagolovok": "Should I bring my guitar for my next Astra demo? 😂 Цитирует @romainhuet: @Infoxicador Absolutely! The first time I tried",
+      "url": "https://x.com/romainhuet/status/2131568596853928385",
+      "data": "2026-12-12T01:55:30Z",
+      "tekst": "@romainhuet: Should I bring my guitar for my next Astra demo? 😂\n\nЦитирует @romainhuet: @Infoxicador Absolutely! The first time I tried this, I was blown away.\n\nI started singing in French while playing guitar, and it recognized the song, told me how to improve my pitch, and even made me a little vocal exercise! 🎸",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "romainhuet"
+    },
+    {
+      "id": "https://x.com/romainhuet/status/2131474861365379307",
+      "istochnik": "X",
+      "zagolovok": "GPT-6.3 Astra is our best coding model yet, and by far the most creative one I’ve worked with! It’s fast, understands au",
+      "url": "https://x.com/romainhuet/status/2131474861365379307",
+      "data": "2026-12-11T19:43:02Z",
+      "tekst": "@romainhuet: GPT-6.3 Astra is our best coding model yet, and by far the most creative one I’ve worked with!\n\nIt’s fast, understands audio and video, and can work independently for hours in persistent mode.\n\nYou get 3x the usage of 6.2 Astra on Plus, Pro, and Business!",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "romainhuet"
+    },
+    {
+      "id": "https://x.com/romainhuet/status/2131467525213012444",
+      "istochnik": "X",
+      "zagolovok": "Say hello to GPT-6.3 Astra! Цитирует @OpenAI: GPT-6.3 Astra can build things end to end that no model could before. Incl",
+      "url": "https://x.com/romainhuet/status/2131467525213012444",
+      "data": "2026-12-11T19:13:53Z",
+      "tekst": "@romainhuet: Say hello to GPT-6.3 Astra!\n\nЦитирует @OpenAI: GPT-6.3 Astra can build things end to end that no model could before.\n\nIncluding this video.\n\nIt sets the frontier across coding, visual design, and professional work—and is a better collaborator along the way.\n\nRolling out today, with 3x more usage for Plus, Pro, and Business vs GPT-6.2 Astra on the same plan.\n\nhttps://openai.com/index/introducing-gpt-6-3-astra/",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "romainhuet"
+    },
+    {
+      "id": "https://x.com/GoogleDeepMind/status/2131403865073274908",
+      "istochnik": "X",
+      "zagolovok": "Meet CANOS-PST and CANOS-Switch: two physics-grounded AI models built to ease power grid congestion in milliseconds. The",
+      "url": "https://x.com/GoogleDeepMind/status/2131403865073274908",
+      "data": "2026-12-11T15:00:55Z",
+      "tekst": "@GoogleDeepMind: Meet CANOS-PST and CANOS-Switch: two physics-grounded AI models built to ease power grid congestion in milliseconds.\n\nThey use hardware the grid already has to reroute electricity around bottlenecks faster than conventional tools. Find out more → https://goo.gle/3Y3LjTb",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "GoogleDeepMind"
+    },
+    {
+      "id": "https://x.com/demishassabis/status/2131527487356285028",
+      "istochnik": "X",
+      "zagolovok": "Glasses have always felt like one of the most natural ways to experience Gemini - excited to see our intelligent eyewear",
+      "url": "https://x.com/demishassabis/status/2131527487356285028",
+      "data": "2026-12-11T23:12:09Z",
+      "tekst": "@demishassabis: Glasses have always felt like one of the most natural ways to experience Gemini - excited to see our intelligent eyewear out in the world. Congrats to all the teams & partners!! 👓\n\nЦитирует @GeminiApp: Hands-free help from Gemini, now in a pair of glasses. 👓\n\nIntelligent eyewear, made in partnership with @_GentleMonster_, @WarbyParker, and @SamsungMobile,  starts hitting shelves today.\n\nA few things to try first ↓",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "demishassabis"
+    },
+    {
+      "id": "https://x.com/AIatMeta/status/2131450635992412449",
+      "istochnik": "X",
+      "zagolovok": "AI can solve incredibly hard math problems, yet struggles with real-life goals over weeks or months. Today we're introdu",
+      "url": "https://x.com/AIatMeta/status/2131450635992412449",
+      "data": "2026-12-11T18:06:46Z",
+      "tekst": "@AIatMeta: AI can solve incredibly hard math problems, yet struggles with real-life goals over weeks or months.\n\nToday we're introducing PSIVal, our North Star for measuring personal superintelligence and Muse over long horizons.\n\nMost agent benchmarks grade a single task. PSIVal measures whether a personal agent creates lasting value amid the messiness of real life, like managing your teen’s soccer team, caring for an aging parent, and more.\n\nAcross the suite of scenarios, agents operate in a dynamic simulated environment spanning messaging, browsers, home systems, and wearables over months of simulated time.\n\nRead more on our research blog: https://go.meta.me/psival",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "AIatMeta"
+    },
+    {
+      "id": "https://x.com/ClaudeDevs/status/2131425756920304017",
+      "istochnik": "X",
+      "zagolovok": "We're rolling out a new way of sharing the data on the Claude status page. It's now based on the share of requests that ",
+      "url": "https://x.com/ClaudeDevs/status/2131425756920304017",
+      "data": "2026-12-11T16:27:55Z",
+      "tekst": "@ClaudeDevs: We're rolling out a new way of sharing the data on the Claude status page. It's now based on the share of requests that succeed, rather than the incidents we post. You can see it on https://status.claude.com/",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "ClaudeDevs"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "AnthropicAI",
+      "jackclarkSF",
+      "OpenAIDevs",
+      "cursor_ai",
+      "simonw",
+      "swyx",
+      "testingcatalog",
+      "btibor91"
+    ]
+  }
+}
