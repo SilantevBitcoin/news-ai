@@ -2,20 +2,6 @@
   "github_obhod": true,
   "opublikovannye": [
     {
-      "data": "2026-11-28T10:17:34Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261127/p17#a261127p17",
-      "vid": "sayty",
-      "zagolovok": "Anthropic ответила на жалобы о «тихом саботаже»: Claude не обучали саботировать работу, а часть случаев — «сверхосторожность», когда модель держится за придуманные себе правила в долгих задачах"
-    },
-    {
-      "data": "2026-11-28T10:17:34Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261128/p1#a261128p1",
-      "vid": "dengi",
-      "zagolovok": "Embo, делающая мировые модели для робототехники на основе видео из интернета, вышла из тени с посевным раундом в 110 млн долларов под руководством a16z"
-    },
-    {
       "data": "2026-11-28T18:21:35Z",
       "oboroty": false,
       "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
@@ -1771,10 +1757,17 @@
       "url": "https://www.techmeme.com/261211/p33#a261211p33",
       "vid": "dengi",
       "zagolovok": "OpenAI в разговорах с участниками рынка IPO говорит, что рассчитывает выйти на биржу в первой половине 2027 года, ориентируясь на капитализацию Anthropic"
+    },
+    {
+      "data": "2026-12-12T10:22:14Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261212/p8#a261212p8",
+      "vid": "dengi",
+      "zagolovok": "Chainalysis, по данным источников, покупает израильский стартап Gen Labs, делающий платёжную инфраструктуру для ИИ-агентов, примерно за 100 млн долларов в акциях"
     }
   ],
-  "posledniy_sbor": "2026-12-12T01:16:57Z",
-  "posledniy_slot": "2026-12-12T02:00:00Z",
+  "posledniy_sbor": "2026-12-12T09:14:05Z",
+  "posledniy_slot": "2026-12-12T10:00:00Z",
   "vidennye": {
     "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/": "2026-12-10T18:20:58Z",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/": "2026-11-24T02:21:47Z",
@@ -2018,6 +2011,7 @@
     "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/": "2026-11-21T10:20:40Z",
     "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/": "2026-12-01T02:23:28Z",
     "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/": "2026-12-12T02:25:06Z",
+    "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/": "2026-12-12T10:22:14Z",
     "https://latent.space/p/ainews-the-no-ai-slop-manifesto/": "2026-11-14T10:17:26Z",
     "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/": "2026-12-10T10:18:34Z",
     "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/": "2026-12-08T10:18:30Z",
@@ -3037,11 +3031,22 @@
     "https://www.techmeme.com/261211/p4#a261211p4": "2026-12-11T18:24:36Z",
     "https://www.techmeme.com/261211/p40#a261211p40": "2026-12-12T02:25:06Z",
     "https://www.techmeme.com/261211/p41#a261211p41": "2026-12-12T02:25:06Z",
+    "https://www.techmeme.com/261211/p42#a261211p42": "2026-12-12T10:22:14Z",
     "https://www.techmeme.com/261211/p5#a261211p5": "2026-12-11T18:24:37Z",
     "https://www.techmeme.com/261211/p6#a261211p6": "2026-12-11T18:24:37Z",
     "https://www.techmeme.com/261211/p7#a261211p7": "2026-12-11T18:24:36Z",
     "https://www.techmeme.com/261211/p8#a261211p8": "2026-12-11T18:24:37Z",
     "https://www.techmeme.com/261211/p9#a261211p9": "2026-12-11T18:24:37Z",
+    "https://www.techmeme.com/261212/p1#a261212p1": "2026-12-12T10:22:14Z",
+    "https://www.techmeme.com/261212/p10#a261212p10": "2026-12-12T10:22:14Z",
+    "https://www.techmeme.com/261212/p2#a261212p2": "2026-12-12T10:22:14Z",
+    "https://www.techmeme.com/261212/p3#a261212p3": "2026-12-12T10:22:14Z",
+    "https://www.techmeme.com/261212/p4#a261212p4": "2026-12-12T10:22:14Z",
+    "https://www.techmeme.com/261212/p5#a261212p5": "2026-12-12T10:22:14Z",
+    "https://www.techmeme.com/261212/p6#a261212p6": "2026-12-12T10:22:14Z",
+    "https://www.techmeme.com/261212/p7#a261212p7": "2026-12-12T10:22:14Z",
+    "https://www.techmeme.com/261212/p8#a261212p8": "2026-12-12T10:22:14Z",
+    "https://www.techmeme.com/261212/p9#a261212p9": "2026-12-12T10:22:14Z",
     "https://x.com/AIatMeta/status/2123484005089558692": "2026-11-20T02:21:40Z",
     "https://x.com/AIatMeta/status/2123882678332322134": "2026-11-21T02:23:16Z",
     "https://x.com/AIatMeta/status/2130332900449001661": "2026-12-08T18:20:42Z",
@@ -3236,6 +3241,7 @@
     "https://x.com/OpenAI/status/2130769873542205743": "2026-12-10T02:21:08Z",
     "https://x.com/OpenAI/status/2131102053875544569": "2026-12-11T02:24:10Z",
     "https://x.com/OpenAI/status/2131129311134650805": "2026-12-11T02:24:10Z",
+    "https://x.com/OpenAI/status/2131466959531442389": "2026-12-12T10:22:14Z",
     "https://x.com/OpenAIDevs/status/2120669165283680644": "2026-11-12T18:10:16Z",
     "https://x.com/OpenAIDevs/status/2122752256923873753": "2026-11-17T18:16:58Z",
     "https://x.com/OpenAIDevs/status/2122824859491205152": "2026-11-18T02:20:44Z",
@@ -3888,6 +3894,9 @@
     "https://x.com/trq212/status/2127804889002566007": "2026-12-01T18:21:35Z",
     "https://x.com/trq212/status/2128294166715380114": "2026-12-04T18:24:20Z",
     "https://x.com/trq212/status/2128900569637208571": "2026-12-04T18:24:20Z",
-    "https://x.com/trq212/status/2128935186499063961": "2026-12-05T02:18:53Z"
+    "https://x.com/trq212/status/2128935186499063961": "2026-12-05T02:18:53Z",
+    "https://x.com/trq212/status/2131482656366121032": "2026-12-12T10:22:14Z",
+    "https://x.com/trq212/status/2131522625906282682": "2026-12-12T10:22:14Z",
+    "https://x.com/trq212/status/2131588023511032238": "2026-12-12T10:22:14Z"
   }
 }
