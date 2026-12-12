@@ -2,20 +2,6 @@
   "github_obhod": true,
   "opublikovannye": [
     {
-      "data": "2026-11-28T02:19:04Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261127/p12#a261127p12",
-      "vid": "sayty",
-      "zagolovok": "OpenAI подала встречный иск к Apple: обвиняет её в краже коммерческих тайн через вернувшегося в Apple сотрудника и в давлении на общих поставщиков"
-    },
-    {
-      "data": "2026-11-28T02:19:04Z",
-      "oboroty": false,
-      "url": "https://x.com/btibor91/status/2126410343308288420",
-      "vid": "x",
-      "zagolovok": "OpenAI и Lenovo запустили акцию: на части ПК Lenovo с Windows ChatGPT установлен заранее, а бизнес-аккаунты получают кредиты — 100 долларов за вход и 100 долларов за место в первые 90 дней"
-    },
-    {
       "data": "2026-11-28T10:17:34Z",
       "oboroty": false,
       "url": "https://www.techmeme.com/261127/p17#a261127p17",
@@ -1701,10 +1687,94 @@
       "url": "https://www.techmeme.com/261211/p8#a261211p8",
       "vid": "dengi",
       "zagolovok": "Karman Industries, делающая установки охлаждения дата-центров, привлекла 320 млн долларов при оценке 1,6 млрд"
+    },
+    {
+      "data": "2026-12-12T02:25:05Z",
+      "oboroty": false,
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "vid": "krupnaya",
+      "zagolovok": "OpenAI выпустила GPT-6.3 Astra — новую флагманскую модель, которая понимает видео и звук"
+    },
+    {
+      "data": "2026-12-12T02:25:06Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261211/p35#a261211p35",
+      "vid": "sayty",
+      "zagolovok": "Губернатор Мэриленда объявил чрезвычайное положение из-за «скоординированной кибератаки с применением ИИ» на систему пособий по безработице; затронуты не меньше 25 штатов"
+    },
+    {
+      "data": "2026-12-12T02:25:06Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261211/p40#a261211p40",
+      "vid": "sayty",
+      "zagolovok": "OpenAI не покажет своё аппаратное устройство в 2026 году, как планировала: первый показ сдвинут на 2027-й"
+    },
+    {
+      "data": "2026-12-12T02:25:06Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261211/p39#a261211p39",
+      "vid": "sayty",
+      "zagolovok": "Трамп подписал меморандум: федеральные ведомства должны использовать ИИ для усиления кибербезопасности, а Совет нацбезопасности — улучшить реагирование на инциденты"
+    },
+    {
+      "data": "2026-12-12T02:25:06Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261211/p36#a261211p36",
+      "vid": "sayty",
+      "zagolovok": "Белый дом изучает план, по которому технокомпании профинансируют независимый институт, задающий стандарты безопасности ИИ и оценивающий практики компаний"
+    },
+    {
+      "data": "2026-12-12T02:25:06Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261211/p32#a261211p32",
+      "vid": "sayty",
+      "zagolovok": "Криптографы просят Anthropic и OpenAI дать сообществу доступ к продвинутым моделям с узкими мерами защиты от злоупотреблений"
+    },
+    {
+      "data": "2026-12-12T02:25:06Z",
+      "oboroty": false,
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "vid": "sayty",
+      "zagolovok": "Законопроект TRACE Act потребует удостоверение личности от тех, кто выкладывает и скачивает открытые веса моделей из «опасных» стран или выведенных из них"
+    },
+    {
+      "data": "2026-12-12T02:25:06Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261211/p41#a261211p41",
+      "vid": "sayty",
+      "zagolovok": "Чиновники Минторга США: влияние Дженсена Хуанга на Трампа заставило ведомство замедлить проверки экспортного контроля по Китаю"
+    },
+    {
+      "data": "2026-12-12T02:25:06Z",
+      "oboroty": false,
+      "url": "https://code.claude.com/docs/en/changelog#2-1-346",
+      "vid": "sayty",
+      "zagolovok": "Claude Code 2.1.346: песочница на macOS разрешает создавать репозитории, трассы OpenTelemetry с системными промптами, предупреждения при удалении плагинов"
+    },
+    {
+      "data": "2026-12-12T02:25:06Z",
+      "oboroty": false,
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-delete-new-projects",
+      "vid": "sayty",
+      "zagolovok": "Compliance API Claude теперь удаляет проекты нового опыта вместе с файлами и удалёнными сессиями — важное нужно выгрузить заранее"
+    },
+    {
+      "data": "2026-12-12T02:25:06Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261211/p38#a261211p38",
+      "vid": "dengi",
+      "zagolovok": "Утечка финансов OpenAI: в ноябре компания отстала от планов выручки за четвёртый квартал почти по всем направлениям, по бизнес-продукту — на 42%"
+    },
+    {
+      "data": "2026-12-12T02:25:06Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261211/p33#a261211p33",
+      "vid": "dengi",
+      "zagolovok": "OpenAI в разговорах с участниками рынка IPO говорит, что рассчитывает выйти на биржу в первой половине 2027 года, ориентируясь на капитализацию Anthropic"
     }
   ],
-  "posledniy_sbor": "2026-12-11T17:16:22Z",
-  "posledniy_slot": "2026-12-11T18:00:00Z",
+  "posledniy_sbor": "2026-12-12T01:16:57Z",
+  "posledniy_slot": "2026-12-12T02:00:00Z",
   "vidennye": {
     "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/": "2026-12-10T18:20:58Z",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/": "2026-11-24T02:21:47Z",
@@ -1795,6 +1865,7 @@
     "https://code.claude.com/docs/en/changelog#2-1-340": "2026-12-09T02:19:01Z",
     "https://code.claude.com/docs/en/changelog#2-1-341": "2026-12-10T02:21:08Z",
     "https://code.claude.com/docs/en/changelog#2-1-345": "2026-12-11T02:24:10Z",
+    "https://code.claude.com/docs/en/changelog#2-1-346": "2026-12-12T02:25:06Z",
     "https://cursor.com/changelog/multiplayer-slack": "2026-12-07T02:21:15Z",
     "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/": "2026-12-10T18:20:58Z",
     "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/": "2026-12-10T18:20:58Z",
@@ -1848,6 +1919,11 @@
     "https://developers.openai.com/api/docs/changelog#2026-12-03 Feature: Released Health alerts which allows platform users to get notified when certain metrics violate thresholds or when certain events are triggered, through the configured notification mechanisms": "2026-12-04T18:24:19Z",
     "https://developers.openai.com/api/docs/changelog#2026-12-04 Feature · v1/organization · v1/organization/service_tier_settings · v1/organization/api_key_settings: Use an Admin API key to read and update your organization’s profile and settings.": "2026-12-06T02:19:43Z",
     "https://developers.openai.com/api/docs/changelog#2026-12-06 Update: Released OpenAI Java SDK 5.0 with improved extensibility, updated runtime dependencies, a standalone Responses API package, and removal of retired APIs.": "2026-12-08T02:22:43Z",
+    "https://developers.openai.com/api/docs/changelog#2026-12-11 Feature · gpt-6.3-astra · v1/responses · v1/chat/completions: GPT-6.3 Astra is available in the Responses API and Chat Completions for complex coding, visual design, and research.": "2026-12-12T02:25:05Z",
+    "https://developers.openai.com/api/docs/changelog#2026-12-11 Feature · gpt-6.3-astra · v1/responses: Persistent reasoning is now in beta in the Responses API.": "2026-12-12T02:25:05Z",
+    "https://developers.openai.com/api/docs/changelog#2026-12-11 Feature · gpt-6.3-astra · v1/responses: Use the video understanding tool (video_read) in the Responses API to let GPT-6.3 Astra choose which parts of a video to inspect.": "2026-12-12T02:25:05Z",
+    "https://developers.openai.com/api/docs/changelog#2026-12-11 Feature · gpt-6.3-astra-healthcare · gpt-6.1-terra-healthcare · gpt-6-luna-healthcare · v1/responses: Eligible customers can now use Healthcare model configurations for GPT-6.3 Astra, GPT-6.1 Terra, a": "2026-12-12T02:25:05Z",
+    "https://developers.openai.com/api/docs/changelog#2026-12-11 Feature · v1/organization/text_watermarking · v1/organization/projects/{project_id}/text_watermarking: If your organization has access to text watermarking, you can now use an Admin API key to read an": "2026-12-12T02:25:06Z",
     "https://developers.openai.com/codex/changelog/#codex-2026-11-10-mobile": "2026-11-12T18:10:15Z",
     "https://developers.openai.com/codex/changelog/#codex-2026-11-18-mobile": "2026-11-19T18:23:30Z",
     "https://developers.openai.com/codex/changelog/#codex-2026-11-23-app": "2026-11-24T18:22:58Z",
@@ -1941,6 +2017,7 @@
     "https://latent.space/p/ainews-perplexity-hits-a-1b-revenue-run-rate-up-4x-in-2026/": "2026-11-17T10:18:56Z",
     "https://latent.space/p/ainews-riemann-hypothesis-proved-twice-independently/": "2026-11-21T10:20:40Z",
     "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/": "2026-12-01T02:23:28Z",
+    "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/": "2026-12-12T02:25:06Z",
     "https://latent.space/p/ainews-the-no-ai-slop-manifesto/": "2026-11-14T10:17:26Z",
     "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/": "2026-12-10T10:18:34Z",
     "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/": "2026-12-08T10:18:30Z",
@@ -1951,6 +2028,7 @@
     "https://openai.com/index/introducing-chatgpt-for-sales": "2026-11-18T02:20:43Z",
     "https://openai.com/index/introducing-chatgpt-wallet": "2026-11-13T18:16:33Z",
     "https://openai.com/index/introducing-gpt-6-2-astra-sol": "2026-11-18T02:20:43Z",
+    "https://openai.com/index/introducing-gpt-6-3-astra": "2026-12-12T02:25:05Z",
     "https://openai.com/index/introducing-medchembench": "2026-11-21T02:23:15Z",
     "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare": "2026-11-16T18:15:34Z",
     "https://openai.com/index/perplexity-and-intelligence": "2026-11-22T18:16:29Z",
@@ -1970,6 +2048,7 @@
     "https://platform.claude.com/docs/en/release-notes/overview#claude-opus-4-5-deprecation": "2026-11-24T02:21:46Z",
     "https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-4-5-retirement": "2026-12-01T02:23:28Z",
     "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-connector-requests": "2026-12-09T18:24:12Z",
+    "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-delete-new-projects": "2026-12-12T02:25:06Z",
     "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-new-projects-experience": "2026-12-01T02:23:28Z",
     "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-sensitivity-labels": "2026-12-09T18:24:11Z",
     "https://platform.claude.com/docs/en/release-notes/overview#compliance-organization-activity-copies": "2026-12-08T18:20:47Z",
@@ -1999,6 +2078,9 @@
     "https://simonwillison.net/2026/Dec/10/donate/": "2026-12-10T10:18:34Z",
     "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/": "2026-12-11T02:24:11Z",
     "https://simonwillison.net/2026/Dec/10/sqlite-utils/": "2026-12-11T02:24:11Z",
+    "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/": "2026-12-12T02:25:06Z",
+    "https://simonwillison.net/2026/Dec/11/datasette-graphql/": "2026-12-12T02:25:06Z",
+    "https://simonwillison.net/2026/Dec/11/gpt-63-astra/": "2026-12-12T02:25:05Z",
     "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/": "2026-12-11T10:23:40Z",
     "https://simonwillison.net/2026/Dec/2/datasette-charts/": "2026-12-04T18:24:20Z",
     "https://simonwillison.net/2026/Dec/2/datasette/": "2026-12-04T18:24:20Z",
@@ -2938,8 +3020,23 @@
     "https://www.techmeme.com/261211/p14#a261211p14": "2026-12-11T18:24:37Z",
     "https://www.techmeme.com/261211/p15#a261211p15": "2026-12-11T18:24:37Z",
     "https://www.techmeme.com/261211/p2#a261211p2": "2026-12-11T10:23:40Z",
+    "https://www.techmeme.com/261211/p27#a261211p27": "2026-12-12T02:25:06Z",
+    "https://www.techmeme.com/261211/p28#a261211p28": "2026-12-12T02:25:05Z",
+    "https://www.techmeme.com/261211/p29#a261211p29": "2026-12-12T02:25:05Z",
     "https://www.techmeme.com/261211/p3#a261211p3": "2026-12-11T10:23:40Z",
+    "https://www.techmeme.com/261211/p30#a261211p30": "2026-12-12T02:25:06Z",
+    "https://www.techmeme.com/261211/p31#a261211p31": "2026-12-12T02:25:06Z",
+    "https://www.techmeme.com/261211/p32#a261211p32": "2026-12-12T02:25:06Z",
+    "https://www.techmeme.com/261211/p33#a261211p33": "2026-12-12T02:25:06Z",
+    "https://www.techmeme.com/261211/p34#a261211p34": "2026-12-12T02:25:06Z",
+    "https://www.techmeme.com/261211/p35#a261211p35": "2026-12-12T02:25:06Z",
+    "https://www.techmeme.com/261211/p36#a261211p36": "2026-12-12T02:25:06Z",
+    "https://www.techmeme.com/261211/p37#a261211p37": "2026-12-12T02:25:06Z",
+    "https://www.techmeme.com/261211/p38#a261211p38": "2026-12-12T02:25:06Z",
+    "https://www.techmeme.com/261211/p39#a261211p39": "2026-12-12T02:25:06Z",
     "https://www.techmeme.com/261211/p4#a261211p4": "2026-12-11T18:24:36Z",
+    "https://www.techmeme.com/261211/p40#a261211p40": "2026-12-12T02:25:06Z",
+    "https://www.techmeme.com/261211/p41#a261211p41": "2026-12-12T02:25:06Z",
     "https://www.techmeme.com/261211/p5#a261211p5": "2026-12-11T18:24:37Z",
     "https://www.techmeme.com/261211/p6#a261211p6": "2026-12-11T18:24:37Z",
     "https://www.techmeme.com/261211/p7#a261211p7": "2026-12-11T18:24:36Z",
@@ -3187,6 +3284,7 @@
     "https://x.com/btibor91/status/2129604262766522855": "2026-12-06T18:23:34Z",
     "https://x.com/btibor91/status/2130422669892104390": "2026-12-09T02:19:01Z",
     "https://x.com/btibor91/status/2130946050722566529": "2026-12-10T10:18:34Z",
+    "https://x.com/btibor91/status/2131518975804948655": "2026-12-12T02:25:06Z",
     "https://x.com/claudeai/status/2120669165316915259": "2026-11-12T18:10:16Z",
     "https://x.com/claudeai/status/2120973994191094179": "2026-11-13T02:17:24Z",
     "https://x.com/claudeai/status/2123431910991155403": "2026-11-19T18:23:31Z",
@@ -3762,6 +3860,10 @@
     "https://x.com/thsottiaux/status/2130209164953841732": "2026-12-08T10:18:30Z",
     "https://x.com/thsottiaux/status/2131156698006159392": "2026-12-11T02:24:10Z",
     "https://x.com/thsottiaux/status/2131157105940038072": "2026-12-11T02:24:11Z",
+    "https://x.com/thsottiaux/status/2131467464085262744": "2026-12-12T02:25:05Z",
+    "https://x.com/thsottiaux/status/2131473806346813510": "2026-12-12T02:25:05Z",
+    "https://x.com/thsottiaux/status/2131491903376175315": "2026-12-12T02:25:05Z",
+    "https://x.com/thsottiaux/status/2131494304573215049": "2026-12-12T02:25:05Z",
     "https://x.com/trq212/status/2120620900785820143": "2026-11-12T18:10:16Z",
     "https://x.com/trq212/status/2121067561915916575": "2026-11-13T18:16:34Z",
     "https://x.com/trq212/status/2122154124024381828": "2026-11-16T10:22:10Z",
