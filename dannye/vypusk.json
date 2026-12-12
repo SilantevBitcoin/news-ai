@@ -1,0 +1,14 @@
+{
+  "krupnye": [],
+  "sayty": [],
+  "x": [
+    {"zagolovok": "Очки с Gemini, сделанные вместе с Gentle Monster, Warby Parker и Samsung, поступили в продажу; Хассабис называет очки одним из самых естественных способов пользоваться Gemini", "url": "https://x.com/demishassabis/status/2131527487356285028", "akkaunt": "demishassabis", "zvezda": false, "idy": ["https://x.com/demishassabis/status/2131527487356285028"]},
+    {"zagolovok": "Grok Bot научился отвечать на вопросы о любом выделенном на экране; команда SpaceXSI анонсировала ещё три крупных релиза", "url": "https://x.com/testingcatalog/status/2131453010941206913", "akkaunt": "testingcatalog", "zvezda": false, "idy": ["https://x.com/testingcatalog/status/2131453010941206913"]},
+    {"zagolovok": "Runta выпустила Fennec — открытое приложение для macOS, которое запускает агентов вроде Claude Code и Codex на облачных машинах и ждёт ответа, даже если ноутбук закрыт", "url": "https://x.com/testingcatalog/status/2131540360912347574", "akkaunt": "testingcatalog", "zvezda": false, "idy": ["https://x.com/testingcatalog/status/2131540360912347574"]}
+  ],
+  "dengi": [
+    {"zagolovok": "Стартап Kaon, который строит ИИ-модели для расшифровки активности мозга, привлёк 265 млн долларов", "url": "https://www.techmeme.com/261212/p12#a261212p12", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261212/p12#a261212p12"]},
+    {"zagolovok": "Zoomlogi, ИИ-агенты для логистики в биофарме, привлекла 23 млн долларов серии A", "url": "https://www.techmeme.com/261212/p16#a261212p16", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261212/p16#a261212p16"]}
+  ],
+  "github": []
+}
