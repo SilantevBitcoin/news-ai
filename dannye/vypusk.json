@@ -1,0 +1,54 @@
+{
+  "krupnye": [],
+  "sayty": [
+    {
+      "zagolovok": "Исследователи замедлили вредоносных ИИ-агентов, подбросив в среду AWS приманки-игры вроде тетриса: достигнутых целей атаки стало на 21% меньше на семи моделях",
+      "url": "https://www.techmeme.com/261213/p14#a261213p14",
+      "istochnik": "Techmeme",
+      "zvezda": false,
+      "idy": [
+        "https://www.techmeme.com/261213/p14#a261213p14"
+      ]
+    }
+  ],
+  "x": [
+    {
+      "zagolovok": "Gemini 4 стал доступен в Gemini Notebook и раскатывается на все тарифы Google AI; на тесте NotebookBench ответы Gemini 4 предпочли ответам Gemini 3 почти в девяти случаях из десяти",
+      "url": "https://x.com/testingcatalog/status/2131844140350816731",
+      "akkaunt": "testingcatalog",
+      "zvezda": false,
+      "idy": [
+        "https://x.com/testingcatalog/status/2131844140350816731"
+      ]
+    },
+    {
+      "zagolovok": "OpenAI подтвердила, что утроенные лимиты на GPT 6.3 Astra останутся навсегда",
+      "url": "https://x.com/testingcatalog/status/2132025044423549284",
+      "akkaunt": "testingcatalog",
+      "zvezda": false,
+      "idy": [
+        "https://x.com/testingcatalog/status/2132025044423549284"
+      ]
+    },
+    {
+      "zagolovok": "Anthropic скоро объединит Claude Chat и Claude Code: в приложении появился скрытый переключатель между единым и прежним режимами",
+      "url": "https://x.com/testingcatalog/status/2131898784644772256",
+      "akkaunt": "testingcatalog",
+      "zvezda": false,
+      "idy": [
+        "https://x.com/testingcatalog/status/2131898784644772256"
+      ]
+    },
+    {
+      "zagolovok": "Итоги недели OpenAI и Anthropic: GPT-6.3 Astra, Claude Duet без листа ожидания, внутренняя Model 7 Anthropic переведена из «низкого» в «неопределённый» риск автоматизации исследований, найденные обеими компаниями слабости в криптографии",
+      "url": "https://x.com/btibor91/status/2132158178406363384",
+      "akkaunt": "btibor91",
+      "zvezda": false,
+      "idy": [
+        "https://x.com/btibor91/status/2132158178406363384"
+      ]
+    }
+  ],
+  "dengi": [],
+  "github": []
+}
