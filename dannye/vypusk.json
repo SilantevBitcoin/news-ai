@@ -1,0 +1,37 @@
+{
+  "krupnye": [],
+  "sayty": [
+    {
+      "zagolovok": "Плагин datasette-auth-atproto 0.1 добавляет в Datasette вход через Bluesky и другие идентификаторы протокола AT; Саймон Уиллисон заодно разобрал систему прав доступа Datasette",
+      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "istochnik": "Simon Willison",
+      "zvezda": false,
+      "idy": [
+        "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+        "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/"
+      ]
+    }
+  ],
+  "x": [
+    {
+      "zagolovok": "Gemini 4 появилась в Gemini Notebook и раскатывается на все тарифы Google AI: ответы быстрее и точнее, ссылки на источники резче, а на тесте NotebookBench галлюцинаций стало на 93% меньше",
+      "url": "https://x.com/testingcatalog/status/2131844140350816731",
+      "akkaunt": "testingcatalog",
+      "zvezda": false,
+      "idy": [
+        "https://x.com/testingcatalog/status/2131844140350816731"
+      ]
+    },
+    {
+      "zagolovok": "Anthropic скоро объединит Claude Chat и Claude Code в один интерфейс: в приложении нашли скрытый переключатель между «единым» и прежним режимом",
+      "url": "https://x.com/testingcatalog/status/2131898784644772256",
+      "akkaunt": "testingcatalog",
+      "zvezda": false,
+      "idy": [
+        "https://x.com/testingcatalog/status/2131898784644772256"
+      ]
+    }
+  ],
+  "dengi": [],
+  "github": []
+}
