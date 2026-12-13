@@ -1,0 +1,63 @@
+{
+  "krupnye": [],
+  "sayty": [],
+  "x": [
+    {
+      "zagolovok": "Gemini 4 стала доступна в Gemini Notebook и раздаётся всем подписчикам Google AI: ответы быстрее, цитаты точнее, а ответ дописывается, даже если закрыть вкладку",
+      "url": "https://x.com/testingcatalog/status/2131844140350816731",
+      "akkaunt": "testingcatalog",
+      "zvezda": false,
+      "idy": [
+        "https://x.com/testingcatalog/status/2131844140350816731"
+      ]
+    },
+    {
+      "zagolovok": "OpenAI подтвердила: тройной лимит использования на GPT-6.3 Astra останется навсегда",
+      "url": "https://x.com/testingcatalog/status/2132025044423549284",
+      "akkaunt": "testingcatalog",
+      "zvezda": false,
+      "idy": [
+        "https://x.com/testingcatalog/status/2132025044423549284"
+      ]
+    },
+    {
+      "zagolovok": "В приложении Claude нашли скрытый переключатель, который объединит чат и Claude Code в одном интерфейсе; лимиты у них и так общие",
+      "url": "https://x.com/testingcatalog/status/2131898784644772256",
+      "akkaunt": "testingcatalog",
+      "zvezda": false,
+      "idy": [
+        "https://x.com/testingcatalog/status/2131898784644772256"
+      ]
+    }
+  ],
+  "dengi": [
+    {
+      "zagolovok": "Setpoint, ИИ-платформа для кредитования под обеспечение активов, привлекла около 330 млн долларов от Hg",
+      "url": "https://www.techmeme.com/261213/p8#a261213p8",
+      "istochnik": "Techmeme",
+      "zvezda": false,
+      "idy": [
+        "https://www.techmeme.com/261213/p8#a261213p8"
+      ]
+    },
+    {
+      "zagolovok": "Китайская Kairos Materials, ИИ-инструменты для поиска материалов, привлекла около 100 млн долларов пре-раунда A",
+      "url": "https://www.techmeme.com/261213/p9#a261213p9",
+      "istochnik": "Techmeme",
+      "zvezda": false,
+      "idy": [
+        "https://www.techmeme.com/261213/p9#a261213p9"
+      ]
+    },
+    {
+      "zagolovok": "Rematiq, ИИ-автоматизация регуляторных требований для медтехники и биофармы, привлекла 23 млн долларов раунда A",
+      "url": "https://www.techmeme.com/261213/p7#a261213p7",
+      "istochnik": "Techmeme",
+      "zvezda": false,
+      "idy": [
+        "https://www.techmeme.com/261213/p7#a261213p7"
+      ]
+    }
+  ],
+  "github": []
+}
