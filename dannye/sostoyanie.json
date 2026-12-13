@@ -2,34 +2,6 @@
   "github_obhod": true,
   "opublikovannye": [
     {
-      "data": "2026-11-29T10:16:55Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261129/p5#a261129p5",
-      "vid": "sayty",
-      "zagolovok": "DeepSeek заказала независимую оценку V4 Pro: у модели «ограниченная способность» к самокопированию и обману создателей"
-    },
-    {
-      "data": "2026-11-29T10:16:55Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261129/p2#a261129p2",
-      "vid": "sayty",
-      "zagolovok": "Руководитель DeepMind Корай Кавукчуоглу связал скачок возможностей лаборатории с рекурсивным самоулучшением ИИ"
-    },
-    {
-      "data": "2026-11-29T10:16:55Z",
-      "oboroty": false,
-      "url": "https://x.com/MistralAI/status/2126964391413252367",
-      "vid": "x",
-      "zagolovok": "Managed Agents для запуска ИИ-агентов в продакшене вышли в публичное превью; на видео — сборка агента на Agents SDK"
-    },
-    {
-      "data": "2026-11-29T10:16:56Z",
-      "oboroty": false,
-      "url": "https://github.com/anthropics/claude-code/issues/3433",
-      "vid": "github",
-      "zagolovok": "Claude Code не подключается к удалённому серверу MCP от GitHub через OAuth: команда объяснила обходные пути"
-    },
-    {
       "data": "2026-11-29T18:17:33Z",
       "oboroty": false,
       "url": "https://x.com/btibor91/status/2127068194506703153",
@@ -1778,10 +1750,31 @@
       "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
       "vid": "sayty",
       "zagolovok": "Плагин datasette-auth-atproto 0.1 добавляет в Datasette вход через Bluesky и другие идентификаторы протокола AT; Саймон Уиллисон заодно разобрал систему прав доступа Datasette"
+    },
+    {
+      "data": "2026-12-13T10:20:23Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261213/p8#a261213p8",
+      "vid": "dengi",
+      "zagolovok": "Setpoint, ИИ-платформа для кредитования под обеспечение активов, привлекла около 330 млн долларов от Hg"
+    },
+    {
+      "data": "2026-12-13T10:20:23Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261213/p9#a261213p9",
+      "vid": "dengi",
+      "zagolovok": "Китайская Kairos Materials, ИИ-инструменты для поиска материалов, привлекла около 100 млн долларов пре-раунда A"
+    },
+    {
+      "data": "2026-12-13T10:20:23Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261213/p7#a261213p7",
+      "vid": "dengi",
+      "zagolovok": "Rematiq, ИИ-автоматизация регуляторных требований для медтехники и биофармы, привлекла 23 млн долларов раунда A"
     }
   ],
-  "posledniy_sbor": "2026-12-13T01:12:04Z",
-  "posledniy_slot": "2026-12-13T02:00:00Z",
+  "posledniy_sbor": "2026-12-13T09:11:51Z",
+  "posledniy_slot": "2026-12-13T10:00:00Z",
   "vidennye": {
     "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/": "2026-12-10T18:20:58Z",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-hydrogen-builders/": "2026-11-24T02:21:47Z",
@@ -2146,7 +2139,6 @@
     "https://www.bensbites.com/p/i-dunno-why-i-make-some-things": "2026-12-08T18:20:47Z",
     "https://www.bensbites.com/p/my-wife-thinks-ai-is-a-person": "2026-11-19T18:23:31Z",
     "https://www.bensbites.com/p/productiv-icky": "2026-11-17T18:16:58Z",
-    "https://www.techmeme.com/261113/p1#a261113p1": "2026-11-13T10:16:39Z",
     "https://www.techmeme.com/261113/p10#a261113p10": "2026-11-13T18:16:34Z",
     "https://www.techmeme.com/261113/p11#a261113p11": "2026-11-13T18:16:34Z",
     "https://www.techmeme.com/261113/p12#a261113p12": "2026-11-13T18:16:34Z",
@@ -3013,6 +3005,9 @@
     "https://www.techmeme.com/261212/p19#a261212p19": "2026-12-13T02:20:16Z",
     "https://www.techmeme.com/261212/p2#a261212p2": "2026-12-12T10:22:14Z",
     "https://www.techmeme.com/261212/p20#a261212p20": "2026-12-13T02:20:16Z",
+    "https://www.techmeme.com/261212/p21#a261212p21": "2026-12-13T10:20:23Z",
+    "https://www.techmeme.com/261212/p22#a261212p22": "2026-12-13T10:20:23Z",
+    "https://www.techmeme.com/261212/p23#a261212p23": "2026-12-13T10:20:23Z",
     "https://www.techmeme.com/261212/p3#a261212p3": "2026-12-12T10:22:14Z",
     "https://www.techmeme.com/261212/p4#a261212p4": "2026-12-12T10:22:14Z",
     "https://www.techmeme.com/261212/p5#a261212p5": "2026-12-12T10:22:14Z",
@@ -3020,6 +3015,16 @@
     "https://www.techmeme.com/261212/p7#a261212p7": "2026-12-12T10:22:14Z",
     "https://www.techmeme.com/261212/p8#a261212p8": "2026-12-12T10:22:14Z",
     "https://www.techmeme.com/261212/p9#a261212p9": "2026-12-12T10:22:14Z",
+    "https://www.techmeme.com/261213/p1#a261213p1": "2026-12-13T10:20:23Z",
+    "https://www.techmeme.com/261213/p10#a261213p10": "2026-12-13T10:20:23Z",
+    "https://www.techmeme.com/261213/p2#a261213p2": "2026-12-13T10:20:23Z",
+    "https://www.techmeme.com/261213/p3#a261213p3": "2026-12-13T10:20:23Z",
+    "https://www.techmeme.com/261213/p4#a261213p4": "2026-12-13T10:20:23Z",
+    "https://www.techmeme.com/261213/p5#a261213p5": "2026-12-13T10:20:23Z",
+    "https://www.techmeme.com/261213/p6#a261213p6": "2026-12-13T10:20:23Z",
+    "https://www.techmeme.com/261213/p7#a261213p7": "2026-12-13T10:20:23Z",
+    "https://www.techmeme.com/261213/p8#a261213p8": "2026-12-13T10:20:23Z",
+    "https://www.techmeme.com/261213/p9#a261213p9": "2026-12-13T10:20:23Z",
     "https://x.com/AIatMeta/status/2123484005089558692": "2026-11-20T02:21:40Z",
     "https://x.com/AIatMeta/status/2123882678332322134": "2026-11-21T02:23:16Z",
     "https://x.com/AIatMeta/status/2130332900449001661": "2026-12-08T18:20:42Z",
@@ -3168,6 +3173,7 @@
     "https://x.com/OfficialLoganK/status/2130088951138427261": "2026-12-08T02:22:43Z",
     "https://x.com/OfficialLoganK/status/2130348107565293715": "2026-12-08T18:20:42Z",
     "https://x.com/OfficialLoganK/status/2130793015321215148": "2026-12-10T02:21:08Z",
+    "https://x.com/OfficialLoganK/status/2131968742959833277": "2026-12-13T10:20:23Z",
     "https://x.com/OpenAI/status/2122123437141553630": "2026-11-16T02:17:57Z",
     "https://x.com/OpenAI/status/2122359930628063248": "2026-11-16T18:15:34Z",
     "https://x.com/OpenAI/status/2122377585523126615": "2026-11-16T18:15:34Z",
@@ -3404,6 +3410,8 @@
     "https://x.com/sama/status/2129286759980941733": "2026-12-06T02:19:43Z",
     "https://x.com/sama/status/2129287327281508447": "2026-12-06T02:19:43Z",
     "https://x.com/sama/status/2129644484980085159": "2026-12-07T02:21:15Z",
+    "https://x.com/sama/status/2131815797458923800": "2026-12-13T10:20:23Z",
+    "https://x.com/sama/status/2131870791688175710": "2026-12-13T10:20:23Z",
     "https://x.com/simonw/status/2121695097674981849": "2026-11-15T02:20:29Z",
     "https://x.com/simonw/status/2122500307557265651": "2026-11-17T02:14:29Z",
     "https://x.com/simonw/status/2122746008736276734": "2026-11-17T18:16:58Z",
@@ -3783,6 +3791,13 @@
     "https://x.com/thsottiaux/status/2131473806346813510": "2026-12-12T02:25:05Z",
     "https://x.com/thsottiaux/status/2131491903376175315": "2026-12-12T02:25:05Z",
     "https://x.com/thsottiaux/status/2131494304573215049": "2026-12-12T02:25:05Z",
+    "https://x.com/thsottiaux/status/2131814510151516209": "2026-12-13T10:20:23Z",
+    "https://x.com/thsottiaux/status/2131845506997629286": "2026-12-13T10:20:23Z",
+    "https://x.com/thsottiaux/status/2131853249791828287": "2026-12-13T10:20:23Z",
+    "https://x.com/thsottiaux/status/2131857045674680493": "2026-12-13T10:20:23Z",
+    "https://x.com/thsottiaux/status/2131869234397696476": "2026-12-13T10:20:23Z",
+    "https://x.com/thsottiaux/status/2131944016975696273": "2026-12-13T10:20:23Z",
+    "https://x.com/thsottiaux/status/2131982894872789205": "2026-12-13T10:20:23Z",
     "https://x.com/trq212/status/2121067561915916575": "2026-11-13T18:16:34Z",
     "https://x.com/trq212/status/2122154124024381828": "2026-11-16T10:22:10Z",
     "https://x.com/trq212/status/2122438326431154210": "2026-11-17T02:14:30Z",
@@ -3809,6 +3824,7 @@
     "https://x.com/trq212/status/2128935186499063961": "2026-12-05T02:18:53Z",
     "https://x.com/trq212/status/2131482656366121032": "2026-12-12T10:22:14Z",
     "https://x.com/trq212/status/2131522625906282682": "2026-12-12T10:22:14Z",
-    "https://x.com/trq212/status/2131588023511032238": "2026-12-12T10:22:14Z"
+    "https://x.com/trq212/status/2131588023511032238": "2026-12-12T10:22:14Z",
+    "https://x.com/trq212/status/2131839966821163019": "2026-12-13T10:20:23Z"
   }
 }
