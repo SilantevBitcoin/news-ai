@@ -1,0 +1,50 @@
+{
+  "krupnye": [
+    {
+      "zagolovok": "DeepSeek выпустила V4.1-Flash-1214: модель стала самостоятельнее и быстрее справляется с агентными задачами",
+      "abzacy": [
+        "DeepSeek обновила модель V4.1-Flash и выпустила снимок V4.1-Flash-1214.",
+        "Она уже доступна в веб-версии, приложении и через API; цена и формат вызовов API не изменились.",
+        "Главное улучшение — агентные возможности: модель лучше самостоятельно работает с компьютером в долгих задачах.",
+        "Время выполнения задачи заметно сократилось за счёт параллельных вызовов инструментов при той же длине ответов.",
+        "По бенчмаркам модель сравнялась с открытыми моделями, которые в несколько раз больше, хотя до лучших закрытых она пока не дотягивает.",
+        "В примерах DeepSeek показывает, как модель по нескольким референсам воссоздаёт сложные динамические 3D-сцены из видео.",
+        "По данным Bloomberg, обучение шло на чипах Nvidia и Huawei Ascend 950DT, что важно на фоне попыток США ограничить Китаю доступ к лучшим чипам."
+      ],
+      "url": "https://x.com/deepseek_ai/status/2132452693746864478",
+      "oboroty": false,
+      "idy": ["https://x.com/deepseek_ai/status/2132452693746864478", "https://x.com/testingcatalog/status/2132444103900025299", "https://www.techmeme.com/261214/p23#a261214p23", "https://x.com/simonw/status/2132480399901364253"]
+    },
+    {
+      "zagolovok": "Google превратила приложение Gemini в агента: один непрерывный диалог, проактивные сообщения и действия в сервисах",
+      "abzacy": [
+        "Google запустила в приложении Gemini режим, в котором ассистент работает как единый агент в одной долгой беседе.",
+        "В этой беседе помещаются и быстрые вопросы, и планы, и фоновые задачи, а Gemini помнит прежний контекст.",
+        "Агент сам заглядывает в Gmail, Календарь, Документы, Таблицы и интернет и перед действием просит подтверждение одним касанием.",
+        "Каждое утро он присылает сводку приоритетов, писем и конфликтов в календаре, а в остальное время пишет, только когда это важно.",
+        "Он может звонить по телефону в США и делать покупки через Google Pay, а общаться с ним можно в том числе через iMessage, RCS и почту.",
+        "Gemini Live на Android и iOS получил те же агентные навыки на новой модели Gemini 4 Live более чем на 70 языках.",
+        "Агент бесплатный и раскатывается в США, Канаде, Австралии и Южной Корее."
+      ],
+      "url": "https://x.com/OfficialLoganK/status/2132529795909259707",
+      "oboroty": false,
+      "idy": ["https://x.com/OfficialLoganK/status/2132529795909259707", "https://x.com/testingcatalog/status/2132530168061120907", "https://www.techmeme.com/261214/p31#a261214p31", "https://www.techmeme.com/261214/p32#a261214p32", "https://www.techmeme.com/261214/p34#a261214p34"]
+    }
+  ],
+  "sayty": [
+    {"zagolovok": "В Claude можно попросить собрать собственные виджеты для экрана «Домой» на iPhone, iPad и Android — бета на тарифах Pro, Max и Ultra", "url": "https://claude.com/resources/articles/make-widgets", "istochnik": "Блог Claude", "zvezda": false, "idy": ["https://claude.com/resources/articles/make-widgets", "https://x.com/claudeai/status/2132534213522149429"]},
+    {"zagolovok": "В ChatGPT чат и работа объединены: вопросы, файлы и действия в вебе — в одной беседе, лимиты общие с Codex", "url": "https://developers.openai.com/codex/changelog/#codex-2026-12-14-chat-and-work", "istochnik": "Codex", "zvezda": false, "idy": ["https://developers.openai.com/codex/changelog/#codex-2026-12-14-chat-and-work", "https://x.com/OpenAI/status/2132513502808182876", "https://x.com/sama/status/2132515465570419164", "https://x.com/gdb/status/2132526157287547213", "https://x.com/testingcatalog/status/2132515119707939172"]},
+    {"zagolovok": "Маршрутизатор моделей в Claude Enterprise: режим Auto по первому сообщению выбирает Haiku 5.5, Sonnet 5.5 или Opus 5.5 — бета", "url": "https://claude.com/resources/articles/auto-model-router", "istochnik": "Блог Claude", "zvezda": false, "idy": ["https://claude.com/resources/articles/auto-model-router"]},
+    {"zagolovok": "Google и партнёры описали архитектуру, которая связывает каталоги ИИ и агентов через протоколы поиска и доверия", "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/", "istochnik": "Google Developers Blog", "zvezda": false, "idy": ["https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/"]}
+  ],
+  "x": [
+    {"zagolovok": "В локальных сессиях Claude Code автосжатие контекста стартует в фоне: сводка готова заранее, ждать меньше; отключается в /config", "url": "https://x.com/ClaudeDevs/status/2132513194094846332", "akkaunt": "ClaudeDevs", "zvezda": false, "idy": ["https://x.com/ClaudeDevs/status/2132513194094846332"]},
+    {"zagolovok": "Nace AI выпустила Drex Max v2 — модель выбора решений для агентов: делит второе место в индексе Artificial Analysis и точнее выбирает инструмент, чем GPT-6 Sol и Claude Opus 5.5", "url": "https://x.com/testingcatalog/status/2132524590039441837", "akkaunt": "testingcatalog", "zvezda": false, "idy": ["https://x.com/testingcatalog/status/2132524590039441837"]},
+    {"zagolovok": "Tencent WorkBuddy стал полноценным рабочим ИИ-агентом: читает файлы, вызывает инструменты, пишет отчёты и делает презентации", "url": "https://x.com/testingcatalog/status/2132471527383728188", "akkaunt": "testingcatalog", "zvezda": false, "idy": ["https://x.com/testingcatalog/status/2132471527383728188"]}
+  ],
+  "dengi": [
+    {"zagolovok": "Perplexity закрыла раунд при оценке 35 млрд долларов с существенным участием Nvidia; в августе оценка была 20 млрд", "url": "https://www.techmeme.com/261214/p33#a261214p33", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261214/p33#a261214p33"]},
+    {"zagolovok": "Nscale обсуждает с Nvidia финансовую гарантию, чтобы получить кредиты на достройку дата-центра для Anthropic", "url": "https://www.techmeme.com/261214/p27#a261214p27", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261214/p27#a261214p27"]}
+  ],
+  "github": []
+}
