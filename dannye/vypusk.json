@@ -1,0 +1,15 @@
+{
+  "krupnye": [],
+  "sayty": [
+    {"zagolovok": "OpenAI опубликовала двенадцать рукописей с решениями давних математических задач, включая гипотезы abc и Шануэля; часть доказательств проверена в Lean", "url": "https://www.techmeme.com/261213/p20#a261213p20", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261213/p20#a261213p20"]},
+    {"zagolovok": "Саймон Уиллисон: GPT-6.3 Astra сильна в создании видео и 3D-моделей — она пишет код и сочетает его с генератором статичных картинок", "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/", "istochnik": "Simon Willison", "zvezda": false, "idy": ["https://simonwillison.net/2026/Dec/13/astra-is-a-beast/", "https://x.com/simonw/status/2132238660703842669"]},
+    {"zagolovok": "Анализ: в моделях Tencent и Alibaba нашли следы GPU Blackwell — всего таких китайских лабораторий уже шесть", "url": "https://www.techmeme.com/261213/p21#a261213p21", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261213/p21#a261213p21"]}
+  ],
+  "x": [
+    {"zagolovok": "Claude Science стал доступнее внутри Claude: это больше не отдельный продукт, исследовательские задачи можно запускать на своих вычислительных мощностях и GPU-кластере", "url": "https://x.com/testingcatalog/status/2132270204017115215", "akkaunt": "testingcatalog", "zvezda": false, "idy": ["https://x.com/testingcatalog/status/2132270204017115215"]}
+  ],
+  "dengi": [
+    {"zagolovok": "Samsung рассматривает вложение около 226 млн долларов в корейский стартап ИИ-чипов Rebellions при оценке около 3,8 млрд", "url": "https://www.techmeme.com/261213/p19#a261213p19", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261213/p19#a261213p19"]}
+  ],
+  "github": []
+}
