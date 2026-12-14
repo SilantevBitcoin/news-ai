@@ -1,0 +1,18 @@
+{
+  "krupnye": [],
+  "sayty": [
+    {"zagolovok": "Anthropic решила задачу об инвариантном подпространстве; Quanta описывает неделю потрясений в математике, где ИИ закрывает давние проблемы", "url": "https://www.techmeme.com/261214/p9#a261214p9", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261214/p9#a261214p9"]},
+    {"zagolovok": "Южная Корея запустит бесплатные ИИ-сервисы при поддержке государства: SK Telecom, KT и Kakao, на моделях Kakao и LG", "url": "https://www.techmeme.com/261214/p12#a261214p12", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261214/p12#a261214p12"]},
+    {"zagolovok": "Дарио Амодеи в интервью 60 Minutes: «традиционные технологи» не понимают природу ИИ, сам он принимает решения с помощью Claude", "url": "https://www.techmeme.com/261213/p29#a261213p29", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261213/p29#a261213p29"]},
+    {"zagolovok": "Анализ SemiAnalysis: рабочих для стройки дата-центров в США хватит до 2028 года, но местные нехватки закроют только более высокие зарплаты или модульное строительство", "url": "https://www.techmeme.com/261214/p10#a261214p10", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261214/p10#a261214p10"]}
+  ],
+  "x": [],
+  "dengi": [
+    {"zagolovok": "Индийская Black Box заключила сделку на 500+ млн долларов с неназванной компанией по американскому дата-центру", "url": "https://www.techmeme.com/261214/p6#a261214p6", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261214/p6#a261214p6"]},
+    {"zagolovok": "Perimeter Compute, строящая GPU-узлы для инференса в городских зданиях, привлекла 41 млн долларов seed-раунда", "url": "https://www.techmeme.com/261213/p31#a261213p31", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261213/p31#a261213p31"]},
+    {"zagolovok": "LiteLLM, открытый сервис маршрутизации ИИ-моделей, привлёк 24,7 млн долларов и вышел на 25 млн годовой выручки", "url": "https://www.techmeme.com/261213/p30#a261213p30", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261213/p30#a261213p30"]},
+    {"zagolovok": "Ascertain, агентный ИИ для административных задач клиник, привлекла 24 млн долларов", "url": "https://www.techmeme.com/261214/p1#a261214p1", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261214/p1#a261214p1"]},
+    {"zagolovok": "Цюрихская LatentWorlds, платформа данных для физического ИИ, привлекла 31 млн долларов seed-раунда", "url": "https://www.techmeme.com/261214/p4#a261214p4", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261214/p4#a261214p4"]}
+  ],
+  "github": []
+}
