@@ -1,0 +1,190 @@
+{
+ "krupnye": [
+  {
+   "zagolovok": "OpenAI выпустила Skydive — управление компьютером голосом или текстом в реальном времени",
+   "abzacy": [
+    "Skydive — новый интерфейс в приложении ChatGPT для Mac: он видит экран, кликает, печатает и переключается между программами по голосовой или текстовой команде.",
+    "OpenAI говорит, что он работает в 17 раз быстрее прежнего режима управления компьютером, а на тесте OSWorld 2.1 тратит около 2 минут на задачу вместо 11.",
+    "Скорость даёт то, что вместо цикла «снимок экрана — ответ» модель получает непрерывную видеотрансляцию рабочего стола, а голос идёт в неё потоком аудио.",
+    "Во время работы можно вмешиваться, уточнять задачу и менять курс; Skydive рисует поверх экрана подсказки и пометки, например обводит, куда нажать.",
+    "Остановить его можно кнопкой на экране, двойным нажатием Esc или тем же сочетанием клавиш, что запускает сеанс.",
+    "Сейчас он доступен всем подписчикам Pro вне Европейской экономической зоны, Великобритании и Швейцарии и всем пользователям Business Premium; Windows и остальные регионы обещаны позже.",
+    "Время работы входит в лимиты ChatGPT и Codex: от 5 часов в неделю на Pro 100 до 25 часов на Pro 500."
+   ],
+   "url": "https://openai.com/index/meet-skydive",
+   "oboroty": false,
+   "idy": [
+    "https://developers.openai.com/codex/changelog/#codex-2026-12-14-skydive",
+    "https://openai.com/index/meet-skydive",
+    "https://www.techmeme.com/261214/p44#a261214p44",
+    "https://www.techmeme.com/261214/p45#a261214p45",
+    "https://www.techmeme.com/261214/p46#a261214p46",
+    "https://x.com/OpenAI/status/2132557293476823050",
+    "https://x.com/OpenAI/status/2132580140375040288",
+    "https://x.com/OpenAIDevs/status/2132559140262416852",
+    "https://x.com/gdb/status/2132610251832832235",
+    "https://x.com/romainhuet/status/2132559348417302700",
+    "https://x.com/sama/status/2132570430586376613",
+    "https://x.com/swyx/status/2132643502832169199",
+    "https://x.com/testingcatalog/status/2132544383002235236",
+    "https://x.com/testingcatalog/status/2132556299384885564",
+    "https://x.com/thsottiaux/status/2132557034906361913"
+   ]
+  }
+ ],
+ "sayty": [
+  {
+   "zagolovok": "Claude Code 2.1.347: /eval-builder в бете проверяет /code-review на ваших прошлых пул-реквестах и показывает, помогает ли правка файла правил ревью; плюс запрос на разрешение действия, которое заблокировал авто-режим",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-347",
+   "istochnik": "Claude Code",
+   "zvezda": false,
+   "idy": [
+    "https://code.claude.com/docs/en/changelog#2-1-347",
+    "https://x.com/ClaudeDevs/status/2132635379463537078"
+   ]
+  },
+  {
+   "zagolovok": "Plugins API Claude вышел из беты: заголовок бета-версии больше не нужен, а значения причин сканирования пишутся с подчёркиваниями",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#plugins-api-out-of-beta",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#plugins-api-out-of-beta"
+   ]
+  },
+  {
+   "zagolovok": "Claude Partner Network получила программу для реселлеров",
+   "url": "https://claude.com/resources/articles/introducing-reseller-program",
+   "istochnik": "Блог Claude",
+   "zvezda": false,
+   "idy": [
+    "https://claude.com/resources/articles/introducing-reseller-program"
+   ]
+  },
+  {
+   "zagolovok": "Simon Willison: в Datasette появился инструмент «extract columns» для разбиения денормализованных таблиц на связанные",
+   "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+   "istochnik": "Simon Willison",
+   "zvezda": false,
+   "idy": [
+    "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+    "https://x.com/simonw/status/2132631889890713613"
+   ]
+  },
+  {
+   "zagolovok": "Британский регулятор конкуренции временно обязал Meta оставить сторонних ИИ-агентов в WhatsApp на время проверки",
+   "url": "https://www.techmeme.com/261214/p41#a261214p41",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261214/p41#a261214p41"
+   ]
+  },
+  {
+   "zagolovok": "Генпрокурор Флориды начал расследование по поводу ИИ-агента Meta Muse: его подозревают в доступе к личным сообщениям пользователей",
+   "url": "https://www.techmeme.com/261214/p51#a261214p51",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261214/p51#a261214p51"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Grok Bot научился создавать веб-приложения и публиковать их: у каждого свои сервер, хранилище данных и вход по аккаунту",
+   "url": "https://x.com/testingcatalog/status/2132601999996690645",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2132601999996690645"
+   ]
+  },
+  {
+   "zagolovok": "Fish Audio выпустила Realtime-1-Mini — модель речь-в-речь с открытыми весами (35 млрд параметров, 3 млрд активных) для живых голосовых агентов",
+   "url": "https://x.com/testingcatalog/status/2132578309603295269",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2132578309603295269"
+   ]
+  },
+  {
+   "zagolovok": "Автокомпактация в локальных сессиях Claude Code теперь стартует в фоне, и ждать приходится заметно меньше",
+   "url": "https://x.com/ClaudeDevs/status/2132513194094846332",
+   "akkaunt": "ClaudeDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/ClaudeDevs/status/2132513194094846332"
+   ]
+  },
+  {
+   "zagolovok": "Gemini Notebook готовит «иммерсивные» аудиообзоры с фоновой музыкой и выгрузкой в виде видео с субтитрами",
+   "url": "https://x.com/testingcatalog/status/2132643819355099398",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2132643819355099398",
+    "https://x.com/testingcatalog/status/2132646885718466922"
+   ]
+  },
+  {
+   "zagolovok": "OpenAI не будет стремиться к полному рекурсивному самоулучшению и переименовывает команду в Research Intelligence: понимание человеком важнее скорости",
+   "url": "https://x.com/OpenAI/status/2132612939320553826",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2132612939320553826",
+    "https://x.com/testingcatalog/status/2132616013602775481"
+   ]
+  },
+  {
+   "zagolovok": "Meta опубликовала исследование Leanified Hoare Logic: ИИ-агенты доказывают безопасность кода в системе Lean",
+   "url": "https://x.com/AIatMeta/status/2132592826097807736",
+   "akkaunt": "AIatMeta",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/AIatMeta/status/2132592826097807736"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Anthropic впервые согласилась субсидировать финансирование дата-центра: покроет проценты выше 8,6% по облигациям TeraWulf на 5,25 млрд долларов",
+   "url": "https://www.techmeme.com/261214/p53#a261214p53",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261214/p53#a261214p53"
+   ]
+  },
+  {
+   "zagolovok": "Oracle: выручка во втором квартале выросла на 38% до 22,1 млрд долларов, облачная — на 80% до 14,3 млрд; прогноз на третий выше ожиданий",
+   "url": "https://www.techmeme.com/261214/p49#a261214p49",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261214/p49#a261214p49"
+   ]
+  },
+  {
+   "zagolovok": "Cloudflare подписала семилетний контракт на 8,6 млрд долларов с неназванной американской ИИ-лабораторией — первый, где оборудование выделено одному клиенту",
+   "url": "https://www.techmeme.com/261214/p52#a261214p52",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261214/p52#a261214p52"
+   ]
+  },
+  {
+   "zagolovok": "Nscale обсуждала слияние с Ionic Digital ради выхода на биржу, но переговоры закончились",
+   "url": "https://www.techmeme.com/261214/p50#a261214p50",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261214/p50#a261214p50"
+   ]
+  }
+ ],
+ "github": []
+}
