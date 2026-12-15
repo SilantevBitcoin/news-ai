@@ -1,0 +1,127 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {
+   "zagolovok": "OpenAI обещала помочь Австралии отражать кибератаки: предлагает самые сильные модели для безопасности и разберёт, как хакеры используют модели OpenAI и других лабораторий",
+   "url": "https://www.techmeme.com/261215/p6#a261215p6",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261215/p6#a261215p6"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "ChatGPT объединил режимы «Чат» и «Работа»: Instant сам думает глубже, любая модель умеет браузить и работать с облачными файлами; Codex и ChatGPT теперь делят один лимит, сначала Pro, на неделе Plus и Business",
+   "url": "https://x.com/testingcatalog/status/2132541833045581939",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2132541833045581939"
+   ]
+  },
+  {
+   "zagolovok": "Автосжатие в локальных сессиях Claude Code стартует в фоне: сводка пишется до заполнения контекста и обычно готова к нужному моменту; тариф тратится чуть больше, отключить можно в /config",
+   "url": "https://x.com/ClaudeDevs/status/2132513194094846332",
+   "akkaunt": "ClaudeDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/ClaudeDevs/status/2132513194094846332"
+   ]
+  },
+  {
+   "zagolovok": "Grok Bot научился создавать веб-приложения и выкладывать их в сеть: у каждого есть сервер, хранилище данных и вход по аккаунту",
+   "url": "https://x.com/testingcatalog/status/2132601999996690645",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2132601999996690645"
+   ]
+  },
+  {
+   "zagolovok": "Fish Audio выпустила Realtime-1-Mini — открытую речевую модель на 35 млрд параметров (3 млрд активных): слушает и говорит одновременно, ловит тон и запинки собеседника",
+   "url": "https://x.com/testingcatalog/status/2132578309603295269",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2132578309603295269"
+   ]
+  },
+  {
+   "zagolovok": "OpenAI поделилась мыслями о пределах, которые понимание человеком должно ставить ИИ: делать работу моделей понятнее, сохранять ответственность людей и держать исследования под их управлением",
+   "url": "https://x.com/OpenAI/status/2132612939320553826",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2132612939320553826"
+   ]
+  },
+  {
+   "zagolovok": "Meta опубликовала исследование Leanified Hoare Logic: ИИ-агенты формально доказывают, что свойство безопасности кода верно для любых входных данных",
+   "url": "https://x.com/AIatMeta/status/2132592826097807736",
+   "akkaunt": "AIatMeta",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/AIatMeta/status/2132592826097807736"
+   ]
+  },
+  {
+   "zagolovok": "В Datasette появился инструмент «извлечь столбцы»: выносит столбцы денормализованной таблицы в отдельную таблицу со внешним ключом",
+   "url": "https://x.com/simonw/status/2132631889890713613",
+   "akkaunt": "simonw",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/simonw/status/2132631889890713613"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Nvidia сообщила китайским клиентам, что приостанавливает поставки четырёх ИИ-чипов, подходящих под экспортные правила США: L20, RTX Pro 5000, 5500 и 6000D",
+   "url": "https://www.techmeme.com/261215/p5#a261215p5",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261215/p5#a261215p5"
+   ]
+  },
+  {
+   "zagolovok": "Nvidia дала Amazon 364 дня на оплату поставок чипов, а Meta — 90 дней; это намного дольше обычных сроков",
+   "url": "https://www.techmeme.com/261215/p2#a261215p2",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261215/p2#a261215p2"
+   ]
+  },
+  {
+   "zagolovok": "Oracle подтвердила, что Microsoft свернула крупный облачный контракт; кластер GPU она перепродала за считаные часы с наценкой 12%",
+   "url": "https://www.techmeme.com/261215/p4#a261215p4",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261215/p4#a261215p4"
+   ]
+  },
+  {
+   "zagolovok": "OpenAI привлекает китайские рекламные агентства, чтобы поднять выручку перед IPO в 2027 году",
+   "url": "https://www.techmeme.com/261215/p7#a261215p7",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261215/p7#a261215p7"
+   ]
+  },
+  {
+   "zagolovok": "NetBox Labs, делающая открытое ПО для сетей дата-центров, привлекла 85 млн долларов серии C",
+   "url": "https://www.techmeme.com/261215/p3#a261215p3",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261215/p3#a261215p3"
+   ]
+  }
+ ],
+ "github": []
+}
