@@ -1,0 +1,128 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {
+   "zagolovok": "Google выпустила Lyria 4 — музыкальную модель-соавтора: песню можно строить вокруг своих записей, переписывать отдельные части и менять партии инструментов",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "istochnik": "DeepMind",
+   "zvezda": false,
+   "idy": [
+    "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+    "https://x.com/testingcatalog/status/2132723129315168457"
+   ]
+  },
+  {
+   "zagolovok": "Плагин Salesforce для Claude: продавцы исследуют компании, готовятся к звонкам, разбирают воронку и готовят правки в CRM",
+   "url": "https://claude.com/resources/articles/salesforce-in-claude",
+   "istochnik": "Блог Claude",
+   "zvezda": false,
+   "idy": [
+    "https://claude.com/resources/articles/salesforce-in-claude"
+   ]
+  },
+  {
+   "zagolovok": "Nvidia выпустила Nemotron 3.5 Decision — открытую модель принятия решений на 8,5 млрд параметров на основе Mistral",
+   "url": "https://www.techmeme.com/261215/p34#a261215p34",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261215/p34#a261215p34"
+   ]
+  },
+  {
+   "zagolovok": "На G20 Трамп заявил, что США отвергают попытки ограничить ИИ глобальными правилами",
+   "url": "https://www.techmeme.com/261215/p32#a261215p32",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261215/p32#a261215p32"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Агент Muse для компьютера вышел на Windows",
+   "url": "https://x.com/testingcatalog/status/2132880537132109936",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2132880537132109936"
+   ]
+  },
+  {
+   "zagolovok": "Grok Bot научился создавать веб-приложения и выкладывать их в сеть: у каждого есть сервер, хранилище данных и вход по аккаунту",
+   "url": "https://x.com/testingcatalog/status/2132601999996690645",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2132601999996690645"
+   ]
+  },
+  {
+   "zagolovok": "Fish Audio выпустила Realtime-1-Mini — открытую речевую модель для живых голосовых агентов: думает и говорит одновременно, 35 млрд параметров, 3 млрд активных",
+   "url": "https://x.com/testingcatalog/status/2132578309603295269",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2132578309603295269"
+   ]
+  },
+  {
+   "zagolovok": "Сессии Codex CLI теперь сами появляются в приложении ChatGPT для компьютера",
+   "url": "https://x.com/testingcatalog/status/2132858444004905380",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2132858444004905380"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Goodfire, занимающаяся интерпретируемостью ИИ, привлекла 200 млн долларов под руководством NEA при оценке 2,1 млрд",
+   "url": "https://www.techmeme.com/261215/p33#a261215p33",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261215/p33#a261215p33"
+   ]
+  },
+  {
+   "zagolovok": "Израильская Irregular, тестирующая ИИ, привлекла 200 млн долларов при оценке 1,5 млрд; раунд возглавила Greenoaks",
+   "url": "https://www.techmeme.com/261215/p27#a261215p27",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261215/p27#a261215p27"
+   ]
+  },
+  {
+   "zagolovok": "Halter, делающая ИИ-ошейники для коров, привлекла 255 млн долларов серии F при оценке 5,3 млрд",
+   "url": "https://www.techmeme.com/261215/p26#a261215p26",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261215/p26#a261215p26"
+   ]
+  },
+  {
+   "zagolovok": "The New York Times заключила с Google многолетнее лицензионное соглашение об ИИ-обучении на её материалах",
+   "url": "https://www.techmeme.com/261215/p29#a261215p29",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261215/p29#a261215p29"
+   ]
+  },
+  {
+   "zagolovok": "SentiLink, помогающая банкам выявлять мошенничество с личными данными, достигла оценки в 1 млрд долларов",
+   "url": "https://www.techmeme.com/261215/p30#a261215p30",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261215/p30#a261215p30"
+   ]
+  }
+ ],
+ "github": []
+}
