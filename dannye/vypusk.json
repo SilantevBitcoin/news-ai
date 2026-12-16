@@ -1,0 +1,173 @@
+{
+ "krupnye": [
+  {
+   "zagolovok": "Google представила Gemini Titanium — передовую модель для кибербезопасности",
+   "abzacy": [
+    "Google выпустила Gemini Titanium — свою передовую модель для киберзащиты, созданную в ответ на рост атак с помощью ИИ-агентов.",
+    "Доступ получают только одобренные партнёры: для них компания открыла новый уровень Fairwind Beacon в программе Fairwind для проверенных киберзащитников, с дополнительной проверкой и жёсткими мерами безопасности.",
+    "Внутри Google модель уже раскатывают на избранные команды: в Chrome она вместе с агентом CodeMender нашла 140 прежде неизвестных уязвимостей и в более чем 97% случаев написала патчи лучше других протестированных моделей.",
+    "Компания Wiz проверила её в своём ИИ-пентестере и получила обход защиты облака за 15 минут, тогда как прежние 370 с лишним агентских часов не дали ни одной критической находки.",
+    "В тестах Mandiant Titanium восстановила почти 99% программы байт в байт против менее 1% у прежней кибермодели Google и за два часа прошла все известные пути повышения привилегий в тестовой сети.",
+    "Пять групп исследователей за 48 часов раннего доступа нашли и сообщили о более чем 100 уязвимостях нулевого дня в критичных системах; раскрытие идёт по правилам ответственного раскрытия.",
+    "По данным VentureBeat, цена — 6 долларов за миллион входных и 30 за миллион выходных токенов."
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "oboroty": false,
+   "idy": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+    "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+    "https://x.com/GoogleDeepMind/status/2133231054593167371",
+    "https://x.com/OfficialLoganK/status/2133236655821869218",
+    "https://www.techmeme.com/261216/p49#a261216p49",
+    "https://www.techmeme.com/261216/p50#a261216p50",
+    "https://x.com/testingcatalog/status/2133233506667098210"
+   ]
+  }
+ ],
+ "sayty": [
+  {
+   "zagolovok": "Anthropic и Arm разработали Model Hardware Standard — стандарт, по которому ИИ-агенты безопасно управляют физическим оборудованием",
+   "url": "https://www.techmeme.com/261216/p52#a261216p52",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261216/p52#a261216p52"
+   ]
+  },
+  {
+   "zagolovok": "ADK для Java 2.0: графовые рабочие процессы для агентов на JVM в продакшене",
+   "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+   "istochnik": "Google Developers Blog",
+   "zvezda": false,
+   "idy": [
+    "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/"
+   ]
+  },
+  {
+   "zagolovok": "Physical Intelligence представила π1 — базовую модель для роботов, обученную сразу на роботных действиях",
+   "url": "https://www.techmeme.com/261216/p57#a261216p57",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261216/p57#a261216p57"
+   ]
+  },
+  {
+   "zagolovok": "Войти через Claude можно в плагинах и приложениях: Claude предлагают как способ регистрации и подключения",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#sign-in-with-claude-self-serve",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#sign-in-with-claude-self-serve",
+    "https://platform.claude.com/docs/en/release-notes/overview#sign-in-with-claude",
+    "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+    "https://x.com/ClaudeDevs/status/2133242571098869865"
+   ]
+  },
+  {
+   "zagolovok": "Трассировка OpenTelemetry в Claude Platform вышла из беты",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-out-of-beta",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-out-of-beta",
+    "https://x.com/ClaudeDevs/status/2133260745257234890"
+   ]
+  },
+  {
+   "zagolovok": "Claude для Microsoft 365 в корпоративных тарифах: расширенные возможности",
+   "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+   "istochnik": "Блог Claude",
+   "zvezda": false,
+   "idy": [
+    "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Голосовой разговор с Claude Code: кнопка с волной в приложении, говорите, что нужно сделать",
+   "url": "https://x.com/ClaudeDevs/status/2132951643415367772",
+   "akkaunt": "ClaudeDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/ClaudeDevs/status/2132951643415367772"
+   ]
+  },
+  {
+   "zagolovok": "Claude для Outlook вышел в общий доступ на всех платных тарифах, рядом с Excel, PowerPoint и Word",
+   "url": "https://x.com/claudeai/status/2133249367868092649",
+   "akkaunt": "claudeai",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/claudeai/status/2133249367868092649"
+   ]
+  },
+  {
+   "zagolovok": "ByteDance анонсировала Seedance 2.6: скоро в CapCut, выйдет в нескольких версиях",
+   "url": "https://x.com/testingcatalog/status/2133211013977674055",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2133211013977674055"
+   ]
+  },
+  {
+   "zagolovok": "Для ChatGPT и Codex разработчики и партнёры сделали более 25 000 плагинов — было около 5 000",
+   "url": "https://x.com/OpenAIDevs/status/2132935810953728406",
+   "akkaunt": "OpenAIDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAIDevs/status/2132935810953728406"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "OpenAI, по данным источников, обсуждает публичную подачу заявки на IPO уже в конце февраля",
+   "url": "https://www.techmeme.com/261216/p56#a261216p56",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261216/p56#a261216p56"
+   ],
+   "istochnik": "Techmeme"
+  },
+  {
+   "zagolovok": "Anthropic, по данным источников, ведёт переговоры с кредиторами о займе около 17 млрд долларов на покупку чипов Nvidia",
+   "url": "https://www.techmeme.com/261216/p53#a261216p53",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261216/p53#a261216p53"
+   ],
+   "istochnik": "Techmeme"
+  },
+  {
+   "zagolovok": "OpenAI, по данным источников, сталкивается с сопротивлением банков при расширении кредитной линии в 5,2 млрд долларов",
+   "url": "https://www.techmeme.com/261216/p46#a261216p46",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261216/p46#a261216p46"
+   ],
+   "istochnik": "Techmeme"
+  },
+  {
+   "zagolovok": "Replit покупает Cline, открытый стартап для программирования с ИИ, по слухам, примерно за его оценку в 110 млн долларов",
+   "url": "https://www.techmeme.com/261216/p44#a261216p44",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261216/p44#a261216p44"
+   ],
+   "istochnik": "Techmeme"
+  },
+  {
+   "zagolovok": "Persim Labs привлекла 12 млн долларов в посевном раунде под руководством Spark Capital — учит роботов навыкам рук по видео",
+   "url": "https://x.com/testingcatalog/status/2133235689273582049",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2133235689273582049"
+   ],
+   "akkaunt": "testingcatalog"
+  }
+ ],
+ "github": []
+}
