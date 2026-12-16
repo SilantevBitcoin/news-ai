@@ -1,0 +1,111 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {
+   "zagolovok": "Meta запустила ИИ-агента Muse в Индии на iOS, Android позже; он будет доступен и в WhatsApp, где в стране больше 500 млн пользователей",
+   "url": "https://www.techmeme.com/261216/p2#a261216p2",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261216/p2#a261216p2"
+   ]
+  },
+  {
+   "zagolovok": "FT: после запретов Anthropic китайские посредники в Юго-Восточной Азии открывают и перепродают аккаунты Claude покупателям из Китая",
+   "url": "https://www.techmeme.com/261216/p9#a261216p9",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261216/p9#a261216p9"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Голосовые разговоры с Claude Code: нажимаете кнопку со звуковой волной, Claude отвечает вслух и передаёт задачу в сессию; бета для Pro, Max, Ultra и Team на компьютере и в вебе",
+   "url": "https://x.com/ClaudeDevs/status/2132951643415367772",
+   "akkaunt": "ClaudeDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/ClaudeDevs/status/2132951643415367772",
+    "https://x.com/testingcatalog/status/2132964341947281482"
+   ]
+  },
+  {
+   "zagolovok": "Salesforce в Claude вышел из беты: новые навыки для маркетинга, Revenue Cloud и B2B-торговли вместе с продажами; доступно в тарифах Team и Enterprise",
+   "url": "https://x.com/claudeai/status/2132962348159676551",
+   "akkaunt": "claudeai",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/claudeai/status/2132962348159676551"
+   ]
+  },
+  {
+   "zagolovok": "Разработчики и партнёры создали больше 25 000 плагинов для ChatGPT и Codex, а OpenAI добавила аналитику плагинов и обновила публикацию и проверку",
+   "url": "https://x.com/OpenAIDevs/status/2132935810953728406",
+   "akkaunt": "OpenAIDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAIDevs/status/2132935810953728406"
+   ]
+  },
+  {
+   "zagolovok": "Режим трансляции в приложении Claude для компьютера в бете: скрывает на экране почту, IP, платёжные данные и ключи API, в том числе вставленные в чат",
+   "url": "https://x.com/ClaudeDevs/status/2132911536733602047",
+   "akkaunt": "ClaudeDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/ClaudeDevs/status/2132911536733602047"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Manifest, создатель фреймворка Harbor для оценки ИИ-агентов, привлёк 60 млн долларов посевного раунда под руководством a16z и Laude Ventures",
+   "url": "https://www.techmeme.com/261216/p5#a261216p5",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261216/p5#a261216p5",
+    "https://x.com/swyx/status/2132969891343090109"
+   ]
+  },
+  {
+   "zagolovok": "Fireworks AI, запускающая открытые модели для разработчиков, по данным источников, ведёт переговоры о раунде при оценке около 32 млрд долларов против 17,5 млрд в июле",
+   "url": "https://www.techmeme.com/261216/p1#a261216p1",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261216/p1#a261216p1"
+   ]
+  },
+  {
+   "zagolovok": "STMicro заключила многомиллиардную сделку на поставку лазерных чипов для дата-центров AWS и выдала Amazon варранты",
+   "url": "https://www.techmeme.com/261216/p13#a261216p13",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261216/p13#a261216p13"
+   ]
+  },
+  {
+   "zagolovok": "Oracle вернёт клиентам около 13,3 млрд долларов предоплат после ограничений Минторга США",
+   "url": "https://www.techmeme.com/261216/p7#a261216p7",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261216/p7#a261216p7"
+   ]
+  },
+  {
+   "zagolovok": "FT: рыночная стоимость Nvidia упала примерно на 2,9 трлн долларов с октябрьского пика в 243 доллара за акцию",
+   "url": "https://www.techmeme.com/261216/p11#a261216p11",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261216/p11#a261216p11"
+   ]
+  }
+ ],
+ "github": []
+}
