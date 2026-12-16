@@ -1,0 +1,184 @@
+{
+ "krupnye": [
+  {
+   "zagolovok": "Google выпустила Gemini Decision 2 — быструю модель-«решатель» уровня передовых",
+   "abzacy": [
+    "Google представила Gemini Decision 2 — новую модель принятия решений, которая делит первое место в индексе решений Artificial Analysis.",
+    "В отличие от генеративных моделей, она не пишет текст слово за словом: получает текст, изображения, аудио, видео или PDF вместе с фиксированными вопросами и за один шаг возвращает вероятности по каждому варианту.",
+    "Так можно задавать сотни вопросов вида «да или нет», с выбором ответа или по рубрике к одному входу за миллисекунды; задержка от запроса до ответа — 120–170 мс.",
+    "По сравнению с Gemini Decision 1 модель стала быстрее и точнее: больше всего выросли многошаговые рассуждения, работа с контекстом до 256 тысяч токенов, оценка по рубрикам, многоязычность и мультимодальные задачи.",
+    "Практически это проверка договоров и стенограмм на соответствие правилам, оценка кадров видео, выбор инструмента или более быстрой модели для агента и переранжирование документов в поиске.",
+    "Цена прежняя: 0,10 доллара за миллион входных токенов, выходные токены бесплатны.",
+    "Модель доступна через Gemini Decisions API в Google AI Studio, есть бесплатный уровень; для бизнеса она в публичном превью в Gemini for business.",
+    "С запуска API в прошлом месяце через него оценили больше 30 миллиардов решений."
+   ],
+   "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+   "oboroty": false,
+   "idy": [
+    "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+    "https://www.techmeme.com/261215/p43#a261215p43",
+    "https://x.com/OfficialLoganK/status/2132955991616741488",
+    "https://x.com/testingcatalog/status/2132981702758723801"
+   ]
+  }
+ ],
+ "sayty": [
+  {
+   "zagolovok": "Google Flow получил агента в экспериментальном превью: из брифа он собирает многокадровое видео в одном рабочем пространстве (для подписчиков AI Ultra)",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "istochnik": "Блог Google",
+   "zvezda": false,
+   "idy": [
+    "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
+   ]
+  },
+  {
+   "zagolovok": "Computer use в Gemini стал бесплатным для англоязычных пользователей в США, Индии, Японии и Южной Корее; приложение Gemini для Mac и Windows получило интеграции с приложениями Apple",
+   "url": "https://www.techmeme.com/261215/p39#a261215p39",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261215/p39#a261215p39"
+   ]
+  },
+  {
+   "zagolovok": "OpenAI показала технику «динамического программирования странных машин»: GPT-6 Cyber подстраивает эксплойт под живую цель и надёжно добился исполнения кода на тестовом сервере NGINX",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming",
+   "istochnik": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://openai.com/index/dynamic-weird-machine-programming",
+    "https://x.com/OpenAI/status/2132963443158511930",
+    "https://x.com/gdb/status/2132974166089359449"
+   ]
+  },
+  {
+   "zagolovok": "Google AI Studio: до 10 опубликованных приложений бесплатно, просмотр и правка данных Firestore и аналитика опубликованных приложений",
+   "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
+   "istochnik": "Google Developers Blog",
+   "zvezda": false,
+   "idy": [
+    "https://developers.googleblog.com/publish-more-apps-google-ai-studio/"
+   ]
+  },
+  {
+   "zagolovok": "Claude Code 2.1.348: вложения в хуках UserPromptSubmit, выделение текста и открытие ссылок с клавиатуры в полноэкранном режиме, восстановление повреждённого конфига в режиме -p",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-348",
+   "istochnik": "Claude Code",
+   "zvezda": false,
+   "idy": [
+    "https://code.claude.com/docs/en/changelog#2-1-348"
+   ]
+  },
+  {
+   "zagolovok": "Claude Platform: трассы OpenTelemetry для вызовов advisor, сжатия контекста, чат-запросов и MCP-клиента, трассировка API в Google Cloud",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-advisor-call-spans",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-advisor-call-spans",
+    "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-compaction-spans",
+    "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-chat-completions-spans",
+    "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-mcp-client-spans",
+    "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-api-tracing-google-cloud"
+   ]
+  },
+  {
+   "zagolovok": "SemiAnalysis: первый собственный чип OpenAI Jalapeño в тесте агентного вывода даёт до 17 раз больше производительности на ватт, чем Nvidia Vera Rubin NVL72",
+   "url": "https://www.techmeme.com/261215/p45#a261215p45",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261215/p45#a261215p45"
+   ]
+  },
+  {
+   "zagolovok": "Anthropic предложила семь принципов законов о встроенных проверяющих в передовых ИИ-компаниях, включая право государств действовать по их выводам",
+   "url": "https://www.techmeme.com/261215/p44#a261215p44",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261215/p44#a261215p44"
+   ]
+  },
+  {
+   "zagolovok": "Проект закона SAFE AI Act сделает разработчиков передовых моделей ответственными за предсказуемый вред и позволит блокировать открытые модели",
+   "url": "https://www.techmeme.com/261215/p46#a261215p46",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261215/p46#a261215p46"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Голосовой разговор с Claude Code в бете: нажмите кнопку звуковой волны и обсуждайте задачу голосом",
+   "url": "https://x.com/ClaudeDevs/status/2132951643415367772",
+   "akkaunt": "ClaudeDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/ClaudeDevs/status/2132951643415367772",
+    "https://x.com/testingcatalog/status/2132964341947281482"
+   ]
+  },
+  {
+   "zagolovok": "ChatGPT Plus: можно получить адрес электронной почты для «точки», а она теперь отправляет письма от имени пользователя на тарифах Plus, Pro и Business",
+   "url": "https://x.com/testingcatalog/status/2132994672343544311",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2132994672343544311"
+   ]
+  },
+  {
+   "zagolovok": "Soniox выпустила Omnio — модель реального времени, которая слышит и говорит одновременно, видит экран и ведёт пользователя по интерфейсу; 60+ языков",
+   "url": "https://x.com/testingcatalog/status/2132925580064801139",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2132925580064801139"
+   ]
+  },
+  {
+   "zagolovok": "Режим трансляции в бете в приложении Claude для компьютера: скрывает на экране почту, IP, платёжные данные и ключи API",
+   "url": "https://x.com/ClaudeDevs/status/2132911536733602047",
+   "akkaunt": "ClaudeDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/ClaudeDevs/status/2132911536733602047"
+   ]
+  },
+  {
+   "zagolovok": "Подписчики Max в поддерживаемых регионах могут занять имя и профиль в Claude и делиться своими артефактами",
+   "url": "https://x.com/claudeai/status/2132933995763511721",
+   "akkaunt": "claudeai",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/claudeai/status/2132933995763511721"
+   ]
+  },
+  {
+   "zagolovok": "Платный тариф Antigravity теперь можно оформить через аккаунт Google Workspace",
+   "url": "https://x.com/OfficialLoganK/status/2132981504137744639",
+   "akkaunt": "OfficialLoganK",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OfficialLoganK/status/2132981504137744639"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Doppel, сервис защиты от ИИ-фишинга и социальной инженерии, привлекла 150 млн долларов серией D при оценке 1,25 млрд",
+   "url": "https://www.techmeme.com/261215/p48#a261215p48",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261215/p48#a261215p48"
+   ]
+  }
+ ],
+ "github": []
+}
