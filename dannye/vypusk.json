@@ -1,0 +1,46 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {
+   "zagolovok": "Rust SDK для Claude API вышел в публичной бете: типизированные запросы, потоковый вывод, структурированные ответы",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#rust-sdk",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#rust-sdk",
+    "https://x.com/ClaudeDevs/status/2133275978743087178"
+   ]
+  },
+  {
+   "zagolovok": "Google с 1 февраля требует от сторонних ИИ-агентов ходить в Workspace только через её MCP-серверы и ограничивает хранение данных 30 днями",
+   "url": "https://www.techmeme.com/261217/p6#a261217p6",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261217/p6#a261217p6"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Claude для Outlook вышел в общем доступе на всех платных тарифах; в Word добавили правки с рецензированием, в PowerPoint — быстрее сборку презентаций",
+   "url": "https://x.com/claudeai/status/2133249367868092649",
+   "akkaunt": "claudeai",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/claudeai/status/2133249367868092649"
+   ]
+  },
+  {
+   "zagolovok": "Плагины теперь могут предлагать регистрацию через Claude — подсказки в чате превращаются в новых пользователей",
+   "url": "https://x.com/ClaudeDevs/status/2133242571098869865",
+   "akkaunt": "ClaudeDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/ClaudeDevs/status/2133242571098869865"
+   ]
+  }
+ ],
+ "dengi": [],
+ "github": []
+}
