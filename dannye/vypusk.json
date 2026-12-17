@@ -1,0 +1,131 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {
+   "zagolovok": "Google выпустила EmbeddingGemma для биомедицины — модель для закрытого мультимодального поиска и классификации по тексту, изображениям и данным отдельных клеток",
+   "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "istochnik": "Блог Google",
+   "zvezda": false,
+   "idy": [
+    "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+   ]
+  },
+  {
+   "zagolovok": "Claude научился диктовать текст почти в любом приложении на компьютере: «быстрая запись» работает в бете на всех тарифах",
+   "url": "https://claude.com/resources/articles/talk-instead-of-type",
+   "istochnik": "Блог Claude",
+   "zvezda": false,
+   "idy": [
+    "https://claude.com/resources/articles/talk-instead-of-type",
+    "https://x.com/claudeai/status/2133624240683589660"
+   ]
+  },
+  {
+   "zagolovok": "Anthropic открыла каталог Claude Conjectures: сотни биологических гипотез, найденных агентами Claude, и 100 млн долларов грантов на исследования",
+   "url": "https://www.techmeme.com/261217/p45#a261217p45",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261217/p45#a261217p45"
+   ]
+  },
+  {
+   "zagolovok": "Gemma 4 ускорили на настольных компьютерах: LiteRT получил бэкенды для NVIDIA, Apple и Intel, модели доступны на Hugging Face",
+   "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+   "istochnik": "Google Developers Blog",
+   "zvezda": false,
+   "idy": [
+    "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/"
+   ]
+  },
+  {
+   "zagolovok": "Выход первого устройства OpenAI — колонки за 300+ долларов — сдвинулся с февраля 2027 года минимум на март–апрель",
+   "url": "https://www.techmeme.com/261217/p37#a261217p37",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261217/p37#a261217p37"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Mistral выложила открытые модели NemoChonk Nano (95 млрд параметров) и Flash (422 млрд); в сервисе они называются Mistral 5 Nano и Flash",
+   "url": "https://x.com/MistralAI/status/2133584867233268201",
+   "akkaunt": "MistralAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/MistralAI/status/2133584867233268201",
+    "https://x.com/testingcatalog/status/2133580813883285983",
+    "https://x.com/testingcatalog/status/2133594562773844200",
+    "https://x.com/testingcatalog/status/2133589591068123191"
+   ]
+  },
+  {
+   "zagolovok": "Meta добавила в API голосовую модель реального времени muse-realtime-voice-1.0",
+   "url": "https://x.com/testingcatalog/status/2133622631836631267",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2133622631836631267"
+   ]
+  },
+  {
+   "zagolovok": "Claude Duet заработал в CarPlay: вопросы и заметки голосом за рулём",
+   "url": "https://x.com/testingcatalog/status/2133578308453282030",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2133578308453282030"
+   ]
+  },
+  {
+   "zagolovok": "Arm и Anthropic делают стандарт Model Hardware Standard — как ИИ-агентам безопасно управлять реальными устройствами",
+   "url": "https://x.com/testingcatalog/status/2133569248739893306",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2133569248739893306"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Ellipsis Health, чей голосовой ИИ-агент опрашивает пациентов между визитами, привлекла 70 млн долларов раунда B под руководством CVS Health Ventures и Salesforce",
+   "url": "https://www.techmeme.com/261217/p43#a261217p43",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261217/p43#a261217p43"
+   ]
+  },
+  {
+   "zagolovok": "Crux, платформа финансирования энергетики с ИИ-агентами, привлекла 100 млн долларов раунда C",
+   "url": "https://www.techmeme.com/261217/p36#a261217p36",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261217/p36#a261217p36"
+   ]
+  },
+  {
+   "zagolovok": "Vertical, делающая «ИИ-напарника» для инженеров в аэрокосмической и оборонной отраслях, привлекла 15 млн долларов на старте при участии Founders Fund и Creandum",
+   "url": "https://www.techmeme.com/261217/p39#a261217p39",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261217/p39#a261217p39"
+   ]
+  },
+  {
+   "zagolovok": "Microsoft, по данным источников, закончила сентябрь с примерно 38 млн платных мест Microsoft 365 Copilot; рост замедлился до 15% за квартал, и компания число не раскрыла",
+   "url": "https://www.techmeme.com/261217/p47#a261217p47",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261217/p47#a261217p47"
+   ]
+  }
+ ],
+ "github": []
+}
