@@ -1,0 +1,174 @@
+{
+ "krupnye": [
+  {
+   "zagolovok": "Google выпустила Gemini Live 1 и Gemini Live Duplex 1 — модели для живого голосового диалога",
+   "abzacy": [
+    "Google представила две новые модели для разговора в реальном времени — Gemini Live 1 и Gemini Live Duplex 1.",
+    "Gemini Live Duplex 1 — первая у компании полнодуплексная модель: она одновременно видит через камеру или экран, слушает и говорит.",
+    "Поэтому ей не нужно ждать своей очереди: она может вклиниться в разговор, возразить и сразу отреагировать на то, что показывает пользователь.",
+    "Gemini Live 1 — следующее поколение рабочей модели диалога для голосовых агентов: 70+ языков, более 2000 голосов, лучшее выполнение многошаговых задач и более плавная речь, пока модель думает и вызывает инструменты.",
+    "Обе модели построены на основе прошлой Gemini 4 Live и получили новую систему имён, которую Google ввела вместе с Gemini Transcribe 1.",
+    "Попробовать их можно уже сегодня в Google AI Studio, а разработчикам они доступны через Live Interactions API; Gemini Live 1 также заработала в мобильном приложении Gemini.",
+    "В рейтинге речевых моделей Artificial Analysis Duplex 1 занял первое место, а Live 1 — третье, при цене меньше половины от Duplex 1.",
+    "Для обеих моделей включено неявное кеширование контекста со скидкой 95% на кешированные входные токены — это удешевляет длинные сессии голосовых агентов."
+   ],
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "oboroty": false,
+   "idy": [
+    "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+    "https://www.techmeme.com/261216/p62#a261216p62",
+    "https://www.techmeme.com/261216/p63#a261216p63",
+    "https://x.com/GoogleDeepMind/status/2133291643482599751",
+    "https://x.com/OfficialLoganK/status/2133291819282886742",
+    "https://x.com/testingcatalog/status/2133292218601308651",
+    "https://x.com/testingcatalog/status/2133279643499475016"
+   ]
+  }
+ ],
+ "sayty": [
+  {
+   "zagolovok": "Claude Code 2.1.349: подписка на события MCP-серверов — открытая бета на тарифах Pro, Max и Ultra",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-349",
+   "istochnik": "Claude Code",
+   "zvezda": false,
+   "idy": [
+    "https://code.claude.com/docs/en/changelog#2-1-349"
+   ]
+  },
+  {
+   "zagolovok": "Meta запускает Muse в бете на умных очках в США; часть функций Meta AI — звонки, живой ИИ, навигация — пока не поддерживается",
+   "url": "https://www.techmeme.com/261216/p64#a261216p64",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261216/p64#a261216p64"
+   ]
+  },
+  {
+   "zagolovok": "Трамп: Amazon и Microsoft смогут подписать добровольное соглашение Белого дома о безопасности ИИ, которое уже подписали Nvidia, OpenAI и Meta",
+   "url": "https://www.techmeme.com/261216/p70#a261216p70",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261216/p70#a261216p70"
+   ]
+  },
+  {
+   "zagolovok": "Claude Platform: отчёты об использовании и расходах можно разбивать по тегам — например, по коду затрат",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#usage-cost-reports-by-chat-and-session-tag",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#usage-cost-reports-by-chat-and-session-tag"
+   ]
+  },
+  {
+   "zagolovok": "Google: как оценивать песочницы агентов с Harbor на платформе Gemini — проверка изменений в файлах, базах и сервисах, а не только ответа",
+   "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+   "istochnik": "Google Developers Blog",
+   "zvezda": false,
+   "idy": [
+    "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Claude для Outlook вышел в общем доступе на всех платных тарифах, в Word добавили правки с рецензированием, в PowerPoint — быстрее сборку презентаций",
+   "url": "https://x.com/claudeai/status/2133249367868092649",
+   "akkaunt": "claudeai",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/claudeai/status/2133249367868092649"
+   ]
+  },
+  {
+   "zagolovok": "Meta выпускает Muse Image 2 и Muse Video 2 — модели создания и правки картинок и видео со звуком, уже в API Meta",
+   "url": "https://x.com/testingcatalog/status/2133320473400516886",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2133320473400516886",
+    "https://x.com/testingcatalog/status/2133339218529472766",
+    "https://www.techmeme.com/261216/p67#a261216p67"
+   ]
+  },
+  {
+   "zagolovok": "Anthropic Rust SDK вышел в публичную бету: Messages API и Claude Managed Agents из Rust",
+   "url": "https://x.com/ClaudeDevs/status/2133275978743087178",
+   "akkaunt": "ClaudeDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/ClaudeDevs/status/2133275978743087178"
+   ]
+  },
+  {
+   "zagolovok": "ElevenLabs запустила ElevenCreative MCP: ChatGPT добавляет музыку, звуковые эффекты и голоса в создаваемые приложения и игры",
+   "url": "https://x.com/testingcatalog/status/2133355866254463480",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2133355866254463480"
+   ]
+  },
+  {
+   "zagolovok": "Pruna AI выпустила P-Image-2 — модель изображений, которая объединяет до 10 картинок в одну; тысяча изображений от $3",
+   "url": "https://x.com/testingcatalog/status/2133274709898809417",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2133274709898809417"
+   ]
+  },
+  {
+   "zagolovok": "Google официально представила Immersive Audio Overviews: сегодня для Pro и Ultra, бесплатным — в ближайшие недели",
+   "url": "https://x.com/testingcatalog/status/2133272695475245542",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2133272695475245542"
+   ]
+  },
+  {
+   "zagolovok": "В Codex для компьютера режим «Одобрять за меня» стал настройкой по умолчанию; автопроверка не тратит лимиты при входе через ChatGPT",
+   "url": "https://x.com/OpenAIDevs/status/2133268232807358505",
+   "akkaunt": "OpenAIDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAIDevs/status/2133268232807358505",
+    "https://x.com/embirico/status/2133269926370849019"
+   ]
+  },
+  {
+   "zagolovok": "Облачные агенты Grok Build заработали на виртуальных машинах Windows; у администраторов — свои роли и секреты, скрытые от агентов",
+   "url": "https://x.com/testingcatalog/status/2133302548279017490",
+   "akkaunt": "testingcatalog",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/testingcatalog/status/2133302548279017490"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Physical Intelligence, по данным источника, привлекла 1,5 млрд долларов под руководством Avenir и Lux Capital при оценке 20,6 млрд",
+   "url": "https://www.techmeme.com/261216/p61#a261216p61",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261216/p61#a261216p61"
+   ]
+  },
+  {
+   "zagolovok": "Суд США одобрил продажу приложения и бизнеса Character AI новой компании за 24,7 млн долларов, несмотря на возражения участника с предложением в 40 млн",
+   "url": "https://www.techmeme.com/261216/p69#a261216p69",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261216/p69#a261216p69"
+   ]
+  }
+ ],
+ "github": []
+}
