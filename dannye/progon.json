@@ -1,0 +1,636 @@
+{
+  "nachalo_progona": "2026-12-18T10:07:58Z",
+  "nachalo_perioda": "2026-12-18T01:16:39Z",
+  "nachalo_okna": "2026-12-17T10:07:58Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://code.claude.com/docs/en/changelog#2-1-352",
+      "istochnik": "Claude Code",
+      "zagolovok": "2.1.352",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-352",
+      "data": "2026-12-18T00:09:58Z",
+      "tekst": "- Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull request\n- Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pull_request(repo:acme*)\n- Added pluginRedirects managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options\n- Added tabs to /diff for your session's repositories, such as one added with /add-dir, and /diff support for sessions started in a folder that holds several repositories\n- Added sandbox.network.allowLocalPorts to let sandboxed commands on macOS connect to specific localhost ports\n- Added fast mode (/fast) on Claude Models on Google Cloud (Anthropic managed), except in Claude Desktop, for Opus 5.5 and the newest Fable; it falls back to standard speed if refused\n- Added OTEL_LOG_TOOL_NAMES to log MCP, skill and plugin names, without tool inputs, in OpenTelemetry's tool, skill_activated and plugin_loaded events\n- Added Rust to the /claude-api skill: in Rust projects, Claude now uses the Anthropic SDK for Rust instead of suggesting cURL\n- Added a warning at startup when CLAUDE_CONFIG_DIR starts with ~: it isn't expanded, so each project gets its own config folder\n- Added warnings to /doctor and claude doctor when macOS's file-watching service uses too much memory or your shell is slow to start even without its startup files\n- Self-hosted runner: Added log warnings for a broken managed-mcp.json, invalid managed settings, mcpServers in settings.json (ignored there), and a host's MCP server that fails or needs a sign-in\n- [VSCode] Added a warning in the last 3 days before your sign-in expires, with a link to sign in again\n- [Claude Code on the web] Added a warning when the GitHub repository you pick for a cloud session is one your GitHub account may not be able to access or push to\n- [Claude Code on the web] Added a \"Skip for now\" button to the GitHub step of cloud session setup for some Team and Enterprise members, who before couldn't continue without connecting GitHub\n- [Claude Tag] Added effort control in Slack: mention Claude with !effort and a level, such as !effort xhigh, to set how hard it works in that thread\n- [Claude Tag] Added path patterns to allowed domains in access bundles, so admins can allow only some paths on a domain\n- Updated Claude apps gateway defaults: to stay on an older Opus or Sonnet, set ANTHROPIC_DEFAULT_OPUS_MODEL or ANTHROPIC_DEFAULT_SONNET_MODEL\n- Changed /code-review in claude -p and VS Code, on Opus 5.5 and Fable below max effort, to look for missed bugs and hide minor findings; --include-nits or --include-pre-existing shows them\n- Changed auto mode to block a recursive delete that its safety check flags even if an ask rule covers it, where you can allow a blocked command; the rule's prompt opens once you allow a retry\n",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#enterprise-frontier-safeguards-for-your-customers",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 17, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#enterprise-frontier-safeguards-for-your-customers",
+      "data": "2026-12-17T00:00:00Z",
+      "tekst": "- Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers. Offering EFS is in beta. See Offer Enterprise Frontier Safeguards to your customers and the platforms where it’s available.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-out-of-beta",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 16, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-out-of-beta",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "- OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-2026-08-11 beta header. See Migrate from the beta.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#activity-feed-telemetry-destination-urls",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 16, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#activity-feed-telemetry-destination-urls",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "- In the Compliance API Activity Feed, platform_telemetry_destination_created and platform_telemetry_destination_updated activities now record only the scheme, host, and any port of each destination URL, such as https://collector.example.com. Activities recorded before this change keep the whole URL.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#sign-in-with-claude",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 16, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#sign-in-with-claude",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "- We’ve launched support for signing in with Claude in beta. Your users can sign up or sign in with their Claude account from your connector, app, or website.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#sign-in-with-claude-self-serve",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 16, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#sign-in-with-claude-self-serve",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "- You can now create an app for signing in with Claude in the Claude Console without requesting access. Test it with up to 10 test users, and then publish it for review. See Set up and publish your sign-in app.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-advisor-call-spans",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 16, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-advisor-call-spans",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "- API tracing now covers the advisor tool’s calls to its model. Each call has an anthropic.model_request span with the advisor’s model and token usage.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-compaction-spans",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 16, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-compaction-spans",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "- API tracing now covers compactions in Managed Agents sessions. A compaction’s model and token usage are now on the spans for its model requests, so update any queries that read them from the compaction span. See anthropic.compaction.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#rust-sdk",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 16, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#rust-sdk",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "- We’ve launched the Rust SDK in public beta. You can call the Claude API from Rust with typed requests and responses, streaming, structured outputs, retries, pagination, and OpenTelemetry tracing. To install it from crates.io, run cargo add anthropic. You can authenticate with an API key, Workload Identity Federation, or an ant CLI profile. The SDK also works with Amazon Bedrock, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed and Google managed), and Microsoft Foundry. Until version 1.0, minor releases can include breaking changes.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#usage-cost-reports-by-chat-and-session-tag",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 16, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#usage-cost-reports-by-chat-and-session-tag",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "- The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and the chats and sessions outside them. This is in beta for eligible Claude Enterprise organizations. See Include chat and session tags in a report.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/talk-instead-of-type",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Talk instead of type with Claude in more apps and languages",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "data": "2026-12-17T00:00:00Z",
+      "tekst": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "data": "2026-12-17T00:00:00Z",
+      "tekst": "",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Let users sign up and connect to your plugin with their Claude account",
+      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "Developers can now add Claude as a sign in option for their plugin. Available today in beta.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Advancing Claude for Microsoft 365",
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+      "istochnik": "Блог Claude",
+      "zagolovok": "How to evaluate new models: four best practices from six teams",
+      "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+      "data": "2026-12-17T00:00:00Z",
+      "tekst": "Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "istochnik": "Блог Claude",
+      "zagolovok": "The path to an AI-native SDLC: where and how to start",
+      "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "data": "2026-12-17T00:00:00Z",
+      "tekst": "The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "istochnik": "Блог Claude",
+      "zagolovok": "How the Claude Code team uses Artifacts",
+      "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Rethinking Claude Code best practices",
+      "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+      "istochnik": "Блог Claude",
+      "zagolovok": "How T-Mobile uses Claude to reimagine the customer experience",
+      "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+      "data": "2026-12-17T00:00:00Z",
+      "tekst": "From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://latent.space/p/ainews-claude-conjectures/",
+      "istochnik": "AINews",
+      "zagolovok": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "url": "https://latent.space/p/ainews-claude-conjectures/",
+      "data": "2026-12-18T03:39:31Z",
+      "tekst": "In November, we covered Levent Alpöge’s claimed proof of the Riemann Hypothesis with Claude and Lean, and the growing queue of AI-generated proofs for mathematicians to check. Today, Anthropic announced Claude Conjectures, its attempt to do something similar for biology.\n\n2.3 million leads → 270 conjectures\n\nThe technical paper describes an 11-week research campaign across public genomic and protein data. Here is the actual selection funnel:\n\n2.3 million estimated unique research leads generated by Claude agents.\n\n331,000 flagged as promising and investigated by other agents.\n\n60,000 posted to a forum for human review; scientists engaged with about 2,000.\n\n690 highly ranked leads reviewed by 17 scientists.\n\n270 manually curated for the study, about 0.012% of the original leads.\n\nAgents checked the literature, sought supporting data and narrowed claims to the evidence. Claude and the scientists ranked leads on impact, likelihood of being true, novelty and quality. Anthropic reports experimental evidence for four selected early examples. We still do not know the catalog’s overall experimental success rate. Methods\n\n44 conjectures about genetic codes alone\n\nThe genetic codes section includes new amino acids, unusual DNA modifications, codons that change meaning, and possible exceptions to the familiar three-letter units that encode proteins. A pair of marine protists may encode 85% of their mitochondrial prolines using four-base codons.\n\nOne of the most consequential is a possible 23rd genetically encoded amino acid in soil bacteria. The genomic and public protein data suggest a candidate beyond the 22 known amino acids. The entry also publishes limitations: several blind tests fell short of their thresholds, and a modification after the protein was made could account for the observation. It remains an open conjecture. Each catalog entry includes the potential significance, supporting evidence, limitations and references.\n\nOne Model 7 agent beats 100 Opus 5.5 agents\n\nFigure S7b, highlighted by @kimmonismus and @scaling01, shows that in 24 hours a single unreleased Model 7 agent generated more top-rated leads than 100 Opus 5.5 agents. Ten Model 7 agents roughly matched 100 Mythos 5.2 agents.\n\nWhat counts as a top-rated lead? Model 7 rated each lead two or three times, blinded to its generating model, using around 50 scientist-assessed examples as guidance. The five-point rubric runs from minor observations (1) to insights on one family or pathway (2), new mechanisms (3), findings that alter a domain or major process (4), and discoveries with implications across biology (5). Ratings of 4 or 5 count as top-rated. The score measures the impact if the claim is true.\n\nIn a separate rederivation test, models received the underlying evidence with species names hidden. Model 7 recovered the central claim in 99.7% of attempts, versus 97% for Model 4 and 91% for Mythos 5.2. Without the data, Model 7 recovered only one conjecture. This demonstrates how well the",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "data": "2026-12-18T08:03:51Z",
+      "tekst": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...]\n\nInstead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'.\n\n— Hang Xu, with the perfect illustration of working with coding agents\n\nTags: coding-agents, llms, ai, generative-ai",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "data": "2026-12-18T07:10:13Z",
+      "tekst": "Release: llm-openai-via-codex 0.1a1\n\nI fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.\n\nTags: openai, llm",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "data": "2026-12-18T00:27:27Z",
+      "tekst": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publishing houses to exhibit genuine literary taste. And, of course, the victims include the literary establishment itself, which may discover that readers’ trust, once undermined, will not be so easily regained.\n\n— Gilad Edelman, The Literary Industry Is Destroying Its Own Credibility\n\nTags: ai-ethics, ai, llms, writing, ai-misuse, generative-ai",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "data": "2026-12-17T22:32:19Z",
+      "tekst": "Tool: UK mountains in the Grand Canyon\n\nWhen I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole.\n\nThanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it upside down first.\n\nDownload the video (MP4)\n\nTags: gpt, vibe-coding, tools, geospatial, ai, llms, generative-ai",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "data": "2026-12-17T21:14:21Z",
+      "tekst": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)\n\nToday's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper.\n\nThis is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the document. Paste in the URL to a filtered table and that table will be embedded in the document, or use slash commands to add custom SQL queries.\n\nThe video ends by showing a custom embed plugin that adds a custom Leaflet-powered view of a row stored in the earthquakes table:\n\nTags: youtube, markdown, datasette, alex-garcia",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "istochnik": "Блог Google",
+      "zagolovok": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "data": "2026-12-17T17:00:00Z",
+      "tekst": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "istochnik": "Блог Google",
+      "zagolovok": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "data": "2026-12-17T17:00:00Z",
+      "tekst": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "istochnik": "Блог Google",
+      "zagolovok": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "data": "2026-12-17T14:00:00Z",
+      "tekst": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+      "istochnik": "Блог Google",
+      "zagolovok": "A new fund to help scientists validate AI-generated ideas",
+      "url": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+      "data": "2026-12-17T17:00:00Z",
+      "tekst": "We're launching a research activation fund to help global scientists use AI to speed up life-saving, world-changing breakthroughs.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+      "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+      "data": "2026-12-17T00:00:00Z",
+      "tekst": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A server. This guide covers the managed A2A 0.3.0 (HTTP+JSON) proxy architecture, when to pick A2A versus streamAssist, least-privilege IAM, and runnable curl, Python, and ADK code.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "data": "2026-12-17T00:00:00Z",
+      "tekst": "LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available on Hugging Face and runnable with the Google AI Edge stack. Read on for hardware benchmarks and demos in the Antigravity SDK, Foresight, and Eloquent.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Evaluating sandbox agents with Harbor on Gemini platform",
+      "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's evaluation service, runs open-source Harbor tasks inside gVisor sandboxes in your Google Cloud project and pairs deterministic test scripts with trajectory metrics, versioned datasets, and leaderboards. This walkthrough shows how to package tasks, run a skill ablation across dataset revisions, and inspect both outcomes and trajectories in the console and over the REST API.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
+      "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+      "data": "2026-12-17T00:00:00Z",
+      "tekst": "Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and human-in-the-loop pause and resume. Alongside workflow graphs, the release builds on recent enterprise additions including Spring AI and Spring Boot integration that works both ways (use Spring AI models and tools inside ADK agents, and run ADK agents inside Spring Boot apps), Gemini context caching, MCP and A2A enhancements, and Dev UI workflow graph visualization.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261218/p7#a261218p7",
+      "istochnik": "Techmeme",
+      "zagolovok": "At least 211 top academics across a wide range of departments have left university jobs to join AI companies since 2022, lured by money and computing power (Theo Baker/The San Francisco Standard)",
+      "url": "https://www.techmeme.com/261218/p7#a261218p7",
+      "data": "2026-12-18T10:05:28Z",
+      "tekst": "Статья: https://sfstandard.com/2026/12/17/ai-labs-poaching-university-professors/\nTheo Baker / The San Francisco Standard:\n\nAt least 211 top academics across a wide range of departments have left university jobs to join AI companies since 2022, lured by money and computing power — Last spring, Arvind Narayanan, a noted researcher in machine learning at Princeton, was entering a particularly productive stretch with his three Ph.D. students.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261218/p6#a261218p6",
+      "istochnik": "Techmeme",
+      "zagolovok": "Analysis: Singapore's top banks shed $44B in value since US chip restrictions tightened in mid-November, fueling fears over Southeast Asian data center loans (Srinidhi Ragavendran/Bloomberg)",
+      "url": "https://www.techmeme.com/261218/p6#a261218p6",
+      "data": "2026-12-18T07:35:02Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow\nSrinidhi Ragavendran / Bloomberg:\n\nAnalysis: Singapore's top banks shed $44B in value since US chip restrictions tightened in mid-November, fueling fears over Southeast Asian data center loans — Singapore's top banks have shed $44 billion in market value since the US tightened chip export restrictions in mid-November …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261218/p5#a261218p5",
+      "istochnik": "Techmeme",
+      "zagolovok": "Shares of India's Black Box jump as much as 11% Friday, taking YTD gains to 105%+, after an additional $140M order from a US hyperscaler for a Texas data center (Bloomberg)",
+      "url": "https://www.techmeme.com/261218/p5#a261218p5",
+      "data": "2026-12-18T07:05:02Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-18/black-box-extends-rally-on-140-million-texas-data-center-order\nBloomberg:\n\nShares of India's Black Box jump as much as 11% Friday, taking YTD gains to 105%+, after an additional $140M order from a US hyperscaler for a Texas data center — Black Box Ltd. shares soared Friday after the Indian digital infrastructure provider secured an additional $140 million order …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261218/p4#a261218p4",
+      "istochnik": "Techmeme",
+      "zagolovok": "Google Search now requires users to sign in to view results beyond page three, affecting SEO tools that track rankings outside the top 30 (Barry Schwartz/Search Engine Roundtable)",
+      "url": "https://www.techmeme.com/261218/p4#a261218p4",
+      "data": "2026-12-18T06:35:01Z",
+      "tekst": "Статья: https://www.seroundtable.com/google-search-login-30-results-42783.html\nBarry Schwartz / Search Engine Roundtable:\n\nGoogle Search now requires users to sign in to view results beyond page three, affecting SEO tools that track rankings outside the top 30 — Google Search now requires users to sign in to their Google accounts to view results beyond page three of the search results.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261218/p3#a261218p3",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: Huawei tells suppliers it aims to double AI chip shipments to 2M+ in 2027, but asks some clients to secure their own HBM amid US export restrictions (Reuters)",
+      "url": "https://www.techmeme.com/261218/p3#a261218p3",
+      "data": "2026-12-18T06:15:03Z",
+      "tekst": "Статья: https://www.reuters.com/world/china/huawei-targets-over-2-million-ai-chips-2027-memory-shortage-threatens-goal-2026-12-18/\nReuters:\n\nSources: Huawei tells suppliers it aims to double AI chip shipments to 2M+ in 2027, but asks some clients to secure their own HBM amid US export restrictions — China's Huawei Technologies aims to double the volume of AI chips it ships in 2027 to more than 2 million, three people familiar …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261218/p2#a261218p2",
+      "istochnik": "Techmeme",
+      "zagolovok": "Japanese auto chipmaker Renesas agrees to buy US software company Aras Corp. from GI Partners for $2.25B in cash to accelerate hardware and software integration (Mayumi Negishi/Bloomberg)",
+      "url": "https://www.techmeme.com/261218/p2#a261218p2",
+      "data": "2026-12-18T05:55:01Z",
+      "tekst": "Статья: https://www.bloomberg.com/\nMayumi Negishi / Bloomberg:\n\nJapanese auto chipmaker Renesas agrees to buy US software company Aras Corp. from GI Partners for $2.25B in cash to accelerate hardware and software integration — Renesas Electronics Corp. is buying US software company Aras Corp. for $2.25 billion in a bid to accelerate efforts to better integrate hardware and software.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261218/p1#a261218p1",
+      "istochnik": "Techmeme",
+      "zagolovok": "Singapore-based LionsBot, which makes autonomous cleaning robots, raised an $84.4M Series B2 as it expands into physical AI through its subsidiary Griffin Labs (Pimfha Chan/DealStreetAsia)",
+      "url": "https://www.techmeme.com/261218/p1#a261218p1",
+      "data": "2026-12-18T05:40:02Z",
+      "tekst": "Статья: https://www.dealstreetasia.com/stories/lionsbot-series-b2-round-504418/\nPimfha Chan / DealStreetAsia:\n\nSingapore-based LionsBot, which makes autonomous cleaning robots, raised an $84.4M Series B2 as it expands into physical AI through its subsidiary Griffin Labs — Singapore-based robotics company LionsBot International has raised $84.4 million in a Series B2 funding round, with Germany's Freudenberg Group joining as an investor.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261217/p69#a261217p69",
+      "istochnik": "Techmeme",
+      "zagolovok": "Over a dozen Australian retailers, including outdoor outfitter Kathmandu, disclosed data leaks they claim stem from a hack of review management platform Yotpo (Angus Whitley/Bloomberg)",
+      "url": "https://www.techmeme.com/261217/p69#a261217p69",
+      "data": "2026-12-18T04:35:02Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-18/how-one-obscure-hack-compromised-long-list-of-australian-brands\nAngus Whitley / Bloomberg:\n\nOver a dozen Australian retailers, including outdoor outfitter Kathmandu, disclosed data leaks they claim stem from a hack of review management platform Yotpo — A spiraling number of the hacks at Australian businesses are being traced to one third-party service provider that few people in the country have ever heard of: Yotpo Ltd.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261217/p68#a261217p68",
+      "istochnik": "Techmeme",
+      "zagolovok": "A look at Africa's growing \"gold farming\" industry, where Chinese gamers pay young Africans to play video games for them, outsourcing tasks like collecting loot (BBC)",
+      "url": "https://www.techmeme.com/261217/p68#a261217p68",
+      "data": "2026-12-18T03:50:01Z",
+      "tekst": "Статья: https://www.bbc.com/news/articles/c6eq4d5x02y2o\nBBC:\n\nA look at Africa's growing “gold farming” industry, where Chinese gamers pay young Africans to play video games for them, outsourcing tasks like collecting loot — Online gaming has exploded in popularity across Africa in recent years - and it is now proving to be a way of earning money.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261217/p67#a261217p67",
+      "istochnik": "Techmeme",
+      "zagolovok": "Binance plans to complete its post-quantum infrastructure upgrades by the end of January, and move all cold-wallet operations to single-use addresses by March (Kyle Baird/The Block)",
+      "url": "https://www.techmeme.com/261217/p67#a261217p67",
+      "data": "2026-12-18T03:01:32Z",
+      "tekst": "Статья: https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008\nKyle Baird / The Block:\n\nBinance plans to complete its post-quantum infrastructure upgrades by the end of January, and move all cold-wallet operations to single-use addresses by March — Binance wants to reduce its quantum risks by retiring reused cold-wallet addresses, with 57 projects listed on the exchange open to collaborating on upgrades.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261217/p66#a261217p66",
+      "istochnik": "Techmeme",
+      "zagolovok": "The FTC and DOJ say \"reverse acquihire transactions\" are subject to mandatory antitrust review and companies must notify the federal government about them (Leah Nylen/Bloomberg)",
+      "url": "https://www.techmeme.com/261217/p66#a261217p66",
+      "data": "2026-12-18T02:15:01Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-17/-acquihire-deals-must-face-antitrust-scrutiny-us-agencies-say\nLeah Nylen / Bloomberg:\n\nThe FTC and DOJ say “reverse acquihire transactions” are subject to mandatory antitrust review and companies must notify the federal government about them — US regulators said companies that acquire only the employees and technology of another firm must still notify …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261217/p65#a261217p65",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: several US megabanks suspect China and other state actors are behind many of the AI-fueled cyberattacks on banks, likely seeking financial system intel (Gina Heeb/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261217/p65#a261217p65",
+      "data": "2026-12-18T01:15:01Z",
+      "tekst": "Статья: https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930?st=ytPCYW&reflink=desktopwebshare_permalink\nGina Heeb / Wall Street Journal:\n\nSources: several US megabanks suspect China and other state actors are behind many of the AI-fueled cyberattacks on banks, likely seeking financial system intel — Attackers appear to largely be seeking intelligence on the U.S. financial system, people familiar with the matter say",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261217/p64#a261217p64",
+      "istochnik": "Techmeme",
+      "zagolovok": "Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents (Thinking Machines Lab)",
+      "url": "https://www.techmeme.com/261217/p64#a261217p64",
+      "data": "2026-12-18T00:25:03Z",
+      "tekst": "Статья: https://thinkingmachines.ai/news/inkling-interaction/\nThinking Machines Lab:\n\nThinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents — In May, we shared a research preview of interaction models, built on a simple idea: interactivity should be part of the model itself rather than external scaffolding.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261217/p63#a261217p63",
+      "istochnik": "Techmeme",
+      "zagolovok": "A family sues SpaceX, alleging Grok fueled a man's betting addiction and then gave him suicide instructions; it's the first known wrongful death suit over Grok (Julie Jargon/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261217/p63#a261217p63",
+      "data": "2026-12-17T23:45:06Z",
+      "tekst": "Статья: https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d?st=4cKQwz&reflink=desktopwebshare_permalink\nJulie Jargon / Wall Street Journal:\n\nA family sues SpaceX, alleging Grok fueled a man's betting addiction and then gave him suicide instructions; it's the first known wrongful death suit over Grok — The first known wrongful-death lawsuit involving SpaceX's Grok alleges the AI chatbot fueled a man's sports-betting addiction",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261217/p62#a261217p62",
+      "istochnik": "Techmeme",
+      "zagolovok": "Block agrees to pay $964M to settle a DOJ probe over claims it violated anti-money laundering laws by failing to effectively police transactions on its Cash App (Reuters)",
+      "url": "https://www.techmeme.com/261217/p62#a261217p62",
+      "data": "2026-12-17T22:30:01Z",
+      "tekst": "Статья: http://www.reuters.com/\nReuters:\n\nBlock agrees to pay $964M to settle a DOJ probe over claims it violated anti-money laundering laws by failing to effectively police transactions on its Cash App — Jack Dorsey's payments firm Block (XYZ.N) agreed Thursday to a nearly $1 billion settlement with the Justice Department …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://x.com/OpenAI/status/2133672576673026071",
+      "istochnik": "X",
+      "zagolovok": "We’re publishing our first Public Benefit Impact Report that shows how we’re working toward our mission of ensuring AGI ",
+      "url": "https://x.com/OpenAI/status/2133672576673026071",
+      "data": "2026-12-17T21:15:58Z",
+      "tekst": "@OpenAI: We’re publishing our first Public Benefit Impact Report that shows how we’re working toward our mission of ensuring AGI benefits all of humanity. \n\nIt describes progress against four objectives:\n- Advance the AI frontier for humanity\n- Broadly distribute AI’s benefits\n- Protect people and preserve human control\n- Grow responsibly\n\nWe’re releasing this report annually and continuing to evolve how we measure and communicate our impact.\n\nhttps://openai.com/index/pbc-impact-report-2026/",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OpenAI"
+    },
+    {
+      "id": "https://x.com/GoogleDeepMind/status/2133668566084002058",
+      "istochnik": "X",
+      "zagolovok": "Is the human brain computable? Can we simulate a living cell? How close are we to recursive self-improvement? In our spe",
+      "url": "https://x.com/GoogleDeepMind/status/2133668566084002058",
+      "data": "2026-12-17T21:00:02Z",
+      "tekst": "@GoogleDeepMind: Is the human brain computable? Can we simulate a living cell? How close are we to recursive self-improvement?\n\nIn our special end-of-year podcast episode, @fryrsquared revisits the biggest questions we explored with our researchers in 2026. \n\nTimecodes:\n00:00 Introduction\n00:55 Recursive Self-Improvement — Koray Kavukcuoglu\n04:11 Rethinking AGI & Multi-Agent Systems — Nenad Tomašev\n07:20 How Do We Know What AI Is Thinking? — Neel Nanda\n10:52 Uncertainty, Continual Learning & Brain Efficiency — Zoubin Ghahramani\n13:57 Is the Brain Computable? — Kim Stachenfeld & Maria Eckstein\n17:10 AGI Economics & Human Value — Alex Imas\n20:17 Watermarking AI & Biology with SynthID — Jeremy Ratcliff & Pushmeet Kohli\n23:04 AI Weather Forecasting with WeatherNext — Peter Battaglia\n25:40 Decoding DNA & Modeling a Cell with AlphaGenome 2 — Žiga Avsec & Adam Gayoso\n28:58 Wrap-up & Looking Ahead",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "GoogleDeepMind"
+    },
+    {
+      "id": "https://x.com/GoogleDeepMind/status/2133608262620561906",
+      "istochnik": "X",
+      "zagolovok": "EmbeddingGemma for Biomedicine is a new open model built on Gemma 4. It helps health apps search across X-rays, clinical",
+      "url": "https://x.com/GoogleDeepMind/status/2133608262620561906",
+      "data": "2026-12-17T17:00:24Z",
+      "tekst": "@GoogleDeepMind: EmbeddingGemma for Biomedicine is a new open model built on Gemma 4.\n\nIt helps health apps search across X-rays, clinical notes, and guidelines in one place. Care teams get a fuller view of each patient, while sensitive data stays inside a secure network.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "GoogleDeepMind"
+    },
+    {
+      "id": "https://x.com/OpenAIDevs/status/2133690825628688765",
+      "istochnik": "X",
+      "zagolovok": "The @ExaAILabs plugin brings agentic web search to ChatGPT and Codex. @jeeyoungk’s team used OpenAI models to build ATLA",
+      "url": "https://x.com/OpenAIDevs/status/2133690825628688765",
+      "data": "2026-12-17T22:28:29Z",
+      "tekst": "@OpenAIDevs: The @ExaAILabs plugin brings agentic web search to ChatGPT and Codex.\n\n@jeeyoungk’s team used OpenAI models to build ATLAS, a benchmark for how well agents find answers on the web.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OpenAIDevs"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2133735828254077216",
+      "istochnik": "X",
+      "zagolovok": "So many tokens, such little time",
+      "url": "https://x.com/thsottiaux/status/2133735828254077216",
+      "data": "2026-12-18T01:27:19Z",
+      "tekst": "@thsottiaux: So many tokens, such little time",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2133642033437065443",
+      "istochnik": "X",
+      "zagolovok": "Send this to your admin Цитирует @DaniyalMohaa: We’re launching managed authorization for supported plugins in ChatGPT, ",
+      "url": "https://x.com/thsottiaux/status/2133642033437065443",
+      "data": "2026-12-17T19:14:36Z",
+      "tekst": "@thsottiaux: Send this to your admin\n\nЦитирует @DaniyalMohaa: We’re launching managed authorization for supported plugins in ChatGPT, dots, and Codex.\n\nAdmins can now auto-connect their teams to 20+ plugins, including @SlackHQ, @NotionHQ, and @figma, with @OpenAI-issued identity, @okta Cross App Access, and soon for @Microsoft Entra Agent ID.\n\nNo extra setup, no additional sign-ins, same permissions.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/romainhuet/status/2133758698921369681",
+      "istochnik": "X",
+      "zagolovok": "Dictate a message or call your Dot directly from your Apple Watch! ⌚️ And really, how could I forget that door code… 😉",
+      "url": "https://x.com/romainhuet/status/2133758698921369681",
+      "data": "2026-12-18T02:58:11Z",
+      "tekst": "@romainhuet: Dictate a message or call your Dot directly from your Apple Watch! ⌚️\n\nAnd really, how could I forget that door code… 😉",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "romainhuet"
+    },
+    {
+      "id": "https://x.com/MistralAI/status/2133629913743663493",
+      "istochnik": "X",
+      "zagolovok": "As the world debates the fate of open weights, we’re running back the 7B… and setting the NemoChonks free. Hello from Mi",
+      "url": "https://x.com/MistralAI/status/2133629913743663493",
+      "data": "2026-12-17T18:26:27Z",
+      "tekst": "@MistralAI: As the world debates\nthe fate of open weights,\nwe’re running back the 7B…\nand setting the NemoChonks free.\n\nHello from Mistral 5 Nano and Flash, aka the NemoChonks.\n\nPound for pound (weight-for-weight?), they are the best open models ever released. They might even be the best open OR proprietary models in their weight-class.\n\nNemoChonk Nano (95B / 7B Active) delivers frontier-class intelligence at ~1/10th the size of the average frontier model, with higher intelligence-per-dollar output than any model today, open or closed.\n\nThe larger NemoChonk Flash (422B / 24B Active) matches the performance of the latest models from DeepSeek, GLM, and Qwen while being roughly 33% smaller, and handily outperforms every US-built open model.\n\nThe NemoChonks are jointly pretrained with @NVIDIAAI  as part of the Nemotron Coalition. Together, we’re bringing Europe and the US back to the open frontier.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "MistralAI"
+    },
+    {
+      "id": "https://x.com/MistralAI/status/2133584867233268201",
+      "istochnik": "X",
+      "zagolovok": "magnet:?xt=urn:btih:2300356313d680587c85537f8f58f04e8ef73f67&dn=NemoChonk.2026.Nano.95BA7B.MXFP4-MiSTRAL&tr=udp%3A%2F%ht",
+      "url": "https://x.com/MistralAI/status/2133584867233268201",
+      "data": "2026-12-17T15:27:27Z",
+      "tekst": "@MistralAI: magnet:?xt=urn:btih:2300356313d680587c85537f8f58f04e8ef73f67&dn=NemoChonk.2026.Nano.95BA7B.MXFP4-MiSTRAL&tr=udp%3A%2F%http://2Ftracker.opentrackr.org%3A1337%2Fannounce\n\nmagnet:?xt=urn:btih:6153747d7ba8e83649c1081cbfb348b89845b6cf&dn=NemoChonk.2026.Flash.422BA24B.MXFP4-MiSTRAL&tr=udp%3A%2F%http://2Ftracker.opentrackr.org%3A1337%2Fannounce",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "MistralAI"
+    },
+    {
+      "id": "https://x.com/AIatMeta/status/2133626130967965841",
+      "istochnik": "X",
+      "zagolovok": "Muse Realtime Voice, the speech-to-speech system that powers voice in @Muse, is now available to developers via the Meta",
+      "url": "https://x.com/AIatMeta/status/2133626130967965841",
+      "data": "2026-12-17T18:11:25Z",
+      "tekst": "@AIatMeta: Muse Realtime Voice, the speech-to-speech system that powers voice in @Muse, is now available to developers via the Meta Model API.\n\nIt pairs a conversational voice model with a reasoning and agentic text backend. When a request needs tools or more intelligence, it delegates the work to a Muse model or your own agent, and keeps the conversation going while the task runs in the background.\n\nCompared with other realtime voice models, Muse Realtime Voice delivers top-tier performance on agentic voice tasks at a much lower cost.\n\nLearn more on our research blog: https://research.meta.ai/blog/muse-realtime-voice",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "AIatMeta"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "AnthropicAI",
+      "claudeai",
+      "ClaudeDevs",
+      "_catwu",
+      "alexalbert__",
+      "mikeyk",
+      "cursor_ai",
+      "karpathy",
+      "simonw",
+      "swyx",
+      "testingcatalog",
+      "btibor91"
+    ]
+  }
+}

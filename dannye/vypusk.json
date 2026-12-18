@@ -1,0 +1,54 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {
+   "zagolovok": "Anthropic запустила Claude Conjectures: до 100 млн долларов на проверку гипотез из 2,3 млн сгенерированных Claude исследовательских зацепок по биологии",
+   "url": "https://latent.space/p/ainews-claude-conjectures/",
+   "istochnik": "AINews",
+   "zvezda": false,
+   "idy": [
+    "https://latent.space/p/ainews-claude-conjectures/"
+   ]
+  },
+  {
+   "zagolovok": "FTC и Минюст США: сделки «обратного аквихайра» подлежат обязательной антимонопольной проверке, о них нужно уведомлять власти",
+   "url": "https://www.techmeme.com/261217/p66#a261217p66",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261217/p66#a261217p66"
+   ]
+  },
+  {
+   "zagolovok": "Не менее 211 ведущих учёных ушли из университетов в ИИ-компании с 2022 года — их привлекают деньги и вычислительные мощности",
+   "url": "https://www.techmeme.com/261218/p7#a261218p7",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261218/p7#a261218p7"
+   ]
+  },
+  {
+   "zagolovok": "Huawei, по данным источников, хочет удвоить поставки ИИ-чипов до 2 млн и более в 2027 году, но просит часть клиентов самим добывать память HBM",
+   "url": "https://www.techmeme.com/261218/p3#a261218p3",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261218/p3#a261218p3"
+   ]
+  }
+ ],
+ "x": [],
+ "dengi": [
+  {
+   "zagolovok": "Сингапурская LionsBot, делающая роботов-уборщиков, привлекла 84,4 млн долларов серии B2 и выходит в физический ИИ через дочернюю Griffin Labs",
+   "url": "https://www.techmeme.com/261218/p1#a261218p1",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261218/p1#a261218p1"
+   ]
+  }
+ ],
+ "github": []
+}
