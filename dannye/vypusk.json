@@ -1,0 +1,101 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {
+   "zagolovok": "Mistral показала превью открытых моделей Mistral 5 Nano и Flash, сделанных вместе с Nvidia; по словам компании, Flash обходит американские открытые модели",
+   "url": "https://www.techmeme.com/261217/p51#a261217p51",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261217/p51#a261217p51"
+   ]
+  },
+  {
+   "zagolovok": "Thinking Machines открыла в США бесплатное превью Inkling Interaction — модели, которая слушает, смотрит и говорит в реальном времени и запускает инструменты и агентов",
+   "url": "https://www.techmeme.com/261217/p64#a261217p64",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261217/p64#a261217p64"
+   ]
+  },
+  {
+   "zagolovok": "Claude Code 2.1.352: проверка веток стопкой через /code-review --stack, точечные правила запрета и запроса для параметров MCP-инструментов, вкладки репозиториев в /diff",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-352",
+   "istochnik": "Claude Code",
+   "zvezda": false,
+   "idy": [
+    "https://code.claude.com/docs/en/changelog#2-1-352"
+   ]
+  },
+  {
+   "zagolovok": "Perplexity запустила агента для программирования, который работает локально, удалённо и в облаке и позволяет менять модель прямо посреди задачи",
+   "url": "https://www.techmeme.com/261217/p58#a261217p58",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261217/p58#a261217p58"
+   ]
+  },
+  {
+   "zagolovok": "Claude Platform: компании могут предлагать своим клиентам нулевое хранение данных в рамках Enterprise Frontier Safeguards — публичная бета",
+   "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+   "istochnik": "Блог Claude",
+   "zvezda": false,
+   "idy": [
+    "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+    "https://platform.claude.com/docs/en/release-notes/overview#enterprise-frontier-safeguards-for-your-customers",
+    "https://x.com/claudeai/status/2133640163351777650"
+   ]
+  },
+  {
+   "zagolovok": "Meta, по внутренней записке, в первой половине 2027 года выпустит версию ИИ-ассистента Muse для крупных компаний, а также новые ИИ-устройства и агентов для WhatsApp",
+   "url": "https://www.techmeme.com/261217/p54#a261217p54",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261217/p54#a261217p54"
+   ]
+  },
+  {
+   "zagolovok": "Datasette Paper — совместные документы в Markdown внутри Datasette",
+   "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+   "istochnik": "Simon Willison",
+   "zvezda": false,
+   "idy": [
+    "https://simonwillison.net/2026/Dec/17/datasette-paper/"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Claude Code в приложении для компьютера отвечает на сообщения, пока ещё работает над задачей: можно спросить о ходе дел или добавить просьбу",
+   "url": "https://x.com/ClaudeDevs/status/2133656801111679125",
+   "akkaunt": "ClaudeDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/ClaudeDevs/status/2133656801111679125"
+   ]
+  },
+  {
+   "zagolovok": "Anthropic опубликовала первые сотни из десятков тысяч гипотез Claude по молекулярной биологии и выделяет до 100 млн долларов на гранты для их проверки учёными",
+   "url": "https://x.com/AnthropicAI/status/2133613460378243115",
+   "akkaunt": "AnthropicAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/AnthropicAI/status/2133613460378243115"
+   ]
+  },
+  {
+   "zagolovok": "Плагин Exa добавляет в ChatGPT и Codex агентный веб-поиск; команда Exa на моделях OpenAI построила бенчмарк ATLAS для поиска ответов в сети",
+   "url": "https://x.com/OpenAIDevs/status/2133690825628688765",
+   "akkaunt": "OpenAIDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAIDevs/status/2133690825628688765"
+   ]
+  }
+ ],
+ "dengi": [],
+ "github": []
+}
