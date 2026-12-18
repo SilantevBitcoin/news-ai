@@ -1,0 +1,763 @@
+{
+  "nachalo_progona": "2026-12-18T18:08:03Z",
+  "nachalo_perioda": "2026-12-18T09:16:33Z",
+  "nachalo_okna": "2026-12-17T18:08:03Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://code.claude.com/docs/en/changelog#2-1-352",
+      "istochnik": "Claude Code",
+      "zagolovok": "2.1.352",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-352",
+      "data": "2026-12-18T00:09:58Z",
+      "tekst": "- Added /code-review --stack to review a branch and those it is stacked on in one run, with findings grouped by branch. With --comment, each finding goes to its own branch's pull request\n- Added support in settings files for deny and ask rules on one parameter of an MCP tool, such as mcp__github__create_pull_request(repo:acme*)\n- Added pluginRedirects managed setting: organizations can move users from a plugin to a vetted copy in a marketplace they manage, keeping its enabled state and non-secret options\n- Added tabs to /diff for your session's repositories, such as one added with /add-dir, and /diff support for sessions started in a folder that holds several repositories\n- Added sandbox.network.allowLocalPorts to let sandboxed commands on macOS connect to specific localhost ports\n- Added fast mode (/fast) on Claude Models on Google Cloud (Anthropic managed), except in Claude Desktop, for Opus 5.5 and the newest Fable; it falls back to standard speed if refused\n- Added OTEL_LOG_TOOL_NAMES to log MCP, skill and plugin names, without tool inputs, in OpenTelemetry's tool, skill_activated and plugin_loaded events\n- Added Rust to the /claude-api skill: in Rust projects, Claude now uses the Anthropic SDK for Rust instead of suggesting cURL\n- Added a warning at startup when CLAUDE_CONFIG_DIR starts with ~: it isn't expanded, so each project gets its own config folder\n- Added warnings to /doctor and claude doctor when macOS's file-watching service uses too much memory or your shell is slow to start even without its startup files\n- Self-hosted runner: Added log warnings for a broken managed-mcp.json, invalid managed settings, mcpServers in settings.json (ignored there), and a host's MCP server that fails or needs a sign-in\n- [VSCode] Added a warning in the last 3 days before your sign-in expires, with a link to sign in again\n- [Claude Code on the web] Added a warning when the GitHub repository you pick for a cloud session is one your GitHub account may not be able to access or push to\n- [Claude Code on the web] Added a \"Skip for now\" button to the GitHub step of cloud session setup for some Team and Enterprise members, who before couldn't continue without connecting GitHub\n- [Claude Tag] Added effort control in Slack: mention Claude with !effort and a level, such as !effort xhigh, to set how hard it works in that thread\n- [Claude Tag] Added path patterns to allowed domains in access bundles, so admins can allow only some paths on a domain\n- Updated Claude apps gateway defaults: to stay on an older Opus or Sonnet, set ANTHROPIC_DEFAULT_OPUS_MODEL or ANTHROPIC_DEFAULT_SONNET_MODEL\n- Changed /code-review in claude -p and VS Code, on Opus 5.5 and Fable below max effort, to look for missed bugs and hide minor findings; --include-nits or --include-pre-existing shows them\n- Changed auto mode to block a recursive delete that its safety check flags even if an ask rule covers it, where you can allow a blocked command; the rule's prompt opens once you allow a retry\n",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#p-384-tls-certificates",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 18, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#p-384-tls-certificates",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "- The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys. Most clients need no changes. If your client or proxy uses TLS 1.2 without P-384, enable TLS 1.3 (recommended) or P-384 now. The Claude API will require TLS 1.3 in the future. If you pin our certificates, check your pins. See TLS handshake errors.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#enterprise-frontier-safeguards-for-your-customers",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 17, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#enterprise-frontier-safeguards-for-your-customers",
+      "data": "2026-12-17T00:00:00Z",
+      "tekst": "- Approved companies can now offer Enterprise Frontier Safeguards (EFS) to their own eligible customers. Offering EFS is in beta. See Offer Enterprise Frontier Safeguards to your customers and the platforms where it’s available.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-out-of-beta",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 16, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-out-of-beta",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "- OpenTelemetry export is out of beta, and the telemetry destinations API no longer requires the telemetry-destinations-2026-08-11 beta header. See Migrate from the beta.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#activity-feed-telemetry-destination-urls",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 16, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#activity-feed-telemetry-destination-urls",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "- In the Compliance API Activity Feed, platform_telemetry_destination_created and platform_telemetry_destination_updated activities now record only the scheme, host, and any port of each destination URL, such as https://collector.example.com. Activities recorded before this change keep the whole URL.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#sign-in-with-claude",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 16, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#sign-in-with-claude",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "- We’ve launched support for signing in with Claude in beta. Your users can sign up or sign in with their Claude account from your connector, app, or website.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#sign-in-with-claude-self-serve",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 16, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#sign-in-with-claude-self-serve",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "- You can now create an app for signing in with Claude in the Claude Console without requesting access. Test it with up to 10 test users, and then publish it for review. See Set up and publish your sign-in app.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-advisor-call-spans",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 16, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-advisor-call-spans",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "- API tracing now covers the advisor tool’s calls to its model. Each call has an anthropic.model_request span with the advisor’s model and token usage.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-compaction-spans",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 16, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-compaction-spans",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "- API tracing now covers compactions in Managed Agents sessions. A compaction’s model and token usage are now on the spans for its model requests, so update any queries that read them from the compaction span. See anthropic.compaction.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#rust-sdk",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 16, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#rust-sdk",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "- We’ve launched the Rust SDK in public beta. You can call the Claude API from Rust with typed requests and responses, streaming, structured outputs, retries, pagination, and OpenTelemetry tracing. To install it from crates.io, run cargo add anthropic. You can authenticate with an API key, Workload Identity Federation, or an ant CLI profile. The SDK also works with Amazon Bedrock, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed and Google managed), and Microsoft Foundry. Until version 1.0, minor releases can include breaking changes.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#usage-cost-reports-by-chat-and-session-tag",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 16, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#usage-cost-reports-by-chat-and-session-tag",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "- The Usage and Cost Analytics API can now break down usage and cost by tag, such as a cost code, across projects and the chats and sessions outside them. This is in beta for eligible Claude Enterprise organizations. See Include chat and session tags in a report.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/talk-instead-of-type",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Talk instead of type with Claude in more apps and languages",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "data": "2026-12-17T00:00:00Z",
+      "tekst": "Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Offer zero data retention with Enterprise Frontier Safeguards to your eligible customers",
+      "url": "https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "data": "2026-12-17T00:00:00Z",
+      "tekst": "",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Let users sign up and connect to your plugin with their Claude account",
+      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "Developers can now add Claude as a sign in option for their plugin. Available today in beta.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Advancing Claude for Microsoft 365",
+      "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+      "istochnik": "Блог Claude",
+      "zagolovok": "How to evaluate new models: four best practices from six teams",
+      "url": "https://claude.com/resources/articles/how-teams-evaluate-new-models",
+      "data": "2026-12-17T00:00:00Z",
+      "tekst": "Optiver, Rogo, Deloitte, Walleye Capital, Factory, and Box on building evals from real work and finding the right balance between quality and cost.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "istochnik": "Блог Claude",
+      "zagolovok": "The path to an AI-native SDLC: where and how to start",
+      "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+      "data": "2026-12-17T00:00:00Z",
+      "tekst": "The prerequisites and three steps for getting started: agree on targets, find your biggest bottleneck, and fix it with one team.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "istochnik": "Блог Claude",
+      "zagolovok": "How the Claude Code team uses Artifacts",
+      "url": "https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "Some artifacts serve a purpose for a short period of time, others become lasting tools a team comes back to. This is how the Claude Code team tells them apart and keeps the lasting ones up to date.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Rethinking Claude Code best practices",
+      "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "Our best practices moved from the prompt to your setup. Here’s how to set up long-running sessions that are more secure, stay on task, and end up with code that passes your checks.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+      "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+      "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+      "istochnik": "Блог Claude",
+      "zagolovok": "How T-Mobile uses Claude to reimagine the customer experience",
+      "url": "https://claude.com/resources/articles/how-t-mobile-uses-claude",
+      "data": "2026-12-17T00:00:00Z",
+      "tekst": "From launching new wireless experiences to tackling complex engineering challenges in minutes, T-Mobile is using Claude to improve how it builds technology and delivers better customer experiences.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://openai.com/index/market-beyond-your-means",
+      "istochnik": "OpenAI",
+      "zagolovok": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://developers.openai.com/api/docs/changelog#2026-12-18 Feature · gpt-live-1.2 · v1/live/sessions: GPT-Live-1.2 accepts live video input during a voice conversation.",
+      "istochnik": "OpenAI API",
+      "zagolovok": "Feature · gpt-live-1.2 · v1/live/sessions: GPT-Live-1.2 accepts live video input during a voice conversation.",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "GPT-Live-1.2 accepts live video input during a voice conversation. Set session.model to gpt-live-1.2 and include video in your WebRTC offer so callers can share their camera without restarting the call.\n\nTo use one of ten new built-in voices, set session.audio.output.voice when you create the session.\n\n- tanyang and bailin for Mandarin Chinese\n\n- senda and lino for Spanish (Spain)\n\n- yaz and orkun for Turkish\n\n- sandeul for Korean\n\n- aabha for Indian English\n\n- yomna and nader for Egyptian Arabic\n\nWith Responses delegation, set session.delegation.responses.include_input_audio to true to send audio from the latest caller turn alongside the transcript.\n\nSet session.speech_eagerness at startup to give callers more time to finish (\"low\") or encourage earlier replies (\"high\"). Omit it to keep the default, \"medium\".",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://latent.space/p/ainews-claude-conjectures/",
+      "istochnik": "AINews",
+      "zagolovok": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "url": "https://latent.space/p/ainews-claude-conjectures/",
+      "data": "2026-12-18T03:39:31Z",
+      "tekst": "In November, we covered Levent Alpöge’s claimed proof of the Riemann Hypothesis with Claude and Lean, and the growing queue of AI-generated proofs for mathematicians to check. Today, Anthropic announced Claude Conjectures, its attempt to do something similar for biology.\n\n2.3 million leads → 270 conjectures\n\nThe technical paper describes an 11-week research campaign across public genomic and protein data. Here is the actual selection funnel:\n\n2.3 million estimated unique research leads generated by Claude agents.\n\n331,000 flagged as promising and investigated by other agents.\n\n60,000 posted to a forum for human review; scientists engaged with about 2,000.\n\n690 highly ranked leads reviewed by 17 scientists.\n\n270 manually curated for the study, about 0.012% of the original leads.\n\nAgents checked the literature, sought supporting data and narrowed claims to the evidence. Claude and the scientists ranked leads on impact, likelihood of being true, novelty and quality. Anthropic reports experimental evidence for four selected early examples. We still do not know the catalog’s overall experimental success rate. Methods\n\n44 conjectures about genetic codes alone\n\nThe genetic codes section includes new amino acids, unusual DNA modifications, codons that change meaning, and possible exceptions to the familiar three-letter units that encode proteins. A pair of marine protists may encode 85% of their mitochondrial prolines using four-base codons.\n\nOne of the most consequential is a possible 23rd genetically encoded amino acid in soil bacteria. The genomic and public protein data suggest a candidate beyond the 22 known amino acids. The entry also publishes limitations: several blind tests fell short of their thresholds, and a modification after the protein was made could account for the observation. It remains an open conjecture. Each catalog entry includes the potential significance, supporting evidence, limitations and references.\n\nOne Model 7 agent beats 100 Opus 5.5 agents\n\nFigure S7b, highlighted by @kimmonismus and @scaling01, shows that in 24 hours a single unreleased Model 7 agent generated more top-rated leads than 100 Opus 5.5 agents. Ten Model 7 agents roughly matched 100 Mythos 5.2 agents.\n\nWhat counts as a top-rated lead? Model 7 rated each lead two or three times, blinded to its generating model, using around 50 scientist-assessed examples as guidance. The five-point rubric runs from minor observations (1) to insights on one family or pathway (2), new mechanisms (3), findings that alter a domain or major process (4), and discoveries with implications across biology (5). Ratings of 4 or 5 count as top-rated. The score measures the impact if the claim is true.\n\nIn a separate rederivation test, models received the underlying evidence with species names hidden. Model 7 recovered the central claim in 99.7% of attempts, versus 97% for Model 4 and 91% for Mythos 5.2. Without the data, Model 7 recovered only one conjecture. This demonstrates how well the",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Quoting Hang Xu",
+      "url": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "data": "2026-12-18T08:03:51Z",
+      "tekst": "Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...]\n\nInstead of deciding what to build, designers will make decisions on which features generated by the Al tool to remove. Designers ironically will become de-constructors instead of 'builders'.\n\n— Hang Xu, with the perfect illustration of working with coding agents\n\nTags: coding-agents, llms, ai, generative-ai",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "llm-openai-via-codex 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "data": "2026-12-18T07:10:13Z",
+      "tekst": "Release: llm-openai-via-codex 0.1a1\n\nI fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.\n\nTags: openai, llm",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Quoting Gilad Edelman",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "data": "2026-12-18T00:27:27Z",
+      "tekst": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publishing houses to exhibit genuine literary taste. And, of course, the victims include the literary establishment itself, which may discover that readers’ trust, once undermined, will not be so easily regained.\n\n— Gilad Edelman, The Literary Industry Is Destroying Its Own Credibility\n\nTags: ai-ethics, ai, llms, writing, ai-misuse, generative-ai",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "UK mountains in the Grand Canyon",
+      "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "data": "2026-12-17T22:32:19Z",
+      "tekst": "Tool: UK mountains in the Grand Canyon\n\nWhen I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole.\n\nThanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it upside down first.\n\nDownload the video (MP4)\n\nTags: gpt, vibe-coding, tools, geospatial, ai, llms, generative-ai",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "data": "2026-12-17T21:14:21Z",
+      "tekst": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)\n\nToday's Datasette Advent video is the first by a guest presenter: frequent collaborator Alex Garcia demonstrates his collaborative document editing plugin for Datasette, Datasette Paper.\n\nThis is a really neat plugin! You can edit markdown documents (with multiple authors active at the same time), and you can also drop custom Datasette widgets into the document. Paste in the URL to a filtered table and that table will be embedded in the document, or use slash commands to add custom SQL queries.\n\nThe video ends by showing a custom embed plugin that adds a custom Leaflet-powered view of a row stored in the earthquakes table:\n\nTags: youtube, markdown, datasette, alex-garcia",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "istochnik": "Блог Google",
+      "zagolovok": "Introducing Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "data": "2026-12-18T16:00:00Z",
+      "tekst": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Self evolving AI in practice: Six emerging enterprise patterns",
+      "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for deploying governed, self-evolving agents on the Gemini Agent Platform. Developers learn how to build bounded feedback loops that continuously optimize runtime prompts, code, and control logic without risking production stability.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+      "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migration guide covers keeping your existing Interpreter code while adopting modern APIs like CompiledModel and LiteRT-LM for high-performance generative AI models. Explore sample implementations and Android Studio tooling to streamline your app's performance today.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+      "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+      "data": "2026-12-17T00:00:00Z",
+      "tekst": "LiteRT is expanding Gemma 4 acceleration on desktop across three vendor-native backends: NVIDIA TensorRT RTX, Apple Core AI, and OpenVINO™. Desktop-grade models are now available on Hugging Face and runnable with the Google AI Edge stack. Read on for hardware benchmarks and demos in the Antigravity SDK, Foresight, and Eloquent.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Beyond the chat window: Calling Gemini Enterprise agents with A2A",
+      "url": "https://developers.googleblog.com/beyond-the-chat-window-calling-gemini-enterprise-agents-with-a2a/",
+      "data": "2026-12-17T00:00:00Z",
+      "tekst": "Learn how to invoke custom ADK, A2A, Dialogflow, and Workflow Builder chat agents registered in Gemini Enterprise from external apps, custom portals, and multi-agent orchestrators without standing up a standalone A2A server. This guide covers the managed A2A 0.3.0 (HTTP+JSON) proxy architecture, when to pick A2A versus streamAssist, least-privilege IAM, and runnable curl, Python, and ADK code.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Announcing ADK for Java 2.0: Graph-Based Workflows for Production JVM Agents",
+      "url": "https://developers.googleblog.com/announcing-adk-for-java-20-graph-based-workflows-for-production-jvm-agents/",
+      "data": "2026-12-17T00:00:00Z",
+      "tekst": "Agent Development Kit (ADK) for Java 2.0 brings graph-based workflow orchestration to Java with a fluent builder DSL, strongly typed function and tool nodes, ClassifierNode routing, declarative retries, and human-in-the-loop pause and resume. Alongside workflow graphs, the release builds on recent enterprise additions including Spring AI and Spring Boot integration that works both ways (use Spring AI models and tools inside ADK agents, and run ADK agents inside Spring Boot apps), Gemini context caching, MCP and A2A enhancements, and Dev UI workflow graph visualization.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Evaluating sandbox agents with Harbor on Gemini platform",
+      "url": "https://developers.googleblog.com/evaluating-sandbox-agents-with-harbor-on-gemini-platform/",
+      "data": "2026-12-16T00:00:00Z",
+      "tekst": "When an agent modifies files, databases, or services, checking only its final reply or trajectory cannot prove the resulting state is right. Managed Harbor sandbox evaluation, now in Public Preview in Gemini platform's evaluation service, runs open-source Harbor tasks inside gVisor sandboxes in your Google Cloud project and pairs deterministic test scripts with trajectory metrics, versioned datasets, and leaderboards. This walkthrough shows how to package tasks, run a skill ablation across dataset revisions, and inspect both outcomes and trajectories in the console and over the REST API.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+      "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "Learn how to use ARD and AI Catalog to federate agent discovery with verifiable trust across domains.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261218/p24#a261218p24",
+      "istochnik": "Techmeme",
+      "zagolovok": "Artificial Analysis says Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at ~32% of Opus's Cost per Task, scoring 5 points ahead of Hydrogen (Artificial Analysis)",
+      "url": "https://www.techmeme.com/261218/p24#a261218p24",
+      "data": "2026-12-18T17:55:01Z",
+      "tekst": "Статья: https://artificialanalysis.ai/articles/gemini-helium\nArtificial Analysis:\n\nArtificial Analysis says Gemini Helium matches Claude Opus 5.5 on the Intelligence Index at ~32% of Opus's Cost per Task, scoring 5 points ahead of Hydrogen — Helium (xhigh) scores 55 on Artificial Analysis Intelligence Index v5.1, 5 points ahead of Hydrogen (xhigh, 50), 1 point ahead of GPT-6.2 Sol …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261218/p23#a261218p23",
+      "istochnik": "Techmeme",
+      "zagolovok": "Letter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement (New York Times)",
+      "url": "https://www.techmeme.com/261218/p23#a261218p23",
+      "data": "2026-12-18T17:36:03Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html\nNew York Times:\n\nLetter to Sen. Booker: Nvidia board says it first spoke with Trump officials a day after Huang resigned, and reinstated him as it had no obvious replacement — In a letter to Senator Cory Booker, the company explained why the embattled executive quickly returned, while detailing some interactions with Trump administration officials.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261218/p22#a261218p22",
+      "istochnik": "Techmeme",
+      "zagolovok": "OpenAI says GPT-Live-1.2 powers live video and screen sharing in ChatGPT Plus, Pro, Business, and Enterprise, as well as voice in Codex and calls with Dots (Ivan Mehta/TechCrunch)",
+      "url": "https://www.techmeme.com/261218/p22#a261218p22",
+      "data": "2026-12-18T16:55:01Z",
+      "tekst": "Статья: https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/\nIvan Mehta / TechCrunch:\n\nOpenAI says GPT-Live-1.2 powers live video and screen sharing in ChatGPT Plus, Pro, Business, and Enterprise, as well as voice in Codex and calls with Dots — OpenAI today launched a new version of its full-duplex model, called GPT-Live-1.2, that can understand video.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261218/p21#a261218p21",
+      "istochnik": "Techmeme",
+      "zagolovok": "Bain's Bridge Data Centres ends its Malaysia contract with US sublandlord Zenlayer, sources say to comply with US curbs; Zenlayer replaced Megaspeed in February (Bloomberg)",
+      "url": "https://www.techmeme.com/261218/p21#a261218p21",
+      "data": "2026-12-18T16:45:02Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-18/after-dropping-megaspeed-bain-owned-data-center-cuts-another-tenant\nBloomberg:\n\nBain's Bridge Data Centres ends its Malaysia contract with US sublandlord Zenlayer, sources say to comply with US curbs; Zenlayer replaced Megaspeed in February — Bain Capital-owned Bridge Data Centres is terminating its contract with a US tenant in Malaysia as part of its efforts to comply …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261218/p20#a261218p20",
+      "istochnik": "Techmeme",
+      "zagolovok": "Gemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more (Sabrina Ortiz/The Deep View)",
+      "url": "https://www.techmeme.com/261218/p20#a261218p20",
+      "data": "2026-12-18T16:25:01Z",
+      "tekst": "Статья: https://www.thedeepview.com/articles/google-s-helium-brings-upgrades-to-everyday-ai\nSabrina Ortiz / The Deep View:\n\nGemini Helium costs $1.50/1M input and $7.50/1M output tokens, the same as Hydrogen; it is available in the Gemini app and API, AI Studio, Antigravity, and more — If you thought Google was done with the periodic table for model naming, think again. — On Friday, Google announced Gemini Helium …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261218/p19#a261218p19",
+      "istochnik": "Techmeme",
+      "zagolovok": "OpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API (OpenAI)",
+      "url": "https://www.techmeme.com/261218/p19#a261218p19",
+      "data": "2026-12-18T16:22:30Z",
+      "tekst": "Статья: https://openai.com/index/introducing-gpt-live-1-2/\nOpenAI:\n\nOpenAI launches GPT-Live-1.2, a voice model with native full-duplex video, letting it listen, speak, and see at the same time, in ChatGPT and the API — A new voice model that can listen, speak, and see—all at the same time — We're introducing GPT-Live-1.2, our smartest …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261218/p18#a261218p18",
+      "istochnik": "Techmeme",
+      "zagolovok": "Google unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens (MacKenzie Sigalos/CNBC)",
+      "url": "https://www.techmeme.com/261218/p18#a261218p18",
+      "data": "2026-12-18T16:17:32Z",
+      "tekst": "Статья: https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html\nMacKenzie Sigalos / CNBC:\n\nGoogle unveils Gemini Helium for high-volume workloads and complex tasks, saying it matches Hydrogen's top intelligence score with 40%+ fewer output tokens — Google on Friday released Gemini Helium, an artificial intelligence model it says can cut the cost of some coding tasks by 20% to 30% …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261218/p17#a261218p17",
+      "istochnik": "Techmeme",
+      "zagolovok": "A US judge approves Disney's $20M deal to license Character.AI's tech and to shield ex-staff hired by Disney from lawsuits claiming its chatbots harmed kids (Steven Church/Bloomberg)",
+      "url": "https://www.techmeme.com/261218/p17#a261218p17",
+      "data": "2026-12-18T15:51:00Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-17/disney-approved-to-license-tech-behind-chatbot-said-to-harm-kids\nSteven Church / Bloomberg:\n\nA US judge approves Disney's $20M deal to license Character.AI's tech and to shield ex-staff hired by Disney from lawsuits claiming its chatbots harmed kids — Walt Disney Co. won court permission to license technology behind artificial-intelligence chatbots for children and to shield …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261218/p16#a261218p16",
+      "istochnik": "Techmeme",
+      "zagolovok": "Filing: Deloitte says a September breach of its US payroll records affected ~390K people; exposed data includes Social Security numbers and bank account numbers (Sergiu Gatlan/BleepingComputer)",
+      "url": "https://www.techmeme.com/261218/p16#a261218p16",
+      "data": "2026-12-18T15:15:01Z",
+      "tekst": "Статья: https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/\nSergiu Gatlan / BleepingComputer:\n\nFiling: Deloitte says a September breach of its US payroll records affected ~390K people; exposed data includes Social Security numbers and bank account numbers — Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261218/p15#a261218p15",
+      "istochnik": "Techmeme",
+      "zagolovok": "Filing: Anthropic's UK workers earned ~£1.2M on average in 2025, over double the 2024 figure, mostly from stock-based payments; UK headcount grew from 43 to 103 (Neil Callanan/Bloomberg)",
+      "url": "https://www.techmeme.com/261218/p15#a261218p15",
+      "data": "2026-12-18T14:35:58Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-18/anthropic-s-uk-workers-averaged-about-1-2-million-in-pay\nNeil Callanan / Bloomberg:\n\nFiling: Anthropic's UK workers earned ~£1.2M on average in 2025, over double the 2024 figure, mostly from stock-based payments; UK headcount grew from 43 to 103 — Anthropic PBC's UK workers earned about £1.2 million ($1.5 million) on average in 2025, more than double the previous year's figure …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261218/p14#a261218p14",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: a wave of AI-linked cyber attacks has affected ~40 state unemployment offices, forcing states to suspend unemployment checks to tens of thousands (Wall Street Journal)",
+      "url": "https://www.techmeme.com/261218/p14#a261218p14",
+      "data": "2026-12-18T14:02:19Z",
+      "tekst": "Статья: https://www.wsj.com/tech/cybersecurity/cyberattacks-affect-nearly-40-state-unemployment-offices-6566163f\nWall Street Journal:\n\nSources: a wave of AI-linked cyber attacks has affected ~40 state unemployment offices, forcing states to suspend unemployment checks to tens of thousands — Not all of the hacks were successful, but some disrupted unemployment payments — A wave of cyberattacks has affected close …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261218/p13#a261218p13",
+      "istochnik": "Techmeme",
+      "zagolovok": "TP-Link Systems changes its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers (Jess Weatherbed/The Verge)",
+      "url": "https://www.techmeme.com/261218/p13#a261218p13",
+      "data": "2026-12-18T13:45:00Z",
+      "tekst": "Статья: https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban\nJess Weatherbed / The Verge:\n\nTP-Link Systems changes its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers — It's keeping the TP-Link branding on products, however.﻿ … TP-Link Systems has changed its corporate name to Arqorem in an attempt …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261218/p12#a261218p12",
+      "istochnik": "Techmeme",
+      "zagolovok": "Documents: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream (CNBC)",
+      "url": "https://www.techmeme.com/261218/p12#a261218p12",
+      "data": "2026-12-18T13:40:01Z",
+      "tekst": "Статья: https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html\nCNBC:\n\nDocuments: Nvidia is asking neoclouds to report known or suspected violations of new US export controls and vet companies that access computing power downstream — In a Senate Banking Committee hearing on Dec. 3, Nvidia CEO Jensen Huang said that it was “nearly impossible” …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261218/p11#a261218p11",
+      "istochnik": "Techmeme",
+      "zagolovok": "London's High Court rejects Meta's challenge to Ofcom's OSA fine calculations; Meta argued that Ofcom used a broad definition of \"qualifying worldwide revenue\" (Sarah Young/Reuters)",
+      "url": "https://www.techmeme.com/261218/p11#a261218p11",
+      "data": "2026-12-18T12:55:07Z",
+      "tekst": "Статья: https://www.reuters.com/world/meta-legal-challenge-against-uk-media-regulator-fails-2026-12-18/\nSarah Young / Reuters:\n\nLondon's High Court rejects Meta's challenge to Ofcom's OSA fine calculations; Meta argued that Ofcom used a broad definition of “qualifying worldwide revenue” — LONDON - London's High Court on Friday dismissed a legal challenge launched by Facebook and Instagram owner Meta …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261218/p10#a261218p10",
+      "istochnik": "Techmeme",
+      "zagolovok": "Tracxn: India's deep tech funding rose 38% YoY to a record $3.1B in 2026, but the number of rounds fell 42% to 348; first-time funded startups dropped 53% to 84 (Jagmeet Singh/TechCrunch)",
+      "url": "https://www.techmeme.com/261218/p10#a261218p10",
+      "data": "2026-12-18T11:25:12Z",
+      "tekst": "Статья: https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/\nJagmeet Singh / TechCrunch:\n\nTracxn: India's deep tech funding rose 38% YoY to a record $3.1B in 2026, but the number of rounds fell 42% to 348; first-time funded startups dropped 53% to 84 — Even as India pours billions of dollars into building a homegrown deep tech ecosystem, Silicon Valley retains an edge thanks …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://x.com/OpenAI/status/2133960979360985268",
+      "istochnik": "X",
+      "zagolovok": "A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings: - Live video to talk about what",
+      "url": "https://x.com/OpenAI/status/2133960979360985268",
+      "data": "2026-12-18T16:21:59Z",
+      "tekst": "@OpenAI: A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings:\n\n- Live video to talk about what you’re seeing\n\n- Better reasoning and instruction following\n\n- Screen sharing to show what’s happening on your phone\n\n- 15 new voices in ChatGPT and more natural accents across languages\n\nhttps://openai.com/index/introducing-gpt-live-1-2/",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "OpenAI"
+    },
+    {
+      "id": "https://x.com/OpenAI/status/2133672576673026071",
+      "istochnik": "X",
+      "zagolovok": "We’re publishing our first Public Benefit Impact Report that shows how we’re working toward our mission of ensuring AGI ",
+      "url": "https://x.com/OpenAI/status/2133672576673026071",
+      "data": "2026-12-17T21:15:58Z",
+      "tekst": "@OpenAI: We’re publishing our first Public Benefit Impact Report that shows how we’re working toward our mission of ensuring AGI benefits all of humanity. \n\nIt describes progress against four objectives:\n- Advance the AI frontier for humanity\n- Broadly distribute AI’s benefits\n- Protect people and preserve human control\n- Grow responsibly\n\nWe’re releasing this report annually and continuing to evolve how we measure and communicate our impact.\n\nhttps://openai.com/index/pbc-impact-report-2026/",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OpenAI"
+    },
+    {
+      "id": "https://x.com/OpenAIDevs/status/2133972228052074998",
+      "istochnik": "X",
+      "zagolovok": "In the four years since launching ChatGPT, our models have become much more capable of answering questions and getting t",
+      "url": "https://x.com/OpenAIDevs/status/2133972228052074998",
+      "data": "2026-12-18T17:06:41Z",
+      "tekst": "@OpenAIDevs: In the four years since launching ChatGPT, our models have become much more capable of answering questions and getting things done, mostly in text.\n\nEventually, the answer format itself became a limitation on users’ access to model intelligence.\n\nTo give ChatGPT expressive freedom while keeping the speed and native feel of chat, we built Intelligent UI, a system that lets ChatGPT generate a user interface for each answer.\n\nThat led to some of the biggest changes to ChatGPT’s response system since launch. Here’s how we built it:",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "OpenAIDevs"
+    },
+    {
+      "id": "https://x.com/OpenAIDevs/status/2133961310098583746",
+      "istochnik": "X",
+      "zagolovok": "GPT-Live-1.2 is here. The model now supports live video input, so you can build voice agents with the API that see, list",
+      "url": "https://x.com/OpenAIDevs/status/2133961310098583746",
+      "data": "2026-12-18T16:23:18Z",
+      "tekst": "@OpenAIDevs: GPT-Live-1.2 is here.\n\nThe model now supports live video input, so you can build voice agents with the API that see, listen, and speak at the same time.\n\nAlso now powering voice in ChatGPT and Codex.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "OpenAIDevs"
+    },
+    {
+      "id": "https://x.com/OpenAIDevs/status/2133690825628688765",
+      "istochnik": "X",
+      "zagolovok": "The @ExaAILabs plugin brings agentic web search to ChatGPT and Codex. @jeeyoungk’s team used OpenAI models to build ATLA",
+      "url": "https://x.com/OpenAIDevs/status/2133690825628688765",
+      "data": "2026-12-17T22:28:29Z",
+      "tekst": "@OpenAIDevs: The @ExaAILabs plugin brings agentic web search to ChatGPT and Codex.\n\n@jeeyoungk’s team used OpenAI models to build ATLAS, a benchmark for how well agents find answers on the web.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OpenAIDevs"
+    },
+    {
+      "id": "https://x.com/GoogleDeepMind/status/2133963958016999919",
+      "istochnik": "X",
+      "zagolovok": "We’re dropping Gemini Helium. Built for speed and efficiency, it brings best-in-class intelligence across coding, reason",
+      "url": "https://x.com/GoogleDeepMind/status/2133963958016999919",
+      "data": "2026-12-18T16:33:49Z",
+      "tekst": "@GoogleDeepMind: We’re dropping Gemini Helium.\n\nBuilt for speed and efficiency, it brings best-in-class intelligence across coding, reasoning, and complex workflows.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "GoogleDeepMind"
+    },
+    {
+      "id": "https://x.com/GoogleDeepMind/status/2133668566084002058",
+      "istochnik": "X",
+      "zagolovok": "Is the human brain computable? Can we simulate a living cell? How close are we to recursive self-improvement? In our spe",
+      "url": "https://x.com/GoogleDeepMind/status/2133668566084002058",
+      "data": "2026-12-17T21:00:02Z",
+      "tekst": "@GoogleDeepMind: Is the human brain computable? Can we simulate a living cell? How close are we to recursive self-improvement?\n\nIn our special end-of-year podcast episode, @fryrsquared revisits the biggest questions we explored with our researchers in 2026. \n\nTimecodes:\n00:00 Introduction\n00:55 Recursive Self-Improvement — Koray Kavukcuoglu\n04:11 Rethinking AGI & Multi-Agent Systems — Nenad Tomašev\n07:20 How Do We Know What AI Is Thinking? — Neel Nanda\n10:52 Uncertainty, Continual Learning & Brain Efficiency — Zoubin Ghahramani\n13:57 Is the Brain Computable? — Kim Stachenfeld & Maria Eckstein\n17:10 AGI Economics & Human Value — Alex Imas\n20:17 Watermarking AI & Biology with SynthID — Jeremy Ratcliff & Pushmeet Kohli\n23:04 AI Weather Forecasting with WeatherNext — Peter Battaglia\n25:40 Decoding DNA & Modeling a Cell with AlphaGenome 2 — Žiga Avsec & Adam Gayoso\n28:58 Wrap-up & Looking Ahead",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "GoogleDeepMind"
+    },
+    {
+      "id": "https://x.com/claudeai/status/2133949120301912506",
+      "istochnik": "X",
+      "zagolovok": "EINDER is Boris Acket’s ongoing series about the pull between control and surrender. For this edition, Boris used Claude",
+      "url": "https://x.com/claudeai/status/2133949120301912506",
+      "data": "2026-12-18T15:34:51Z",
+      "tekst": "@claudeai: EINDER is Boris Acket’s ongoing series about the pull between control and surrender. For this edition, Boris used Claude Code to build a 3D simulation, so he could sketch how the fabric might move before it was ever hung.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "claudeai"
+    },
+    {
+      "id": "https://x.com/claudeai/status/2133640163351777650",
+      "istochnik": "X",
+      "zagolovok": "Companies building products on the Claude Platform can now offer their eligible customers zero data retention (ZDR) with",
+      "url": "https://x.com/claudeai/status/2133640163351777650",
+      "data": "2026-12-17T19:07:10Z",
+      "tekst": "@claudeai: Companies building products on the Claude Platform can now offer their eligible customers zero data retention (ZDR) with Enterprise Frontier Safeguards, available today in public beta.\n\nRead more: https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "claudeai"
+    },
+    {
+      "id": "https://x.com/ClaudeDevs/status/2133677663692947473",
+      "istochnik": "X",
+      "zagolovok": "As the models get better and sessions run much longer, the way we work with them in Claude Code changes too. We've writt",
+      "url": "https://x.com/ClaudeDevs/status/2133677663692947473",
+      "data": "2026-12-17T21:36:11Z",
+      "tekst": "@ClaudeDevs: As the models get better and sessions run much longer, the way we work with them in Claude Code changes too.\n\nWe've written a deep dive on what that looks like in practice, and how to set up your repo so you can trust the work you get back.\n\nhttps://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "ClaudeDevs"
+    },
+    {
+      "id": "https://x.com/ClaudeDevs/status/2133656801111679125",
+      "istochnik": "X",
+      "zagolovok": "Claude Code on desktop can now answer your messages while it's still working. Ask how it's going or add a request, and C",
+      "url": "https://x.com/ClaudeDevs/status/2133656801111679125",
+      "data": "2026-12-17T20:13:17Z",
+      "tekst": "@ClaudeDevs: Claude Code on desktop can now answer your messages while it's still working.\n\nAsk how it's going or add a request, and Claude replies quickly without interrupting the task.\n\nRolling out now, make sure to update the app.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "ClaudeDevs"
+    },
+    {
+      "id": "https://x.com/ClaudeDevs/status/2133640119160598638",
+      "istochnik": "X",
+      "zagolovok": "The Claude Code team uses artifacts to test hypotheses, settle design decisions, track live KPIs, and run a review queue",
+      "url": "https://x.com/ClaudeDevs/status/2133640119160598638",
+      "data": "2026-12-17T19:07:00Z",
+      "tekst": "@ClaudeDevs: The Claude Code team uses artifacts to test hypotheses, settle design decisions, track live KPIs, and run a review queue that updates itself.\n\nWe wrote up examples, and how we decide which artifacts to keep:\n\nhttps://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "ClaudeDevs"
+    },
+    {
+      "id": "https://x.com/gdb/status/2133987515887730969",
+      "istochnik": "X",
+      "zagolovok": "live video conversation with your chatgpt: Цитирует @OpenAI: A voice model that can listen, speak, and see—all at the sa",
+      "url": "https://x.com/gdb/status/2133987515887730969",
+      "data": "2026-12-18T18:07:26Z",
+      "tekst": "@gdb: live video conversation with your chatgpt:\n\nЦитирует @OpenAI: A voice model that can listen, speak, and see—all at the same time. GPT-Live-1.2 brings:\n\n- Live video to talk about what you’re seeing\n\n- Better reasoning and instruction following\n\n- Screen sharing to show what’s happening on your phone\n\n- 15 new voices in ChatGPT and more natural accents across languages\n\nhttps://openai.com/index/introducing-gpt-live-1-2/",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2133735828254077216",
+      "istochnik": "X",
+      "zagolovok": "So many tokens, such little time",
+      "url": "https://x.com/thsottiaux/status/2133735828254077216",
+      "data": "2026-12-18T01:27:19Z",
+      "tekst": "@thsottiaux: So many tokens, such little time",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2133642033437065443",
+      "istochnik": "X",
+      "zagolovok": "Send this to your admin Цитирует @DaniyalMohaa: We’re launching managed authorization for supported plugins in ChatGPT, ",
+      "url": "https://x.com/thsottiaux/status/2133642033437065443",
+      "data": "2026-12-17T19:14:36Z",
+      "tekst": "@thsottiaux: Send this to your admin\n\nЦитирует @DaniyalMohaa: We’re launching managed authorization for supported plugins in ChatGPT, dots, and Codex.\n\nAdmins can now auto-connect their teams to 20+ plugins, including @SlackHQ, @NotionHQ, and @figma, with @OpenAI-issued identity, @okta Cross App Access, and soon for @Microsoft Entra Agent ID.\n\nNo extra setup, no additional sign-ins, same permissions.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/romainhuet/status/2133758698921369681",
+      "istochnik": "X",
+      "zagolovok": "Dictate a message or call your Dot directly from your Apple Watch! ⌚️ And really, how could I forget that door code… 😉",
+      "url": "https://x.com/romainhuet/status/2133758698921369681",
+      "data": "2026-12-18T02:58:11Z",
+      "tekst": "@romainhuet: Dictate a message or call your Dot directly from your Apple Watch! ⌚️\n\nAnd really, how could I forget that door code… 😉",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "romainhuet"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "AnthropicAI",
+      "OfficialLoganK",
+      "demishassabis",
+      "deepseek_ai",
+      "Alibaba_Qwen",
+      "MistralAI",
+      "AIatMeta",
+      "cursor_ai",
+      "karpathy",
+      "simonw",
+      "swyx",
+      "testingcatalog",
+      "btibor91"
+    ]
+  }
+}

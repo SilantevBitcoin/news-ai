@@ -1,0 +1,92 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {
+   "zagolovok": "Google выпустила Gemini Helium — быструю и дешёвую модель для массовых задач и параллельных субагентов",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "istochnik": "Блог Google",
+   "zvezda": false,
+   "idy": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+    "https://www.techmeme.com/261218/p18#a261218p18",
+    "https://www.techmeme.com/261218/p20#a261218p20",
+    "https://www.techmeme.com/261218/p24#a261218p24",
+    "https://x.com/GoogleDeepMind/status/2133963958016999919"
+   ]
+  },
+  {
+   "zagolovok": "ChatGPT получил плагин Marketing: из исследования клиентов делает брифы кампаний, письма, рекламу и видео",
+   "url": "https://openai.com/index/market-beyond-your-means",
+   "istochnik": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://openai.com/index/market-beyond-your-means"
+   ]
+  },
+  {
+   "zagolovok": "Сертификаты TLS для API и консоли Claude переходят на ключи P-384; клиентам без P-384 нужен TLS 1.3",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#p-384-tls-certificates",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#p-384-tls-certificates"
+   ]
+  },
+  {
+   "zagolovok": "Переход с TensorFlow Lite на LiteRT: быстрее GPU, ускорение на NPU, меньше код для мобильных приложений",
+   "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+   "istochnik": "Google Developers Blog",
+   "zvezda": false,
+   "idy": [
+    "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/"
+   ]
+  },
+  {
+   "zagolovok": "Nvidia просит нео-облака сообщать о нарушениях новых экспортных ограничений США и проверять клиентов",
+   "url": "https://www.techmeme.com/261218/p12#a261218p12",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261218/p12#a261218p12"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "OpenAI представила GPT-Live-1.2: голосовая модель теперь принимает живое видео, добавлены десять голосов",
+   "url": "https://x.com/OpenAI/status/2133960979360985268",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://developers.openai.com/api/docs/changelog#2026-12-18 Feature · gpt-live-1.2 · v1/live/sessions: GPT-Live-1.2 accepts live video input during a voice conversation.",
+    "https://www.techmeme.com/261218/p19#a261218p19",
+    "https://www.techmeme.com/261218/p22#a261218p22",
+    "https://x.com/OpenAI/status/2133960979360985268",
+    "https://x.com/OpenAIDevs/status/2133961310098583746",
+    "https://x.com/gdb/status/2133987515887730969"
+   ]
+  },
+  {
+   "zagolovok": "Intelligent UI: ChatGPT генерирует интерфейс под каждый ответ — разбор, как это построено",
+   "url": "https://x.com/OpenAIDevs/status/2133972228052074998",
+   "akkaunt": "OpenAIDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAIDevs/status/2133972228052074998"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Суд США одобрил сделку Disney на 20 млн долларов о лицензии технологии чат-ботов Character AI",
+   "url": "https://www.techmeme.com/261218/p17#a261218p17",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261218/p17#a261218p17"
+   ]
+  }
+ ],
+ "github": []
+}
