@@ -2121,10 +2121,66 @@
       "url": "https://www.techmeme.com/261218/p37#a261218p37",
       "vid": "dengi",
       "zagolovok": "Акции Anthropic выросли на 12,78%, рыночная стоимость компании впервые превысила 2 трлн долларов"
+    },
+    {
+      "data": "2026-12-19T10:19:50Z",
+      "oboroty": false,
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "vid": "sayty",
+      "zagolovok": "OpenAI изучила, насколько исследователи контролируют решения Codex: доля решений по дизайну экспериментов, принятых агентом, выросла в 16 раз, а в 43% случаев сотрудники не знали, что он сделал"
+    },
+    {
+      "data": "2026-12-19T10:19:50Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261218/p46#a261218p46",
+      "vid": "sayty",
+      "zagolovok": "Anthropic начнёт блокировать использование Claude для исследований предобучения языковых моделей — со следующей модели Opus, ради безопасности"
+    },
+    {
+      "data": "2026-12-19T10:19:50Z",
+      "oboroty": false,
+      "url": "https://x.com/OpenAI/status/2134053666172940345",
+      "vid": "x",
+      "zagolovok": "Модели OpenAI вместе с Etched с нуля написали ядро Kimi-K3 для нового чипа за 28 часов и довели его до 97% расчётного потолка производительности"
+    },
+    {
+      "data": "2026-12-19T10:19:50Z",
+      "oboroty": false,
+      "url": "https://x.com/trq212/status/2134177745525711082",
+      "vid": "x",
+      "zagolovok": "Предсказания композера в Codex с GPT-6.3 Astra стали точнее; они доступны подписчикам Plus в приложении Codex и Pro в ChatGPT без доплаты"
+    },
+    {
+      "data": "2026-12-19T10:19:50Z",
+      "oboroty": false,
+      "url": "https://x.com/thsottiaux/status/2134162240869916889",
+      "vid": "x",
+      "zagolovok": "Лимиты Codex будут сброшены завтра до 16:00 по тихоокеанскому времени"
+    },
+    {
+      "data": "2026-12-19T10:19:51Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261219/p8#a261219p8",
+      "vid": "dengi",
+      "zagolovok": "CoreWeave платит около 850 млн долларов процентов в квартал и потеряла 709 млн в третьем квартале, но продолжает наращивать долг ради ИИ"
+    },
+    {
+      "data": "2026-12-19T10:19:51Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261219/p4#a261219p4",
+      "vid": "dengi",
+      "zagolovok": "Годовая выручка Alibaba от ИИ превысила 4,47 млрд долларов и достигла цели финансового года"
+    },
+    {
+      "data": "2026-12-19T10:19:51Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261219/p3#a261219p3",
+      "vid": "dengi",
+      "zagolovok": "Акции, связанные с ИИ, составляют 34% портфеля среднего розничного инвестора в США"
     }
   ],
-  "posledniy_sbor": "2026-12-19T01:16:55Z",
-  "posledniy_slot": "2026-12-19T02:00:00Z",
+  "posledniy_sbor": "2026-12-19T09:16:55Z",
+  "posledniy_slot": "2026-12-19T10:00:00Z",
   "vidennye": {
     "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/": "2026-12-17T18:24:46Z",
     "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/": "2026-12-10T18:20:58Z",
@@ -2372,6 +2428,7 @@
     "https://latent.space/p/ainews-gemini-4-neon-gdm-s-opus-sol-contender/": "2026-11-19T10:22:04Z",
     "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/": "2026-11-25T10:21:42Z",
     "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/": "2026-12-17T10:23:18Z",
+    "https://latent.space/p/ainews-gpt-live-1-2/": "2026-12-19T10:19:51Z",
     "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/": "2026-11-28T10:17:34Z",
     "https://latent.space/p/ainews-jensen-is-back-and-openai-shows-its-pretraining-curve-joined-by-microsoft/": "2026-11-24T10:18:23Z",
     "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/": "2026-11-26T02:17:08Z",
@@ -3439,9 +3496,22 @@
     "https://www.techmeme.com/261218/p41#a261218p41": "2026-12-19T02:19:58Z",
     "https://www.techmeme.com/261218/p42#a261218p42": "2026-12-19T02:19:58Z",
     "https://www.techmeme.com/261218/p43#a261218p43": "2026-12-19T02:19:58Z",
+    "https://www.techmeme.com/261218/p44#a261218p44": "2026-12-19T10:19:50Z",
+    "https://www.techmeme.com/261218/p45#a261218p45": "2026-12-19T10:19:51Z",
+    "https://www.techmeme.com/261218/p46#a261218p46": "2026-12-19T10:19:50Z",
+    "https://www.techmeme.com/261218/p47#a261218p47": "2026-12-19T10:19:50Z",
+    "https://www.techmeme.com/261218/p48#a261218p48": "2026-12-19T10:19:51Z",
     "https://www.techmeme.com/261218/p5#a261218p5": "2026-12-18T10:19:28Z",
     "https://www.techmeme.com/261218/p6#a261218p6": "2026-12-18T10:19:28Z",
     "https://www.techmeme.com/261218/p7#a261218p7": "2026-12-18T10:19:27Z",
+    "https://www.techmeme.com/261219/p1#a261219p1": "2026-12-19T10:19:51Z",
+    "https://www.techmeme.com/261219/p2#a261219p2": "2026-12-19T10:19:51Z",
+    "https://www.techmeme.com/261219/p3#a261219p3": "2026-12-19T10:19:51Z",
+    "https://www.techmeme.com/261219/p4#a261219p4": "2026-12-19T10:19:51Z",
+    "https://www.techmeme.com/261219/p5#a261219p5": "2026-12-19T10:19:51Z",
+    "https://www.techmeme.com/261219/p6#a261219p6": "2026-12-19T10:19:51Z",
+    "https://www.techmeme.com/261219/p7#a261219p7": "2026-12-19T10:19:51Z",
+    "https://www.techmeme.com/261219/p8#a261219p8": "2026-12-19T10:19:51Z",
     "https://x.com/AIatMeta/status/2123484005089558692": "2026-11-20T02:21:40Z",
     "https://x.com/AIatMeta/status/2123882678332322134": "2026-11-21T02:23:16Z",
     "https://x.com/AIatMeta/status/2130332900449001661": "2026-12-08T18:20:42Z",
@@ -3716,6 +3786,7 @@
     "https://x.com/embirico/status/2132313834090340418": "2026-12-14T10:21:34Z",
     "https://x.com/embirico/status/2133269926370849019": "2026-12-17T18:24:46Z",
     "https://x.com/embirico/status/2133281003343089846": "2026-12-17T18:24:46Z",
+    "https://x.com/embirico/status/2134118565339082989": "2026-12-19T10:19:51Z",
     "https://x.com/gdb/status/2123420851777220790": "2026-11-19T18:23:31Z",
     "https://x.com/gdb/status/2123719297096990726": "2026-11-20T18:23:08Z",
     "https://x.com/gdb/status/2123855521996570772": "2026-11-21T02:23:15Z",
@@ -3791,6 +3862,10 @@
     "https://x.com/gdb/status/2133987515887730969": "2026-12-18T18:19:39Z",
     "https://x.com/gdb/status/2133993424911282209": "2026-12-19T02:19:58Z",
     "https://x.com/gdb/status/2134028025931223136": "2026-12-19T02:19:58Z",
+    "https://x.com/gdb/status/2134104062589333829": "2026-12-19T10:19:51Z",
+    "https://x.com/gdb/status/2134179540150935869": "2026-12-19T10:19:51Z",
+    "https://x.com/gdb/status/2134189154892198156": "2026-12-19T10:19:51Z",
+    "https://x.com/gdb/status/2134202384939368791": "2026-12-19T10:19:51Z",
     "https://x.com/jackclarkSF/status/2123767332187386143": "2026-11-20T18:23:08Z",
     "https://x.com/jackclarkSF/status/2124163568748626056": "2026-11-21T18:15:58Z",
     "https://x.com/jackclarkSF/status/2126380579512057911": "2026-11-28T02:19:04Z",
@@ -3830,6 +3905,8 @@
     "https://x.com/romainhuet/status/2132559348417302700": "2026-12-15T10:21:55Z",
     "https://x.com/romainhuet/status/2132703030726553757": "2026-12-15T10:21:55Z",
     "https://x.com/romainhuet/status/2133758698921369681": "2026-12-18T10:19:28Z",
+    "https://x.com/romainhuet/status/2134115830837526898": "2026-12-19T10:19:51Z",
+    "https://x.com/romainhuet/status/2134121758345322595": "2026-12-19T10:19:51Z",
     "https://x.com/sama/status/2124551594691932405": "2026-11-22T18:16:29Z",
     "https://x.com/sama/status/2124887162206495228": "2026-11-23T18:12:55Z",
     "https://x.com/sama/status/2124894264564092952": "2026-11-23T18:12:55Z",
@@ -3955,6 +4032,7 @@
     "https://x.com/swyx/status/2133601461502419140": "2026-12-17T18:24:46Z",
     "https://x.com/swyx/status/2133743419722019090": "2026-12-18T10:19:28Z",
     "https://x.com/swyx/status/2133952036786110841": "2026-12-18T18:19:40Z",
+    "https://x.com/swyx/status/2134158944625111167": "2026-12-19T10:19:51Z",
     "https://x.com/testingcatalog/status/2123341568954486799": "2026-11-19T10:22:04Z",
     "https://x.com/testingcatalog/status/2123349626216464509": "2026-11-19T18:23:31Z",
     "https://x.com/testingcatalog/status/2123405122478735541": "2026-11-19T18:23:31Z",
@@ -4219,6 +4297,7 @@
     "https://x.com/testingcatalog/status/2134045462185586765": "2026-12-19T02:19:58Z",
     "https://x.com/testingcatalog/status/2134058278317367434": "2026-12-19T02:19:58Z",
     "https://x.com/testingcatalog/status/2134064155552543185": "2026-12-19T02:19:58Z",
+    "https://x.com/testingcatalog/status/2134186870313525267": "2026-12-19T10:19:51Z",
     "https://x.com/thsottiaux/status/2123505331531882923": "2026-11-20T02:21:40Z",
     "https://x.com/thsottiaux/status/2123556256392847657": "2026-11-20T02:21:40Z",
     "https://x.com/thsottiaux/status/2123557171321561133": "2026-11-20T02:21:40Z",
@@ -4271,6 +4350,8 @@
     "https://x.com/thsottiaux/status/2133735828254077216": "2026-12-18T10:19:28Z",
     "https://x.com/thsottiaux/status/2134008577266188647": "2026-12-19T02:19:58Z",
     "https://x.com/thsottiaux/status/2134009075126161575": "2026-12-19T02:19:58Z",
+    "https://x.com/thsottiaux/status/2134161957360218387": "2026-12-19T10:19:51Z",
+    "https://x.com/thsottiaux/status/2134162240869916889": "2026-12-19T10:19:50Z",
     "https://x.com/trq212/status/2123452888248992024": "2026-11-19T18:23:31Z",
     "https://x.com/trq212/status/2123457177419760100": "2026-11-19T18:23:31Z",
     "https://x.com/trq212/status/2123524052195463568": "2026-11-20T02:21:40Z",
@@ -4300,6 +4381,7 @@
     "https://x.com/trq212/status/2132260490281885932": "2026-12-14T02:22:53Z",
     "https://x.com/trq212/status/2132281813284602212": "2026-12-14T02:22:53Z",
     "https://x.com/trq212/status/2132287860523118694": "2026-12-14T10:21:34Z",
-    "https://x.com/trq212/status/2134084249175404705": "2026-12-19T02:19:58Z"
+    "https://x.com/trq212/status/2134084249175404705": "2026-12-19T02:19:58Z",
+    "https://x.com/trq212/status/2134177745525711082": "2026-12-19T10:19:50Z"
   }
 }
