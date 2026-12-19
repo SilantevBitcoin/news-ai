@@ -1,0 +1,18 @@
+{
+  "krupnye": [],
+  "sayty": [
+    {"zagolovok": "Meta выпустила Muse Glimmer 1.5 — открытую плотную модель на 30 млрд параметров, по её данным сопоставимую с Haiku 5.5, и локальный движок muse-inference", "url": "https://www.techmeme.com/261218/p35#a261218p35", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261218/p35#a261218p35"]},
+    {"zagolovok": "Claude Code 2.1.353: навыки из MCP-серверов вышли из беты, добавлены предупреждения о выводе Opus 4.1 и сценарии для самостоятельно размещаемых окружений", "url": "https://code.claude.com/docs/en/changelog#2-1-353", "istochnik": "Claude Code", "zvezda": false, "idy": ["https://code.claude.com/docs/en/changelog#2-1-353"]},
+    {"zagolovok": "Claude Platform: коннектор MCP в бете принимает изображения, которые возвращают инструменты", "url": "https://platform.claude.com/docs/en/release-notes/overview#mcp-tool-images-beta", "istochnik": "Claude Platform", "zvezda": false, "idy": ["https://platform.claude.com/docs/en/release-notes/overview#mcp-tool-images-beta"]},
+    {"zagolovok": "Meta добавила в Muse функцию Interests: интересы и покупательские предпочтения пользователя передаются в Facebook и Instagram, для новых пользователей она включена по умолчанию", "url": "https://www.techmeme.com/261218/p43#a261218p43", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261218/p43#a261218p43"]},
+    {"zagolovok": "Claude Platform: обновления плагинов организации из git теперь ждут проверки содержимого, а участники пока сидят на прежней версии", "url": "https://platform.claude.com/docs/en/release-notes/overview#plugins-api-synced-updates-wait-for-scan", "istochnik": "Claude Platform", "zvezda": false, "idy": ["https://platform.claude.com/docs/en/release-notes/overview#plugins-api-synced-updates-wait-for-scan"]}
+  ],
+  "x": [
+    {"zagolovok": "Skydive теперь работает и на Windows; подписчики Plus и Business Standard могут пробовать его бесплатно час в неделю до 2 января", "url": "https://x.com/OpenAIDevs/status/2134039628982423836", "akkaunt": "OpenAIDevs", "zvezda": false, "idy": ["https://x.com/OpenAIDevs/status/2134039628982423836", "https://www.techmeme.com/261218/p41#a261218p41"]},
+    {"zagolovok": "Профили Claude открыты и для подписчиков Pro; рядом — раздел Explore для обмена артефактами", "url": "https://x.com/mikeyk/status/2134019885009428724", "akkaunt": "mikeyk", "zvezda": false, "idy": ["https://x.com/mikeyk/status/2134019885009428724"]}
+  ],
+  "dengi": [
+    {"zagolovok": "Акции Anthropic выросли на 12,78%, рыночная стоимость компании впервые превысила 2 трлн долларов", "url": "https://www.techmeme.com/261218/p37#a261218p37", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261218/p37#a261218p37"]}
+  ],
+  "github": []
+}
