@@ -1,0 +1,85 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {
+   "zagolovok": "OpenAI изучила, насколько исследователи контролируют решения Codex: доля решений по дизайну экспериментов, принятых агентом, выросла в 16 раз, а в 43% случаев сотрудники не знали, что он сделал",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "istochnik": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://openai.com/index/human-oversight-of-ai-research",
+    "https://www.techmeme.com/261218/p47#a261218p47",
+    "https://x.com/OpenAI/status/2134016302587035725"
+   ]
+  },
+  {
+   "zagolovok": "Anthropic начнёт блокировать использование Claude для исследований предобучения языковых моделей — со следующей модели Opus, ради безопасности",
+   "url": "https://www.techmeme.com/261218/p46#a261218p46",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261218/p46#a261218p46"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Модели OpenAI вместе с Etched с нуля написали ядро Kimi-K3 для нового чипа за 28 часов и довели его до 97% расчётного потолка производительности",
+   "url": "https://x.com/OpenAI/status/2134053666172940345",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2134053666172940345",
+    "https://www.techmeme.com/261218/p44#a261218p44"
+   ]
+  },
+  {
+   "zagolovok": "Предсказания композера в Codex с GPT-6.3 Astra стали точнее; они доступны подписчикам Plus в приложении Codex и Pro в ChatGPT без доплаты",
+   "url": "https://x.com/trq212/status/2134177745525711082",
+   "akkaunt": "trq212",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/trq212/status/2134177745525711082"
+   ]
+  },
+  {
+   "zagolovok": "Лимиты Codex будут сброшены завтра до 16:00 по тихоокеанскому времени",
+   "url": "https://x.com/thsottiaux/status/2134162240869916889",
+   "akkaunt": "thsottiaux",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/thsottiaux/status/2134162240869916889"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "CoreWeave платит около 850 млн долларов процентов в квартал и потеряла 709 млн в третьем квартале, но продолжает наращивать долг ради ИИ",
+   "url": "https://www.techmeme.com/261219/p8#a261219p8",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261219/p8#a261219p8"
+   ]
+  },
+  {
+   "zagolovok": "Годовая выручка Alibaba от ИИ превысила 4,47 млрд долларов и достигла цели финансового года",
+   "url": "https://www.techmeme.com/261219/p4#a261219p4",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261219/p4#a261219p4"
+   ]
+  },
+  {
+   "zagolovok": "Акции, связанные с ИИ, составляют 34% портфеля среднего розничного инвестора в США",
+   "url": "https://www.techmeme.com/261219/p3#a261219p3",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261219/p3#a261219p3"
+   ]
+  }
+ ],
+ "github": []
+}
