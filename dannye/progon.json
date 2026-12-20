@@ -1,0 +1,466 @@
+{
+  "nachalo_progona": "2026-12-20T18:08:06Z",
+  "nachalo_perioda": "2026-12-20T09:16:29Z",
+  "nachalo_okna": "2026-12-19T18:08:06Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#mcp-tool-images-beta",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 18, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#mcp-tool-images-beta",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "- We’ve launched images from MCP tools in beta for the MCP connector. With the mcp-client-2026-11-21 beta header, Claude receives the images that a tool returns, and the response includes them in the mcp_tool_result block. See Get images from MCP tools.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#p-384-tls-certificates",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 18, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#p-384-tls-certificates",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "- The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys. Most clients need no changes. If your client or proxy uses TLS 1.2 without P-384, enable TLS 1.3 (recommended) or P-384 now. The Claude API will require TLS 1.3 in the future. If you pin our certificates, check your pins. See TLS handshake errors.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#plugins-api-synced-updates-wait-for-scan",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 18, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#plugins-api-synced-updates-wait-for-scan",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "- Git-synced updates to organization-owned plugins can now wait for their content scan while members keep the version they have. The change reaches organizations gradually. Update any Plugins API code that treats the newest version as served. See Versions and the served version.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Seven security projects for defenders to start now",
+      "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+      "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+      "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://openai.com/index/market-beyond-your-means",
+      "istochnik": "OpenAI",
+      "zagolovok": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.openai.com/api/docs/changelog#2026-12-18 Feature · gpt-live-1.2 · v1/live/sessions: GPT-Live-1.2 accepts live video input during a voice conversation.",
+      "istochnik": "OpenAI API",
+      "zagolovok": "Feature · gpt-live-1.2 · v1/live/sessions: GPT-Live-1.2 accepts live video input during a voice conversation.",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "GPT-Live-1.2 accepts live video input during a voice conversation. Set session.model to gpt-live-1.2 and include video in your WebRTC offer so callers can share their camera without restarting the call.\n\nTo use one of ten new built-in voices, set session.audio.output.voice when you create the session.\n\n- tanyang and bailin for Mandarin Chinese\n\n- senda and lino for Spanish (Spain)\n\n- yaz and orkun for Turkish\n\n- sandeul for Korean\n\n- aabha for Indian English\n\n- yomna and nader for Egyptian Arabic\n\nWith Responses delegation, set session.delegation.responses.include_input_audio to true to send audio from the latest caller turn alongside the transcript.\n\nSet session.speech_eagerness at startup to give callers more time to finish (\"low\") or encourage earlier replies (\"high\"). Omit it to keep the default, \"medium\".",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "data": "2026-12-19T23:56:01Z",
+      "tekst": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\n\nA behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub.\n\nTags: youtube, datasette, baked-data",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "data": "2026-12-19T21:53:24Z",
+      "tekst": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.\n\nIt was hard to argue across this code/text divide without sounding condescending or like a cult member.\n\n— Maciej Cegłowski, Notes From Atop the AI Summit\n\nTags: maciej-ceglowski, coding-agents, generative-ai, ai, llms",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+      "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migration guide covers keeping your existing Interpreter code while adopting modern APIs like CompiledModel and LiteRT-LM for high-performance generative AI models. Explore sample implementations and Android Studio tooling to streamline your app's performance today.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+      "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e (Trillium), the team achieved a 44.4% reduction in mean thinking tokens and a 26.4% drop in multi-turn latency while improving overall execution accuracy. Developers can leverage this reusable architecture blueprint and reward design strategy to optimize their own multi-turn tool-using agents.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Self evolving AI in practice: Six emerging enterprise patterns",
+      "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for deploying governed, self-evolving agents on the Gemini Agent Platform. Developers learn how to build bounded feedback loops that continuously optimize runtime prompts, code, and control logic without risking production stability.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+      "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+      "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "Learn how to use ARD and AI Catalog to federate agent discovery with verifiable trust across domains.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p14#a261220p14",
+      "istochnik": "Techmeme",
+      "zagolovok": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
+      "url": "https://www.techmeme.com/261220/p14#a261220p14",
+      "data": "2026-12-20T17:25:01Z",
+      "tekst": "Статья: https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html\nJake Conley / Yahoo Finance:\n\nThe Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday — The US Senate early Sunday voted through a package of export control bills in a fast-track process, sending the legislation …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p13#a261220p13",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times)",
+      "url": "https://www.techmeme.com/261220/p13#a261220p13",
+      "data": "2026-12-20T17:01:19Z",
+      "tekst": "Статья: https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f\nFinancial Times:\n\nSources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals — ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p12#a261220p12",
+      "istochnik": "Techmeme",
+      "zagolovok": "Quest Diagnostics says a breach found in October exposed ~2.45M people's data, which may include SSNs, diagnosis codes, lab test results, and insurance IDs (Lawrence Abrams/BleepingComputer)",
+      "url": "https://www.techmeme.com/261220/p12#a261220p12",
+      "data": "2026-12-20T16:40:01Z",
+      "tekst": "Статья: https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/\nLawrence Abrams / BleepingComputer:\n\nQuest Diagnostics says a breach found in October exposed ~2.45M people's data, which may include SSNs, diagnosis codes, lab test results, and insurance IDs — Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p11#a261220p11",
+      "istochnik": "Techmeme",
+      "zagolovok": "Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated (Financial Times)",
+      "url": "https://www.techmeme.com/261220/p11#a261220p11",
+      "data": "2026-12-20T15:01:06Z",
+      "tekst": "Статья: https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?accessToken=zwAAAaKTWuR5kc974-P5QBVK39Oy4vtRMIHkuA.MEUCIHLDMyczT9Etnx8niE45wevH5pntRku7oHw9MB1cSHA1AiEA9FuRoSqvdUJVUukiEjVbAUmF9scjvhyESETln8kM4tc&sharetype=gift&token=aa4f5591-b068-4573-808c-a487b3d58aab\nFinancial Times:\n\nPolicy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated — Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p10#a261220p10",
+      "istochnik": "Techmeme",
+      "zagolovok": "A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source \"world model of protein biology\" in May to advance AI-driven medical research (Harry McCracken/Fast Company)",
+      "url": "https://www.techmeme.com/261220/p10#a261220p10",
+      "data": "2026-12-20T11:00:16Z",
+      "tekst": "Статья: https://www.fastcompany.com/91659687/chan-zuckerberg-biohub\nHarry McCracken / Fast Company:\n\nA look at the Chan Zuckerberg Initiative's Biohub, which released an open-source “world model of protein biology” in May to advance AI-driven medical research — “You've got to be joking!” — Priscilla Chan is remembering the stunned reaction to a video she and her husband …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p9#a261220p9",
+      "istochnik": "Techmeme",
+      "zagolovok": "S&P Global: 60% to 80% of data centers in India, Asia's second-largest data center market, could face high water stress this decade, as public backlash grows (Financial Times)",
+      "url": "https://www.techmeme.com/261220/p9#a261220p9",
+      "data": "2026-12-20T07:00:42Z",
+      "tekst": "Статья: https://www.ft.com/content/5657c186-1397-478a-9a56-86d09ea0ecbf?accessToken=zwAAAaKSN6_mkc9WV8GGE5dHitOaVobQnqDsvw.MEQCIBSFnrflhOIgmyrVQIqiRPAgWLw4XtrTXhC89HxxowfIAiBovde2lXn1CVwXEpgatyMSoB550OU3BieW0ISwUSVCMQ&sharetype=gift&token=76616871-6eed-4a81-98ed-8667ff2c3400\nFinancial Times:\n\nS&P Global: 60% to 80% of data centers in India, Asia's second-largest data center market, could face high water stress this decade, as public backlash grows — Shortages of water underline anxiety about the build-out of AI infrastructure — When US tech group Amazon started work …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p8#a261220p8",
+      "istochnik": "Techmeme",
+      "zagolovok": "Terray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia (Michael Gibney/Fierce Biotech)",
+      "url": "https://www.techmeme.com/261220/p8#a261220p8",
+      "data": "2026-12-20T06:45:01Z",
+      "tekst": "Статья: https://www.fiercebiotech.com/biotech/nvidia-backed-terray-pulls-157m-fuel-ai-drug-discovery-efforts\nMichael Gibney / Fierce Biotech:\n\nTerray Therapeutics, which uses AI to accelerate small-molecule drug development, raised a $157M Series C led by Apandion, with participation from Nvidia — Terray Therapeutics has raised $157 million in series C funds to scale its AI platform and push new drugs through development.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p7#a261220p7",
+      "istochnik": "Techmeme",
+      "zagolovok": "Germany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades (Charles Gorrivan/Bloomberg)",
+      "url": "https://www.techmeme.com/261220/p7#a261220p7",
+      "data": "2026-12-20T06:40:00Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-17/sixth-street-invests-in-broker-free-energy-marketplace-enmacc\nCharles Gorrivan / Bloomberg:\n\nGermany-based energy and environmental commodities marketplace Enmacc raised €75M led by Sixth Street; Enmacc lets users deploy AI agents to arrange trades — Sixth Street has led a €75 million ($80.7 million) equity investment in Enmacc, a digital trading platform for energy and environmental commodities.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p6#a261220p6",
+      "istochnik": "Techmeme",
+      "zagolovok": "Japanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 (Nikkei Asia)",
+      "url": "https://www.techmeme.com/261220/p6#a261220p6",
+      "data": "2026-12-20T06:30:01Z",
+      "tekst": "Статья: https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan\nNikkei Asia:\n\nJapanese sovereign AI consortium Noetra, led by SoftBank, Sony, Honda, and others, releases two physical AI foundation models, and says they outperform Qwen3 — TOKYO — Noetra has developed foundation models for robots and other physical artificial intelligence applications …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p5#a261220p5",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sterling, which offers $30-per-month AI stock research subscriptions for retail investors, raised a $30M seed at a $125M valuation led by Lightspeed and Ribbit (Natalie Breymeyer/Axios)",
+      "url": "https://www.techmeme.com/261220/p5#a261220p5",
+      "data": "2026-12-20T06:20:00Z",
+      "tekst": "Статья: https://www.axios.com/pro/fintech-deals/2026/12/18/sterling-30m-ai-investing\nNatalie Breymeyer / Axios:\n\nSterling, which offers $30-per-month AI stock research subscriptions for retail investors, raised a $30M seed at a $125M valuation led by Lightspeed and Ribbit — Sterling, which offers AI stock research for retail investors, raised a $30 million seed at a $125 million post-money valuation, CEO Alek Safarov tells Axios exclusively.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p4#a261220p4",
+      "istochnik": "Techmeme",
+      "zagolovok": "Japanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand (Nikkei Asia)",
+      "url": "https://www.techmeme.com/261220/p4#a261220p4",
+      "data": "2026-12-20T06:15:01Z",
+      "tekst": "Статья: https://asia.nikkei.com/business/tech/semiconductors/kioxia-to-buy-toshiba-s-philippine-ssd-assembly-plant-amid-ai-boom\nNikkei Asia:\n\nJapanese NAND maker Kioxia agrees to acquire TIP, Toshiba's Philippine SSD assembly plant, for $186M+ to strengthen its supply capacity amid AI-driven demand — TOKYO — Japan's Kioxia Holdings will acquire Toshiba's semiconductor assembly operations in the Philippines for an estimated 30 billion yen …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p3#a261220p3",
+      "istochnik": "Techmeme",
+      "zagolovok": "Palo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, reportedly for ~$500M (Meir Orbach/CTech)",
+      "url": "https://www.techmeme.com/261220/p3#a261220p3",
+      "data": "2026-12-20T06:05:02Z",
+      "tekst": "Статья: https://www.calcalistech.com/ctechnews/article/46krmv61s\nMeir Orbach / CTech:\n\nPalo Alto Networks agrees to acquire Israeli startup Clutch Security, which develops tech for mapping and securing AI agents' credentials, reportedly for ~$500M — The acquisition will add technology for mapping AI agents' identities, credentials and access permissions to Palo Alto's security platforms.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p2#a261220p2",
+      "istochnik": "Techmeme",
+      "zagolovok": "The UK Ministry of Defence partners with London-based AI startup Valarian to build a secure system for storing and sharing sensitive military information (Sylvia Pfeifer/Financial Times)",
+      "url": "https://www.techmeme.com/261220/p2#a261220p2",
+      "data": "2026-12-20T05:55:01Z",
+      "tekst": "Статья: https://www.ft.com/content/274e246e-6a94-4c5a-8bf6-eab10e9294cc\nSylvia Pfeifer / Financial Times:\n\nThe UK Ministry of Defence partners with London-based AI startup Valarian to build a secure system for storing and sharing sensitive military information — UK government deal with Valarian comes as concerns increase over reliance on foreign suppliers and conflict preparation",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p1#a261220p1",
+      "istochnik": "Techmeme",
+      "zagolovok": "NY Governor Kathy Hochul vetoes a bill to ban surveillance pricing; tech companies fought to kill or weaken the bill, which the State Legislature passed in June (New York Times)",
+      "url": "https://www.techmeme.com/261220/p1#a261220p1",
+      "data": "2026-12-20T05:50:00Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/19/nyregion/hochul-ny-surveillance-pricing-ban-veto.html?unlocked_article_code=1.ZVE.fRi_.x7lDGdctypAW&smid=url-share\nNew York Times:\n\nNY Governor Kathy Hochul vetoes a bill to ban surveillance pricing; tech companies fought to kill or weaken the bill, which the State Legislature passed in June — Gov. Kathy Hochul had sent significant changes to the bill to its sponsors this week. But as they were in the midst …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261219/p17#a261219p17",
+      "istochnik": "Techmeme",
+      "zagolovok": "At six universities in India, IT hiring of graduates has dropped sharply in 2026's recruitment cycle, by an estimated ~15% at three and as high as 50% at one (Reuters)",
+      "url": "https://www.techmeme.com/261219/p17#a261219p17",
+      "data": "2026-12-20T03:20:00Z",
+      "tekst": "Статья: https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/\nReuters:\n\nAt six universities in India, IT hiring of graduates has dropped sharply in 2026's recruitment cycle, by an estimated ~15% at three and as high as 50% at one — BENGALURU/LONDON/PARIS - For three decades, an IT job provided a path to a better life in India.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://x.com/sama/status/2134459705598894566",
+      "istochnik": "X",
+      "zagolovok": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q: https://www.alphaxiv.org/pdf/2612.birch-and",
+      "url": "https://x.com/sama/status/2134459705598894566",
+      "data": "2026-12-20T01:23:44Z",
+      "tekst": "@sama: The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n\nhttps://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "sama"
+    },
+    {
+      "id": "https://x.com/sama/status/2134404866571399541",
+      "istochnik": "X",
+      "zagolovok": "Skydive for Windows. And some access for Plus users over the holidays! Цитирует @ChatGPT: Skydive into the ChatGPT deskt",
+      "url": "https://x.com/sama/status/2134404866571399541",
+      "data": "2026-12-19T21:45:50Z",
+      "tekst": "@sama: Skydive for Windows.\n\nAnd some access for Plus users over the holidays!\n\nЦитирует @ChatGPT: Skydive into the ChatGPT desktop app for Windows.\n\nAnd a little holiday treat rolling out today: Plus and Business Standard users on both Windows and Mac can take Skydive for a spin for up to an hour a week, free (usage included!), until January 2.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "sama"
+    },
+    {
+      "id": "https://x.com/gdb/status/2134700180142424413",
+      "istochnik": "X",
+      "zagolovok": "♥️ Цитирует @frederickjames: ChatGPT just saved my wife's life Her symptoms: - Constant need to urinate - Burning when u",
+      "url": "https://x.com/gdb/status/2134700180142424413",
+      "data": "2026-12-20T17:19:18Z",
+      "tekst": "@gdb: ♥️\n\nЦитирует @frederickjames: ChatGPT just saved my wife's life\n\nHer symptoms:\n- Constant need to urinate\n- Burning when urinating\n- Lower back pain right side\n\nWe did tests at hospital\nDoctor said was all clear\n\nI sent results to Astra 6.3:\n- Elevated leucocyte (100)\n- Elevated erythrocytes (150)\n- CRP 10.4 (inflammation)\n\nDiagnosis: Confirmed UTI, very likely kidney infection. Left untreated can cause: permenant kidney damage & sepsis.\n\nShe's now on a course of antibiotics. Not ideal, but better than the alternative.\n\nAI access is a human right.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2134599510777364765",
+      "istochnik": "X",
+      "zagolovok": "♥️ Цитирует @x0_lua: so chatgpt somewhat saved my dads life recently a couple of weeks ago, my dad ate a kebab from the ",
+      "url": "https://x.com/gdb/status/2134599510777364765",
+      "data": "2026-12-20T10:39:16Z",
+      "tekst": "@gdb: ♥️\n\nЦитирует @x0_lua: so chatgpt somewhat saved my dads life recently \n\na couple of weeks ago, my dad ate a kebab from the local kebab shop and got a pretty bad case of food poisoning. he never gets sick ever, so it was pretty shocking already to see something wreck him for a full 5 days. \n\non the 6th day he seemed over the illness but then suddenly he was feeling weak in the legs and shaky in the hands.\n\nwe all just passed it off as him still recovering from the food poisoning, having not eaten much and he had lost a significant amount of weight \n\nanother day passed and his “muscle weakness” (so we thought) was getting worse and he suddenly couldn’t lift his feet to take a step and his arms so weak he couldn’t open a bottle of water \n\nmy mum is a pretty avid chatgpt user and basically consults it constantly \nshe asked if it’s just muscle weakness from the food poisoning and it said it was possible, but seemed more likely that he had Guillain-Barré syndrome, despite it being rare. \n\nmum argued with it for a day, and it was adamant that she needed to take him to hospital and would not sway from this. \nshe finally relented and put dad in a car and drove him to emergency despite his arguments \n\nthe small town hospital were reluctant to consider it was this syndrome and argued that he was just weak from the food poisoning \nmum consulted her oracle and it urged her to push back and not take no for an answer \n\nthey ended up calling the larger hospital an hour away, and they told them to put my dad in an ambulance and send him there asap. \n\nturns out he did have Guillain-Barré and his antibodies were attacking his nervous system and damaging his nerves. \nafter a 5 day hospital stay, they treated him and concluded that they had caught it in the most earliest stage, and if left another day or two he would likely be on a ventilator and would take him a very long time to recover. \n\nthey said that it usually does get passed off as weakness from the initial illness and often goes untreated until it gets significantly worse, causing more nerve damage. \nat this stage he will only need a few months to recover and regain full movement of his legs and hands. \n\nthe whole thing has really shaken up my family, my dad has never even had a headache in his life. our family friends are all shocked by it too, we would never have expected someone like my dad to get sick like this but we are all so thankful that mums a crazy chatgpt addict.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2134463393884967064",
+      "istochnik": "X",
+      "zagolovok": "proof of the birch and swinnerton-dyer conjecture: https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conj",
+      "url": "https://x.com/gdb/status/2134463393884967064",
+      "data": "2026-12-20T01:38:24Z",
+      "tekst": "@gdb: proof of the birch and swinnerton-dyer conjecture: https://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2134439210824421458",
+      "istochnik": "X",
+      "zagolovok": "Astra for determining the optimal coffee cup for your walk to your desk: Цитирует @RDX_arXS: GPT-6.3 Astra may have just",
+      "url": "https://x.com/gdb/status/2134439210824421458",
+      "data": "2026-12-20T00:02:18Z",
+      "tekst": "@gdb: Astra for determining the optimal coffee cup for your walk to your desk:\n\nЦитирует @RDX_arXS: GPT-6.3 Astra may have just saved my white shirts.\n\nI asked it to model 48 mug widths and simulate the walk to my desk.\n\nSame 300 ml of coffee. Same 120 walks.\n\nCoffee crossed the rim on 83 walks with a 90 mm mug and 52 with a 70 mm mug.\n\nand i blamed my hands",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/trq212/status/2134421595569709102",
+      "istochnik": "X",
+      "zagolovok": "all the really good vibecoded game content is on instagram and they don't say anything about AI or agents Цитирует @trq2",
+      "url": "https://x.com/trq212/status/2134421595569709102",
+      "data": "2026-12-19T22:52:18Z",
+      "tekst": "@trq212: all the really good vibecoded game content is on instagram and they don't say anything about AI or agents\n\nЦитирует @trq212: @zeeg I think if you are building something that actually makes money, you don't post about it on X. The tradeoff of advertising it vs people copying is very high.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "trq212"
+    },
+    {
+      "id": "https://x.com/trq212/status/2134383291226787907",
+      "istochnik": "X",
+      "zagolovok": "streamer mode is live! though we've found that it's actually quite hard to get the model to output sensitive information",
+      "url": "https://x.com/trq212/status/2134383291226787907",
+      "data": "2026-12-19T20:20:06Z",
+      "tekst": "@trq212: streamer mode is live! though we've found that it's actually quite hard to get the model to output sensitive information at all so you may not see much of an effect\n\nI think there's more we could do with the sidebar in streamer mode, but it's quite unclear what to hide\n\nЦитирует @trq212: gonna need to build streamer mode into Codex",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "trq212"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2134413765903069224",
+      "istochnik": "X",
+      "zagolovok": "Back to 100%. What will you do this weekend? Цитирует @thsottiaux: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT",
+      "url": "https://x.com/thsottiaux/status/2134413765903069224",
+      "data": "2026-12-19T22:21:11Z",
+      "tekst": "@thsottiaux: Back to 100%. What will you do this weekend?\n\nЦитирует @thsottiaux: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/romainhuet/status/2134472146248241550",
+      "istochnik": "X",
+      "zagolovok": "In the 1960s, two mathematicians used a computer at Cambridge University to formulate the Birch and Swinnerton-Dyer conj",
+      "url": "https://x.com/romainhuet/status/2134472146248241550",
+      "data": "2026-12-20T02:13:10Z",
+      "tekst": "@romainhuet: In the 1960s, two mathematicians used a computer at Cambridge University to formulate the Birch and Swinnerton-Dyer conjecture.\n\nOne of the seven Millennium Prize Problems.\n\nAnd here we are 60+ years later… 🤯\n\nЦитирует @sama: The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n\nhttps://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "romainhuet"
+    },
+    {
+      "id": "https://x.com/romainhuet/status/2134366002423202183",
+      "istochnik": "X",
+      "zagolovok": "A reset is coming your way today! Time to build more with GPT-6.3 Astra! Цитирует @thsottiaux: OK fine. Reset landing to",
+      "url": "https://x.com/romainhuet/status/2134366002423202183",
+      "data": "2026-12-19T19:11:24Z",
+      "tekst": "@romainhuet: A reset is coming your way today! Time to build more with GPT-6.3 Astra!\n\nЦитирует @thsottiaux: OK fine. Reset landing tomorrow by 4pm PST. Merry GPT-6.3 Astra.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "romainhuet"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "AnthropicAI",
+      "deepseek_ai",
+      "Alibaba_Qwen",
+      "MistralAI",
+      "AIatMeta",
+      "cursor_ai",
+      "karpathy",
+      "simonw",
+      "swyx",
+      "testingcatalog",
+      "btibor91"
+    ]
+  }
+}
