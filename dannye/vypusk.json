@@ -1,0 +1,17 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {"zagolovok": "Японский консорциум Noetra во главе с SoftBank, Sony и Honda выпустил две базовые модели для физического ИИ; по заявлению авторов, они обходят Qwen3", "url": "https://www.techmeme.com/261220/p6#a261220p6", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261220/p6#a261220p6"]},
+  {"zagolovok": "Минобороны Британии с лондонским ИИ-стартапом Valarian строит защищённую систему хранения и обмена секретными военными данными", "url": "https://www.techmeme.com/261220/p2#a261220p2", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261220/p2#a261220p2"]}
+ ],
+ "x": [
+  {"zagolovok": "поделился работой о гипотезе Бёрча — Суиннертон-Дайера о ранге эллиптических кривых над рациональными числами; Ромен Юэ напомнил, что гипотезу сформулировали на компьютере в 1960-х", "url": "https://x.com/sama/status/2134459705598894566", "akkaunt": "sama", "zvezda": false, "idy": ["https://x.com/sama/status/2134459705598894566", "https://x.com/romainhuet/status/2134472146248241550"]}
+ ],
+ "dengi": [
+  {"zagolovok": "Palo Alto Networks покупает израильский стартап Clutch Security, защищающий учётные данные ИИ-агентов, по слухам за ~500 млн долларов", "url": "https://www.techmeme.com/261220/p3#a261220p3", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261220/p3#a261220p3"]},
+  {"zagolovok": "Terray Therapeutics, ускоряющая разработку лекарств с помощью ИИ, привлекла 157 млн долларов в раунде C под руководством Apandion при участии Nvidia", "url": "https://www.techmeme.com/261220/p8#a261220p8", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261220/p8#a261220p8"]},
+  {"zagolovok": "Немецкая торговая площадка Enmacc, где ИИ-агенты оформляют сделки с энергоресурсами, привлекла 75 млн евро под руководством Sixth Street", "url": "https://www.techmeme.com/261220/p7#a261220p7", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261220/p7#a261220p7"]},
+  {"zagolovok": "Стартап Sterling с ИИ-аналитикой акций за 30 долларов в месяц привлёк 30 млн посевных при оценке 125 млн; раунд возглавили Lightspeed и Ribbit", "url": "https://www.techmeme.com/261220/p5#a261220p5", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261220/p5#a261220p5"]}
+ ],
+ "github": []
+}
