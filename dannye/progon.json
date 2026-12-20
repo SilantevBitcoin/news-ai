@@ -1,0 +1,368 @@
+{
+  "nachalo_progona": "2026-12-20T02:08:04Z",
+  "nachalo_perioda": "2026-12-19T17:16:35Z",
+  "nachalo_okna": "2026-12-19T02:08:04Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#mcp-tool-images-beta",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 18, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#mcp-tool-images-beta",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "- We’ve launched images from MCP tools in beta for the MCP connector. With the mcp-client-2026-11-21 beta header, Claude receives the images that a tool returns, and the response includes them in the mcp_tool_result block. See Get images from MCP tools.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#p-384-tls-certificates",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 18, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#p-384-tls-certificates",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "- The TLS certificates for the Claude API, Claude Console, and claude.ai are changing to P-384 keys. Most clients need no changes. If your client or proxy uses TLS 1.2 without P-384, enable TLS 1.3 (recommended) or P-384 now. The Claude API will require TLS 1.3 in the future. If you pin our certificates, check your pins. See TLS handshake errors.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#plugins-api-synced-updates-wait-for-scan",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 18, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#plugins-api-synced-updates-wait-for-scan",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "- Git-synced updates to organization-owned plugins can now wait for their content scan while members keep the version they have. The change reaches organizations gradually. Update any Plugins API code that treats the newest version as served. See Versions and the served version.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Seven security projects for defenders to start now",
+      "url": "https://claude.com/resources/articles/seven-security-projects-defenders-start-now",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "Anthropic Cybersecurity Lead Michael Moore shares seven longer-term projects that security teams should start now to keep hardening against AI-enabled attacks.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Salesforce’s Meir Amiel on why safeguards belong in architecture",
+      "url": "https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "Salesforce's Chief Trust and Infrastructure Officer on protecting more than two decades of customer trust, and the questions security leaders should ask before running frontier AI.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Morgan Stanley works with Claude to investigate financial differences and help fund administration",
+      "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "Morgan Stanley worked with Anthropic to create agents that trace information and investigate exceptions, giving finance and fund specialists more time for work that requires their judgment.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://openai.com/index/market-beyond-your-means",
+      "istochnik": "OpenAI",
+      "zagolovok": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.openai.com/api/docs/changelog#2026-12-18 Feature · gpt-live-1.2 · v1/live/sessions: GPT-Live-1.2 accepts live video input during a voice conversation.",
+      "istochnik": "OpenAI API",
+      "zagolovok": "Feature · gpt-live-1.2 · v1/live/sessions: GPT-Live-1.2 accepts live video input during a voice conversation.",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "GPT-Live-1.2 accepts live video input during a voice conversation. Set session.model to gpt-live-1.2 and include video in your WebRTC offer so callers can share their camera without restarting the call.\n\nTo use one of ten new built-in voices, set session.audio.output.voice when you create the session.\n\n- tanyang and bailin for Mandarin Chinese\n\n- senda and lino for Spanish (Spain)\n\n- yaz and orkun for Turkish\n\n- sandeul for Korean\n\n- aabha for Indian English\n\n- yomna and nader for Egyptian Arabic\n\nWith Responses delegation, set session.delegation.responses.include_input_audio to true to send audio from the latest caller turn alongside the transcript.\n\nSet session.speech_eagerness at startup to give callers more time to finish (\"low\") or encourage earlier replies (\"high\"). Omit it to keep the default, \"medium\".",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "istochnik": "AINews",
+      "zagolovok": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/",
+      "data": "2026-12-19T06:17:33Z",
+      "tekst": "Four days ago, we covered Skydive's move from screenshots to continuous screen video and audio for computer use. Competitor models all shipped in the last 3 days… only to be outdone on benchmarks by GPT-Live-1.2, presumably the Skydive model available as API.\n\nDec 2 — Gemini 4 Live and Live Translate. Google reported 0.39s time to first audio, over 3x faster than 3.8 Live, with proactive video and optional higher reasoning effort. Live Translate nearly halved initial translation latency. [AINews Dec 2]\n\nDec 16 — Gemini Live Duplex 1 and Live 1. Google’s first full-duplex audiovisual model debuted at #1 on the Artificial Analysis Speech-to-Speech Index (90.9). The production model Live 1 launched alongside it with 70+ languages and 2,000+ voices. [AINews Dec 16]\n\nDec 17 — Inkling Interaction. Thinking Machines’ 410B-total, 11.6B-active model can hold a conversation while coordinating tool calls and backend tasks. It is available as a free US playground preview, with API access initially limited to design partners. [AINews Dec 17]\n\nThe live model handles the conversation\n\nGPT-Live-1.2 extends the full-duplex audio architecture of GPT-Live-1 to video. The system card describes a frontend that sees, listens and speaks and can hand off requests to a backend reasoning model. The frontend itself has no direct tool access. For developers, the new speech_eagerness setting controls how readily the model intervenes.\n\nOpenAI's 8-lesson GPT-Live course has a good explanation of how we got here: the original speech-to-text → LLM → text-to-speech pipeline gave way to GPT-Realtime (native audio, discrete turns), and now GPT-Live (continuous audio/video, asynchronous delegation). The live model decides several times a second whether to speak, keep listening or pause.\n\nA few details from the new API docs worth highlighting:\n\nBring your own agent. OpenAI can manage delegation through Responses, or you can connect an existing agent harness. The backend continues working through conversational interruptions. Your app determines whether to cancel the task.\n\nMultimodal delegation. In Responses mode, a request can include up to 8 sampled video frames and 15 seconds of the user's most recent audio (the latter is opt-in). The live model can also initiate a delegation based on what it sees while the user is silent. Delegation docs\n\nVoice context compaction. At 90% of the 128K context window, GPT-Live starts a replacement voice engine in the same session, with up to 8,192 tokens of conversation history. Previous video frames are lost in the summary. Session docs\n\nDecisions as triggers. The training shows how to monitor the input or output transcript continuously for UI updates, guardrails or when to force a delegation. The same course covers prompt-to-voice generation and evaluating conversation quality separately from actual task completion. Training\n\nWhat does an hour of conversation cost?\n\nOn Artificial Analysis's benchmark, the estimated costs per hour of input audio ar",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+      "data": "2026-12-19T23:56:01Z",
+      "tekst": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)\n\nI behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub.\n\nTags: youtube, datasette, baked-data",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Quoting Maciej Cegłowski",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "data": "2026-12-19T21:53:24Z",
+      "tekst": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing.\n\nIt was hard to argue across this code/text divide without sounding condescending or like a cult member.\n\n— Maciej Cegłowski, Notes From Atop the AI Summit\n\nTags: maciej-ceglowski, coding-agents, generative-ai, ai, llms",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Upgrading from TensorFlow Lite to LiteRT for faster, smaller, more capable apps",
+      "url": "https://developers.googleblog.com/upgrading-from-tensorflow-lite-to-litert-for-faster-smaller-more-capable-apps/",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "Learn how upgrading from TensorFlow Lite to LiteRT unlocks faster GPU inference via ML Drift, dedicated NPU acceleration, and seamless cross-platform deployment for mobile and edge devices. This migration guide covers keeping your existing Interpreter code while adopting modern APIs like CompiledModel and LiteRT-LM for high-performance generative AI models. Explore sample implementations and Android Studio tooling to streamline your app's performance today.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Thinking Less, Answering Faster: RL Fine-Tuning Gemma 4 for BigQuery Conversational Analytics with Tunix on TPUs",
+      "url": "https://developers.googleblog.com/thinking-less-answering-faster-rl-fine-tuning-gemma-4-for-bigquery-conversational-analytics-with-tunix-on-tpus/",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "This post details how Google used end-to-end reinforcement learning (RL) with Group Relative Policy Optimization (GRPO) to fine-tune Gemma 4 31B for BigQuery Conversational Analytics. Using Google Tunix on Cloud TPU v6e (Trillium), the team achieved a 44.4% reduction in mean thinking tokens and a 26.4% drop in multi-turn latency while improving overall execution accuracy. Developers can leverage this reusable architecture blueprint and reward design strategy to optimize their own multi-turn tool-using agents.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Self evolving AI in practice: Six emerging enterprise patterns",
+      "url": "https://developers.googleblog.com/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "This post examines recursive self-improving AI (RSI) architectural patterns across six enterprise domains, including agent harness evolution, system optimization, cybersecurity defenses, and content workflows. It details closed-loop evaluation architectures, safety gates, and engineering trade-offs for deploying governed, self-evolving agents on the Gemini Agent Platform. Developers learn how to build bounded feedback loops that continuously optimize runtime prompts, code, and control logic without risking production stability.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
+      "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity/",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+      "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/",
+      "data": "2026-12-18T00:00:00Z",
+      "tekst": "Learn how to use ARD and AI Catalog to federate agent discovery with verifiable trust across domains.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261219/p16#a261219p16",
+      "istochnik": "Techmeme",
+      "zagolovok": "A Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe (Ionut Arghire/SecurityWeek)",
+      "url": "https://www.techmeme.com/261219/p16#a261219p16",
+      "data": "2026-12-20T00:20:00Z",
+      "tekst": "Статья: https://www.securityweek.com/\nIonut Arghire / SecurityWeek:\n\nA Russian national gets 8+ years in US prison for helping a Russian government-backed group hack oil and gas systems in the US and Europe — Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261219/p15#a261219p15",
+      "istochnik": "Techmeme",
+      "zagolovok": "A look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China (Gill Plimmer/Financial Times)",
+      "url": "https://www.techmeme.com/261219/p15#a261219p15",
+      "data": "2026-12-20T00:00:14Z",
+      "tekst": "Статья: https://www.ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471\nGill Plimmer / Financial Times:\n\nA look at Shenzhen's AI-powered wastewater plant, which treats 100K tons of sewage daily with just seven on-site staff, as similar plants roll out across China — Fully automated underground wastewater plant highlights the country's advances in water technology",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261219/p14#a261219p14",
+      "istochnik": "Techmeme",
+      "zagolovok": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261219/p14#a261219p14",
+      "data": "2026-12-19T21:00:50Z",
+      "tekst": "Статья: https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1?st=3edgtr&reflink=desktopwebshare_permalink\nEsther Fung / Wall Street Journal:\n\nAmazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 — They snap doorstep photos, help drivers navigate and warn of nearby dogs, all to shave seconds off deliveries during the holiday rush",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261219/p13#a261219p13",
+      "istochnik": "Techmeme",
+      "zagolovok": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
+      "url": "https://www.techmeme.com/261219/p13#a261219p13",
+      "data": "2026-12-19T17:55:00Z",
+      "tekst": "Статья: https://thenewstack.io/anthropic-rattle-verified-language/\nAmanda Caswell / The New Stack:\n\nAnthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain — Anthropic has released Rattle, a Rust-like programming language that incorporates formal verification into the build process …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261219/p12#a261219p12",
+      "istochnik": "Techmeme",
+      "zagolovok": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI)",
+      "url": "https://www.techmeme.com/261219/p12#a261219p12",
+      "data": "2026-12-19T16:20:01Z",
+      "tekst": "Статья: https://www.interconnects.ai/p/anthropics-guardrails-against-open\nNathan Lambert / Interconnects AI:\n\nAnthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is — Yesterday, Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update, expanding on their safeguards on AI research.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261219/p11#a261219p11",
+      "istochnik": "Techmeme",
+      "zagolovok": "Q&A with Axa CEO Thomas Buberl on AI's impact on his insurance company and the insurance industry, why using Chinese models may become \"unavoidable\", and more (Lee Harris/Financial Times)",
+      "url": "https://www.techmeme.com/261219/p11#a261219p11",
+      "data": "2026-12-19T15:40:02Z",
+      "tekst": "Статья: https://www.ft.com/content/c95a7bdb-4f0d-4bc4-a3bb-4d0b9cf41b2e\nLee Harris / Financial Times:\n\nQ&A with Axa CEO Thomas Buberl on AI's impact on his insurance company and the insurance industry, why using Chinese models may become “unavoidable”, and more — Thomas Buberl signals openness to Chinese models and argues the technology could increase rather than reduce demand for workers",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261219/p10#a261219p10",
+      "istochnik": "Techmeme",
+      "zagolovok": "Crypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B (Chainalysis)",
+      "url": "https://www.techmeme.com/261219/p10#a261219p10",
+      "data": "2026-12-19T13:35:02Z",
+      "tekst": "Статья: https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/\nChainalysis:\n\nCrypto theft hit a record $10B in 2026, up from $4.34B in 2025, across 350+ incidents, up ~3x YoY; North Korea-linked attackers are suspected of stealing ~$8B — Summary — Crypto theft hit a record $10 billion in 2026. Losses more than doubled year over year, fueled by major attacks, including the record-breaking Binance hack.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261219/p9#a261219p9",
+      "istochnik": "Techmeme",
+      "zagolovok": "A look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment (CNBC)",
+      "url": "https://www.techmeme.com/261219/p9#a261219p9",
+      "data": "2026-12-19T10:35:01Z",
+      "tekst": "Статья: https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html\nCNBC:\n\nA look at Micron's planned $100B megafab near Syracuse, NY, which aims to employ 9,000 people and is broadly popular locally despite national anti-AI sentiment — An abandoned Nestlé factory in upstate New York, roughly 90 miles south of the Canadian border by car …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261219/p8#a261219p8",
+      "istochnik": "Techmeme",
+      "zagolovok": "A profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue (Rob Copeland/New York Times)",
+      "url": "https://www.techmeme.com/261219/p8#a261219p8",
+      "data": "2026-12-19T07:35:02Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html?unlocked_article_code=1.ZFE.LwMm.x94OvLSedHTu&smid=url-share\nRob Copeland / New York Times:\n\nA profile of CoreWeave, which pays ~$850M in quarterly interest, lost $709M in Q3, and plans to spend up to $39B this fiscal year, 3x its expected revenue — A few hours after he officially became a billionaire, Brian Venturo, visibly perspiring, rose to address a packed crowd in the penthouse lounge atop Manhattan's Standard Hotel.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261219/p7#a261219p7",
+      "istochnik": "Techmeme",
+      "zagolovok": "Indeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries (Clara Murray/Financial Times)",
+      "url": "https://www.techmeme.com/261219/p7#a261219p7",
+      "data": "2026-12-19T07:20:00Z",
+      "tekst": "Статья: https://www.ft.com/content/c8957bce-8be5-4fad-8567-1c4384f098da\nClara Murray / Financial Times:\n\nIndeed: US and UK software jobs mentioning agentic AI rose from ~5% in January to ~12.5% in November; such roles often offer higher salaries across industries — Coders capable of using AI agents can command much higher salaries, according to recruitment data",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261219/p6#a261219p6",
+      "istochnik": "Techmeme",
+      "zagolovok": "PE firm Haveli Investments agrees to acquire and take private Montreal-based Tecsys, which sells healthcare and distribution supply chain software, for ~$621M (Josh Scott/BetaKit)",
+      "url": "https://www.techmeme.com/261219/p6#a261219p6",
+      "data": "2026-12-19T07:05:00Z",
+      "tekst": "Статья: https://betakit.com/tsx-listed-supply-chain-software-firm-tecsys-to-go-private-in-897-million-deal/\nJosh Scott / BetaKit:\n\nPE firm Haveli Investments agrees to acquire and take private Montreal-based Tecsys, which sells healthcare and distribution supply chain software, for ~$621M — After nearly 30 years as a public company, Montréal technology business Tecsys has struck an $897-million CAD deal …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261219/p5#a261219p5",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature (Cristina Criddle/Financial Times)",
+      "url": "https://www.techmeme.com/261219/p5#a261219p5",
+      "data": "2026-12-19T06:50:01Z",
+      "tekst": "Статья: https://www.ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd\nCristina Criddle / Financial Times:\n\nSources: Anthropic staff have discussed whether sentient AI might one day be entitled to moral rights; Anthropic says the discussions were speculative in nature — Staff have discussed whether sentient AI might one day be entitled to moral rights and welfare considerations.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261219/p4#a261219p4",
+      "istochnik": "Techmeme",
+      "zagolovok": "Report: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model (Ann Cao/South China Morning Post)",
+      "url": "https://www.techmeme.com/261219/p4#a261219p4",
+      "data": "2026-12-19T06:35:02Z",
+      "tekst": "Статья: https://www.scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target\nAnn Cao / South China Morning Post:\n\nReport: Alibaba's AI annualized recurring revenue surpassed ~$4.47B, hitting its FY target three months early, driven by revenue from its HappyWan video model — Alibaba Group Holding's annualised recurring revenue (ARR) from artificial intelligence models and application services …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261219/p3#a261219p3",
+      "istochnik": "Techmeme",
+      "zagolovok": "Research: AI-related stocks make up 34% of the average US retail investor's portfolio, raising fears an AI slowdown could hurt consumers and the wider economy (Harriet Clarfelt/Financial Times)",
+      "url": "https://www.techmeme.com/261219/p3#a261219p3",
+      "data": "2026-12-19T06:05:02Z",
+      "tekst": "Статья: https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b\nHarriet Clarfelt / Financial Times:\n\nResearch: AI-related stocks make up 34% of the average US retail investor's portfolio, raising fears an AI slowdown could hurt consumers and the wider economy — Concentration of holdings adds to fears that slowdown in the sector could hit American consumers and the wider economy",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261219/p2#a261219p2",
+      "istochnik": "Techmeme",
+      "zagolovok": "Some CEOs are hiring negotiators and printing crucial records on paper amid rising hacks; CrowdStrike says AI-assisted hacks surged 91x from July to November (Wall Street Journal)",
+      "url": "https://www.techmeme.com/261219/p2#a261219p2",
+      "data": "2026-12-19T05:55:14Z",
+      "tekst": "Статья: https://www.wsj.com/tech/cybersecurity/cyberattacks-are-suddenly-everywhereand-ceos-are-freaking-out-7e3dd131?st=oiByEH&reflink=desktopwebshare_permalink\nWall Street Journal:\n\nSome CEOs are hiring negotiators and printing crucial records on paper amid rising hacks; CrowdStrike says AI-assisted hacks surged 91x from July to November — Executives are hiring negotiators and printing crucial records on paper amid increasing hacks — The CEOs are spooked.",
+      "skoro": false,
+      "novyy": false
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "mikeyk",
+      "trq212",
+      "jackclarkSF",
+      "OpenAI",
+      "OpenAIDevs",
+      "sama",
+      "gdb",
+      "thsottiaux",
+      "embirico",
+      "romainhuet",
+      "kevinweil",
+      "GoogleDeepMind",
+      "OfficialLoganK",
+      "demishassabis",
+      "deepseek_ai",
+      "Alibaba_Qwen",
+      "MistralAI",
+      "AIatMeta",
+      "cursor_ai",
+      "karpathy",
+      "simonw",
+      "swyx",
+      "testingcatalog",
+      "btibor91"
+    ]
+  }
+}
