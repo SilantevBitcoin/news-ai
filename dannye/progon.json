@@ -1,0 +1,306 @@
+{
+  "nachalo_progona": "2026-12-21T10:07:59Z",
+  "nachalo_perioda": "2026-12-21T01:16:29Z",
+  "nachalo_okna": "2026-12-20T10:07:59Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "data": "2026-12-20T22:50:17Z",
+      "tekst": "The <datasette-lite> Web Component (Datasette Advent Day 20)\n\nDatasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.\n\nUntil recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN.\n\nThe new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data.\n\nTags: youtube, datasette, web-components, datasette-lite",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p14#a261221p14",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources and drone footage: Nscale suffered a structural collapse at its West Virginia data center, days before it paused the site's construction over financing (Rafe Rosner-Uddin/Financial Times)",
+      "url": "https://www.techmeme.com/261221/p14#a261221p14",
+      "data": "2026-12-21T10:05:01Z",
+      "tekst": "Статья: https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509\nRafe Rosner-Uddin / Financial Times:\n\nSources and drone footage: Nscale suffered a structural collapse at its West Virginia data center, days before it paused the site's construction over financing — Development for Anthropic in West Virginia has been held up amid financing and environmental troubles",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p13#a261221p13",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sensor Tower: astrology app downloads rose 100%+ YoY to 190M+ in India in 2026 to November, above dating apps for the first time, as AI-powered apps fuel growth (Jagmeet Singh/TechCrunch)",
+      "url": "https://www.techmeme.com/261221/p13#a261221p13",
+      "data": "2026-12-21T09:40:06Z",
+      "tekst": "Статья: https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/\nJagmeet Singh / TechCrunch:\n\nSensor Tower: astrology app downloads rose 100%+ YoY to 190M+ in India in 2026 to November, above dating apps for the first time, as AI-powered apps fuel growth — Astrology apps are having a breakout year in India, surpassing dating apps in downloads for the first time as digital fortune …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p12#a261221p12",
+      "istochnik": "Techmeme",
+      "zagolovok": "Gloom grips China's AI industry as the model performance gap widens after US chip and distillation curbs; Z.ai and MiniMax shares fell ~80% from their peaks (Eleanor Olcott/Financial Times)",
+      "url": "https://www.techmeme.com/261221/p12#a261221p12",
+      "data": "2026-12-21T09:30:55Z",
+      "tekst": "Статья: https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd\nEleanor Olcott / Financial Times:\n\nGloom grips China's AI industry as the model performance gap widens after US chip and distillation curbs; Z.ai and MiniMax shares fell ~80% from their peaks — Setbacks severely dented the ability to keep pace with increasingly powerful American models — The mood in China's AI sector is dark.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p11#a261221p11",
+      "istochnik": "Techmeme",
+      "zagolovok": "A recap of DC's past week of AI regulation advancements, including Hakeem Jeffries' roadmap, Sam Altman's visit, and Trump signaling the need for regulation (Tim Higgins/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261221/p11#a261221p11",
+      "data": "2026-12-21T09:15:55Z",
+      "tekst": "Статья: https://www.wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?st=aSffuT\nTim Higgins / Wall Street Journal:\n\nA recap of DC's past week of AI regulation advancements, including Hakeem Jeffries' roadmap, Sam Altman's visit, and Trump signaling the need for regulation — The week gave us a preview of what's to come under a Democratic-controlled Congress — WASHINGTON—For years …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p10#a261221p10",
+      "istochnik": "Techmeme",
+      "zagolovok": "AI is advancing rapidly, yet the world remains largely unchanged, as most problems are held back by laws, bureaucracy, and politics, not a lack of intelligence (Ezra Klein/New York Times)",
+      "url": "https://www.techmeme.com/261221/p10#a261221p10",
+      "data": "2026-12-21T08:50:01Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/20/opinion/artificial-intelligence-google-go-deep-mind.html?unlocked_article_code=1.ZlE.pTBN.akYAXg_c_ie5&smid=url-share\nEzra Klein / New York Times:\n\nAI is advancing rapidly, yet the world remains largely unchanged, as most problems are held back by laws, bureaucracy, and politics, not a lack of intelligence — There's a pair of chapters in “The Infinity Machine,” Sebastian Mallaby's excellent book on Demis Hassabis …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p9#a261221p9",
+      "istochnik": "Techmeme",
+      "zagolovok": "Freight Company, whose AI-native platform lets shippers contract directly with trucking companies, emerges from stealth with a $20M seed led by Eclipse (Thomas Wasson/FreightWaves)",
+      "url": "https://www.techmeme.com/261221/p9#a261221p9",
+      "data": "2026-12-21T08:35:00Z",
+      "tekst": "Статья: https://www.freightwaves.com/news/freight-company-raises-20m-seed-eclipse\nThomas Wasson / FreightWaves:\n\nFreight Company, whose AI-native platform lets shippers contract directly with trucking companies, emerges from stealth with a $20M seed led by Eclipse — Freight Company, a San Francisco startup that lets shippers contract directly with trucking companies, emerged from stealth Tuesday with $20 million in seed funding led by Eclipse.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p8#a261221p8",
+      "istochnik": "Techmeme",
+      "zagolovok": "Netherlands-based QphoX, which develops optical interconnect tech to connect quantum processors, raised a €25M Series A co-led by Wind Capital and Santander (Tamara Djurickovic/Tech.eu)",
+      "url": "https://www.techmeme.com/261221/p8#a261221p8",
+      "data": "2026-12-21T08:05:00Z",
+      "tekst": "Статья: https://tech.eu/2026/12/16/qphox-powers-up-quantum-connectivity-with-eur25m-series-a/\nTamara Djurickovic / Tech.eu:\n\nNetherlands-based QphoX, which develops optical interconnect tech to connect quantum processors, raised a €25M Series A co-led by Wind Capital and Santander — With €25 million in fresh funding, QphoX aims to accelerate the development of commercially viable distributed quantum networks through …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p7#a261221p7",
+      "istochnik": "Techmeme",
+      "zagolovok": "A profile of Tinder co-founder Justin Mateen, who docs show is worth $1B+ after mostly seed investments in 130+ startups, including Kalshi, Deel, and Whop (Alicia Park/Forbes)",
+      "url": "https://www.techmeme.com/261221/p7#a261221p7",
+      "data": "2026-12-21T07:30:51Z",
+      "tekst": "Статья: https://www.forbes.com/sites/aliciapark/2026/12/14/how-tinder-cofounder-justin-mateen-became-silicon-valleys-secret-billionaire-kingmaker/\nAlicia Park / Forbes:\n\nA profile of Tinder co-founder Justin Mateen, who docs show is worth $1B+ after mostly seed investments in 130+ startups, including Kalshi, Deel, and Whop — FROM LEFT TO RIGHT: Tinder cofounder Justin Mateen (center) has built a loyal group of billionaire confidants including AppLovin's Adam Foroughi …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p6#a261221p6",
+      "istochnik": "Techmeme",
+      "zagolovok": "Kira, which builds agentic learning management and other systems for schools, raised a $35M Series B led by NEA and Solari, bringing its total funding to $57.5M (Nick Lichtenberg/Fortune)",
+      "url": "https://www.techmeme.com/261221/p6#a261221p6",
+      "data": "2026-12-21T06:55:01Z",
+      "tekst": "Статья: https://fortune.com/2026/12/17/andrew-ng-kira-35-million-series-b-ai-schools-chatbot-pasinetti/\nNick Lichtenberg / Fortune:\n\nKira, which builds agentic learning management and other systems for schools, raised a $35M Series B led by NEA and Solari, bringing its total funding to $57.5M — Andrea Pasinetti's business runs on a riddle. Make schoolwork too easy, and students hand the thinking to AI and learn nothing.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p5#a261221p5",
+      "istochnik": "Techmeme",
+      "zagolovok": "London-based ORCA Computing, which develops full-stack photonic quantum computers, raised a £32M Series B, bringing its total funding to £56.3M (Rahul Raj/EU-Startups)",
+      "url": "https://www.techmeme.com/261221/p5#a261221p5",
+      "data": "2026-12-21T06:40:01Z",
+      "tekst": "Статья: https://www.eu-startups.com/2026/12/london-based-orca-computing-raises-e38-22-million-to-bring-quantum-accelerators-to-more-data-centres/\nRahul Raj / EU-Startups:\n\nLondon-based ORCA Computing, which develops full-stack photonic quantum computers, raised a £32M Series B, bringing its total funding to £56.3M — ORCA Computing, a London-based photonic quantum computing company specialising in quantum-accelerated AI for science and industrial optimisation …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p4#a261221p4",
+      "istochnik": "Techmeme",
+      "zagolovok": "Meta removed 5.4M social posts in India in H1 2026 after a new takedown rule, up from ~53K posts in 2025; critics say Meta helped censor India's opposition (Zane Irwin/New York Times)",
+      "url": "https://www.techmeme.com/261221/p4#a261221p4",
+      "data": "2026-12-21T06:20:01Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/21/world/asia/india-social-media-censorship.html?unlocked_article_code=1.ZlE.7Gmc.UhTMCYFzR7r8&smid=url-share\nZane Irwin / New York Times:\n\nMeta removed 5.4M social posts in India in H1 2026 after a new takedown rule, up from ~53K posts in 2025; critics say Meta helped censor India's opposition — New rules in India spurred a spike in blocked posts on social media platforms this year, prompting protests, lawsuits and widespread complaints online.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p3#a261221p3",
+      "istochnik": "Techmeme",
+      "zagolovok": "BVIO, which builds personal agent device Violoop X that plugs into and controls users' PCs, raised a $22M seed led by Lanchi after a $3.4M+ Kickstarter campaign (Abhinaya Prabhu/Tech Funding News)",
+      "url": "https://www.techmeme.com/261221/p3#a261221p3",
+      "data": "2026-12-21T05:55:01Z",
+      "tekst": "Статья: https://techfundingnews.com/\nAbhinaya Prabhu / Tech Funding News:\n\nBVIO, which builds personal agent device Violoop X that plugs into and controls users' PCs, raised a $22M seed led by Lanchi after a $3.4M+ Kickstarter campaign — - BVIO Technology has raised $22 million in seed funding led by Lanchi Ventures, with four other investors participating.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p2#a261221p2",
+      "istochnik": "Techmeme",
+      "zagolovok": "SuperDial, which offers AI voice agents to automate communications between healthcare providers and insurers, raised a $38.5M Series B led by N47 (Will Maddox/Axios)",
+      "url": "https://www.techmeme.com/261221/p2#a261221p2",
+      "data": "2026-12-21T05:25:01Z",
+      "tekst": "Статья: https://www.axios.com/pro/health-tech-deals/2026/12/16/superdial-38m-series-b\nWill Maddox / Axios:\n\nSuperDial, which offers AI voice agents to automate communications between healthcare providers and insurers, raised a $38.5M Series B led by N47 — SuperDial raised $38.5 million in Series B funding to scale its AI voice agents across insurers and providers, CEO Sam Schwager tells Axios Pro exclusively.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p1#a261221p1",
+      "istochnik": "Techmeme",
+      "zagolovok": "Satya Nadella warns AI widens the gap between cyberattackers and defenders, proposing early access to advanced AI for defenders, cheaper cyber models, and more (Felix Ng/Cointelegraph)",
+      "url": "https://www.techmeme.com/261221/p1#a261221p1",
+      "data": "2026-12-21T05:01:34Z",
+      "tekst": "Статья: https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers\nFelix Ng / Cointelegraph:\n\nSatya Nadella warns AI widens the gap between cyberattackers and defenders, proposing early access to advanced AI for defenders, cheaper cyber models, and more — Cointelegraph is committed to independent, transparent journalism. This news article is produced in accordance …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p30#a261220p30",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: Nvidia told customers to drop Chinese execs and investors to lower their profile; Jay Puri likened Nvidia to a gun maker, not liable for where chips go (Wall Street Journal)",
+      "url": "https://www.techmeme.com/261220/p30#a261220p30",
+      "data": "2026-12-21T04:40:01Z",
+      "tekst": "Статья: https://www.wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?st=2sd5n5&reflink=desktopwebshare_permalink\nWall Street Journal:\n\nSources: Nvidia told customers to drop Chinese execs and investors to lower their profile; Jay Puri likened Nvidia to a gun maker, not liable for where chips go — The Southeast Asia market was just so-so until Nvidia supercharged sales to customers with barely concealed ties to China",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://x.com/trq212/status/2134763663517200446",
+      "istochnik": "X",
+      "zagolovok": "doing full Recursive Self Improvement today (hit a new bench press PR)",
+      "url": "https://x.com/trq212/status/2134763663517200446",
+      "data": "2026-12-20T21:31:34Z",
+      "tekst": "@trq212: doing full Recursive Self Improvement today (hit a new bench press PR)",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "trq212"
+    },
+    {
+      "id": "https://x.com/gdb/status/2134914688219857226",
+      "istochnik": "X",
+      "zagolovok": "skydive is so much fun Цитирует @bloomjpg: Streamers are having a FIELD DAY with OpenAI's Skydive 🤯",
+      "url": "https://x.com/gdb/status/2134914688219857226",
+      "data": "2026-12-21T07:31:41Z",
+      "tekst": "@gdb: skydive is so much fun\n\nЦитирует @bloomjpg: Streamers are having a FIELD DAY with OpenAI's Skydive 🤯",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2134914460645228552",
+      "istochnik": "X",
+      "zagolovok": "skydive for cleaning up your desktop: Цитирует @ReezyResells: I got skydive today. I turned it on, I told it to open a n",
+      "url": "https://x.com/gdb/status/2134914460645228552",
+      "data": "2026-12-21T07:30:46Z",
+      "tekst": "@gdb: skydive for cleaning up your desktop:\n\nЦитирует @ReezyResells: I got skydive today. I turned it on, I told it to open a new desktop window and then I noticed my desktop had thousands of items on it (100% full and stacked deep)\n\nI asked it to clean up the desktop, and it was basically done before I finished saying the word desktop. \n\nIt took it maybe a quarter second  \n\nAbout to dive in more but holy shit, if this is the future, I’m never touching a mouse again",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2134876213780885931",
+      "istochnik": "X",
+      "zagolovok": "prompt to product: Цитирует @Safinazelhadry: One of my favorite features we recently released in @ChatGPT is turning gen",
+      "url": "https://x.com/gdb/status/2134876213780885931",
+      "data": "2026-12-21T04:58:48Z",
+      "tekst": "@gdb: prompt to product:\n\nЦитирует @Safinazelhadry: One of my favorite features we recently released in @ChatGPT  is turning generated images into real products.\n\nI just turned my 2026 wrap-up into laptop stickers!",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2134862377690743031",
+      "istochnik": "X",
+      "zagolovok": "📈 Цитирует @Similarweb: The number of advertisers on ChatGPT grew 300x in just eight months. When we started tracking ad",
+      "url": "https://x.com/gdb/status/2134862377690743031",
+      "data": "2026-12-21T04:03:49Z",
+      "tekst": "@gdb: 📈\n\nЦитирует @Similarweb: The number of advertisers on ChatGPT grew 300x in just eight months.\n\nWhen we started tracking ads on ChatGPT at the end of March, we identified just 602 advertisers. By November 30, that number had surpassed 181,000.\n\nSeptember marked a turning point, with a record 54K new advertisers. And while percentage growth has since slowed, ChatGPT is still adding around 45K new advertisers a month.\n\nBy December 5, the total was already approaching 187K.\n\nRead more in our full blog: https://www.similarweb.com/blog/marketing/advertising/chatgpt-ad-stats/?utm_medium=social&utm_source=twit",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2134700180142424413",
+      "istochnik": "X",
+      "zagolovok": "♥️ Цитирует @frederickjames: ChatGPT just saved my wife's life Her symptoms: - Constant need to urinate - Burning when u",
+      "url": "https://x.com/gdb/status/2134700180142424413",
+      "data": "2026-12-20T17:19:18Z",
+      "tekst": "@gdb: ♥️\n\nЦитирует @frederickjames: ChatGPT just saved my wife's life\n\nHer symptoms:\n- Constant need to urinate\n- Burning when urinating\n- Lower back pain right side\n\nWe did tests at hospital\nDoctor said was all clear\n\nI sent results to Astra 6.3:\n- Elevated leucocyte (100)\n- Elevated erythrocytes (150)\n- CRP 10.4 (inflammation)\n\nDiagnosis: Confirmed UTI, very likely kidney infection. Left untreated can cause: permenant kidney damage & sepsis.\n\nShe's now on a course of antibiotics. Not ideal, but better than the alternative.\n\nAI access is a human right.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2134599510777364765",
+      "istochnik": "X",
+      "zagolovok": "♥️ Цитирует @x0_lua: so chatgpt somewhat saved my dads life recently a couple of weeks ago, my dad ate a kebab from the ",
+      "url": "https://x.com/gdb/status/2134599510777364765",
+      "data": "2026-12-20T10:39:16Z",
+      "tekst": "@gdb: ♥️\n\nЦитирует @x0_lua: so chatgpt somewhat saved my dads life recently \n\na couple of weeks ago, my dad ate a kebab from the local kebab shop and got a pretty bad case of food poisoning. he never gets sick ever, so it was pretty shocking already to see something wreck him for a full 5 days. \n\non the 6th day he seemed over the illness but then suddenly he was feeling weak in the legs and shaky in the hands.\n\nwe all just passed it off as him still recovering from the food poisoning, having not eaten much and he had lost a significant amount of weight \n\nanother day passed and his “muscle weakness” (so we thought) was getting worse and he suddenly couldn’t lift his feet to take a step and his arms so weak he couldn’t open a bottle of water \n\nmy mum is a pretty avid chatgpt user and basically consults it constantly \nshe asked if it’s just muscle weakness from the food poisoning and it said it was possible, but seemed more likely that he had Guillain-Barré syndrome, despite it being rare. \n\nmum argued with it for a day, and it was adamant that she needed to take him to hospital and would not sway from this. \nshe finally relented and put dad in a car and drove him to emergency despite his arguments \n\nthe small town hospital were reluctant to consider it was this syndrome and argued that he was just weak from the food poisoning \nmum consulted her oracle and it urged her to push back and not take no for an answer \n\nthey ended up calling the larger hospital an hour away, and they told them to put my dad in an ambulance and send him there asap. \n\nturns out he did have Guillain-Barré and his antibodies were attacking his nervous system and damaging his nerves. \nafter a 5 day hospital stay, they treated him and concluded that they had caught it in the most earliest stage, and if left another day or two he would likely be on a ventilator and would take him a very long time to recover. \n\nthey said that it usually does get passed off as weakness from the initial illness and often goes untreated until it gets significantly worse, causing more nerve damage. \nat this stage he will only need a few months to recover and regain full movement of his legs and hands. \n\nthe whole thing has really shaken up my family, my dad has never even had a headache in his life. our family friends are all shocked by it too, we would never have expected someone like my dad to get sick like this but we are all so thankful that mums a crazy chatgpt addict.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2134916389551132815",
+      "istochnik": "X",
+      "zagolovok": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everyt",
+      "url": "https://x.com/thsottiaux/status/2134916389551132815",
+      "data": "2026-12-21T07:38:26Z",
+      "tekst": "@thsottiaux: I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/romainhuet/status/2134847318566297947",
+      "istochnik": "X",
+      "zagolovok": "This is why token efficiency matters so much. It lets us deliver frontier intelligence at a lower cost per task. Incredi",
+      "url": "https://x.com/romainhuet/status/2134847318566297947",
+      "data": "2026-12-21T03:03:58Z",
+      "tekst": "@romainhuet: This is why token efficiency matters so much. It lets us deliver frontier intelligence at a lower cost per task.\n\nIncredible work by our research team!\n\nЦитирует @haider1: okay wow... gpt-6.3 astra isn't just a fable competitor but also takes on haiku 5.5 and deepseek v4.1 flash\n\nastra 6.3 low beats both on high at less than half the cost per task and it's fast as hell too.\n\nit's also on par with helium med at half the cost and with 11x fewer tokens",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "romainhuet"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "AnthropicAI",
+      "claudeai",
+      "ClaudeDevs",
+      "bcherny",
+      "_catwu",
+      "mikeyk",
+      "AIatMeta",
+      "cursor_ai",
+      "karpathy",
+      "simonw",
+      "swyx",
+      "testingcatalog",
+      "btibor91"
+    ]
+  }
+}

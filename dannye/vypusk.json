@@ -1,0 +1,82 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {
+   "zagolovok": "Обзор недели регулирования ИИ в Вашингтоне: дорожная карта Хакима Джеффриса, визит Сэма Альтмана и сигналы Трампа о необходимости регулирования",
+   "url": "https://www.techmeme.com/261221/p11#a261221p11",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261221/p11#a261221p11"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Спрос на GPT-6.3 Astra вырос быстрее, чем на любую прежнюю модель: за неделю добавили столько же токенов в минуту, сколько вся ChatGPT обрабатывала прошлым июлем",
+   "url": "https://x.com/thsottiaux/status/2134916389551132815",
+   "akkaunt": "thsottiaux",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/thsottiaux/status/2134916389551132815"
+   ]
+  },
+  {
+   "zagolovok": "GPT-6.3 Astra на низком уровне рассуждения обходит Haiku 5.5 и DeepSeek V4.1 Flash на высоком при вдвое меньшей цене за задачу",
+   "url": "https://x.com/romainhuet/status/2134847318566297947",
+   "akkaunt": "romainhuet",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/romainhuet/status/2134847318566297947"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "На площадке Nscale в Западной Виргинии, строившейся для Anthropic, обрушилась конструкция — за нес дней до остановки стройки из-за денег",
+   "url": "https://www.techmeme.com/261221/p14#a261221p14",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261221/p14#a261221p14"
+   ]
+  },
+  {
+   "zagolovok": "Акции китайских Zhipu и MiniMax упали примерно на 80% от пиков: отрасль в унынии из-за растущего отставания моделей после ограничений на чипы и дистилляцию",
+   "url": "https://www.techmeme.com/261221/p12#a261221p12",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261221/p12#a261221p12"
+   ]
+  },
+  {
+   "zagolovok": "SuperDial, ИИ-голосовые агенты для связи клиник со страховщиками, привлекла 38,5 млн долларов раунда B",
+   "url": "https://www.techmeme.com/261221/p2#a261221p2",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261221/p2#a261221p2"
+   ]
+  },
+  {
+   "zagolovok": "Kira, агентные системы управления обучением для школ, привлекла 35 млн долларов раунда B",
+   "url": "https://www.techmeme.com/261221/p6#a261221p6",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261221/p6#a261221p6"
+   ]
+  },
+  {
+   "zagolovok": "BVIO, устройство Violoop X для управления компьютером ИИ-агентом, привлекла 22 млн долларов начального раунда",
+   "url": "https://www.techmeme.com/261221/p3#a261221p3",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261221/p3#a261221p3"
+   ]
+  }
+ ],
+ "github": []
+}
