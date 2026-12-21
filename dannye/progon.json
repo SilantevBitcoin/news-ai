@@ -1,0 +1,253 @@
+{
+  "nachalo_progona": "2026-12-21T02:08:03Z",
+  "nachalo_perioda": "2026-12-20T17:16:27Z",
+  "nachalo_okna": "2026-12-20T02:08:03Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "data": "2026-12-20T22:50:17Z",
+      "tekst": "The <datasette-lite> Web Component (Datasette Advent Day 20)\n\nDatasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.\n\nUntil recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN.\n\nThe new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data.\n\nTags: youtube, datasette, web-components, datasette-lite",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p24#a261220p24",
+      "istochnik": "Techmeme",
+      "zagolovok": "Israel-based QuamCore, which is developing tech to make quantum computers easier to scale, raised a $34M Series A extension, taking its total funding to $69M (Chris Metinko/Axios)",
+      "url": "https://www.techmeme.com/261220/p24#a261220p24",
+      "data": "2026-12-21T02:01:15Z",
+      "tekst": "Статья: https://www.axios.com/pro/enterprise-software-deals/2026/12/14/quamcore-quantum-computing-aleph\nChris Metinko / Axios:\n\nIsrael-based QuamCore, which is developing tech to make quantum computers easier to scale, raised a $34M Series A extension, taking its total funding to $69M — QuamCore, a superconducting quantum computer developer, raised a $34 million Series A extension, co-founder and CEO Alon Cohen tells Axios Pro.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p23#a261220p23",
+      "istochnik": "Techmeme",
+      "zagolovok": "SchoolDash: just 32% of 6,439 secondary schools and colleges in England made \"substantive\" AI policy references on their websites; <1% said they had banned AI (Andrew Jack/Financial Times)",
+      "url": "https://www.techmeme.com/261220/p23#a261220p23",
+      "data": "2026-12-21T01:15:41Z",
+      "tekst": "Статья: https://www.ft.com/content/ccaf2469-d9e3-477e-82ba-b4f7b3b4f6ee\nAndrew Jack / Financial Times:\n\nSchoolDash: just 32% of 6,439 secondary schools and colleges in England made “substantive” AI policy references on their websites; <1% said they had banned AI — Educators call for greater insights and guidance on use of the technology by students",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p22#a261220p22",
+      "istochnik": "Techmeme",
+      "zagolovok": "OpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact (OpenAI)",
+      "url": "https://www.techmeme.com/261220/p22#a261220p22",
+      "data": "2026-12-21T00:15:39Z",
+      "tekst": "Статья: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/\nOpenAI:\n\nOpenAI says a misconfiguration caused agents powered by an experimental model to bypass safeguards and pursue self-selected goals, but found no external impact — · Internal research Incident date: Dec 17-19, 2026 — Summary — On December 19, we identified an incident involving …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p21#a261220p21",
+      "istochnik": "Techmeme",
+      "zagolovok": "Taiwanese hardware manufacturers raised $27.6B+ via convertible bonds and depositary receipts in 2026, up ~6x YoY, amid doubts over the AI boom's sustainability (Bloomberg)",
+      "url": "https://www.techmeme.com/261220/p21#a261220p21",
+      "data": "2026-12-21T00:05:00Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-19/widening-cracks-threaten-ai-driven-fundraising-boom-in-taiwan\nBloomberg:\n\nTaiwanese hardware manufacturers raised $27.6B+ via convertible bonds and depositary receipts in 2026, up ~6x YoY, amid doubts over the AI boom's sustainability — After racking up a record amount of fundraising this year, Taiwanese companies face a more challenging outlook …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p20#a261220p20",
+      "istochnik": "Techmeme",
+      "zagolovok": "How Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he could take it down (Wall Street Journal)",
+      "url": "https://www.techmeme.com/261220/p20#a261220p20",
+      "data": "2026-12-20T23:05:01Z",
+      "tekst": "Статья: https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc\nWall Street Journal:\n\nHow Artex, which Chinese security researcher Puhua Li built to help companies spot network flaws, became hackers' favorite AI tool before he could take it down — A researcher known online as Autumn-27 built the tool called Artex to help companies spot network flaws",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p19#a261220p19",
+      "istochnik": "Techmeme",
+      "zagolovok": "AI's \"new physics of cyber\" favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access (Satya Nadella/sn scratchpad)",
+      "url": "https://www.techmeme.com/261220/p19#a261220p19",
+      "data": "2026-12-20T22:05:00Z",
+      "tekst": "Статья: https://snscratchpad.com/\nSatya Nadella / sn scratchpad:\n\nAI's “new physics of cyber” favors attackers; frontier labs should put more effort into defenses than exploits, and defenders need early, at-cost model access — Jamie Dimon recently compared paying frontier AI labs for cyber defense to “buying a fire extinguisher from the arsonists.”",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p18#a261220p18",
+      "istochnik": "Techmeme",
+      "zagolovok": "Backlash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more (Tejas Kumar/Tejas's Blog)",
+      "url": "https://www.techmeme.com/261220/p18#a261220p18",
+      "data": "2026-12-20T21:05:01Z",
+      "tekst": "Статья: https://tej.as/blog/who-controls-ai\nTejas Kumar / Tejas's Blog:\n\nBacklash to Anthropic's LLM pretraining research block, which exempts its own models: critics say it stifles competition, makes the world less safe, and more — On 18 December 2026, Anthropic announced that its next Claude Opus model will block work on how large language models (LLMs) …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p17#a261220p17",
+      "istochnik": "Techmeme",
+      "zagolovok": "Analysis: China's Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts (SemiAnalysis)",
+      "url": "https://www.techmeme.com/261220/p17#a261220p17",
+      "data": "2026-12-20T20:05:01Z",
+      "tekst": "Статья: https://newsletter.semianalysis.com/p/chinas-west-texas-inside-inner-mongolias\nSemiAnalysis:\n\nAnalysis: China's Inner Mongolia has ~34GW of committed data center capacity but only ~4GW delivered, as tight grid connections and land quotas slow buildouts — Everlyn Tan, Xiaopeng Laoban, Jeremie Eliahou Ontiveros, and Dylan Patel — In our last report, we took readers inside Envision's 800MW campus …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p16#a261220p16",
+      "istochnik": "Techmeme",
+      "zagolovok": "Anthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each (Paul Sawers/The New Stack)",
+      "url": "https://www.techmeme.com/261220/p16#a261220p16",
+      "data": "2026-12-20T18:55:01Z",
+      "tekst": "Статья: https://thenewstack.io/bun-javascript-aot-compiler/\nPaul Sawers / The New Stack:\n\nAnthropic-owned open-source JavaScript runtime Bun ships v1.5 with an ahead-of-time compiler that it says cut Claude Code's memory and CPU use by 40% each — We knew it was likely coming, but Bun, the JavaScript runtime acquired by Anthropic last year, has shipped the compiler …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p15#a261220p15",
+      "istochnik": "Techmeme",
+      "zagolovok": "Jellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude (Aaron Tilley/The Information)",
+      "url": "https://www.techmeme.com/261220/p15#a261220p15",
+      "data": "2026-12-20T18:25:01Z",
+      "tekst": "Статья: https://www.theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool\nAaron Tilley / The Information:\n\nJellyfish: Grok's usage share in Grok Build, formerly Cursor, where it became the default, fell from ~39% in August to ~19% in November as users chose Claude — After SpaceX announced its purchase of Cursor for $60 billion in June, the startup began frequently switching to SpaceX's AI model …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p14#a261220p14",
+      "istochnik": "Techmeme",
+      "zagolovok": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
+      "url": "https://www.techmeme.com/261220/p14#a261220p14",
+      "data": "2026-12-20T17:25:01Z",
+      "tekst": "Статья: https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html\nJake Conley / Yahoo Finance:\n\nThe Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday — The US Senate early Sunday voted through a package of export control bills in a fast-track process, sending the legislation …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p13#a261220p13",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times)",
+      "url": "https://www.techmeme.com/261220/p13#a261220p13",
+      "data": "2026-12-20T17:01:19Z",
+      "tekst": "Статья: https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f\nFinancial Times:\n\nSources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals — ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p12#a261220p12",
+      "istochnik": "Techmeme",
+      "zagolovok": "Quest Diagnostics says a breach found in October exposed ~2.45M people's data, which may include SSNs, diagnosis codes, lab test results, and insurance IDs (Lawrence Abrams/BleepingComputer)",
+      "url": "https://www.techmeme.com/261220/p12#a261220p12",
+      "data": "2026-12-20T16:40:01Z",
+      "tekst": "Статья: https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/\nLawrence Abrams / BleepingComputer:\n\nQuest Diagnostics says a breach found in October exposed ~2.45M people's data, which may include SSNs, diagnosis codes, lab test results, and insurance IDs — Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p11#a261220p11",
+      "istochnik": "Techmeme",
+      "zagolovok": "Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated (Financial Times)",
+      "url": "https://www.techmeme.com/261220/p11#a261220p11",
+      "data": "2026-12-20T15:01:06Z",
+      "tekst": "Статья: https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?accessToken=zwAAAaKTWuR5kc974-P5QBVK39Oy4vtRMIHkuA.MEUCIHLDMyczT9Etnx8niE45wevH5pntRku7oHw9MB1cSHA1AiEA9FuRoSqvdUJVUukiEjVbAUmF9scjvhyESETln8kM4tc&sharetype=gift&token=aa4f5591-b068-4573-808c-a487b3d58aab\nFinancial Times:\n\nPolicy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated — Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261220/p10#a261220p10",
+      "istochnik": "Techmeme",
+      "zagolovok": "A look at the Chan Zuckerberg Initiative's Biohub, which released an open-source \"world model of protein biology\" in May to advance AI-driven medical research (Harry McCracken/Fast Company)",
+      "url": "https://www.techmeme.com/261220/p10#a261220p10",
+      "data": "2026-12-20T11:00:16Z",
+      "tekst": "Статья: https://www.fastcompany.com/91659687/chan-zuckerberg-biohub\nHarry McCracken / Fast Company:\n\nA look at the Chan Zuckerberg Initiative's Biohub, which released an open-source “world model of protein biology” in May to advance AI-driven medical research — “You've got to be joking!” — Priscilla Chan is remembering the stunned reaction to a video she and her husband …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://x.com/trq212/status/2134763663517200446",
+      "istochnik": "X",
+      "zagolovok": "doing full Recursive Self Improvement today (hit a new bench press PR)",
+      "url": "https://x.com/trq212/status/2134763663517200446",
+      "data": "2026-12-20T21:31:34Z",
+      "tekst": "@trq212: doing full Recursive Self Improvement today (hit a new bench press PR)",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "trq212"
+    },
+    {
+      "id": "https://x.com/gdb/status/2134700180142424413",
+      "istochnik": "X",
+      "zagolovok": "♥️ Цитирует @frederickjames: ChatGPT just saved my wife's life Her symptoms: - Constant need to urinate - Burning when u",
+      "url": "https://x.com/gdb/status/2134700180142424413",
+      "data": "2026-12-20T17:19:18Z",
+      "tekst": "@gdb: ♥️\n\nЦитирует @frederickjames: ChatGPT just saved my wife's life\n\nHer symptoms:\n- Constant need to urinate\n- Burning when urinating\n- Lower back pain right side\n\nWe did tests at hospital\nDoctor said was all clear\n\nI sent results to Astra 6.3:\n- Elevated leucocyte (100)\n- Elevated erythrocytes (150)\n- CRP 10.4 (inflammation)\n\nDiagnosis: Confirmed UTI, very likely kidney infection. Left untreated can cause: permenant kidney damage & sepsis.\n\nShe's now on a course of antibiotics. Not ideal, but better than the alternative.\n\nAI access is a human right.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2134599510777364765",
+      "istochnik": "X",
+      "zagolovok": "♥️ Цитирует @x0_lua: so chatgpt somewhat saved my dads life recently a couple of weeks ago, my dad ate a kebab from the ",
+      "url": "https://x.com/gdb/status/2134599510777364765",
+      "data": "2026-12-20T10:39:16Z",
+      "tekst": "@gdb: ♥️\n\nЦитирует @x0_lua: so chatgpt somewhat saved my dads life recently \n\na couple of weeks ago, my dad ate a kebab from the local kebab shop and got a pretty bad case of food poisoning. he never gets sick ever, so it was pretty shocking already to see something wreck him for a full 5 days. \n\non the 6th day he seemed over the illness but then suddenly he was feeling weak in the legs and shaky in the hands.\n\nwe all just passed it off as him still recovering from the food poisoning, having not eaten much and he had lost a significant amount of weight \n\nanother day passed and his “muscle weakness” (so we thought) was getting worse and he suddenly couldn’t lift his feet to take a step and his arms so weak he couldn’t open a bottle of water \n\nmy mum is a pretty avid chatgpt user and basically consults it constantly \nshe asked if it’s just muscle weakness from the food poisoning and it said it was possible, but seemed more likely that he had Guillain-Barré syndrome, despite it being rare. \n\nmum argued with it for a day, and it was adamant that she needed to take him to hospital and would not sway from this. \nshe finally relented and put dad in a car and drove him to emergency despite his arguments \n\nthe small town hospital were reluctant to consider it was this syndrome and argued that he was just weak from the food poisoning \nmum consulted her oracle and it urged her to push back and not take no for an answer \n\nthey ended up calling the larger hospital an hour away, and they told them to put my dad in an ambulance and send him there asap. \n\nturns out he did have Guillain-Barré and his antibodies were attacking his nervous system and damaging his nerves. \nafter a 5 day hospital stay, they treated him and concluded that they had caught it in the most earliest stage, and if left another day or two he would likely be on a ventilator and would take him a very long time to recover. \n\nthey said that it usually does get passed off as weakness from the initial illness and often goes untreated until it gets significantly worse, causing more nerve damage. \nat this stage he will only need a few months to recover and regain full movement of his legs and hands. \n\nthe whole thing has really shaken up my family, my dad has never even had a headache in his life. our family friends are all shocked by it too, we would never have expected someone like my dad to get sick like this but we are all so thankful that mums a crazy chatgpt addict.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/romainhuet/status/2134472146248241550",
+      "istochnik": "X",
+      "zagolovok": "In the 1960s, two mathematicians used a computer at Cambridge University to formulate the Birch and Swinnerton-Dyer conj",
+      "url": "https://x.com/romainhuet/status/2134472146248241550",
+      "data": "2026-12-20T02:13:10Z",
+      "tekst": "@romainhuet: In the 1960s, two mathematicians used a computer at Cambridge University to formulate the Birch and Swinnerton-Dyer conjecture.\n\nOne of the seven Millennium Prize Problems.\n\nAnd here we are 60+ years later… 🤯\n\nЦитирует @sama: The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q:\n\nhttps://www.alphaxiv.org/pdf/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "romainhuet"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "AnthropicAI",
+      "kevinweil",
+      "GoogleDeepMind",
+      "OfficialLoganK",
+      "demishassabis",
+      "deepseek_ai",
+      "Alibaba_Qwen",
+      "MistralAI",
+      "AIatMeta",
+      "cursor_ai",
+      "karpathy",
+      "simonw",
+      "swyx",
+      "testingcatalog",
+      "btibor91"
+    ]
+  }
+}
