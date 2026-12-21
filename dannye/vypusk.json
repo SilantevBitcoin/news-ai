@@ -1,0 +1,17 @@
+{
+  "krupnye": [],
+  "sayty": [
+    {"zagolovok": "Anthropic рассказала, как обучает и проверяет выравнивание Claude: из данных предобучения убирают примеры неправильного поведения ИИ, а в обучении с подкреплением поощряют безопасное поведение", "url": "https://www.techmeme.com/261221/p32#a261221p32", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261221/p32#a261221p32"]},
+    {"zagolovok": "Claude Platform: через Admin API организации Claude Enterprise могут узнать, какие сотрудники проходили курсы Claude Academy и кто их завершил", "url": "https://platform.claude.com/docs/en/release-notes/overview#academy-enrollments", "istochnik": "Claude Platform", "zvezda": false, "idy": ["https://platform.claude.com/docs/en/release-notes/overview#academy-enrollments"]},
+    {"zagolovok": "Amazon подключила ассистента Instinct к Shopping MCP: агентные рекомендации товаров появятся у пользователей в США через iMessage и RCS, в выдаче возможны спонсорские позиции", "url": "https://www.techmeme.com/261221/p22#a261221p22", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261221/p22#a261221p22", "https://www.techmeme.com/261221/p27#a261221p27"]}
+  ],
+  "x": [
+    {"zagolovok": "OpenAI запускает программу Voyager: компании и исследователи, среди них AMD и Epic, получат ранний доступ к невыпущенным моделям вроде GPT-Ada", "url": "https://x.com/OpenAI/status/2135014448427565210", "akkaunt": "OpenAI", "zvezda": false, "idy": ["https://x.com/OpenAI/status/2135014448427565210", "https://x.com/sama/status/2135018874408239401", "https://x.com/gdb/status/2135039666764259504", "https://www.techmeme.com/261221/p20#a261221p20", "https://www.techmeme.com/261221/p28#a261221p28", "https://www.techmeme.com/261221/p21#a261221p21"]}
+  ],
+  "dengi": [
+    {"zagolovok": "Акции Anthropic упали до 11% в день включения в индекс Nasdaq 100 — сильнейшее снижение за день с 24 ноября после шести дней роста", "url": "https://www.techmeme.com/261221/p26#a261221p26", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261221/p26#a261221p26"]},
+    {"zagolovok": "Разработчик открытой обвязки для ИИ-моделей Pi, компания Earendil, привлекла 25 млн долларов в seed-раунде и выпустила Pi Roam — общее пространство для создания и запуска ИИ-агентов", "url": "https://www.techmeme.com/261221/p31#a261221p31", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261221/p31#a261221p31"]},
+    {"zagolovok": "Амстердамская Desert Ant Labs, делающая компактные ИИ-модели для телефонов, ноутбуков и робототехники, привлекла 21 млн евро в seed-раунде", "url": "https://www.techmeme.com/261221/p25#a261221p25", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261221/p25#a261221p25"]}
+  ],
+  "github": []
+}

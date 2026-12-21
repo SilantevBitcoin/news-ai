@@ -1,0 +1,330 @@
+{
+  "nachalo_progona": "2026-12-21T18:07:56Z",
+  "nachalo_perioda": "2026-12-21T09:16:37Z",
+  "nachalo_okna": "2026-12-20T18:07:56Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#academy-enrollments",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 21, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#academy-enrollments",
+      "data": "2026-12-21T00:00:00Z",
+      "tekst": "- Claude Enterprise organizations can now use the Admin API to read which members took which Claude Academy courses and who completed them. The endpoint takes an Enterprise Admin API key with the read:academy scope. It isn’t available to organizations with HIPAA readiness enabled. See Read Claude Academy enrollments with the Admin API.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+      "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+      "data": "2026-12-20T22:50:17Z",
+      "tekst": "The <datasette-lite> Web Component (Datasette Advent Day 20)\n\nDatasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works.\n\nUntil recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN.\n\nThe new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data.\n\nTags: youtube, datasette, web-components, datasette-lite",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p32#a261221p32",
+      "istochnik": "Techmeme",
+      "zagolovok": "Anthropic details Claude's alignment training and evals, including filtering AI misalignment examples from pretraining data and rewarding safe behavior in RL (Anthropic)",
+      "url": "https://www.techmeme.com/261221/p32#a261221p32",
+      "data": "2026-12-21T18:05:00Z",
+      "tekst": "Статья: https://www.anthropic.com/research/aligning-claude\nAnthropic:\n\nAnthropic details Claude's alignment training and evals, including filtering AI misalignment examples from pretraining data and rewarding safe behavior in RL — We're publishing two technical reports on our process for alignment—how we train our AI models to behave safely, follow user instructions …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p31#a261221p31",
+      "istochnik": "Techmeme",
+      "zagolovok": "Earendil, developer of the open-source AI model harness Pi, raised a $25M seed and releases Pi Roam, a shared space for users to build, share, and run AI agents (Tim Fernholz/TechCrunch)",
+      "url": "https://www.techmeme.com/261221/p31#a261221p31",
+      "data": "2026-12-21T17:20:00Z",
+      "tekst": "Статья: https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/\nTim Fernholz / TechCrunch:\n\nEarendil, developer of the open-source AI model harness Pi, raised a $25M seed and releases Pi Roam, a shared space for users to build, share, and run AI agents — The start-up behind Pi, a popular open-source AI model harness, is releasing Pi Roam, a novel platform that allows multiple users to build, share and run AI agents.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p30#a261221p30",
+      "istochnik": "Techmeme",
+      "zagolovok": "Prozo, which provides fulfillment and supply chain services to consumer brands in India, raised a ~$35.8M Series C led by L Catterton (Harsh Upadhyay/Entrackr)",
+      "url": "https://www.techmeme.com/261221/p30#a261221p30",
+      "data": "2026-12-21T17:15:02Z",
+      "tekst": "Статья: https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489\nHarsh Upadhyay / Entrackr:\n\nProzo, which provides fulfillment and supply chain services to consumer brands in India, raised a ~$35.8M Series C led by L Catterton — Gurugram-based supply chain and logistics startup Prozo has raised Rs 330 crore ($35.8 million) in its Series C funding round led by global consumer-focused investment firm L Catterton.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p29#a261221p29",
+      "istochnik": "Techmeme",
+      "zagolovok": "The FCC says AT&T has agreed to invest $75M in new cybersecurity enhancements and pay $15M to US Treasury to resolve a probe into its 2024 data breach (David Shepardson/Reuters)",
+      "url": "https://www.techmeme.com/261221/p29#a261221p29",
+      "data": "2026-12-21T17:05:08Z",
+      "tekst": "Статья: https://www.reuters.com/business/media-telecom/att-invest-75-million-cybersecurity-efforts-resolve-us-probe-2026-12-21/\nDavid Shepardson / Reuters:\n\nThe FCC says AT&T has agreed to invest $75M in new cybersecurity enhancements and pay $15M to US Treasury to resolve a probe into its 2024 data breach — WASHINGTON - Wireless company AT&T (T.N) has agreed to invest $75 million in new cybersecurity and data security enhancements to resolve …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p28#a261221p28",
+      "istochnik": "Techmeme",
+      "zagolovok": "OpenAI says GPT-Ada scored 37.1 on GDPx's chip design tests vs. 15.6 for Claude Fable 5.2 and topped Higgsfield's new code-to-video benchmark (OpenAI)",
+      "url": "https://www.techmeme.com/261221/p28#a261221p28",
+      "data": "2026-12-21T16:30:00Z",
+      "tekst": "Статья: https://openai.com/index/voyager/\nOpenAI:\n\nOpenAI says GPT-Ada scored 37.1 on GDPx's chip design tests vs. 15.6 for Claude Fable 5.2 and topped Higgsfield's new code-to-video benchmark — Resize the artwork. Use the arrow keys to move a square. Press Enter to select the next square. … What can Voyager models do?",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p27#a261221p27",
+      "istochnik": "Techmeme",
+      "zagolovok": "Instinct will use Amazon's Shopping MCP for product recommendations; Amazon says sponsored product listings may appear in Instinct's recommendations (Jason Del Rey/The Aisle)",
+      "url": "https://www.techmeme.com/261221/p27#a261221p27",
+      "data": "2026-12-21T16:15:00Z",
+      "tekst": "Статья: https://www.readtheaisle.com/p/amazon-instinct-agentic-ai-shopping-commerce-deal-sponsored-product-ads\nJason Del Rey / The Aisle:\n\nInstinct will use Amazon's Shopping MCP for product recommendations; Amazon says sponsored product listings may appear in Instinct's recommendations — Call it a Christmas week miracle, albeit a little late for the main holiday shopping rush. … Yes, the same Amazon that has spent …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p26#a261221p26",
+      "istochnik": "Techmeme",
+      "zagolovok": "Anthropic's shares fall as much as 11%, the biggest intraday drop since November 24, as it joins the Nasdaq 100 Index, following a six-day rally for the stock (Ryan Vlastelica/Bloomberg)",
+      "url": "https://www.techmeme.com/261221/p26#a261221p26",
+      "data": "2026-12-21T15:45:12Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-21/anthropic-eyes-worst-drop-since-ipo-snaps-six-day-win-streak\nRyan Vlastelica / Bloomberg:\n\nAnthropic's shares fall as much as 11%, the biggest intraday drop since November 24, as it joins the Nasdaq 100 Index, following a six-day rally for the stock — Anthropic PBC shares fell sharply Monday, with the artificial intelligence lab retreating in its first session as a member of the Nasdaq 100 Index.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p25#a261221p25",
+      "istochnik": "Techmeme",
+      "zagolovok": "Amsterdam-based Desert Ant Labs, which builds compact on-device AI models for phones, laptops, and robotics, raised a €21M seed led by Plural and Relentless (Jeremy Kahn/Fortune)",
+      "url": "https://www.techmeme.com/261221/p25#a261221p25",
+      "data": "2026-12-21T15:30:01Z",
+      "tekst": "Статья: https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/\nJeremy Kahn / Fortune:\n\nAmsterdam-based Desert Ant Labs, which builds compact on-device AI models for phones, laptops, and robotics, raised a €21M seed led by Plural and Relentless — Desert Ant Labs, an Amsterdam-based startup that builds small AI models designed to run on phones and laptops …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p24#a261221p24",
+      "istochnik": "Techmeme",
+      "zagolovok": "George Hotz criticizes Anthropic's safety and restriction messaging as fear-mongering and \"doom propaganda\", and predicts IP-heavy US business models will fail (George Hotz/the singularity is nearer)",
+      "url": "https://www.techmeme.com/261221/p24#a261221p24",
+      "data": "2026-12-21T15:10:01Z",
+      "tekst": "Статья: https://geohot.github.io/\nGeorge Hotz / the singularity is nearer:\n\nGeorge Hotz criticizes Anthropic's safety and restriction messaging as fear-mongering and “doom propaganda”, and predicts IP-heavy US business models will fail — It's funny seeing the latest round of Anthropic doom propaganda. The future is coming fast, it's very scary …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p23#a261221p23",
+      "istochnik": "Techmeme",
+      "zagolovok": "Capital One agrees to acquire Cars.com for ~$993M in cash, paying $17 per share, set to close in Q1 2027; Cars.com serves 24M+ car buyers and sellers per month (Catriona Marangi/CNBC)",
+      "url": "https://www.techmeme.com/261221/p23#a261221p23",
+      "data": "2026-12-21T14:50:05Z",
+      "tekst": "Статья: https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html\nCatriona Marangi / CNBC:\n\nCapital One agrees to acquire Cars.com for ~$993M in cash, paying $17 per share, set to close in Q1 2027; Cars.com serves 24M+ car buyers and sellers per month — Capital One announced on Monday that it agreed to buy Cars.com in an all-cash deal for $17 per share, or about $993 million.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p22#a261221p22",
+      "istochnik": "Techmeme",
+      "zagolovok": "Amazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS messaging (About Amazon)",
+      "url": "https://www.techmeme.com/261221/p22#a261221p22",
+      "data": "2026-12-21T14:01:00Z",
+      "tekst": "Статья: https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping\nAbout Amazon:\n\nAmazon partners with AI assistant Instinct to roll out agentic shopping recommendations to Instinct users across the US via iMessage and RCS messaging — Alexa for Shopping brings relevant items from Amazon's broad selection of products at everyday low prices with fast delivery to Instinct …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p21#a261221p21",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures (Madison Mills/Axios)",
+      "url": "https://www.techmeme.com/261221/p21#a261221p21",
+      "data": "2026-12-21T13:55:00Z",
+      "tekst": "Статья: https://www.axios.com/2026/12/21/scoop-openai-anthropic-deals-unreleased-models\nMadison Mills / Axios:\n\nSources: OpenAI and Anthropic are pitching access to unreleased, frontier AI models to some corporate and research partners; some deals are in the nine figures — OpenAI and Anthropic have floated selling access to frontier, unreleased AI models with powerful new capabilities to potential partners …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p20#a261221p20",
+      "istochnik": "Techmeme",
+      "zagolovok": "OpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada (Bloomberg)",
+      "url": "https://www.techmeme.com/261221/p20#a261221p20",
+      "data": "2026-12-21T13:50:07Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models\nBloomberg:\n\nOpenAI launches Voyager, an initiative to give select corporate and research partners like AMD and Epic early access to unreleased AI models like GPT-Ada — OpenAI is letting a select group of companies and research organizations use its powerful unreleased artificial intelligence models …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p19#a261221p19",
+      "istochnik": "Techmeme",
+      "zagolovok": "Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers to power the AI infrastructure boom (Bloomberg)",
+      "url": "https://www.techmeme.com/261221/p19#a261221p19",
+      "data": "2026-12-21T12:35:01Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom\nBloomberg:\n\nNvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft are hiring energy traders, negotiators, and engineers to power the AI infrastructure boom — The world's largest tech firms are racing to hire energy and natural gas experts in the high-stakes scramble for the electricity needed to power massive data centers.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261221/p18#a261221p18",
+      "istochnik": "Techmeme",
+      "zagolovok": "Texas data center developers are pushing ahead despite Governor-elect Gina Hinojosa's moratorium pledge; Cleanview says Texas hosts ~25% of planned US capacity (New York Times)",
+      "url": "https://www.techmeme.com/261221/p18#a261221p18",
+      "data": "2026-12-21T11:30:01Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html?unlocked_article_code=1.ZlE.EOoO.lnByvIDKr8aT&smid=url-share\nNew York Times:\n\nTexas data center developers are pushing ahead despite Governor-elect Gina Hinojosa's moratorium pledge; Cleanview says Texas hosts ~25% of planned US capacity — The incoming Democratic governor has promised to pause data center permitting, but regulatory uncertainty has done little to dissuade many developers.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://x.com/sama/status/2135018874408239401",
+      "istochnik": "X",
+      "zagolovok": "A very, very capable new model. We want to empower people to drive the world forward with frontier AI; it can now help w",
+      "url": "https://x.com/sama/status/2135018874408239401",
+      "data": "2026-12-21T14:25:41Z",
+      "tekst": "@sama: A very, very capable new model.\n\nWe want to empower people to drive the world forward with frontier AI; it can now help with scientific discovery and many kinds of invention.\n\nWe will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can.\n\nThe future should be awesome, and broadly distributed.\n\nЦитирует @OpenAI: We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\n\nThe first model in this program is GPT-Ada. In early testing, it has already been transformative in areas including:\n- Chip design\n- Kernel optimization\n- Software engineering\n- Animation and game development\n- Physical engineering\n- Forecasting and quantitative research\n- Cosmology\n- Particle physics\n…and more.\n\nTo help partners achieve breakthroughs on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones. We’re excited to explore it in many real-world applications.\n\nWe named GPT-Ada after Ada Lovelace, the 19th-century mathematician who imagined that a machine designed to do arithmetic could one day compose music. Her spirit of discovery embodies what we aim to accelerate with this model.\n\nVoyager builds on the principle of iterative deployment. As our research advances, we'll continue to bring new models and capabilities to Voyager partners. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.\n\nhttps://openai.com/index/voyager",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "sama"
+    },
+    {
+      "id": "https://x.com/romainhuet/status/2134847318566297947",
+      "istochnik": "X",
+      "zagolovok": "This is why token efficiency matters so much. It lets us deliver frontier intelligence at a lower cost per task. Incredi",
+      "url": "https://x.com/romainhuet/status/2134847318566297947",
+      "data": "2026-12-21T03:03:58Z",
+      "tekst": "@romainhuet: This is why token efficiency matters so much. It lets us deliver frontier intelligence at a lower cost per task.\n\nIncredible work by our research team!\n\nЦитирует @haider1: okay wow... gpt-6.3 astra isn't just a fable competitor but also takes on haiku 5.5 and deepseek v4.1 flash\n\nastra 6.3 low beats both on high at less than half the cost per task and it's fast as hell too.\n\nit's also on par with helium med at half the cost and with 11x fewer tokens",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "romainhuet"
+    },
+    {
+      "id": "https://x.com/trq212/status/2134763663517200446",
+      "istochnik": "X",
+      "zagolovok": "doing full Recursive Self Improvement today (hit a new bench press PR)",
+      "url": "https://x.com/trq212/status/2134763663517200446",
+      "data": "2026-12-20T21:31:34Z",
+      "tekst": "@trq212: doing full Recursive Self Improvement today (hit a new bench press PR)",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "trq212"
+    },
+    {
+      "id": "https://x.com/OpenAI/status/2135014448427565210",
+      "istochnik": "X",
+      "zagolovok": "We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers ",
+      "url": "https://x.com/OpenAI/status/2135014448427565210",
+      "data": "2026-12-21T14:08:05Z",
+      "tekst": "@OpenAI: We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\n\nThe first model in this program is GPT-Ada. In early testing, it has already been transformative in areas including:\n- Chip design\n- Kernel optimization\n- Software engineering\n- Animation and game development\n- Physical engineering\n- Forecasting and quantitative research\n- Cosmology\n- Particle physics\n…and more.\n\nTo help partners achieve breakthroughs on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones. We’re excited to explore it in many real-world applications.\n\nWe named GPT-Ada after Ada Lovelace, the 19th-century mathematician who imagined that a machine designed to do arithmetic could one day compose music. Her spirit of discovery embodies what we aim to accelerate with this model.\n\nVoyager builds on the principle of iterative deployment. As our research advances, we'll continue to bring new models and capabilities to Voyager partners. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.\n\nhttps://openai.com/index/voyager",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "OpenAI"
+    },
+    {
+      "id": "https://x.com/gdb/status/2135039666764259504",
+      "istochnik": "X",
+      "zagolovok": "GPT-Ada and other internal models represent a leap in AI capability. AI is unlocking scientific discovery and new kinds ",
+      "url": "https://x.com/gdb/status/2135039666764259504",
+      "data": "2026-12-21T15:48:18Z",
+      "tekst": "@gdb: GPT-Ada and other internal models represent a leap in AI capability.\n\nAI is unlocking scientific discovery and new kinds of invention. We want to work with companies and researchers across diverse industries to explore the possibilities and solve their most important problems.\n\nWe will use what we learn from this program to advance the models we make available to everyone as quickly and safely as we can.\n\nЦитирует @OpenAI: We are extending the frontier of AI beyond our lab with a new program, OpenAI Voyager, giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.\n\nThe first model in this program is GPT-Ada. In early testing, it has already been transformative in areas including:\n- Chip design\n- Kernel optimization\n- Software engineering\n- Animation and game development\n- Physical engineering\n- Forecasting and quantitative research\n- Cosmology\n- Particle physics\n…and more.\n\nTo help partners achieve breakthroughs on their most important projects, we’ll give them access to emerging AI capabilities and work alongside them to develop entirely new ones. We’re excited to explore it in many real-world applications.\n\nWe named GPT-Ada after Ada Lovelace, the 19th-century mathematician who imagined that a machine designed to do arithmetic could one day compose music. Her spirit of discovery embodies what we aim to accelerate with this model.\n\nVoyager builds on the principle of iterative deployment. As our research advances, we'll continue to bring new models and capabilities to Voyager partners. We’ll use what we learn across these partnerships to advance the models we make available to everyone as quickly and safely as we can.\n\nhttps://openai.com/index/voyager",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2134914688219857226",
+      "istochnik": "X",
+      "zagolovok": "skydive is so much fun Цитирует @bloomjpg: Streamers are having a FIELD DAY with OpenAI's Skydive 🤯",
+      "url": "https://x.com/gdb/status/2134914688219857226",
+      "data": "2026-12-21T07:31:41Z",
+      "tekst": "@gdb: skydive is so much fun\n\nЦитирует @bloomjpg: Streamers are having a FIELD DAY with OpenAI's Skydive 🤯",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2134914460645228552",
+      "istochnik": "X",
+      "zagolovok": "skydive for cleaning up your desktop: Цитирует @ReezyResells: I got skydive today. I turned it on, I told it to open a n",
+      "url": "https://x.com/gdb/status/2134914460645228552",
+      "data": "2026-12-21T07:30:46Z",
+      "tekst": "@gdb: skydive for cleaning up your desktop:\n\nЦитирует @ReezyResells: I got skydive today. I turned it on, I told it to open a new desktop window and then I noticed my desktop had thousands of items on it (100% full and stacked deep)\n\nI asked it to clean up the desktop, and it was basically done before I finished saying the word desktop. \n\nIt took it maybe a quarter second  \n\nAbout to dive in more but holy shit, if this is the future, I’m never touching a mouse again",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2134876213780885931",
+      "istochnik": "X",
+      "zagolovok": "prompt to product: Цитирует @Safinazelhadry: One of my favorite features we recently released in @ChatGPT is turning gen",
+      "url": "https://x.com/gdb/status/2134876213780885931",
+      "data": "2026-12-21T04:58:48Z",
+      "tekst": "@gdb: prompt to product:\n\nЦитирует @Safinazelhadry: One of my favorite features we recently released in @ChatGPT  is turning generated images into real products.\n\nI just turned my 2026 wrap-up into laptop stickers!",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2134862377690743031",
+      "istochnik": "X",
+      "zagolovok": "📈 Цитирует @Similarweb: The number of advertisers on ChatGPT grew 300x in just eight months. When we started tracking ad",
+      "url": "https://x.com/gdb/status/2134862377690743031",
+      "data": "2026-12-21T04:03:49Z",
+      "tekst": "@gdb: 📈\n\nЦитирует @Similarweb: The number of advertisers on ChatGPT grew 300x in just eight months.\n\nWhen we started tracking ads on ChatGPT at the end of March, we identified just 602 advertisers. By November 30, that number had surpassed 181,000.\n\nSeptember marked a turning point, with a record 54K new advertisers. And while percentage growth has since slowed, ChatGPT is still adding around 45K new advertisers a month.\n\nBy December 5, the total was already approaching 187K.\n\nRead more in our full blog: https://www.similarweb.com/blog/marketing/advertising/chatgpt-ad-stats/?utm_medium=social&utm_source=twit",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2134916389551132815",
+      "istochnik": "X",
+      "zagolovok": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everyt",
+      "url": "https://x.com/thsottiaux/status/2134916389551132815",
+      "data": "2026-12-21T07:38:26Z",
+      "tekst": "@thsottiaux: I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "thsottiaux"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "AnthropicAI",
+      "embirico",
+      "kevinweil",
+      "GoogleDeepMind",
+      "OfficialLoganK",
+      "demishassabis",
+      "deepseek_ai",
+      "Alibaba_Qwen",
+      "MistralAI",
+      "AIatMeta",
+      "cursor_ai",
+      "karpathy",
+      "simonw",
+      "swyx",
+      "testingcatalog",
+      "btibor91"
+    ]
+  }
+}
