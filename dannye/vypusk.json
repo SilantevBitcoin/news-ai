@@ -1,0 +1,17 @@
+{
+  "krupnye": [],
+  "sayty": [
+    {"zagolovok": "Anthropic закончила обучение Model 8 3 декабря и рассказала об итогах первого 14-дневного «ограничителя скорости»: новая модель две недели работает только на безопасность, но не на разработку ИИ", "url": "https://www.techmeme.com/261222/p7#a261222p7", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261222/p7#a261222p7"]},
+    {"zagolovok": "Moonshot AI выпустила Kimi K3.2 Flash — первую модель Flash: быстрее и дешевле, лучше с документами, исследованиями и видео; по индексу Artificial Analysis равна MiniMax-M4", "url": "https://www.techmeme.com/261221/p51#a261221p51", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261221/p51#a261221p51", "https://www.techmeme.com/261222/p3#a261222p3"]},
+    {"zagolovok": "Reflection выпустила Beam 2.0 Base — модель на 839 млрд параметров; веса доступны только одобренным компаниям из-за рисков безопасности", "url": "https://www.techmeme.com/261222/p2#a261222p2", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261222/p2#a261222p2"]},
+    {"zagolovok": "По данным FT, Anthropic ждёт заметного рекурсивного самоулучшения ИИ уже к середине 2027 года — тогда модели смогут выполнять самую ценную экономическую работу", "url": "https://www.techmeme.com/261222/p1#a261222p1", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261222/p1#a261222p1"]}
+  ],
+  "x": [
+    {"zagolovok": "GPT-6.3 Astra в быстром режиме API стала на 48% быстрее: 183 токена в секунду вместо 124 по замерам Vercel", "url": "https://x.com/OpenAIDevs/status/2135080508904329337", "akkaunt": "OpenAIDevs", "zvezda": false, "idy": ["https://x.com/OpenAIDevs/status/2135080508904329337"]},
+    {"zagolovok": "OpenAI готовит пилот доступа «Daybreak для криптографии»: исследователям криптографии ослабят защитные ограничения, мешающие исследованиям", "url": "https://x.com/sama/status/2135179055028662577", "akkaunt": "sama", "zvezda": false, "idy": ["https://x.com/sama/status/2135179055028662577"]}
+  ],
+  "dengi": [
+    {"zagolovok": "ByteDance, Alibaba, Tencent и другие, по данным источников, готовы купить более 2 млн ИИ-чипов Intel Crescent Island на сумму от 20 млрд долларов, но твёрдых заказов пока нет", "url": "https://www.techmeme.com/261222/p8#a261222p8", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261222/p8#a261222p8"]}
+  ],
+  "github": []
+}
