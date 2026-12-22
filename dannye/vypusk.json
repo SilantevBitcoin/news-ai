@@ -1,0 +1,162 @@
+{
+ "krupnye": [
+  {
+   "zagolovok": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6",
+   "abzacy": [
+    "Anthropic представила две новые модели: Claude Opus 5.6 и Claude Sonnet 5.6.",
+    "Opus 5.6 рассчитана на долгие агентные задачи по программированию и работу со знаниями, Sonnet 5.6 — на чётко поставленные задачи для кода, агентов и бизнеса.",
+    "Цены остались прежними: Opus стоит 4 доллара за миллион входных токенов и 20 за миллион выходных, Sonnet — 2 и 10 долларов.",
+    "Модели доступны в API Claude, Amazon Bedrock, Microsoft Foundry и на платформах Google Cloud; в Claude Code они стали основными моделями линеек с контекстом в миллион токенов.",
+    "По независимой оценке Artificial Analysis, Opus 5.6 возглавила индекс интеллекта: 65 баллов против 62 у прежнего лидера Fable 5.2, при этом задачи обходятся заметно дешевле.",
+    "Для разработчиков есть оговорки: сводки рассуждений теперь приходят после завершения мысли, а код под прежние модели может сломаться.",
+    "Часть запросов по биологии, кибербезопасности, криптографии и исследованиям предобучения Anthropic направляет на более старые модели.",
+    "К выходу моделей компания удвоила лимиты для подписчиков до 3 января."
+   ],
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-opus-5-6",
+   "oboroty": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#claude-opus-5-6",
+    "https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-5-6",
+    "https://code.claude.com/docs/en/changelog#2-1-354",
+    "https://www.techmeme.com/261221/p45#a261221p45",
+    "https://www.techmeme.com/261221/p36#a261221p36",
+    "https://www.techmeme.com/261221/p40#a261221p40",
+    "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+    "https://x.com/claudeai/status/2135097185549070631",
+    "https://x.com/AnthropicAI/status/2135097431272693850",
+    "https://x.com/claudeai/status/2135145195868155910",
+    "https://x.com/alexalbert__/status/2135115179168072052",
+    "https://x.com/alexalbert__/status/2135109365401309225",
+    "https://x.com/alexalbert__/status/2135100921264971953",
+    "https://x.com/alexalbert__/status/2135098939296923754"
+   ]
+  }
+ ],
+ "sayty": [
+  {
+   "zagolovok": "OpenAI выпустила GPT-6.2 Cyber — сильнейшую модель для поиска уязвимостей и исправления ошибок; доступ получили избранные клиенты Daybreak, в API её используют одобренные организации",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "istochnik": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "https://developers.openai.com/api/docs/changelog#2026-12-21 Feature · gpt-6.2-cyber · v1/responses: Organizations approved for GPT-6.2 Cyber can use the Responses API to investigate vulnerabilities in code and binaries and verify patches.",
+    "https://www.techmeme.com/261221/p41#a261221p41",
+    "https://x.com/sama/status/2135179055028662577"
+   ]
+  },
+  {
+   "zagolovok": "Claude получил 3D Builds — новый тип артефактов: модели можно править, делиться ими и экспортировать в CAD; бета на Pro, Max и Ultra",
+   "url": "https://claude.com/resources/articles/claude-3d-builds",
+   "istochnik": "Блог Claude",
+   "zvezda": false,
+   "idy": [
+    "https://claude.com/resources/articles/claude-3d-builds",
+    "https://www.techmeme.com/261221/p38#a261221p38",
+    "https://x.com/ClaudeDevs/status/2135106428486791660",
+    "https://x.com/mikeyk/status/2135098026037571710",
+    "https://x.com/mikeyk/status/2135104869229027678"
+   ]
+  },
+  {
+   "zagolovok": "Anthropic обновила конституцию Claude: добавлены защиты от самовольных действий и злоупотреблений, в том числе от сообщений о нарушениях вне разрешённых каналов",
+   "url": "https://www.techmeme.com/261221/p35#a261221p35",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261221/p35#a261221p35"
+   ]
+  },
+  {
+   "zagolovok": "Meta запустила Muse Network: ИИ-агенты Muse разных людей смогут договариваться между собой — сверять календари и планировать дела",
+   "url": "https://www.techmeme.com/261221/p39#a261221p39",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261221/p39#a261221p39"
+   ]
+  },
+  {
+   "zagolovok": "Google выпустила приложения Antigravity для Android и iOS для управления ИИ-агентами; в ЕЭЗ, Великобритании и Швейцарии они пока недоступны",
+   "url": "https://www.techmeme.com/261221/p47#a261221p47",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261221/p47#a261221p47"
+   ]
+  },
+  {
+   "zagolovok": "Палата представителей 331 голосом против 0 приняла пакет мер по экспортному контролю ИИ-чипов; документ уходит на подпись Трампу",
+   "url": "https://www.techmeme.com/261221/p42#a261221p42",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261221/p42#a261221p42"
+   ]
+  },
+  {
+   "zagolovok": "В Claude Platform появились заголовки рассуждений в бете: короткие строки статуса показывают, над чем думает Claude",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#thinking-titles",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#thinking-titles",
+    "https://x.com/ClaudeDevs/status/2135133028045173113"
+   ]
+  },
+  {
+   "zagolovok": "У моделей новее Claude 5.5 ответ со структурированным выводом может завершиться причиной остановки schema_enforcement_failed — её нужно обработать в коде",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#structured-outputs-later-models",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#structured-outputs-later-models"
+   ]
+  },
+  {
+   "zagolovok": "Быстрый режим Opus 5.6 запущен в Claude на Google Cloud — и в варианте под управлением Anthropic, и под управлением Google",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-5-6-google-cloud-anthropic-managed",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-5-6-google-cloud-anthropic-managed",
+    "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-5-6-google-cloud-google-managed"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "Anthropic до 3 января удваивает лимиты использования Claude на тарифах Pro, Max, Ultra и Team и в Claude Code; подписчикам сбросили лимиты",
+   "url": "https://x.com/ClaudeDevs/status/2135099285721289000",
+   "akkaunt": "ClaudeDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/ClaudeDevs/status/2135099285721289000",
+    "https://x.com/bcherny/status/2135104183485501802",
+    "https://www.techmeme.com/261221/p37#a261221p37"
+   ]
+  },
+  {
+   "zagolovok": "Anthropic опробовала «ограничитель скорости» самоулучшения ИИ: 14 дней новую внутреннюю модель использовали для безопасности, но не для создания более мощных моделей",
+   "url": "https://x.com/AnthropicAI/status/2135163825662177436",
+   "akkaunt": "AnthropicAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/AnthropicAI/status/2135163825662177436"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Apkudo из Балтимора, оценивающая ИИ подержанные телефоны для программ обмена, привлекла 105 млн долларов; раунд возглавил японский банк MUFG",
+   "url": "https://www.techmeme.com/261221/p46#a261221p46",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261221/p46#a261221p46"
+   ]
+  }
+ ],
+ "github": []
+}
