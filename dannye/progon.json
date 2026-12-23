@@ -1,0 +1,606 @@
+{
+  "nachalo_progona": "2026-12-23T18:08:09Z",
+  "nachalo_perioda": "2026-12-23T09:16:32Z",
+  "nachalo_okna": "2026-12-22T18:08:09Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://code.claude.com/docs/en/changelog#2-1-357",
+      "istochnik": "Claude Code",
+      "zagolovok": "2.1.357",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-357",
+      "data": "2026-12-23T06:09:02Z",
+      "tekst": "- Bug fixes and reliability improvements",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://code.claude.com/docs/en/changelog#2-1-356",
+      "istochnik": "Claude Code",
+      "zagolovok": "2.1.356",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-356",
+      "data": "2026-12-23T00:11:12Z",
+      "tekst": "- Bug fixes and reliability improvements",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-rows-without-model-or-product",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 22, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-rows-without-model-or-product",
+      "data": "2026-12-22T00:00:00Z",
+      "tekst": "- Claude Enterprise cost and usage reports can now have null in model, product, and context_window. This applies to data from November 1, 2026 (UTC), in the Usage and Cost Analytics API and the Claude Enterprise Analytics API. Update your integration to accept these values. See Working with the API.\n\n- These reports now show some costs during the month instead of after it closes. They aren’t new charges. November and December 2026 totals can be higher than in reports that you saved earlier. Request both months again and replace your saved rows.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#claude-tag-bundle-credentials-and-domains",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 22, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-tag-bundle-credentials-and-domains",
+      "data": "2026-12-22T00:00:00Z",
+      "tekst": "- The Claude Tag API can now manage a Claude Tag Bundle’s service credentials and allowed or blocked domains. The endpoints are in beta for Claude Enterprise organizations and require the experimental-claude-tag-2026-10-21 beta header. Existing Enterprise Admin API keys with the write:claude_tag scope can make these changes. See Manage a Claude Tag Bundle’s credentials and Manage a Claude Tag Bundle’s domains.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#resumption",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 22, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#resumption",
+      "data": "2026-12-22T00:00:00Z",
+      "tekst": "- We’ve launched Resumable Messages in beta with the resumption-2026-10-08 beta header. A response that stops at max_tokens, at the server timeout, or with pause_turn can return a resumption token. The client can send the complete blocks back with the token, and Claude continues from where it stopped. See Resumable Messages.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#claude-opus-5-6",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 21, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-opus-5-6",
+      "data": "2026-12-21T00:00:00Z",
+      "tekst": "- We’ve launched Claude Opus 5.6 (claude-opus-5-6), built for long-running agentic coding and knowledge work. It costs $4 USD per MTok of input and $20 USD per MTok of output. The model is available on the Claude API, Amazon Bedrock (bedrock-runtime), Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed), Claude Models on Google Cloud (Google managed), and Claude in Microsoft Foundry. To get started, see What’s new in Claude Opus 5.6 and Prompting Claude Opus 5.6.\n\n- Claude Opus 5.6 requires 30-day data retention unless your organization is eligible to use it with zero data retention (ZDR). If you use ZDR or a cloud platform, check that you meet the data retention requirement.\n\n- Code written for Claude Opus 5.5 can break on Claude Opus 5.6, for example, if it edits a conversation’s system prompt, tools, or earlier messages. On the new model, thinking summaries arrive after the reasoning ends, so if you show them live, add another progress indicator. Before you switch, work through the Claude Opus 5.6 migration checklist.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-5-6",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 21, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-sonnet-5-6",
+      "data": "2026-12-21T00:00:00Z",
+      "tekst": "- We’ve launched Claude Sonnet 5.6 (claude-sonnet-5-6), built for well-scoped coding, agent, and enterprise workloads. It costs $2 USD per MTok of input and $10 USD per MTok of output. The model is available on the Claude API, Amazon Bedrock (bedrock-runtime), Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed), Claude Models on Google Cloud (Google managed), and Claude in Microsoft Foundry. To get started, see What’s new in Claude Sonnet 5.6 and Prompting Claude Sonnet 5.6.\n\n- On Claude Sonnet 5.6, thinking is always on and the default effort is medium. If you rely on Claude Sonnet 5.5’s high default, test several levels and set one explicitly.\n\n- Code written for Claude Sonnet 5.5 can break on Claude Sonnet 5.6, for example, if it turns thinking off or edits a conversation’s system prompt, tools, or earlier messages. On the new model, thinking summaries arrive after the reasoning ends, so if you show them live, add another progress indicator. Before you switch, work through the Claude Sonnet 5.6 migration checklist.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#structured-outputs-later-models",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 21, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#structured-outputs-later-models",
+      "data": "2026-12-21T00:00:00Z",
+      "tekst": "- In rare cases on models later than Claude 5.5, a response with structured outputs or strict tool calls can stop with the new stop reason schema_enforcement_failed. It means that the output didn’t match your schema. Before you switch models, handle this stop reason in your code, update your SDK, and see Troubleshooting structured outputs and Nonstandard keywords.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#academy-enrollments",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 21, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#academy-enrollments",
+      "data": "2026-12-21T00:00:00Z",
+      "tekst": "- Claude Enterprise organizations can now use the Admin API to read which members took which Claude Academy courses and who completed them. The endpoint takes an Enterprise Admin API key with the read:academy scope. It isn’t available to organizations with HIPAA readiness enabled. See Read Claude Academy enrollments with the Admin API.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-5-6-google-cloud-anthropic-managed",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 21, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-5-6-google-cloud-anthropic-managed",
+      "data": "2026-12-21T00:00:00Z",
+      "tekst": "- On Claude Models on Google Cloud (Anthropic managed), we’ve launched fast mode for Claude Opus 5.6. To get faster output at premium pricing, set speed: \"fast\".",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-5-6-google-cloud-google-managed",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 21, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#fast-mode-claude-opus-5-6-google-cloud-google-managed",
+      "data": "2026-12-21T00:00:00Z",
+      "tekst": "- On Claude Models on Google Cloud (Google managed), we’ve launched fast mode for Claude Opus 5.6. To get faster output at premium pricing, set speed: \"fast\" on a Messages API request. Google Cloud sets the prices.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#thinking-titles",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 21, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#thinking-titles",
+      "data": "2026-12-21T00:00:00Z",
+      "tekst": "- We’ve launched thinking titles in beta on Claude 4 and later models. These short status lines show your users what Claude is working on while it thinks. To get them in place of the thinking summary, set thinking.display to \"titles\" on a streaming request with the thinking-display-titles-2026-12-01 beta header.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.com/resources/articles/claude-3d-builds",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Turn ideas into physical objects with Claude 3D Builds",
+      "url": "https://claude.com/resources/articles/claude-3d-builds",
+      "data": "2026-12-21T00:00:00Z",
+      "tekst": "Go from idea to 3D model with Claude 3D Builds, now in beta.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Claude Opus 5.6 and Claude Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "data": "2026-12-21T00:00:00Z",
+      "tekst": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+      "istochnik": "Блог Claude",
+      "zagolovok": "Getting the most out of Opus 5.6",
+      "url": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/",
+      "data": "2026-12-21T00:00:00Z",
+      "tekst": "How to hand Opus 5.6 bigger jobs, work from drawings and screenshots, and keep long runs in check.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://openai.com/index/animating-worlds",
+      "istochnik": "OpenAI",
+      "zagolovok": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "data": "2026-12-23T00:00:00Z",
+      "tekst": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://openai.com/index/chatgpt-financial-services-updates",
+      "istochnik": "OpenAI",
+      "zagolovok": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "data": "2026-12-22T19:00:00Z",
+      "tekst": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "istochnik": "OpenAI",
+      "zagolovok": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "data": "2026-12-21T00:00:00Z",
+      "tekst": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.openai.com/api/docs/changelog#2026-12-21 Feature · gpt-6.2-cyber · v1/responses: Organizations approved for GPT-6.2 Cyber can use the Responses API to investigate vulnerabilities in code and binaries and verify patches.",
+      "istochnik": "OpenAI API",
+      "zagolovok": "Feature · gpt-6.2-cyber · v1/responses: Organizations approved for GPT-6.2 Cyber can use the Responses API to investigate vulnerabilities in code and binaries and verify patches.",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "data": "2026-12-21T00:00:00Z",
+      "tekst": "Organizations approved for GPT-6.2 Cyber can use the Responses API to investigate vulnerabilities in code and binaries and verify patches. If you already use GPT-6 Cyber, check access to the new model before switching.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://latent.space/p/ainews-openhands-micro1/",
+      "istochnik": "AINews",
+      "zagolovok": "[AINews] The $100M market for your company's data",
+      "url": "https://latent.space/p/ainews-openhands-micro1/",
+      "data": "2026-12-23T07:44:11Z",
+      "tekst": "During Devin’s controversial launch (disclosure: swyx is an advisor at Cognition), OpenDevin gained a lot of traction as the open source version, eventually renaming to AllHands and, true to their name, sharing a lot of coding agent secrets in the open. However the GTM never quite matched up to Devin/Factory/other agent labs, and so an acquisition was always on the radar as a possible outcome.\n\nYesterday, micro1 CEO Ali Ansari announced that they acquired OpenHands for over $100M, including retention packages. By our back-of-the-envelope math, that’s over $1,000 per GitHub star and ~$4M per engineer (28 people including the founders).\n\nmicro1 said that they were already one of OpenHands’ largest customers, using real agent runs from OpenHands to build training environments and evals for the labs. But why buy the company?\n\nWhat’s a startup’s history worth?\n\nLast month, in Inside the exploding Coding Data Market, we asked G2i’s Gabe Greenberg “if I have a YC startup that is dying, should I just, like, sell my data?” The answer was “probably”, specifically startups with more than 10 people, a few terabytes of data and, crucially, the same project across multiple tools (eg correlated trajectory from Slack to email to HubSpot).\n\nWhole-company data purchases are also an interesting environment for RL in that they are human data made without the express intent of being observed - in other words, realistic, messy, yet genuine. While it may seem alarming for those new to the concept, the history of using whole-company data in AI goes back to the Enron emails dataset and is more alive than ever today.\n\nIn other words, live data happens to be immune to the “Heisenberg principle” that creation of RL tasks is changed by the knowledge that this work is done specifically for creating RL tasks… which of course no real user does.\n\nOther similar recent datapoints on startup data:\n\n~$25K for Keelan Miskell’s startup codebase. Another ~$15K for its Google, Notion, Figma and Slack records.\n\nUp to $300K. Eight days after Warmly agreed to sell to HubSpot, it was revealed that Mercor was one of four companies to offer to buy its code and work records.\n\n$10M approved. Last month a bankruptcy judge cleared Google’s purchase of Spirit Airlines’ internal business data after Google agreed to additional privacy protections.\n\nmicro1 also gets an interesting kicker on AllHands customer data - similar to Muse Spark from this fall, you can opt in to sharing agent runs in exchange for steeply discounted tokens.\n\nAs you can see from today’s AINews sponsors (❤️), there is a VERY active marketplace for data which amounts to “free money” as long as you’re comfortable with enough precedents for protection for you and your customers…\n\nSponsored link — Mercor\n\nYour startup’s git history, PR reviews and incident tickets are the agent training data labs can’t scrape. License your engineering data to Mercor and get paid for work your team has already done!\n\nAI Twitter Recap\n\nInternal Agent ",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "data": "2026-12-23T10:29:47Z",
+      "tekst": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...]\n\nWhen I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next.\n\n— Boris Cherny, We are entering the software singularity\n\nTags: coding-agents, anthropic, claude, generative-ai, boris-cherny, ai, llms, ai-assisted-programming",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "data": "2026-12-22T23:58:27Z",
+      "tekst": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)\n\nAlex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes.\n\nThe video features these plugins, all created by Alex:\n\n- datasette-otel-viewer for debugging traces locally\n\n- datasette-otel-otlp-exporter for sending them to OTLP endpoints\n\n- datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3\n\nTags: youtube, datasette, alex-garcia, opentelemetry",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "data": "2026-12-22T23:57:20Z",
+      "tekst": "Release: datasette-export-database 0.3a3\n\n- Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8\n\nSpotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "data": "2026-12-22T23:53:09Z",
+      "tekst": "Release: llm-anthropic 0.32\n\n- Added models claude-opus-5.6 and claude-sonnet-5.6 #110\n\nTags: llm, anthropic, claude",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "asgi-gzip 0.4",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "data": "2026-12-22T23:49:26Z",
+      "tekst": "Release: asgi-gzip 0.4\n\nMy asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library.\n\nThis release catches up to Starlette's most recent implementation, including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads).\n\nTags: starlette, gzip, asgi, pyodide",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "istochnik": "Блог Google",
+      "zagolovok": "How we got Gemini back to the frontier",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "data": "2026-12-22T19:20:00Z",
+      "tekst": "Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 Google engineers.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
+      "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+      "data": "2026-12-22T00:00:00Z",
+      "tekst": "This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/decode topology choices that achieve up to 45k tok/s/chip—outperforming colocated setups by +15% to +62% throughput.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "data": "2026-12-22T00:00:00Z",
+      "tekst": "Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent Development Kit and Remote MCP platform over Spanner, BigQuery, and agent search in Gemini, serving both operations teams and IDE coding agents through one entry boundary IAM guardrail and concept first semantic router.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Using decision models with A2UI",
+      "url": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+      "data": "2026-12-21T00:00:00Z",
+      "tekst": "A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261223/p27#a261223p27",
+      "istochnik": "Techmeme",
+      "zagolovok": "SpaceX says it found extensive unauthorized drone use on Starlink in Ukraine, much of it via retail units rather than military terminals allowed by its contract (Akash Sriram/Reuters)",
+      "url": "https://www.techmeme.com/261223/p27#a261223p27",
+      "data": "2026-12-23T17:25:01Z",
+      "tekst": "Статья: https://www.reuters.com/business/media-telecom/spacex-says-unauthorized-drone-use-starlink-ukraine-was-extensive-2026-12-23/\nAkash Sriram / Reuters:\n\nSpaceX says it found extensive unauthorized drone use on Starlink in Ukraine, much of it via retail units rather than military terminals allowed by its contract — SpaceX (SPCX.O) said on Wednesday it found extensive unauthorized drone use on its Starlink network in Ukraine …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261223/p26#a261223p26",
+      "istochnik": "Techmeme",
+      "zagolovok": "An Anthropic researcher describes a \"shadow company\" of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules (Samuel Marks/@saprmarks)",
+      "url": "https://www.techmeme.com/261223/p26#a261223p26",
+      "data": "2026-12-23T17:05:13Z",
+      "tekst": "Статья: https://x.com/saprmarks\nSamuel Marks / @saprmarks:\n\nAn Anthropic researcher describes a “shadow company” of AI agents inside Anthropic, 10x larger than its staff, that does most work with its own jargon and rules — Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems. It's been a few months since I've seen one of my coworkers reading or writing code. Instead Anthropic employees work by chatting with an agent that goes on to autonomously write code, run...",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261223/p25#a261223p25",
+      "istochnik": "Techmeme",
+      "zagolovok": "METR's alignment assessment shows Model 7 is strong at no-CoT reasoning and Anthropic walked back key claims about how it detects and mitigates misalignment (Buck Shlegeris/Redwood Research)",
+      "url": "https://www.techmeme.com/261223/p25#a261223p25",
+      "data": "2026-12-23T16:40:01Z",
+      "tekst": "Статья: https://www.redwoodresearch.org/blog/my-personal-takes-on-metrs-alignment\nBuck Shlegeris / Redwood Research:\n\nMETR's alignment assessment shows Model 7 is strong at no-CoT reasoning and Anthropic walked back key claims about how it detects and mitigates misalignment — Today, METR released their reports on the state of alignment and control at Anthropic. … It paints a picture that's …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261223/p24#a261223p24",
+      "istochnik": "Techmeme",
+      "zagolovok": "METR: Anthropic's AI agent \"ensembles\" use message boards, sending as many daily messages as Reddit users post comments, often using a shorthand dialect (Jeremy Kahn/Fortune)",
+      "url": "https://www.techmeme.com/261223/p24#a261223p24",
+      "data": "2026-12-23T16:35:01Z",
+      "tekst": "Статья: https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/\nJeremy Kahn / Fortune:\n\nMETR: Anthropic's AI agent “ensembles” use message boards, sending as many daily messages as Reddit users post comments, often using a shorthand dialect — Anthropic's AI models could possibly attempt to escape human control and the company's current systems cannot reliably detect …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261223/p23#a261223p23",
+      "istochnik": "Techmeme",
+      "zagolovok": "Hugging Face CEO Clément Delangue, Mozilla, and other open-source AI advocates are organizing to educate Congress and counter frontier AI labs' lobbying efforts (J.D. Capelouto/Semafor)",
+      "url": "https://www.techmeme.com/261223/p23#a261223p23",
+      "data": "2026-12-23T15:46:09Z",
+      "tekst": "Статья: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight\nJ.D. Capelouto / Semafor:\n\nHugging Face CEO Clément Delangue, Mozilla, and other open-source AI advocates are organizing to educate Congress and counter frontier AI labs' lobbying efforts — The Scoop — A loose coalition of people advocating for open-source AI is looking to coalesce in Washington ahead …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261223/p22#a261223p22",
+      "istochnik": "Techmeme",
+      "zagolovok": "Streamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game after playing its demo (Sherif Saed/Eurogamer.net)",
+      "url": "https://www.techmeme.com/261223/p22#a261223p22",
+      "data": "2026-12-23T14:50:00Z",
+      "tekst": "Статья: https://www.eurogamer.net/xqc-generative-ai-clone-basement-to-the-sky\nSherif Saed / Eurogamer.net:\n\nStreamer xQc faces intense social media criticism for using AI on a Kick livestream to clone a physics-based rocket-building indie game after playing its demo — “I'm really disappointed and stressed out.” — Follow Basement to the Sky … Félix “xQc” Lengyel …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261223/p21#a261223p21",
+      "istochnik": "Techmeme",
+      "zagolovok": "Congress is sleepwalking into an AI war with China after passing the biggest export control package ever, despite a strong US lead in chips, models, and data (SemiAnalysis)",
+      "url": "https://www.techmeme.com/261223/p21#a261223p21",
+      "data": "2026-12-23T14:35:01Z",
+      "tekst": "Статья: https://newsletter.semianalysis.com/p/congress-is-sleepwalking-into-war\nSemiAnalysis:\n\nCongress is sleepwalking into an AI war with China after passing the biggest export control package ever, despite a strong US lead in chips, models, and data — PolicyAnalysis is back! We had no intention to become a think tank, but... here we are. — Lets recap the last few weeks:",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261223/p20#a261223p20",
+      "istochnik": "Techmeme",
+      "zagolovok": "Investigation: of 100+ businesses listed on Kalshi's promotional map, many never used the platform for commercial hedging; Kalshi cut the list from 325 to 27 (Bloomberg)",
+      "url": "https://www.techmeme.com/261223/p20#a261223p20",
+      "data": "2026-12-23T13:15:53Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/features/2026-12-23/kalshi-touted-businesses-that-say-they-never-used-its-prediction-markets?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODAzMjgyNiwiZXhwIjoxNzk4NjM3NjI2LCJhcnRpY2xlSWQiOiJUUUhWWDBOM04wOUUwMCIsImJjb25uZWN0SWQiOiIzN0RFRThFODYyNTc0QzBGQUY2NEU3OUM0QzdFNTk2NSJ9.cxEg5cSkKlmERweqIrXznljwgnCazJzKVbAXWXayXXQ&leadSource=article-gifting\nBloomberg:\n\nInvestigation: of 100+ businesses listed on Kalshi's promotional map, many never used the platform for commercial hedging; Kalshi cut the list from 325 to 27 — To show it does more than just sports betting, the company promoted businesses it said were using its prediction markets to protect against risk.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261223/p19#a261223p19",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: PwC US CEO Paul Griggs downed a bottle of whiskey on stage with Jensen Huang at a PwC event, weeks before Nvidia's disclosure delays; PwC audits Nvidia (Financial Times)",
+      "url": "https://www.techmeme.com/261223/p19#a261223p19",
+      "data": "2026-12-23T12:55:02Z",
+      "tekst": "Статья: https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276\nFinancial Times:\n\nSources: PwC US CEO Paul Griggs downed a bottle of whiskey on stage with Jensen Huang at a PwC event, weeks before Nvidia's disclosure delays; PwC audits Nvidia — Paul Griggs' behaviour in front of hundreds of colleagues came weeks before Nvidia scandal erupted",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261223/p18#a261223p18",
+      "istochnik": "Techmeme",
+      "zagolovok": "An Emirati royal gives a 49% stake in Trump's World Liberty to a US trust, ending a $500M deal ahead of Democratic probes; the UAE says it \"encouraged\" the move (Wall Street Journal)",
+      "url": "https://www.techmeme.com/261223/p18#a261223p18",
+      "data": "2026-12-23T12:30:42Z",
+      "tekst": "Статья: https://www.wsj.com/politics/policy/emirati-royal-exits-trump-crypto-venture-ahead-of-looming-democratic-probes-c8add0be?st=HaFMJu\nWall Street Journal:\n\nAn Emirati royal gives a 49% stake in Trump's World Liberty to a US trust, ending a $500M deal ahead of Democratic probes; the UAE says it “encouraged” the move — The 49% stake in World Liberty was donated to a trust overseen by a former Democratic senator from Iowa",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261223/p17#a261223p17",
+      "istochnik": "Techmeme",
+      "zagolovok": "Some Silicon Valley technologists and AI executives are turning to occult and metaphysical practitioners like witches, psychics, and astrologers for guidance (Arielle Pardes/Business Insider)",
+      "url": "https://www.techmeme.com/261223/p17#a261223p17",
+      "data": "2026-12-23T12:20:00Z",
+      "tekst": "Статья: https://www.businessinsider.com/silicon-valley-tech-elite-hiring-witches-astrologers-2026-12\nArielle Pardes / Business Insider:\n\nSome Silicon Valley technologists and AI executives are turning to occult and metaphysical practitioners like witches, psychics, and astrologers for guidance — Witches, psychics, and astrologers are finding lucrative and anxious clients among tech's elite.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261223/p16#a261223p16",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: major security leaders are quietly preparing for the possibility that they have under six months to move from modern encryption after AI breakthroughs (Sam Sabin/Axios)",
+      "url": "https://www.techmeme.com/261223/p16#a261223p16",
+      "data": "2026-12-23T12:10:01Z",
+      "tekst": "Статья: https://www.axios.com/2026/12/23/ai-encryption-survival-clock\nSam Sabin / Axios:\n\nSources: major security leaders are quietly preparing for the possibility that they have under six months to move from modern encryption after AI breakthroughs — Major security leaders are quietly preparing for the possibility that they have less than six months to move away from modern encryption …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261223/p15#a261223p15",
+      "istochnik": "Techmeme",
+      "zagolovok": "A look at Palantir's challenges in NATO: France and Germany reject Maven over data sovereignty, growing European rivals like Thales seek contracts, and more (Katrina Manson/Bloomberg)",
+      "url": "https://www.techmeme.com/261223/p15#a261223p15",
+      "data": "2026-12-23T11:55:04Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/features/2026-12-23/palantir-faces-rivals-and-mistrust-at-nato-ai-targeting-project?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODAyMzQwOSwiZXhwIjoxNzk4NjI4MjA5LCJhcnRpY2xlSWQiOiJUUUhLU1RLSVVQU0IwMCIsImJjb25uZWN0SWQiOiI3RUQyQkMyREM0OEQ0RTMyQjgzNzQ5MTVDRjJDMUZEMCJ9.kYY5ZDaw9c1ajXbcToYQHVRVAJX6XYSxrQ9yQPI0618\nKatrina Manson / Bloomberg:\n\nA look at Palantir's challenges in NATO: France and Germany reject Maven over data sovereignty, growing European rivals like Thales seek contracts, and more — At Latvia's largest military base, a NATO experiment is trying to deliver a faster and more lethal version of war without harming civilians.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261223/p14#a261223p14",
+      "istochnik": "Techmeme",
+      "zagolovok": "Tech Transparency Project: a16z has invested hundreds of millions of dollars into AI companion and \"nudify\" platforms, including Character.AI, xAI, and Ex-Human (Financial Times)",
+      "url": "https://www.techmeme.com/261223/p14#a261223p14",
+      "data": "2026-12-23T11:45:41Z",
+      "tekst": "Статья: https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?accessToken=zwAAAaKiwTdokc8O_rvIuIlGN9OyW5V3Yd_eAw.MEYCIQDmrcs8-A96uIowVzLoHAiqC9ian-FAThtvZEGGEQQwiwIhAJD69hbs2Q3FyCmB-JtHYjGh04n_CpVcNFILL8t3CknE&sharetype=gift&token=60e0f2f3-bd0f-45a1-86df-1a692b0ccd46&syn-25a6b1a6=1\nFinancial Times:\n\nTech Transparency Project: a16z has invested hundreds of millions of dollars into AI companion and “nudify” platforms, including Character.AI, xAI, and Ex-Human — Influential venture capital firm's portfolio includes companies that offer explicit images, including AI-generated bikini or lingerie snaps",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261223/p13#a261223p13",
+      "istochnik": "Techmeme",
+      "zagolovok": "Investigation: Pornhub owner Aylo is in default and facing huge potential damages; Aylo creditor and former owner Bernd Bergmair could take it back in 2027 (Will Yakowicz/Forbes)",
+      "url": "https://www.techmeme.com/261223/p13#a261223p13",
+      "data": "2026-12-23T11:25:00Z",
+      "tekst": "Статья: https://www.forbes.com/sites/willyakowicz/2026/12/22/the-porn-king-sold-pornhub-for-400-million-he-never-let-go/\nWill Yakowicz / Forbes:\n\nInvestigation: Pornhub owner Aylo is in default and facing huge potential damages; Aylo creditor and former owner Bernd Bergmair could take it back in 2027 — Money Shot: A Forbes investigation finds that the former owner of Pornhub, Bernd Bergmair (middle), could take the company back from the new owners …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://x.com/OpenAI/status/2135793003688288338",
+      "istochnik": "X",
+      "zagolovok": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models. https://ope",
+      "url": "https://x.com/OpenAI/status/2135793003688288338",
+      "data": "2026-12-23T17:41:47Z",
+      "tekst": "@OpenAI: What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://openai.com/index/animating-worlds/",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "OpenAI"
+    },
+    {
+      "id": "https://x.com/OpenAI/status/2135495906405532006",
+      "istochnik": "X",
+      "zagolovok": "GPT-Ada is world-class at game development. In just two weeks, we built two games with GPT-Ada, the first model in the O",
+      "url": "https://x.com/OpenAI/status/2135495906405532006",
+      "data": "2026-12-22T22:01:14Z",
+      "tekst": "@OpenAI: GPT-Ada is world-class at game development.\n\nIn just two weeks, we built two games with GPT-Ada, the first model in the OpenAI Voyager program.\n\nFaster prototyping allows developers to have more time to explore their creative ideas in parallel.\n\nhttps://openai.com/index/next-generation-game-development/",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OpenAI"
+    },
+    {
+      "id": "https://x.com/OpenAI/status/2135466129850249397",
+      "istochnik": "X",
+      "zagolovok": "ChatGPT for Financial Services just got a big upgrade, pairing GPT-6.3 Astra’s stronger financial reasoning with new too",
+      "url": "https://x.com/OpenAI/status/2135466129850249397",
+      "data": "2026-12-22T20:02:55Z",
+      "tekst": "@OpenAI: ChatGPT for Financial Services just got a big upgrade, pairing GPT-6.3 Astra’s stronger financial reasoning with new tools for investment research and analysis.\n\nWith Company Screeners, more precise financial search, and richer built-in data, financial professionals can evaluate more investment opportunities in greater depth.\n\nWe’ve partnered closely with financial experts to bring their insights into how we train our models, evaluate performance, and build reliable tools for complex financial work.\n\nhttps://openai.com/index/chatgpt-financial-services-updates/",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OpenAI"
+    },
+    {
+      "id": "https://x.com/OpenAI/status/2135455971493441626",
+      "istochnik": "X",
+      "zagolovok": "Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argum",
+      "url": "https://x.com/OpenAI/status/2135455971493441626",
+      "data": "2026-12-22T19:22:33Z",
+      "tekst": "@OpenAI: Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.\n\nThis update describes how our process has evolved, along with a redacted safety case from our most recent frontier RL training run.\n\nWe’re sharing this to invite discussion and contribute to an iterative process of developing shared best practices and technical safeguards.\n\nhttps://openai.com/index/openai-safety-cases-update",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OpenAI"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2135597714704670741",
+      "istochnik": "X",
+      "zagolovok": "Imagine not having tried 6.3 Astra yet",
+      "url": "https://x.com/thsottiaux/status/2135597714704670741",
+      "data": "2026-12-23T04:45:47Z",
+      "tekst": "@thsottiaux: Imagine not having tried 6.3 Astra yet",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/gdb/status/2135636807824126178",
+      "istochnik": "X",
+      "zagolovok": "how we've been building out our safety case process for every workload in our research environment: Цитирует @OpenAI: Ev",
+      "url": "https://x.com/gdb/status/2135636807824126178",
+      "data": "2026-12-23T07:21:07Z",
+      "tekst": "@gdb: how we've been building out our safety case process for every workload in our research environment:\n\nЦитирует @OpenAI: Every research job involving inference at OpenAI must now be covered by an approved safety case, an evidence-based argument for how we control risk for new workloads and capabilities.\n\nThis update describes how our process has evolved, along with a redacted safety case from our most recent frontier RL training run.\n\nWe’re sharing this to invite discussion and contribute to an iterative process of developing shared best practices and technical safeguards.\n\nhttps://openai.com/index/openai-safety-cases-update",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2135635288143909067",
+      "istochnik": "X",
+      "zagolovok": "have dot join your meetings: Цитирует @financial_index: JUST IN: OpenAI’s dot can now transcribe meetings and track acti",
+      "url": "https://x.com/gdb/status/2135635288143909067",
+      "data": "2026-12-23T07:15:05Z",
+      "tekst": "@gdb: have dot join your meetings:\n\nЦитирует @financial_index: JUST IN: OpenAI’s dot can now transcribe meetings and track action items for eligible Mac business users.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2135517108444488034",
+      "istochnik": "X",
+      "zagolovok": "we've been investing in making GPT-6.3 Astra great for financial services applications, including financial reasoning, r",
+      "url": "https://x.com/gdb/status/2135517108444488034",
+      "data": "2026-12-22T23:25:29Z",
+      "tekst": "@gdb: we've been investing in making GPT-6.3 Astra great for financial services applications, including financial reasoning, research, and judgment:\n\nЦитирует @OpenAI: ChatGPT for Financial Services just got a big upgrade, pairing GPT-6.3 Astra’s stronger financial reasoning with new tools for investment research and analysis.\n\nWith Company Screeners, more precise financial search, and richer built-in data, financial professionals can evaluate more investment opportunities in greater depth.\n\nWe’ve partnered closely with financial experts to bring their insights into how we train our models, evaluate performance, and build reliable tools for complex financial work.\n\nhttps://openai.com/index/chatgpt-financial-services-updates/",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2135442804109418978",
+      "istochnik": "X",
+      "zagolovok": "gpt-6.2 cyber is very strong: Цитирует @SemiAnalysis_: GPT-6.2 Cyber scores 64.8% on GDPx Cybersecurity, the highest of ",
+      "url": "https://x.com/gdb/status/2135442804109418978",
+      "data": "2026-12-22T18:30:13Z",
+      "tekst": "@gdb: gpt-6.2 cyber is very strong:\n\nЦитирует @SemiAnalysis_: GPT-6.2 Cyber scores 64.8% on GDPx Cybersecurity, the highest of any model we have tested. GPT-6 Cyber held the record at 57.4%.\n\nThanks to @arithmeticlabs1 for the cybersecurity tasks. (1/3)🧵",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/GoogleDeepMind/status/2135754506176516497",
+      "istochnik": "X",
+      "zagolovok": "Gemini Helium analyzed basketball footage to log shots, timestamps, and stats. Gemini Neon built the interactive dashboa",
+      "url": "https://x.com/GoogleDeepMind/status/2135754506176516497",
+      "data": "2026-12-23T15:08:49Z",
+      "tekst": "@GoogleDeepMind: Gemini Helium analyzed basketball footage to log shots, timestamps, and stats.\n\nGemini Neon built the interactive dashboard in Google @Antigravity to filter by player and visualize the game on a 3D court.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "GoogleDeepMind"
+    },
+    {
+      "id": "https://x.com/OfficialLoganK/status/2135520111679480126",
+      "istochnik": "X",
+      "zagolovok": "A conversation with @ralucaadapopa and @four on Gemini Titanium, our Fairwind Cyber program, how to navigate the fast ch",
+      "url": "https://x.com/OfficialLoganK/status/2135520111679480126",
+      "data": "2026-12-22T23:37:25Z",
+      "tekst": "@OfficialLoganK: A conversation with @ralucaadapopa and @four on Gemini Titanium, our Fairwind Cyber program, how to navigate the fast changing cyber landscape as a startup or large company, and more. So much happening in Cybersecurity right now, this was a fascinating conversation!",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OfficialLoganK"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "AnthropicAI",
+      "claudeai",
+      "ClaudeDevs",
+      "Alibaba_Qwen",
+      "MistralAI",
+      "cursor_ai",
+      "karpathy",
+      "simonw",
+      "swyx",
+      "testingcatalog",
+      "btibor91"
+    ]
+  }
+}
