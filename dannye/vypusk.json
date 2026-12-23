@@ -1,0 +1,114 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {
+   "zagolovok": "ChatGPT для финансовых услуг получил GPT-6.3 Astra: более сильные финансовые рассуждения, точный поиск, скринеры компаний и больше встроенных данных",
+   "url": "https://openai.com/index/chatgpt-financial-services-updates",
+   "istochnik": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://openai.com/index/chatgpt-financial-services-updates",
+    "https://x.com/OpenAI/status/2135466129850249397",
+    "https://x.com/gdb/status/2135517108444488034"
+   ]
+  },
+  {
+   "zagolovok": "Claude Platform: через API Claude Tag в бете можно управлять учётными данными сервисов и разрешёнными или заблокированными доменами набора Claude Tag; для организаций Claude Enterprise",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-tag-bundle-credentials-and-domains",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#claude-tag-bundle-credentials-and-domains"
+   ]
+  },
+  {
+   "zagolovok": "METR: Anthropic не может полностью проверить людьми работу своих агентов, а её передовые внутренние модели могли бы незаметно саботировать надзор и разработку",
+   "url": "https://www.techmeme.com/261222/p36#a261222p36",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261222/p36#a261222p36",
+    "https://www.techmeme.com/261222/p37#a261222p37"
+   ]
+  },
+  {
+   "zagolovok": "Биткоин и Zcash выросли после того, как Anthropic опубликовала заметки по криптографии, включая разбор Claude предложенного постквантового обновления Bitcoin",
+   "url": "https://www.techmeme.com/261222/p49#a261222p49",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261222/p49#a261222p49"
+   ]
+  },
+  {
+   "zagolovok": "Трамп сомневается, подпишет ли закон об экспортном контроле ИИ-чипов, принятый Конгрессом единогласно, и допускает, что акции чипмейкеров от него «сильно упадут»",
+   "url": "https://www.techmeme.com/261222/p45#a261222p45",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261222/p45#a261222p45",
+    "https://www.techmeme.com/261222/p47#a261222p47"
+   ]
+  },
+  {
+   "zagolovok": "Claude Platform: в отчётах Claude Enterprise по затратам и использованию поля модели, продукта и окна контекста могут быть пустыми; часть расходов теперь видна в течение месяца",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-rows-without-model-or-product",
+   "istochnik": "Claude Platform",
+   "zvezda": false,
+   "idy": [
+    "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-rows-without-model-or-product"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "zagolovok": "В артефактах Claude можно использовать камеру и микрофон: приложения следят за движением, реагируют на голос и музыку; доступ запрашивается у пользователя, на веб и десктопе для всех тарифов",
+   "url": "https://x.com/ClaudeDevs/status/2135482569533657371",
+   "akkaunt": "ClaudeDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/ClaudeDevs/status/2135482569533657371"
+   ]
+  },
+  {
+   "zagolovok": "Каждая исследовательская задача с инференсом в OpenAI теперь требует одобренного обоснования безопасности; опубликован обновлённый процесс и пример для последнего обучения с подкреплением",
+   "url": "https://x.com/OpenAI/status/2135455971493441626",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2135455971493441626",
+    "https://www.techmeme.com/261222/p39#a261222p39"
+   ]
+  },
+  {
+   "zagolovok": "Сканер открытого кода Anthropic за два месяца помог сопровождающим почти 600 проектов исправить более 21 000 проблем, из них свыше 4 000 — высокой и критической важности",
+   "url": "https://x.com/ClaudeDevs/status/2135437432845750523",
+   "akkaunt": "ClaudeDevs",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/ClaudeDevs/status/2135437432845750523"
+   ]
+  },
+  {
+   "zagolovok": "GPT-Ada в программе Voyager за две недели помогла создать две игры: OpenAI называет её сильной в разработке игр",
+   "url": "https://x.com/OpenAI/status/2135495906405532006",
+   "akkaunt": "OpenAI",
+   "zvezda": false,
+   "idy": [
+    "https://x.com/OpenAI/status/2135495906405532006"
+   ]
+  }
+ ],
+ "dengi": [
+  {
+   "zagolovok": "Проблемы OpenAI с финансированием ставят под вопрос, сможет ли крупнейший ИИ-клиент Oracle платить за мощности, хотя Oracle говорит, что её стройка обеспечена до 2030 финансового года",
+   "url": "https://www.techmeme.com/261222/p46#a261222p46",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261222/p46#a261222p46"
+   ]
+  }
+ ],
+ "github": []
+}
