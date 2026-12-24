@@ -1,0 +1,84 @@
+{
+  "krupnye": [],
+  "sayty": [],
+  "x": [
+    {
+      "zagolovok": "В бете Agents API появились три готовых агента, которых можно настроить под себя: диагностика CI, ревью кода и проверка безопасности",
+      "url": "https://x.com/OpenAIDevs/status/2135824420178682339",
+      "akkaunt": "OpenAIDevs",
+      "zvezda": false,
+      "idy": [
+        "https://x.com/OpenAIDevs/status/2135824420178682339"
+      ]
+    },
+    {
+      "zagolovok": "В ChatGPT и Codex улучшили генерацию звука: эффекты, атмосфера, музыка и речь в стерео высокого качества для игр и видео",
+      "url": "https://x.com/OpenAIDevs/status/2135893530501685493",
+      "akkaunt": "OpenAIDevs",
+      "zvezda": false,
+      "idy": [
+        "https://x.com/OpenAIDevs/status/2135893530501685493",
+        "https://x.com/thsottiaux/status/2135894450614550969",
+        "https://x.com/trq212/status/2135902019483480122"
+      ]
+    },
+    {
+      "zagolovok": "Принципы федерального ИИ-агентства: заниматься «горсткой компаний» и ограничивать, насколько ИИ умнее людей; безопасность OpenAI от регулирования не зависит",
+      "url": "https://x.com/sama/status/2135841878721589325",
+      "akkaunt": "sama",
+      "zvezda": false,
+      "idy": [
+        "https://x.com/sama/status/2135841878721589325",
+        "https://www.techmeme.com/261223/p31#a261223p31"
+      ]
+    },
+    {
+      "zagolovok": "Создатель Claude Code рассказал, как пользуется им сегодня и чем это отличается от прошлого года",
+      "url": "https://x.com/bcherny/status/2135821781680509089",
+      "akkaunt": "bcherny",
+      "zvezda": false,
+      "idy": [
+        "https://x.com/bcherny/status/2135821781680509089"
+      ]
+    }
+  ],
+  "dengi": [
+    {
+      "zagolovok": "OpenAI ждёт счёт за вычисления свыше 90 млрд долларов в 2027 году и 120–160 млрд в 2028-м, что подталкивает компанию к IPO",
+      "url": "https://www.techmeme.com/261223/p32#a261223p32",
+      "istochnik": "Techmeme",
+      "zvezda": false,
+      "idy": [
+        "https://www.techmeme.com/261223/p32#a261223p32"
+      ]
+    },
+    {
+      "zagolovok": "SEC потребовала от Anthropic писать «суперинтеллект» вместо ИИ в проспекте IPO — следует из письма регулятора",
+      "url": "https://www.techmeme.com/261223/p36#a261223p36",
+      "istochnik": "Techmeme",
+      "zvezda": false,
+      "idy": [
+        "https://www.techmeme.com/261223/p36#a261223p36"
+      ]
+    },
+    {
+      "zagolovok": "SK Hynix вложит 10 млрд долларов во внешний фонд для ИИ и чипов",
+      "url": "https://www.techmeme.com/261223/p35#a261223p35",
+      "istochnik": "Techmeme",
+      "zvezda": false,
+      "idy": [
+        "https://www.techmeme.com/261223/p35#a261223p35"
+      ]
+    },
+    {
+      "zagolovok": "Palo Alto Networks покупает двухлетний стартап Terra Security, чьи ИИ-агенты имитируют кибератаки и ищут уязвимости",
+      "url": "https://www.techmeme.com/261223/p29#a261223p29",
+      "istochnik": "Techmeme",
+      "zvezda": false,
+      "idy": [
+        "https://www.techmeme.com/261223/p29#a261223p29"
+      ]
+    }
+  ],
+  "github": []
+}
