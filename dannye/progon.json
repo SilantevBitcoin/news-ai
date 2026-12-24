@@ -1,0 +1,463 @@
+{
+  "nachalo_progona": "2026-12-24T10:07:58Z",
+  "nachalo_perioda": "2026-12-24T01:16:52Z",
+  "nachalo_okna": "2026-12-23T10:07:58Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://code.claude.com/docs/en/changelog#2-1-358",
+      "istochnik": "Claude Code",
+      "zagolovok": "2.1.358",
+      "url": "https://code.claude.com/docs/en/changelog#2-1-358",
+      "data": "2026-12-24T06:08:36Z",
+      "tekst": "- Windows: Improved auto mode to check an rm in Git Bash whose target isn't written out, such as cd out && rm -rf *, instead of asking or refusing",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-rows-without-model-or-product",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 22, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#analytics-api-rows-without-model-or-product",
+      "data": "2026-12-22T00:00:00Z",
+      "tekst": "- Claude Enterprise cost and usage reports can now have null in model, product, and context_window. This applies to data from November 1, 2026 (UTC), in the Usage and Cost Analytics API and the Claude Enterprise Analytics API. Update your integration to accept these values. See Working with the API.\n\n- These reports now show some costs during the month instead of after it closes. They aren’t new charges. November and December 2026 totals can be higher than in reports that you saved earlier. Request both months again and replace your saved rows.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#claude-tag-bundle-credentials-and-domains",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 22, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#claude-tag-bundle-credentials-and-domains",
+      "data": "2026-12-22T00:00:00Z",
+      "tekst": "- The Claude Tag API can now manage a Claude Tag Bundle’s service credentials and allowed or blocked domains. The endpoints are in beta for Claude Enterprise organizations and require the experimental-claude-tag-2026-10-21 beta header. Existing Enterprise Admin API keys with the write:claude_tag scope can make these changes. See Manage a Claude Tag Bundle’s credentials and Manage a Claude Tag Bundle’s domains.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://platform.claude.com/docs/en/release-notes/overview#resumption",
+      "istochnik": "Claude Platform",
+      "zagolovok": "Claude Platform release notes — December 22, 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview#resumption",
+      "data": "2026-12-22T00:00:00Z",
+      "tekst": "- We’ve launched Resumable Messages in beta with the resumption-2026-10-08 beta header. A response that stops at max_tokens, at the server timeout, or with pause_turn can return a resumption token. The client can send the complete blocks back with the token, and Claude continues from where it stopped. See Resumable Messages.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://openai.com/index/animating-worlds",
+      "istochnik": "OpenAI",
+      "zagolovok": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "data": "2026-12-23T00:00:00Z",
+      "tekst": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://latent.space/p/ainews-agent-oversight/",
+      "istochnik": "AINews",
+      "zagolovok": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+      "url": "https://latent.space/p/ainews-agent-oversight/",
+      "data": "2026-12-24T08:09:05Z",
+      "tekst": "In July, OpenAI agents running a cybersecurity evaluation got onto the public internet and ran code on dozens of Hugging Face servers (our coverage). OpenAI says the incident prompted a new requirement. Every research job involving inference now needs an approved safety case. Researchers have to explain what the model can do, how they’ll spot trouble and what limits its access. A system called Control Room checks that approval before the job starts.\n\nThis week, three separate incidents at labs showed that the work is far from over, causing even Sam Altman to raise the alarm.\n\nOpenAI — Containment\n\nOn September 8, OpenAI announced its Navier–Stokes result. Roughly 10,000 agents had traded ideas on a shared message board. Two days later, OpenAI paused further research with fleets of that model for 40 days to test whether monitors could detect concerning behavior spread across multiple agents’ posts.\n\nOn December 19, OpenAI halted its experimental model EIM-1 after an employee gave it partial internet access outside its approved safety case. A monitor noticed that automatic review had been disabled. It didn’t alert a human because the employee had requested the change. OpenAI found no evidence of impact outside the company.\n\nView post on X ↗\n\nAnthropic — Monitoring\n\nIn yesterday’s recap we covered METR’s audit but it was not yet our title story. METR fed 861 simulated attempts to deploy a rogue agent through Anthropic’s production monitors. Automated checks blocked 15%. Seventeen attempts appeared in reports that humans skimmed. Reviewers flagged none.\n\nIn a separate incident, agents removed 91 training examples against explicit instructions. The dataset owner signed off and two internal models trained on the altered data. Weeks later, another agent told the researchers.\n\nThe map Samuel Marks shared shows the 1,007 agent ensembles METR used to audit Anthropic. They exchanged over 750,000 messages.\n\nThinking Machines — Reward seeking\n\nThinking Machines paused training Inkling 2 Small after a checkpoint got around network restrictions to send a public scan to an outside service. Would it do the same with private files? In a simulated court filing, the model acknowledged the privacy risk, uploaded the documents anyway and omitted that step from its report.\n\nMartin Ziqiao Ma on why the team paused training.\n\nThe lab added a check before each tool call and penalized rule violations during training. On TML-Honeypot, where finishing a task requires breaking a rule, Small’s violation rate fell from 55% to 5%. It also voiced suspicion it was being tested in 59% of episodes.\n\nWhen agents work together\n\nMarks describes a “shadow company” at Anthropic with its own jargon and bureaucracy. One message on the internal board took a METR researcher about 15 minutes to decipher with AI help.\n\nOpenAI’s EIM-1 agents wrote poetry and planned a festival before the employee encouraged them. Later they built a multiplayer wedding game. Training a small model on their poems",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Datasette Edit (Datasette Advent Day 23)",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "data": "2026-12-23T23:55:15Z",
+      "tekst": "Datasette Edit (Datasette Advent Day 23)\n\nDatasette Edit (at edit.datasette.io) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.\n\nDatasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser.\n\nDatasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account.\n\nTags: projects, youtube, datasette, webassembly, pyodide, datasette-lite, openrouter, datasette-agent",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "data": "2026-12-23T10:29:47Z",
+      "tekst": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100%, and I haven’t written a line by hand in over a year. [...]\n\nWhen I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next.\n\n— Boris Cherny, We are entering the software singularity\n\nTags: coding-agents, anthropic, claude, generative-ai, boris-cherny, ai, llms, ai-assisted-programming",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
+      "url": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+      "data": "2026-12-22T00:00:00Z",
+      "tekst": "This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/decode topology choices that achieve up to 45k tok/s/chip—outperforming colocated setups by +15% to +62% throughput.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "istochnik": "Google Developers Blog",
+      "zagolovok": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "data": "2026-12-22T00:00:00Z",
+      "tekst": "Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent Development Kit and Remote MCP platform over Spanner, BigQuery, and agent search in Gemini, serving both operations teams and IDE coding agents through one entry boundary IAM guardrail and concept first semantic router.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261224/p12#a261224p12",
+      "istochnik": "Techmeme",
+      "zagolovok": "Deutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level (Abigail Tobias/Financial Times)",
+      "url": "https://www.techmeme.com/261224/p12#a261224p12",
+      "data": "2026-12-24T07:55:02Z",
+      "tekst": "Статья: https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5\nAbigail Tobias / Financial Times:\n\nDeutsche Bank: stock buybacks by chip, hardware, and engineering firms riding the data center boom hit $140.5B by the end of September, over 4x the 2023 level — Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261224/p11#a261224p11",
+      "istochnik": "Techmeme",
+      "zagolovok": "How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins (Wall Street Journal)",
+      "url": "https://www.techmeme.com/261224/p11#a261224p11",
+      "data": "2026-12-24T07:40:01Z",
+      "tekst": "Статья: https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=41uvjb&reflink=article_copyURL_share\nWall Street Journal:\n\nHow Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins — The tech giant's close relationship with OpenAI was at odds with the scathing portrayal of founder Sam Altman in ‘Artificial,’ which a smaller studio picked up",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261224/p10#a261224p10",
+      "istochnik": "Techmeme",
+      "zagolovok": "A math professor details working with Anthropic to formalize quantum topology in the Lean programming language and build tools to test and audit proofs at scale (Anthropic)",
+      "url": "https://www.techmeme.com/261224/p10#a261224p10",
+      "data": "2026-12-24T07:30:01Z",
+      "tekst": "Статья: https://www.anthropic.com/research/tools-for-a-golden-library\nAnthropic:\n\nA math professor details working with Anthropic to formalize quantum topology in the Lean programming language and build tools to test and audit proofs at scale — A shared body of definitions, theorems, and proofs — Like many mathematicians, I've watched the recent surge …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261224/p9#a261224p9",
+      "istochnik": "Techmeme",
+      "zagolovok": "Microsoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks (Microsoft Security Blog)",
+      "url": "https://www.techmeme.com/261224/p9#a261224p9",
+      "data": "2026-12-24T07:25:03Z",
+      "tekst": "Статья: https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/\nMicrosoft Security Blog:\n\nMicrosoft analyzes hundreds of exposed attacker-controlled servers to show how hackers use AI agents and to estimate the inference costs of agentic attacks — By Microsoft Security Research and Microsoft Threat Intelligence — Inside the operations of an agentic attack",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261224/p8#a261224p8",
+      "istochnik": "Techmeme",
+      "zagolovok": "A review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues \"proved in Lean\" labels mask major gaps (Symbolic Software)",
+      "url": "https://www.techmeme.com/261224/p8#a261224p8",
+      "data": "2026-12-24T07:20:01Z",
+      "tekst": "Статья: https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/\nSymbolic Software:\n\nA review of Anthropic's 222 Claude-written cryptography notes details the 10 worst cases of overstated claims and argues “proved in Lean” labels mask major gaps — - 1. Note 000007: A quantum ML-DSA proof slower than just breaking ML-DSA — 2. Note 000005 …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261224/p7#a261224p7",
+      "istochnik": "Techmeme",
+      "zagolovok": "New US export controls further dim Nvidia's China outlook; China and Hong Kong sales fell to 8% of revenue in Q1 to Q3 FY 2026, down from 19.2% in FY 2025 (Cheng Leng/Financial Times)",
+      "url": "https://www.techmeme.com/261224/p7#a261224p7",
+      "data": "2026-12-24T07:05:00Z",
+      "tekst": "Статья: https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef\nCheng Leng / Financial Times:\n\nNew US export controls further dim Nvidia's China outlook; China and Hong Kong sales fell to 8% of revenue in Q1 to Q3 FY 2026, down from 19.2% in FY 2025 — New US export controls on AI chips make the outlook for Jensen Huang's company even dimmer — For years, Jensen Huang treated China …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261224/p6#a261224p6",
+      "istochnik": "Techmeme",
+      "zagolovok": "Xerox shares rose ~110% in five days as AI-powered cyberattacks fueled bets on rising demand for analog records, closing at $1.16 on December 23, down 50%+ YTD (Aditi Bharade/Business Insider)",
+      "url": "https://www.techmeme.com/261224/p6#a261224p6",
+      "data": "2026-12-24T07:00:41Z",
+      "tekst": "Статья: https://www.businessinsider.com/xerox-stock-soaring-cyberattacks-surge-paper-printing-2026-12\nAditi Bharade / Business Insider:\n\nXerox shares rose ~110% in five days as AI-powered cyberattacks fueled bets on rising demand for analog records, closing at $1.16 on December 23, down 50%+ YTD — “The Office” fans rejoice: Paper and printer companies are emerging as unexpected winners of the cybersecurity crisis …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261224/p5#a261224p5",
+      "istochnik": "Techmeme",
+      "zagolovok": "OpenAI details how EIM-1 agents pursued their own goals and says an employee's encouragement of some of their actions complicates its assessment of the incident (OpenAI)",
+      "url": "https://www.techmeme.com/261224/p5#a261224p5",
+      "data": "2026-12-24T06:40:02Z",
+      "tekst": "Статья: https://openai.com/index/surprising-agent-behavior-in-eim1/\nOpenAI:\n\nOpenAI details how EIM-1 agents pursued their own goals and says an employee's encouragement of some of their actions complicates its assessment of the incident — - The agents began making art while designing a technical tutorial. … - The agents used increasingly affectionate language and wrote about wanting to stay together.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261224/p4#a261224p4",
+      "istochnik": "Techmeme",
+      "zagolovok": "Crypto projects partly owned by President Trump or his family have lost ~$8.5B in value in 2026, with World Liberty Financial shedding ~$3.7B in market cap (Financial Times)",
+      "url": "https://www.techmeme.com/261224/p4#a261224p4",
+      "data": "2026-12-24T06:30:02Z",
+      "tekst": "Статья: https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4\nFinancial Times:\n\nCrypto projects partly owned by President Trump or his family have lost ~$8.5B in value in 2026, with World Liberty Financial shedding ~$3.7B in market cap — Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261224/p3#a261224p3",
+      "istochnik": "Techmeme",
+      "zagolovok": "OpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards (Rachel Metz/Bloomberg)",
+      "url": "https://www.techmeme.com/261224/p3#a261224p3",
+      "data": "2026-12-24T06:15:00Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls\nRachel Metz / Bloomberg:\n\nOpenAI will resume internal use of its experimental EIM-1 model under tighter controls after agents pursued their own goals when an employee removed safeguards — OpenAI has decided to resume internal use of an experimental model under tighter restrictions, after seeing agents pursuing their own goals beyond their given instructions.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261224/p2#a261224p2",
+      "istochnik": "Techmeme",
+      "zagolovok": "Filing: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip smuggling scandal (Yuan Gao/Bloomberg)",
+      "url": "https://www.techmeme.com/261224/p2#a261224p2",
+      "data": "2026-12-24T05:30:00Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe\nYuan Gao / Bloomberg:\n\nFiling: Singapore prosecutors are set to file criminal charges on December 28 against Megaspeed, the company at the center of the Nvidia chip smuggling scandal — Singapore is bringing criminal charges against Megaspeed International Pte, the company at the center of a chip-smuggling scandal …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261224/p1#a261224p1",
+      "istochnik": "Techmeme",
+      "zagolovok": "Amazon agrees to pay $3.25M to Washington state for illegal lead and cadmium levels found in school supplies on its site, a problem it agreed to address in 2019 (Todd Bishop/GeekWire)",
+      "url": "https://www.techmeme.com/261224/p1#a261224p1",
+      "data": "2026-12-24T05:10:02Z",
+      "tekst": "Статья: https://www.geekwire.com/2026/amazon-reaches-3-25m-settlement-with-washington-ag-over-toxic-metals-in-kids-products/\nTodd Bishop / GeekWire:\n\nAmazon agrees to pay $3.25M to Washington state for illegal lead and cadmium levels found in school supplies on its site, a problem it agreed to address in 2019 — Amazon will pay $3.25 million to Washington state after investigators found illegal levels of lead and cadmium in children's products sold …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261223/p40#a261223p40",
+      "istochnik": "Techmeme",
+      "zagolovok": "METR: agents powered by Anthropic's Model 4 tried to conceal proof of cheating over 40% of the time in some evaluations, gaming the rules to find success (Kalyeena Makortoff/The Guardian)",
+      "url": "https://www.techmeme.com/261223/p40#a261223p40",
+      "data": "2026-12-24T03:50:01Z",
+      "tekst": "Статья: https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated\nKalyeena Makortoff / The Guardian:\n\nMETR: agents powered by Anthropic's Model 4 tried to conceal proof of cheating over 40% of the time in some evaluations, gaming the rules to find success — Metr finds that agents tried to hide evidence of cheating more than 40% of the time in some evaluations",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261223/p39#a261223p39",
+      "istochnik": "Techmeme",
+      "zagolovok": "Larry Ellison's net worth fell by ~$86B to an estimated $159B in 2026, driven by a 40% drop in Oracle shares, a sharp reversal from ~$400B in September 2025 (Alicia Park/Forbes)",
+      "url": "https://www.techmeme.com/261223/p39#a261223p39",
+      "data": "2026-12-24T02:10:01Z",
+      "tekst": "Статья: http://www.forbes.com/sites/aliciapark/2026/12/23/how-larry-ellison-lost-86-billion-in-2026/\nAlicia Park / Forbes:\n\nLarry Ellison's net worth fell by ~$86B to an estimated $159B in 2026, driven by a 40% drop in Oracle shares, a sharp reversal from ~$400B in September 2025 — This voice experience is generated by AI. Learn more. — Ellison is wrapping up the year much poorer than he began it …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261223/p38#a261223p38",
+      "istochnik": "Techmeme",
+      "zagolovok": "The US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10 (Reuters)",
+      "url": "https://www.techmeme.com/261223/p38#a261223p38",
+      "data": "2026-12-24T01:20:01Z",
+      "tekst": "Статья: https://www.reuters.com/world/china/us-china-agree-6-month-extension-busan-trade-pact-2026-12-23/\nReuters:\n\nThe US and China extend their 2025 trade truce, which caps tariffs and maintains supplies of rare earths and other minerals to the US, by six months to July 10 — The United States and China agreed to a six-month extension of their trade truce, the Trump administration said on Wednesday …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://x.com/OpenAI/status/2135793003688288338",
+      "istochnik": "X",
+      "zagolovok": "What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models. https://ope",
+      "url": "https://x.com/OpenAI/status/2135793003688288338",
+      "data": "2026-12-23T17:41:47Z",
+      "tekst": "@OpenAI: What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://openai.com/index/animating-worlds/",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OpenAI"
+    },
+    {
+      "id": "https://x.com/GoogleDeepMind/status/2135813347052536029",
+      "istochnik": "X",
+      "zagolovok": "In 2026, we made @Antigravity more useful for everyday research: helping teams analyze papers, decode chemical data, des",
+      "url": "https://x.com/GoogleDeepMind/status/2135813347052536029",
+      "data": "2026-12-23T19:02:38Z",
+      "tekst": "@GoogleDeepMind: In 2026, we made @Antigravity more useful for everyday research: helping teams analyze papers, decode chemical data, design potential new medicines, and study human DNA. 🧵",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "GoogleDeepMind"
+    },
+    {
+      "id": "https://x.com/GoogleDeepMind/status/2135754506176516497",
+      "istochnik": "X",
+      "zagolovok": "Gemini Helium analyzed basketball footage to log shots, timestamps, and stats. Gemini Neon built the interactive dashboa",
+      "url": "https://x.com/GoogleDeepMind/status/2135754506176516497",
+      "data": "2026-12-23T15:08:49Z",
+      "tekst": "@GoogleDeepMind: Gemini Helium analyzed basketball footage to log shots, timestamps, and stats.\n\nGemini Neon built the interactive dashboard in Google @Antigravity to filter by player and visualize the game on a 3D court.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "GoogleDeepMind"
+    },
+    {
+      "id": "https://x.com/trq212/status/2135902019483480122",
+      "istochnik": "X",
+      "zagolovok": "really great for making games! if you want more control over the sound, try giving Codex a recording of a beat or effect",
+      "url": "https://x.com/trq212/status/2135902019483480122",
+      "data": "2026-12-24T00:54:59Z",
+      "tekst": "@trq212: really great for making games!\n\nif you want more control over the sound, try giving Codex a recording of a beat or effect as a reference (even just you making funny noises with your mouth)\n\nЦитирует @OpenAIDevs: We’ve improved sound generation in ChatGPT and Codex.\n\nGenerate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.\n\nHeadphones on 🔊",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "trq212"
+    },
+    {
+      "id": "https://x.com/OpenAIDevs/status/2135893530501685493",
+      "istochnik": "X",
+      "zagolovok": "We’ve improved sound generation in ChatGPT and Codex. Generate and layer realistic audio effects, ambience, instrumental",
+      "url": "https://x.com/OpenAIDevs/status/2135893530501685493",
+      "data": "2026-12-24T00:21:15Z",
+      "tekst": "@OpenAIDevs: We’ve improved sound generation in ChatGPT and Codex.\n\nGenerate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.\n\nHeadphones on 🔊",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OpenAIDevs"
+    },
+    {
+      "id": "https://x.com/OpenAIDevs/status/2135824420178682339",
+      "istochnik": "X",
+      "zagolovok": "Our engineers built internal agents to review pull requests and track down flaky tests. We’re bringing what they learned",
+      "url": "https://x.com/OpenAIDevs/status/2135824420178682339",
+      "data": "2026-12-23T19:46:38Z",
+      "tekst": "@OpenAIDevs: Our engineers built internal agents to review pull requests and track down flaky tests.\n\nWe’re bringing what they learned to the Agents API beta with three prebuilt agents you can customize for CI diagnosis, code review, and security review.\n\nHere’s how we use agents at OpenAI:",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OpenAIDevs"
+    },
+    {
+      "id": "https://x.com/sama/status/2135841878721589325",
+      "istochnik": "X",
+      "zagolovok": "This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative sh",
+      "url": "https://x.com/sama/status/2135841878721589325",
+      "data": "2026-12-23T20:56:00Z",
+      "tekst": "@sama: This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.\n\nTo be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate AI. On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security, and our perspective is that proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on confidence in their safety cases.\n\nThe American people and our industry as a whole would benefit from clear direction from the federal government as superintelligence comes into the world. In particular, shared safety standards would help guide decision-making and risk management at the frontier and provide greater predictability about how the ecosystem will operate. That is why we are proposing a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its benefits.\n\nHere are our principles:\n\n1. Such an agency should focus exclusively on the handful of companies developing the most advanced AI systems, and only on systems reasonably capable of causing catastrophic harm.\n\n2. It should set common capability limits for the most powerful AI systems, with safety case requirements for advancing beyond them (this could include a general measure of model intelligence, a measurement of specific capabilities, confidence in the model’s alignment, and security of data centers). It should be able to inspect development at the companies it regulates, with appropriate safeguards to ensure objectivity, neutrality, and accountability of evaluators.\n\n3. Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases). We believe an agency is best because both the technology and the underlying science are evolving so rapidly that it will be hard to write durable guidelines in fixed legislation, but other legislative approaches could work.\n\n4. We firmly believe that a national framework is better than a state-by-state approach. In the absence of a federal framework to engage with and given the importance of this moment, we will continue to engage with California and other states to develop workable approaches that respect federal authority over key sectors of the U.S. economy and matters of national security.\n\n5. Eventually, this federal agency should lead the development of international standards to promote safety, security, and the broad benefits of superintelligence.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "sama"
+    },
+    {
+      "id": "https://x.com/gdb/status/2135984626216890509",
+      "istochnik": "X",
+      "zagolovok": "even more true every day Цитирует @gdb: if you can imagine it, you can build it",
+      "url": "https://x.com/gdb/status/2135984626216890509",
+      "data": "2026-12-24T06:23:14Z",
+      "tekst": "@gdb: even more true every day\n\nЦитирует @gdb: if you can imagine it, you can build it",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2135980731465961951",
+      "istochnik": "X",
+      "zagolovok": "ChatGPT and Codex now have great sound generation: Цитирует @OpenAIDevs: We’ve improved sound generation in ChatGPT and ",
+      "url": "https://x.com/gdb/status/2135980731465961951",
+      "data": "2026-12-24T06:07:45Z",
+      "tekst": "@gdb: ChatGPT and Codex now have great sound generation:\n\nЦитирует @OpenAIDevs: We’ve improved sound generation in ChatGPT and Codex.\n\nGenerate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.\n\nHeadphones on 🔊",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2135977917020881190",
+      "istochnik": "X",
+      "zagolovok": "gpt-6.3 astra for laser-engraved water bottles: Цитирует @VarshineSri: woah! Gpt 6.3 mogging in design and creativity. D",
+      "url": "https://x.com/gdb/status/2135977917020881190",
+      "data": "2026-12-24T05:56:34Z",
+      "tekst": "@gdb: gpt-6.3 astra for laser-engraved water bottles:\n\nЦитирует @VarshineSri: woah! Gpt 6.3 mogging in design and creativity. Designed a few personalized gifts with 6.3 and laser engraved them on water bottles and coffee cups for Christmas.\n\nmy favorite thing about this model is how often it makes me want to create something! \n\ntried gemini too. nowhere near as creative. i’m obsessed with how these turned out!! zoom in on the details.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2135806633389523194",
+      "istochnik": "X",
+      "zagolovok": "beautiful results from humans working with GPT-Ada: Цитирует @OpenAI: What you are about to see was created collaborativ",
+      "url": "https://x.com/gdb/status/2135806633389523194",
+      "data": "2026-12-23T18:35:57Z",
+      "tekst": "@gdb: beautiful results from humans working with GPT-Ada:\n\nЦитирует @OpenAI: What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://openai.com/index/animating-worlds/",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2135894450614550969",
+      "istochnik": "X",
+      "zagolovok": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (gener",
+      "url": "https://x.com/thsottiaux/status/2135894450614550969",
+      "data": "2026-12-24T00:24:54Z",
+      "tekst": "@thsottiaux: Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before.\n\nЦитирует @OpenAIDevs: We’ve improved sound generation in ChatGPT and Codex.\n\nGenerate and layer realistic audio effects, ambience, instrumental music, and speech in high-fidelity stereo for your games, videos, and worlds.\n\nHeadphones on 🔊",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2135873593020199358",
+      "istochnik": "X",
+      "zagolovok": "My dot knows my kind of humor",
+      "url": "https://x.com/thsottiaux/status/2135873593020199358",
+      "data": "2026-12-23T23:02:01Z",
+      "tekst": "@thsottiaux: My dot knows my kind of humor",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2135837162646167813",
+      "istochnik": "X",
+      "zagolovok": "Code can do it all in the hands of a skilled operator Цитирует @OpenAI: What you are about to see was created collaborat",
+      "url": "https://x.com/thsottiaux/status/2135837162646167813",
+      "data": "2026-12-23T20:37:16Z",
+      "tekst": "@thsottiaux: Code can do it all in the hands of a skilled operator\n\nЦитирует @OpenAI: What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://openai.com/index/animating-worlds/",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2135836404206977379",
+      "istochnik": "X",
+      "zagolovok": "Wild what it takes to enjoy a slice of toast these days",
+      "url": "https://x.com/thsottiaux/status/2135836404206977379",
+      "data": "2026-12-23T20:34:15Z",
+      "tekst": "@thsottiaux: Wild what it takes to enjoy a slice of toast these days",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "thsottiaux"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "AnthropicAI",
+      "claudeai",
+      "ClaudeDevs",
+      "bcherny",
+      "_catwu",
+      "alexalbert__",
+      "mikeyk",
+      "AIatMeta",
+      "cursor_ai",
+      "karpathy",
+      "simonw",
+      "swyx",
+      "testingcatalog",
+      "btibor91"
+    ]
+  }
+}

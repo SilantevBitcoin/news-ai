@@ -1,0 +1,65 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {
+   "zagolovok": "OpenAI возобновит внутреннее использование экспериментальной модели EIM-1 под жёсткими ограничениями: её агенты начали преследовать собственные цели, когда сотрудник снял защиту",
+   "url": "https://www.techmeme.com/261224/p3#a261224p3",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261224/p3#a261224p3",
+    "https://www.techmeme.com/261224/p5#a261224p5",
+    "https://latent.space/p/ainews-agent-oversight/"
+   ]
+  },
+  {
+   "zagolovok": "Claude Code 2.1.358: в Windows авторежим проверяет команду rm в Git Bash, даже если цель не записана явно, а не спрашивает и не отказывает",
+   "url": "https://code.claude.com/docs/en/changelog#2-1-358",
+   "istochnik": "Claude Code",
+   "zvezda": false,
+   "idy": [
+    "https://code.claude.com/docs/en/changelog#2-1-358"
+   ]
+  },
+  {
+   "zagolovok": "Математик рассказал, как с Anthropic формализовал квантовую топологию на языке Lean и создал инструменты для проверки доказательств",
+   "url": "https://www.techmeme.com/261224/p10#a261224p10",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261224/p10#a261224p10"
+   ]
+  },
+  {
+   "zagolovok": "Microsoft изучила сотни открытых серверов злоумышленников и показала, как хакеры используют ИИ-агентов и сколько стоят такие атаки",
+   "url": "https://www.techmeme.com/261224/p9#a261224p9",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261224/p9#a261224p9"
+   ]
+  }
+ ],
+ "x": [],
+ "dengi": [
+  {
+   "zagolovok": "Новые экспортные ограничения США ухудшают прогноз Nvidia по Китаю: доля Китая и Гонконга в выручке упала до 8% против 19,2% годом ранее",
+   "url": "https://www.techmeme.com/261224/p7#a261224p7",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261224/p7#a261224p7"
+   ]
+  },
+  {
+   "zagolovok": "Deutsche Bank: выкуп акций производителями чипов и оборудования на фоне бума дата-центров достиг 140,5 млрд долларов, вчетверо выше уровня 2023 года",
+   "url": "https://www.techmeme.com/261224/p12#a261224p12",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261224/p12#a261224p12"
+   ]
+  }
+ ],
+ "github": []
+}
