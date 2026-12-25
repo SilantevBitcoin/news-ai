@@ -1,0 +1,327 @@
+{
+  "nachalo_progona": "2026-12-25T18:08:02Z",
+  "nachalo_perioda": "2026-12-25T09:16:16Z",
+  "nachalo_okna": "2026-12-24T18:08:02Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://openai.com/index/animating-worlds",
+      "istochnik": "OpenAI",
+      "zagolovok": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "data": "2026-12-23T00:00:00Z",
+      "tekst": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "data": "2026-12-25T15:45:33Z",
+      "tekst": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.\n\nDon't miss the diva pelican hidden in the gift box at the back of the scene!\n\nTags: claude",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "data": "2026-12-25T11:31:54Z",
+      "tekst": "How I build and release Datasette plugins (Datasette Advent Day 25)\n\nMy full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template, GitHub Actions, and a little bit of help from Claude Code.\n\nThe plugin built in the video is datasette-sparklines, which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite.\n\nTags: youtube, datasette",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "data": "2026-12-24T22:58:15Z",
+      "tekst": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)\n\ndbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky.\n\nIn today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service.\n\nTags: sqlite, youtube, datasette, datasette-lite, alex-garcia, bluesky",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261225/p11#a261225p11",
+      "istochnik": "Techmeme",
+      "zagolovok": "China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)",
+      "url": "https://www.techmeme.com/261225/p11#a261225p11",
+      "data": "2026-12-25T17:25:01Z",
+      "tekst": "Статья: https://www.ft.com/content/2a73cf6b-2f9b-48c8-ac48-8da87cbc6e11?accessToken=zwAAAaKsfCIYkc8qc89rL5tIyNOsSI2ofLxuEQ.MEUCIQDpdZ4FdBY7DyU58cuR6u9qTrV9Jk5pyLReEgsdLWrEzgIgGK0NO-EjL1HIxNEBIBErEtJyEdQvghQwcwf3PhD5fao&sharetype=gift&token=9562a1b8-c24d-4085-b78e-9e32594bc7e4\nFinancial Times:\n\nChina's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years — China's rapidly growing ranks of humanoid robots began 2026 on a high, boxing and backflipping their way into hundreds of millions …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261225/p10#a261225p10",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
+      "url": "https://www.techmeme.com/261225/p10#a261225p10",
+      "data": "2026-12-25T15:35:01Z",
+      "tekst": "Статья: https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?accessToken=zwAAAaKtw8Qmkc9kiZR7w8RBstOhdfjRtUJxkQ.MEQCIDihFNRzlQybP1prcvSaxvfJtSe77DG2k_0kE_bwtqnXAiA5sypRYuX2IdRFY1WNi1ZGeXsJvsKpvmdaUr1II7x42Q&segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367\nRafe Rosner-Uddin / Financial Times:\n\nSources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions — The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261225/p9#a261225p9",
+      "istochnik": "Techmeme",
+      "zagolovok": "Coinbase says attackers exploited a bug to steal a \"small amount\" of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals (Helen Partz/Cointelegraph)",
+      "url": "https://www.techmeme.com/261225/p9#a261225p9",
+      "data": "2026-12-25T14:35:00Z",
+      "tekst": "Статья: https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe\nHelen Partz / Cointelegraph:\n\nCoinbase says attackers exploited a bug to steal a “small amount” of corporate cash, not customer funds, after an analyst flagged ~$80M in withdrawals — Cointelegraph is committed to independent, transparent journalism. This news article is produced in accordance …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261225/p8#a261225p8",
+      "istochnik": "Techmeme",
+      "zagolovok": "China threatens \"resolute countermeasures\" if Trump signs the chip controls bill; Trump earlier played down risks, saying \"China and I have a good relationship\" (Reuters)",
+      "url": "https://www.techmeme.com/261225/p8#a261225p8",
+      "data": "2026-12-25T14:20:01Z",
+      "tekst": "Статья: https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/\nReuters:\n\nChina threatens “resolute countermeasures” if Trump signs the chip controls bill; Trump earlier played down risks, saying “China and I have a good relationship” — US President Donald Trump said on Thursday he would sign legislation tightening restrictions on China's access …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261225/p7#a261225p7",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)",
+      "url": "https://www.techmeme.com/261225/p7#a261225p7",
+      "data": "2026-12-25T13:05:01Z",
+      "tekst": "Статья: https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house\nThe Information:\n\nSources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work — Months after the White House abandoned an effort to create a self-regulatory organization for the AI industry to develop safety standards …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261225/p6#a261225p6",
+      "istochnik": "Techmeme",
+      "zagolovok": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)",
+      "url": "https://www.techmeme.com/261225/p6#a261225p6",
+      "data": "2026-12-25T11:50:00Z",
+      "tekst": "Статья: https://www.inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180\nAaron Mok / Inc:\n\nAI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers — Exclusive: Plaud has raised a $73 million series A. Can its hardware-first approach compete with apps like Granola?",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261225/p5#a261225p5",
+      "istochnik": "Techmeme",
+      "zagolovok": "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)",
+      "url": "https://www.techmeme.com/261225/p5#a261225p5",
+      "data": "2026-12-25T11:20:03Z",
+      "tekst": "Статья: https://www.reuters.com/world/south-korea-customs-agency-says-suspected-ai-hack-exposed-data-about-860000-2026-12-25/\nReuters:\n\nKorea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people — South Korea's customs agency said on Friday that a suspected AI-powered hack had breached its online declaration system for travellers …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261225/p4#a261225p4",
+      "istochnik": "Techmeme",
+      "zagolovok": "Pope Leo XIV warns of AI risks in his Christmas sermon, decrying \"the tendency to subjugate human life to economic interests and the pursuit of power\" (Joshua McElwee/Reuters)",
+      "url": "https://www.techmeme.com/261225/p4#a261225p4",
+      "data": "2026-12-25T10:55:01Z",
+      "tekst": "Статья: https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25/\nJoshua McElwee / Reuters:\n\nPope Leo XIV warns of AI risks in his Christmas sermon, decrying “the tendency to subjugate human life to economic interests and the pursuit of power” — Pope Leo warned of the risks posed by artificial intelligence in his Christmas sermon on Friday and decried economic interests …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261225/p3#a261225p3",
+      "istochnik": "Techmeme",
+      "zagolovok": "Anthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit (Zeyi Yang/New York Times)",
+      "url": "https://www.techmeme.com/261225/p3#a261225p3",
+      "data": "2026-12-25T09:55:01Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html?unlocked_article_code=1.aVE.g3hI.kPXY5xkSBB2I&smid=nytcore-ios-share\nZeyi Yang / New York Times:\n\nAnthropic's Nitarshan Rajkumar used Opus 5.6 to spot the glint of a Chinese nuclear test in a 1968 Apollo 8 photo, possibly the only such image taken from orbit — As Apollo 8, returning from the moon, took a photo of Earth, it captured the glint of a Chinese nuclear test …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261225/p2#a261225p2",
+      "istochnik": "Techmeme",
+      "zagolovok": "X opens article publishing, previously exclusive to Premium users, to all users and rolls out a redesigned viewer and editor on iOS, with Android to follow soon (Dwayne Cubbins/Digital Trends)",
+      "url": "https://www.techmeme.com/261225/p2#a261225p2",
+      "data": "2026-12-25T07:15:01Z",
+      "tekst": "Статья: https://www.digitaltrends.com/social-media/got-more-to-say-than-a-post-allows-x-now-lets-anyone-publish-articles/\nDwayne Cubbins / Digital Trends:\n\nX opens article publishing, previously exclusive to Premium users, to all users and rolls out a redesigned viewer and editor on iOS, with Android to follow soon — X's long-form tool is now free to use, with a new editor on iPhone and Android up next. — You no longer have to pay X to publish a blog-length post on it.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261225/p1#a261225p1",
+      "istochnik": "Techmeme",
+      "zagolovok": "How Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling (New York Times)",
+      "url": "https://www.techmeme.com/261225/p1#a261225p1",
+      "data": "2026-12-25T05:00:15Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html?unlocked_article_code=1.aVE.ps1j.rsuSLUT0jPVo&smid=url-share\nNew York Times:\n\nHow Supermicro, one of Nvidia's oldest and largest customers, became one of its biggest liabilities, accused by the US of facilitating China chip smuggling — For three decades, Nvidia and Super Micro rose side by side in Silicon Valley. — Jensen Huang founded Nvidia in April 1993.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261224/p27#a261224p27",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy's $500B Ohio data center falls behind schedule (Bloomberg)",
+      "url": "https://www.techmeme.com/261224/p27#a261224p27",
+      "data": "2026-12-25T03:50:00Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause\nBloomberg:\n\nSources: SoftBank has paused its plans to list SB Energy; executives are exploring backup plans in case SB Energy's $500B Ohio data center falls behind schedule — Stalled SB Energy listing complicates bankrolling of Ohio data center project. — SoftBank Group Corp. founder Masayoshi Son …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261224/p26#a261224p26",
+      "istochnik": "Techmeme",
+      "zagolovok": "Filing: Meta staff discussed how AI answers could hurt sites used for training; one said \"we're benefitting from their content without sharing the benefits($$)\" (Dominic Preston/The Verge)",
+      "url": "https://www.techmeme.com/261224/p26#a261224p26",
+      "data": "2026-12-25T01:20:00Z",
+      "tekst": "Статья: https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes\nDominic Preston / The Verge:\n\nFiling: Meta staff discussed how AI answers could hurt sites used for training; one said “we're benefitting from their content without sharing the benefits($$)” — An unredacted filing from Entrepreneur magazine's lawsuit reveals Meta knew the risk it posed to websites.﻿",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261224/p25#a261224p25",
+      "istochnik": "Techmeme",
+      "zagolovok": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed (Ajeya Cotra/@ajeya_cotra)",
+      "url": "https://www.techmeme.com/261224/p25#a261224p25",
+      "data": "2026-12-24T22:35:01Z",
+      "tekst": "Статья: https://x.com/ajeya_cotra/status/2135506377087070252\nAjeya Cotra / @ajeya_cotra:\n\nMETR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it can be assessed — When I reflect on my experience leading the writing on this report, I have two feelings. First: this was the real deal.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261224/p24#a261224p24",
+      "istochnik": "Techmeme",
+      "zagolovok": "SOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers (Greg Otto/CyberScoop)",
+      "url": "https://www.techmeme.com/261224/p24#a261224p24",
+      "data": "2026-12-24T20:30:01Z",
+      "tekst": "Статья: https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/\nGreg Otto / CyberScoop:\n\nSOCRadar: hackers used AI agents, mostly via open-source tool ARTEX, to attack or probe 51 US government organizations and break into three defense suppliers — Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://x.com/sama/status/2136163636779642958",
+      "istochnik": "X",
+      "zagolovok": "Whoa Цитирует @OpenAI: What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voya",
+      "url": "https://x.com/sama/status/2136163636779642958",
+      "data": "2026-12-24T18:14:33Z",
+      "tekst": "@sama: Whoa\n\nЦитирует @OpenAI: What you are about to see was created collaboratively between humans and GPT-Ada, one of our Voyager models.\n\nhttps://openai.com/index/animating-worlds/",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "sama"
+    },
+    {
+      "id": "https://x.com/bcherny/status/2136513920458514691",
+      "istochnik": "X",
+      "zagolovok": "It’s never been easier to build things. All the small stuff that you always wished existed! ❄️ Цитирует @amorriscode: He",
+      "url": "https://x.com/bcherny/status/2136513920458514691",
+      "data": "2026-12-25T17:26:27Z",
+      "tekst": "@bcherny: It’s never been easier to build things. All the small stuff that you always wished existed! ❄️\n\nЦитирует @amorriscode: Here's the Artifact so you can have your own cozy Christmas 🎄\n\nhttps://claude.ai/artifact/SxzBiSFMcZqbRQqtQXDb9J",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "bcherny"
+    },
+    {
+      "id": "https://x.com/trq212/status/2136201139758444925",
+      "istochnik": "X",
+      "zagolovok": "just like me fr Цитирует @WesternScramasa: what else is there to say?",
+      "url": "https://x.com/trq212/status/2136201139758444925",
+      "data": "2026-12-24T20:43:35Z",
+      "tekst": "@trq212: just like me fr\n\nЦитирует @WesternScramasa: what else is there to say?",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "trq212"
+    },
+    {
+      "id": "https://x.com/jackclarkSF/status/2136321626929258704",
+      "istochnik": "X",
+      "zagolovok": "Merry Christmas, everyone. My Christmas miracle is I discovered my wife has never seen Die Hard, so that has taken care ",
+      "url": "https://x.com/jackclarkSF/status/2136321626929258704",
+      "data": "2026-12-25T04:42:21Z",
+      "tekst": "@jackclarkSF: Merry Christmas, everyone. My Christmas miracle is I discovered my wife has never seen Die Hard, so that has taken care of this evening.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "jackclarkSF"
+    },
+    {
+      "id": "https://x.com/gdb/status/2136366195767226543",
+      "istochnik": "X",
+      "zagolovok": "building at the speed of thought",
+      "url": "https://x.com/gdb/status/2136366195767226543",
+      "data": "2026-12-25T07:39:27Z",
+      "tekst": "@gdb: building at the speed of thought",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2136233260065882174",
+      "istochnik": "X",
+      "zagolovok": "what used to take months can now take minutes",
+      "url": "https://x.com/gdb/status/2136233260065882174",
+      "data": "2026-12-24T22:51:13Z",
+      "tekst": "@gdb: what used to take months can now take minutes",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2136187959221305353",
+      "istochnik": "X",
+      "zagolovok": "skydive frees your body and mind from your keyboard and mouse Цитирует @JakeFleshner: Update = best tech I’ve ever used ",
+      "url": "https://x.com/gdb/status/2136187959221305353",
+      "data": "2026-12-24T19:51:12Z",
+      "tekst": "@gdb: skydive frees your body and mind from your keyboard and mouse\n\nЦитирует @JakeFleshner: Update = best tech I’ve ever used \n\nThis will be the new ceiling and will help many people. \n\nGreat job @OpenAI",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2136165877812953337",
+      "istochnik": "X",
+      "zagolovok": "ChatGPT Live Video for cooking: Цитирует @iambenslater: Ok. So @ChatGPT was our sous chef tonight, using Live Video from",
+      "url": "https://x.com/gdb/status/2136165877812953337",
+      "data": "2026-12-24T18:23:27Z",
+      "tekst": "@gdb: ChatGPT Live Video for cooking:\n\nЦитирует @iambenslater: Ok. So @ChatGPT was our sous chef tonight, using Live Video from my iPhone as my daughter and I cooked Christmas dinner for over two hours non-stop.\n\nIt was a damn incredible experience. Absolutely mind-blowing. Well done @OpenAIDevs team. Seriously. Well freaking done. Recorded on my @Meta @ray_ban’s. Merry Christmas!",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "claudeai",
+      "ClaudeDevs",
+      "GoogleDeepMind",
+      "OfficialLoganK",
+      "demishassabis",
+      "deepseek_ai",
+      "Alibaba_Qwen",
+      "MistralAI",
+      "AIatMeta",
+      "cursor_ai",
+      "karpathy",
+      "simonw",
+      "swyx",
+      "testingcatalog",
+      "btibor91"
+    ]
+  }
+}
