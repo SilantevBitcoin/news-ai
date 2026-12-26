@@ -1,0 +1,45 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {
+   "zagolovok": "Шолто Дуглас из Anthropic: Claude 5.6 — самая умная доступная модель, но слишком перестраховывается из-за правил, законов и защитных ограничений, и это главное, что тормозит внутреннюю продуктивность",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "istochnik": "Simon Willison",
+   "zvezda": false,
+   "idy": [
+    "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+   ]
+  },
+  {
+   "zagolovok": "Хакеры за северокорейской схемой FaceStealer, которой ФБР приписывает кражи криптовалюты на 400 млн долларов и больше, писали вредоносный код и приманки с помощью американских ИИ-инструментов",
+   "url": "https://www.techmeme.com/261225/p16#a261225p16",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261225/p16#a261225p16"
+   ]
+  },
+  {
+   "zagolovok": "Нацадминистрация данных Китая планирует ускорить правила, разрешающие использовать законно полученные данные для обучения и работы ИИ",
+   "url": "https://www.techmeme.com/261226/p2#a261226p2",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261226/p2#a261226p2"
+   ]
+  }
+ ],
+ "x": [],
+ "dengi": [
+  {
+   "zagolovok": "Meta тратит на новостной контент больше 100 млн долларов в год, включая договор октября 2024-го на 11,2 млн в год на использование в ИИ в реальном времени",
+   "url": "https://www.techmeme.com/261226/p3#a261226p3",
+   "istochnik": "Techmeme",
+   "zvezda": false,
+   "idy": [
+    "https://www.techmeme.com/261226/p3#a261226p3"
+   ]
+  }
+ ],
+ "github": []
+}
