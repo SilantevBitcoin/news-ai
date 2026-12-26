@@ -2,90 +2,6 @@
   "github_obhod": true,
   "opublikovannye": [
     {
-      "data": "2026-12-12T02:25:05Z",
-      "oboroty": false,
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "vid": "krupnaya",
-      "zagolovok": "OpenAI выпустила GPT-6.3 Astra — новую флагманскую модель, которая понимает видео и звук"
-    },
-    {
-      "data": "2026-12-12T02:25:06Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261211/p35#a261211p35",
-      "vid": "sayty",
-      "zagolovok": "Губернатор Мэриленда объявил чрезвычайное положение из-за «скоординированной кибератаки с применением ИИ» на систему пособий по безработице; затронуты не меньше 25 штатов"
-    },
-    {
-      "data": "2026-12-12T02:25:06Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261211/p40#a261211p40",
-      "vid": "sayty",
-      "zagolovok": "OpenAI не покажет своё аппаратное устройство в 2026 году, как планировала: первый показ сдвинут на 2027-й"
-    },
-    {
-      "data": "2026-12-12T02:25:06Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261211/p39#a261211p39",
-      "vid": "sayty",
-      "zagolovok": "Трамп подписал меморандум: федеральные ведомства должны использовать ИИ для усиления кибербезопасности, а Совет нацбезопасности — улучшить реагирование на инциденты"
-    },
-    {
-      "data": "2026-12-12T02:25:06Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261211/p36#a261211p36",
-      "vid": "sayty",
-      "zagolovok": "Белый дом изучает план, по которому технокомпании профинансируют независимый институт, задающий стандарты безопасности ИИ и оценивающий практики компаний"
-    },
-    {
-      "data": "2026-12-12T02:25:06Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261211/p32#a261211p32",
-      "vid": "sayty",
-      "zagolovok": "Криптографы просят Anthropic и OpenAI дать сообществу доступ к продвинутым моделям с узкими мерами защиты от злоупотреблений"
-    },
-    {
-      "data": "2026-12-12T02:25:06Z",
-      "oboroty": false,
-      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
-      "vid": "sayty",
-      "zagolovok": "Законопроект TRACE Act потребует удостоверение личности от тех, кто выкладывает и скачивает открытые веса моделей из «опасных» стран или выведенных из них"
-    },
-    {
-      "data": "2026-12-12T02:25:06Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261211/p41#a261211p41",
-      "vid": "sayty",
-      "zagolovok": "Чиновники Минторга США: влияние Дженсена Хуанга на Трампа заставило ведомство замедлить проверки экспортного контроля по Китаю"
-    },
-    {
-      "data": "2026-12-12T02:25:06Z",
-      "oboroty": false,
-      "url": "https://code.claude.com/docs/en/changelog#2-1-346",
-      "vid": "sayty",
-      "zagolovok": "Claude Code 2.1.346: песочница на macOS разрешает создавать репозитории, трассы OpenTelemetry с системными промптами, предупреждения при удалении плагинов"
-    },
-    {
-      "data": "2026-12-12T02:25:06Z",
-      "oboroty": false,
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#compliance-api-delete-new-projects",
-      "vid": "sayty",
-      "zagolovok": "Compliance API Claude теперь удаляет проекты нового опыта вместе с файлами и удалёнными сессиями — важное нужно выгрузить заранее"
-    },
-    {
-      "data": "2026-12-12T02:25:06Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261211/p38#a261211p38",
-      "vid": "dengi",
-      "zagolovok": "Утечка финансов OpenAI: в ноябре компания отстала от планов выручки за четвёртый квартал почти по всем направлениям, по бизнес-продукту — на 42%"
-    },
-    {
-      "data": "2026-12-12T02:25:06Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261211/p33#a261211p33",
-      "vid": "dengi",
-      "zagolovok": "OpenAI в разговорах с участниками рынка IPO говорит, что рассчитывает выйти на биржу в первой половине 2027 года, ориентируясь на капитализацию Anthropic"
-    },
-    {
       "data": "2026-12-12T10:22:14Z",
       "oboroty": false,
       "url": "https://www.techmeme.com/261212/p8#a261212p8",
@@ -1995,10 +1911,38 @@
       "url": "https://x.com/gdb/status/2136547262516117781",
       "vid": "x",
       "zagolovok": "«12 дней Astra»: на праздниках предлагают собрать что-нибудь в 3D с Astra; лучшие работы получат кредиты OpenAI на 8,5 тысячи долларов"
+    },
+    {
+      "data": "2026-12-26T10:19:07Z",
+      "oboroty": false,
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "vid": "sayty",
+      "zagolovok": "Шолто Дуглас из Anthropic: Claude 5.6 — самая умная доступная модель, но слишком перестраховывается из-за правил, законов и защитных ограничений, и это главное, что тормозит внутреннюю продуктивность"
+    },
+    {
+      "data": "2026-12-26T10:19:07Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261225/p16#a261225p16",
+      "vid": "sayty",
+      "zagolovok": "Хакеры за северокорейской схемой FaceStealer, которой ФБР приписывает кражи криптовалюты на 400 млн долларов и больше, писали вредоносный код и приманки с помощью американских ИИ-инструментов"
+    },
+    {
+      "data": "2026-12-26T10:19:07Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261226/p2#a261226p2",
+      "vid": "sayty",
+      "zagolovok": "Нацадминистрация данных Китая планирует ускорить правила, разрешающие использовать законно полученные данные для обучения и работы ИИ"
+    },
+    {
+      "data": "2026-12-26T10:19:08Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261226/p3#a261226p3",
+      "vid": "dengi",
+      "zagolovok": "Meta тратит на новостной контент больше 100 млн долларов в год, включая договор октября 2024-го на 11,2 млн в год на использование в ИИ в реальном времени"
     }
   ],
-  "posledniy_sbor": "2026-12-26T01:16:22Z",
-  "posledniy_slot": "2026-12-26T02:00:00Z",
+  "posledniy_sbor": "2026-12-26T09:16:18Z",
+  "posledniy_slot": "2026-12-26T10:00:00Z",
   "vidennye": {
     "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/": "2026-12-17T18:24:46Z",
     "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/": "2026-12-10T18:20:58Z",
@@ -2356,6 +2300,7 @@
     "https://simonwillison.net/2026/Dec/24/dbshare-town/": "2026-12-25T02:21:01Z",
     "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/": "2026-12-25T18:19:11Z",
     "https://simonwillison.net/2026/Dec/25/pelican-brass-band/": "2026-12-25T18:19:11Z",
+    "https://simonwillison.net/2026/Dec/26/sholto-douglas/": "2026-12-26T10:19:07Z",
     "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": "2026-12-04T18:24:20Z",
     "https://simonwillison.net/2026/Dec/3/datasette-graphql/": "2026-12-04T18:24:20Z",
     "https://simonwillison.net/2026/Dec/3/matthew-prince/": "2026-12-04T18:24:20Z",
@@ -3278,6 +3223,7 @@
     "https://www.techmeme.com/261225/p13#a261225p13": "2026-12-26T02:19:17Z",
     "https://www.techmeme.com/261225/p14#a261225p14": "2026-12-26T02:19:16Z",
     "https://www.techmeme.com/261225/p15#a261225p15": "2026-12-26T02:19:17Z",
+    "https://www.techmeme.com/261225/p16#a261225p16": "2026-12-26T10:19:07Z",
     "https://www.techmeme.com/261225/p2#a261225p2": "2026-12-25T10:19:17Z",
     "https://www.techmeme.com/261225/p3#a261225p3": "2026-12-25T18:19:11Z",
     "https://www.techmeme.com/261225/p4#a261225p4": "2026-12-25T18:19:11Z",
@@ -3286,6 +3232,11 @@
     "https://www.techmeme.com/261225/p7#a261225p7": "2026-12-25T18:19:11Z",
     "https://www.techmeme.com/261225/p8#a261225p8": "2026-12-25T18:19:11Z",
     "https://www.techmeme.com/261225/p9#a261225p9": "2026-12-25T18:19:11Z",
+    "https://www.techmeme.com/261226/p1#a261226p1": "2026-12-26T10:19:08Z",
+    "https://www.techmeme.com/261226/p2#a261226p2": "2026-12-26T10:19:07Z",
+    "https://www.techmeme.com/261226/p3#a261226p3": "2026-12-26T10:19:08Z",
+    "https://www.techmeme.com/261226/p4#a261226p4": "2026-12-26T10:19:08Z",
+    "https://www.techmeme.com/261226/p5#a261226p5": "2026-12-26T10:19:08Z",
     "https://x.com/AIatMeta/status/2130332900449001661": "2026-12-08T18:20:42Z",
     "https://x.com/AIatMeta/status/2132592826097807736": "2026-12-15T10:21:55Z",
     "https://x.com/AIatMeta/status/2133626130967965841": "2026-12-18T02:19:31Z",
@@ -4059,6 +4010,7 @@
     "https://x.com/testingcatalog/status/2136408010096320841": "2026-12-25T18:19:11Z",
     "https://x.com/testingcatalog/status/2136448112705094003": "2026-12-25T18:19:11Z",
     "https://x.com/testingcatalog/status/2136551907325874432": "2026-12-26T02:19:17Z",
+    "https://x.com/testingcatalog/status/2136737736908587030": "2026-12-26T10:19:08Z",
     "https://x.com/thsottiaux/status/2125784147889393806": "2026-11-26T10:22:19Z",
     "https://x.com/thsottiaux/status/2125853628250599730": "2026-11-26T10:22:19Z",
     "https://x.com/thsottiaux/status/2127630384460668973": "2026-12-01T10:15:52Z",
@@ -4109,6 +4061,7 @@
     "https://x.com/thsottiaux/status/2135894450614550969": "2026-12-24T02:25:07Z",
     "https://x.com/thsottiaux/status/2136546208084885541": "2026-12-26T02:19:17Z",
     "https://x.com/thsottiaux/status/2136595292728484104": "2026-12-26T02:19:17Z",
+    "https://x.com/thsottiaux/status/2136700390423064813": "2026-12-26T10:19:08Z",
     "https://x.com/trq212/status/2126210197647753273": "2026-11-27T10:17:41Z",
     "https://x.com/trq212/status/2126386932989210714": "2026-11-28T02:19:04Z",
     "https://x.com/trq212/status/2126714525894533192": "2026-11-28T18:21:36Z",
