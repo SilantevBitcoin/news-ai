@@ -1,0 +1,197 @@
+{
+  "nachalo_progona": "2026-12-27T02:08:03Z",
+  "nachalo_perioda": "2026-12-26T17:16:28Z",
+  "nachalo_okna": "2026-12-26T02:08:03Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "data": "2026-12-26T05:10:47Z",
+      "tekst": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.\n\n— Sholto Douglas, Anthropic, in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our mutation SFT data\"\n\nTags: ai-ethics, anthropic, claude, generative-ai, ai, llms",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261226/p10#a261226p10",
+      "istochnik": "Techmeme",
+      "zagolovok": "A look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports (Christine Murray/Financial Times)",
+      "url": "https://www.techmeme.com/261226/p10#a261226p10",
+      "data": "2026-12-27T01:10:01Z",
+      "tekst": "Статья: https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?accessToken=zwAAAaKxYBFUkc8HdlypHzpKEtO-UHgrhMqQbg.MEUCIQD-U4KZOIdj-moZEtoRA19845DnBLWiy42AVwHI78vkoQIgUGnsWN0twpHchYkKbq2lBGVycFYJkL32Vq4qdB6e31s&sharetype=gift&token=2847cd9a-592b-48b1-8aa1-4db23ccc55e3\nChristine Murray / Financial Times:\n\nA look at a cluster of chip design and testing operations in western Mexico, as Mexican server-related hardware exports surge past vehicle exports — US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a bigger share of the rewards",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261226/p9#a261226p9",
+      "istochnik": "Techmeme",
+      "zagolovok": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry (Steven Troughton-Smith/High Caffeine ...)",
+      "url": "https://www.techmeme.com/261226/p9#a261226p9",
+      "data": "2026-12-26T20:10:03Z",
+      "tekst": "Статья: https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era\nSteven Troughton-Smith / High Caffeine Content:\n\nAI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of the software industry — Traditionally over the holiday season I tend to take some time out and catch up on all the games I missed during the year.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261226/p8#a261226p8",
+      "istochnik": "Techmeme",
+      "zagolovok": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
+      "url": "https://www.techmeme.com/261226/p8#a261226p8",
+      "data": "2026-12-26T18:01:17Z",
+      "tekst": "Статья: https://www.ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e\nCristina Criddle / Financial Times:\n\nSmall businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated — Surveys show more are using generative AI tools for promotional materials — but customers increasingly do not like it",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261226/p7#a261226p7",
+      "istochnik": "Techmeme",
+      "zagolovok": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
+      "url": "https://www.techmeme.com/261226/p7#a261226p7",
+      "data": "2026-12-26T15:55:00Z",
+      "tekst": "Статья: https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients\nIan Sample / The Guardian:\n\nStudy: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back — Tests using several AI models found most provided safe advice when first prompted, but reverted to unsafe positions if users resisted",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261226/p6#a261226p6",
+      "istochnik": "Techmeme",
+      "zagolovok": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)",
+      "url": "https://www.techmeme.com/261226/p6#a261226p6",
+      "data": "2026-12-26T12:30:16Z",
+      "tekst": "Статья: https://www.bloomberg.com/opinion/articles/2026-12-23/ai-s-next-big-leap-on-sentience-is-shrouded-in-silicon-valley-secrecy?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODI1Nzk1MywiZXhwIjoxNzk4ODYyNzUzLCJhcnRpY2xlSWQiOiJUUUhGOFRLR1pBSlQwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.zrAiED0sdfNxvKQTPOspj4XeavfCd3MBH2jQauyMnUU\nParmy Olson / Bloomberg:\n\nAn interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more — For a dismal reminder of our moral shortcomings, look no further than how humans treat animals destined for our dinner plates.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261226/p5#a261226p5",
+      "istochnik": "Techmeme",
+      "zagolovok": "A look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US (Wall Street Journal)",
+      "url": "https://www.techmeme.com/261226/p5#a261226p5",
+      "data": "2026-12-26T07:30:13Z",
+      "tekst": "Статья: https://www.wsj.com/business/media/how-online-scams-grew-into-the-worlds-most-profitable-crime-0d5788f0?st=Yx3JsG&reflink=desktopwebshare_permalink\nWall Street Journal:\n\nA look at the global spread of the $500B/year online scam industry, from its Southeast Asian epicenter to prisons in Russia, Africa, South America, and the US — Cyber fraud schemes have surpassed other illicit markets such as the trade in narcotics — It is the flirty message popping up on your phone.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261226/p4#a261226p4",
+      "istochnik": "Techmeme",
+      "zagolovok": "Lawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail (Josh Spero/Financial Times)",
+      "url": "https://www.techmeme.com/261226/p4#a261226p4",
+      "data": "2026-12-26T06:55:01Z",
+      "tekst": "Статья: https://www.ft.com/content/39e2236b-b402-4c71-9476-c1bde3c6e13c\nJosh Spero / Financial Times:\n\nLawyers and insurers warn of a rising number of cyberattacks on luxury yachts, including outsiders hijacking onboard tech and hacking CCTV systems for blackmail — Lawyers and advisers warn of rising number of incidents ranging from outsiders taking control of onboard technology to CCTV hacks used for blackmail",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261226/p3#a261226p3",
+      "istochnik": "Techmeme",
+      "zagolovok": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\" (Lara O'Reilly/Business Insider)",
+      "url": "https://www.techmeme.com/261226/p3#a261226p3",
+      "data": "2026-12-26T06:40:01Z",
+      "tekst": "Статья: https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12\nLara O'Reilly / Business Insider:\n\nFiling: Meta spends “somewhere north of $100M in an annual run rate” for news content, including an October 2024 deal worth $11.2M/year for “real-time AI use” — What's a publisher's journalism worth to an AI company? A new court filing just offered a rare peek behind the curtain.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261226/p2#a261226p2",
+      "istochnik": "Techmeme",
+      "zagolovok": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)",
+      "url": "https://www.techmeme.com/261226/p2#a261226p2",
+      "data": "2026-12-26T06:05:00Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-26/china-to-speed-up-data-rules-to-back-ai-training-cctv-reports\nBloomberg:\n\nChinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference — China plans to accelerate the introduction of rules to support the use of legally obtained data for artificial intelligence training and inference …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261226/p1#a261226p1",
+      "istochnik": "Techmeme",
+      "zagolovok": "Amazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites (Rafe Rosner-Uddin/Financial Times)",
+      "url": "https://www.techmeme.com/261226/p1#a261226p1",
+      "data": "2026-12-26T05:55:01Z",
+      "tekst": "Статья: https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900\nRafe Rosner-Uddin / Financial Times:\n\nAmazon Leo has completed just over half of its 20 planned launches for 2026, with ~431 satellites in space, versus SpaceX Starlink's 11K+ active satellites — Cloud giant remains heavily dependent on the fortunes of founder Jeff Bezos's Blue Origin — Amazon is losing more ground …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261225/p16#a261225p16",
+      "istochnik": "Techmeme",
+      "zagolovok": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)",
+      "url": "https://www.techmeme.com/261225/p16#a261225p16",
+      "data": "2026-12-26T02:50:01Z",
+      "tekst": "Статья: https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&reflink=desktopwebshare_permalink\nWall Street Journal:\n\nInvestigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets — A trove of the operatives' own data show them using chatbots at nearly every step of a scheme that hit more than 1,400 victims and, the FBI says, stole $400 million",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2136995950824673692",
+      "istochnik": "X",
+      "zagolovok": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. Цит",
+      "url": "https://x.com/thsottiaux/status/2136995950824673692",
+      "data": "2026-12-27T01:21:52Z",
+      "tekst": "@thsottiaux: Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST.\n\nЦитирует @thsottiaux: It is time",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2136950463580999714",
+      "istochnik": "X",
+      "zagolovok": "It is time",
+      "url": "https://x.com/thsottiaux/status/2136950463580999714",
+      "data": "2026-12-26T22:21:07Z",
+      "tekst": "@thsottiaux: It is time",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2136700390423064813",
+      "istochnik": "X",
+      "zagolovok": "Megacooked a christmas dinner",
+      "url": "https://x.com/thsottiaux/status/2136700390423064813",
+      "data": "2026-12-26T05:47:25Z",
+      "tekst": "@thsottiaux: Megacooked a christmas dinner",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "thsottiaux"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "_catwu",
+      "alexalbert__",
+      "mikeyk",
+      "trq212",
+      "jackclarkSF",
+      "embirico",
+      "cursor_ai",
+      "swyx",
+      "testingcatalog",
+      "btibor91"
+    ]
+  }
+}
