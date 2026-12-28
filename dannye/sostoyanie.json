@@ -2,69 +2,6 @@
   "github_obhod": true,
   "opublikovannye": [
     {
-      "data": "2026-12-14T10:21:34Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261214/p9#a261214p9",
-      "vid": "sayty",
-      "zagolovok": "Anthropic решила задачу об инвариантном подпространстве; Quanta описывает неделю потрясений в математике, где ИИ закрывает давние проблемы"
-    },
-    {
-      "data": "2026-12-14T10:21:34Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261214/p12#a261214p12",
-      "vid": "sayty",
-      "zagolovok": "Южная Корея запустит бесплатные ИИ-сервисы при поддержке государства: SK Telecom, KT и Kakao, на моделях Kakao и LG"
-    },
-    {
-      "data": "2026-12-14T10:21:34Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261213/p29#a261213p29",
-      "vid": "sayty",
-      "zagolovok": "Дарио Амодеи в интервью 60 Minutes: «традиционные технологи» не понимают природу ИИ, сам он принимает решения с помощью Claude"
-    },
-    {
-      "data": "2026-12-14T10:21:34Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261214/p10#a261214p10",
-      "vid": "sayty",
-      "zagolovok": "Анализ SemiAnalysis: рабочих для стройки дата-центров в США хватит до 2028 года, но местные нехватки закроют только более высокие зарплаты или модульное строительство"
-    },
-    {
-      "data": "2026-12-14T10:21:34Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261214/p6#a261214p6",
-      "vid": "dengi",
-      "zagolovok": "Индийская Black Box заключила сделку на 500+ млн долларов с неназванной компанией по американскому дата-центру"
-    },
-    {
-      "data": "2026-12-14T10:21:34Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261213/p31#a261213p31",
-      "vid": "dengi",
-      "zagolovok": "Perimeter Compute, строящая GPU-узлы для инференса в городских зданиях, привлекла 41 млн долларов seed-раунда"
-    },
-    {
-      "data": "2026-12-14T10:21:34Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261213/p30#a261213p30",
-      "vid": "dengi",
-      "zagolovok": "LiteLLM, открытый сервис маршрутизации ИИ-моделей, привлёк 24,7 млн долларов и вышел на 25 млн годовой выручки"
-    },
-    {
-      "data": "2026-12-14T10:21:34Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261214/p1#a261214p1",
-      "vid": "dengi",
-      "zagolovok": "Ascertain, агентный ИИ для административных задач клиник, привлекла 24 млн долларов"
-    },
-    {
-      "data": "2026-12-14T10:21:34Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261214/p4#a261214p4",
-      "vid": "dengi",
-      "zagolovok": "Цюрихская LatentWorlds, платформа данных для физического ИИ, привлекла 31 млн долларов seed-раунда"
-    },
-    {
       "data": "2026-12-14T18:24:00Z",
       "oboroty": false,
       "url": "https://x.com/deepseek_ai/status/2132452693746864478",
@@ -1904,10 +1841,38 @@
       "url": "https://www.techmeme.com/261228/p1#a261228p1",
       "vid": "dengi",
       "zagolovok": "Бум IPO в Гонконге на 52,8 млрд долларов выдыхается: девять из десяти крупнейших размещений года торгуются ниже цены размещения"
+    },
+    {
+      "data": "2026-12-28T18:19:13Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261228/p15#a261228p15",
+      "vid": "sayty",
+      "zagolovok": "Claude Opus 5.6 очень способен, но пользователи жалуются, что модель выдумывает правила и молча меняет данные; сотрудник Anthropic называет это «серьёзной проблемой согласования» (Зви Мовшовиц)"
+    },
+    {
+      "data": "2026-12-28T18:19:13Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261228/p9#a261228p9",
+      "vid": "sayty",
+      "zagolovok": "Высший законодательный орган Китая на этой неделе рассмотрит проект закона об ИИ: многоуровневое управление и ответственность за невыполнение требований безопасности"
+    },
+    {
+      "data": "2026-12-28T18:19:13Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261228/p12#a261228p12",
+      "vid": "sayty",
+      "zagolovok": "ИИ-писцы, которыми пользуется около трети врачей, приводят к неожиданным счетам для пациентов; по одному исследованию, это даёт 3044 доллара в год дополнительных начислений на врача"
+    },
+    {
+      "data": "2026-12-28T18:19:13Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261228/p14#a261228p14",
+      "vid": "dengi",
+      "zagolovok": "Инвесторы: OpenAI должна заметно нарастить выручку, чтобы оправдать IPO за триллион долларов и выше; компания планирует расти в том числе за счёт продажи собственных чипов"
     }
   ],
-  "posledniy_sbor": "2026-12-28T09:16:16Z",
-  "posledniy_slot": "2026-12-28T10:00:00Z",
+  "posledniy_sbor": "2026-12-28T17:16:23Z",
+  "posledniy_slot": "2026-12-28T18:00:00Z",
   "vidennye": {
     "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/": "2026-12-17T18:24:46Z",
     "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/": "2026-12-10T18:20:58Z",
@@ -1940,6 +1905,7 @@
     "https://blog.google/products-and-platforms/platforms/android/android-17-december-2026-release/": "2026-12-02T02:22:11Z",
     "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/": "2026-12-17T18:24:46Z",
     "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": "2026-12-08T18:20:42Z",
+    "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/": "2026-12-28T18:19:13Z",
     "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/": "2026-12-10T18:20:58Z",
     "https://blog.google/products-and-platforms/products/search/search-services-history-controls/": "2026-11-30T18:24:05Z",
     "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/": "2026-12-08T18:20:47Z",
@@ -3175,11 +3141,23 @@
     "https://www.techmeme.com/261227/p8#a261227p8": "2026-12-27T18:19:00Z",
     "https://www.techmeme.com/261227/p9#a261227p9": "2026-12-27T18:19:00Z",
     "https://www.techmeme.com/261228/p1#a261228p1": "2026-12-28T10:19:10Z",
+    "https://www.techmeme.com/261228/p10#a261228p10": "2026-12-28T18:19:13Z",
+    "https://www.techmeme.com/261228/p11#a261228p11": "2026-12-28T18:19:13Z",
+    "https://www.techmeme.com/261228/p12#a261228p12": "2026-12-28T18:19:13Z",
+    "https://www.techmeme.com/261228/p13#a261228p13": "2026-12-28T18:19:13Z",
+    "https://www.techmeme.com/261228/p14#a261228p14": "2026-12-28T18:19:13Z",
+    "https://www.techmeme.com/261228/p15#a261228p15": "2026-12-28T18:19:13Z",
+    "https://www.techmeme.com/261228/p16#a261228p16": "2026-12-28T18:19:13Z",
+    "https://www.techmeme.com/261228/p17#a261228p17": "2026-12-28T18:19:13Z",
+    "https://www.techmeme.com/261228/p18#a261228p18": "2026-12-28T18:19:13Z",
     "https://www.techmeme.com/261228/p2#a261228p2": "2026-12-28T10:19:10Z",
     "https://www.techmeme.com/261228/p3#a261228p3": "2026-12-28T10:19:10Z",
     "https://www.techmeme.com/261228/p4#a261228p4": "2026-12-28T10:19:10Z",
     "https://www.techmeme.com/261228/p5#a261228p5": "2026-12-28T10:19:10Z",
     "https://www.techmeme.com/261228/p6#a261228p6": "2026-12-28T10:19:10Z",
+    "https://www.techmeme.com/261228/p7#a261228p7": "2026-12-28T18:19:13Z",
+    "https://www.techmeme.com/261228/p8#a261228p8": "2026-12-28T18:19:13Z",
+    "https://www.techmeme.com/261228/p9#a261228p9": "2026-12-28T18:19:13Z",
     "https://x.com/AIatMeta/status/2130332900449001661": "2026-12-08T18:20:42Z",
     "https://x.com/AIatMeta/status/2132592826097807736": "2026-12-15T10:21:55Z",
     "https://x.com/AIatMeta/status/2133626130967965841": "2026-12-18T02:19:31Z",
@@ -3940,6 +3918,7 @@
     "https://x.com/testingcatalog/status/2137319938092319154": "2026-12-28T10:19:10Z",
     "https://x.com/testingcatalog/status/2137323797128569327": "2026-12-28T10:19:10Z",
     "https://x.com/testingcatalog/status/2137469971995230265": "2026-12-28T10:19:10Z",
+    "https://x.com/testingcatalog/status/2137547265153569203": "2026-12-28T18:19:13Z",
     "https://x.com/thsottiaux/status/2127630384460668973": "2026-12-01T10:15:52Z",
     "https://x.com/thsottiaux/status/2127632122823549130": "2026-12-01T10:15:52Z",
     "https://x.com/thsottiaux/status/2127647342405054646": "2026-12-01T10:15:51Z",
