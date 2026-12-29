@@ -1,0 +1,11 @@
+{
+  "krupnye": [],
+  "sayty": [
+    {"zagolovok": "Anthropic убрала из Claude Desktop тест «защиты от мошенничества», который собирал сведения об устройствах менее чем у 10% личных аккаунтов; собранные данные удаляют, такой же тест был в мобильных приложениях", "url": "https://www.techmeme.com/261228/p23#a261228p23", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261228/p23#a261228p23"]}
+  ],
+  "x": [
+    {"zagolovok": "В Codex Cloud можно собирать и просматривать приложения для iPhone и iPad прямо в чате, с компьютера или телефона, без настройки Xcode; для установки по-прежнему нужен Mac с Xcode", "url": "https://x.com/OpenAIDevs/status/2137619257206976604", "akkaunt": "OpenAIDevs", "zvezda": false, "idy": ["https://x.com/OpenAIDevs/status/2137619257206976604", "https://www.techmeme.com/261228/p20#a261228p20"]}
+  ],
+  "dengi": [],
+  "github": []
+}
