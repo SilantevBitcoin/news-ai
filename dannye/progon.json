@@ -1,0 +1,268 @@
+{
+  "nachalo_progona": "2026-12-29T10:08:07Z",
+  "nachalo_perioda": "2026-12-29T01:16:23Z",
+  "nachalo_okna": "2026-12-28T10:08:07Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://latent.space/p/ainews-declaude/",
+      "istochnik": "AINews",
+      "zagolovok": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "url": "https://latent.space/p/ainews-declaude/",
+      "data": "2026-12-29T06:27:20Z",
+      "tekst": "This is a weird headline to write with $ANT closing at $154 ($2.06T mkt cap, +50% from the Nov IPO) and with Opus/Sonnet 5.6 being generally the undisputed SOTA LLMs (though Astra and Neon are still notably “good enough” frontier competitors)… but the #deClaude movement is loud enough to feature as a title story.\n\nThis is a difficult editorial decision because we try to filter out the noise for subscribers, and social media is notoriously fickle and often irrelevant for those with attention spans over 15 minutes. But the last time social media flipped from notably negative to notably positive on Anthropic in end 2025, it presaged an epic run from $180B to $1.5T valuation in one year, so one must necessarily take it somewhat seriously when the vibe shift goes the other way.\n\nThe #deClaude movement started well before this weekend. We filtered out, for example, the outrage over their decision to block LLM pretraining for everyone else but themselves, which caused many to write about the concerns about pulling up the ladder. Even though we are big fans of open research, open weights, and open science, we also curate for practical industry needs.\n\nRecent events have tipped over our threshold to put you on alert.\n\nWhat happened over the weekend?\n\nOn Saturday, @WildVariable01 reported that an encrypted module in Claude Desktop called Umber Finch made 153 system queries and produced a 136-field report in an offline Windows test. This was acknowledged by Anthropic MTS Addy Osmani (see related popular reactions from Alexey Fateev and Geiger Capital) and officially by Anthropic’s disclosure that it was a small test ran on December 15–27 on fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop. A personal account on a work laptop could qualify. Team, Enterprise, API accounts and Claude Code in the terminal were excluded.\n\nThe check collected device identifiers, antivirus status and whether you used a VPN or proxy. Anthropic says it didn’t read chats, documents or what you typed. It turned the test off and says it’s deleting the data, subject to legal retention requirements.\n\nBy Monday, five of the top 22 stories on Hacker News were about Anthropic.\n\n#1 Time to DeClaude, a guide to canceling Claude and moving your work elsewhere, had 797 points.\n\n#3 A tool to look for traces of Umber Finch.\n\n#4 Fraude, an “Anthropic Wall of Shame” with 26 primary sources and 26 community reports.\n\n#20 (Unproven) accusation that Anthropic stole researchers’ work. Seoul National University’s Martin Steinegger told Yonhap that emails from Anthropic staff overlapped with unpublished ideas he’d discussed in Claude.\n\n#22 Anthropic’s Addy Osmani confirming the device check. The aim was to catch account farms and resellers.\n\nAny individual one of this is probably an overreaction.* Together, they point to an overall alarming vibe shift for what was previously one of the most loved companies in AI. A few hundred pissed developers who literally change favorite LLMs e",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "istochnik": "Блог Google",
+      "zagolovok": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "data": "2026-12-28T16:00:00Z",
+      "tekst": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261229/p2#a261229p2",
+      "istochnik": "Techmeme",
+      "zagolovok": "Windows 3.1's source code seems to have leaked on the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled a build for MS-DOS (Yuval Goel/Notebookcheck)",
+      "url": "https://www.techmeme.com/261229/p2#a261229p2",
+      "data": "2026-12-29T09:40:01Z",
+      "tekst": "Статья: https://www.notebookcheck.net/Windows-3-1-source-code-leaks-on-the-Internet-Archive-via-an-old-IBM-OS-2-disc.1488345.0.html\nYuval Goel / Notebookcheck:\n\nWindows 3.1's source code seems to have leaked on the Internet Archive; developers say it is Microsoft's March 1992 release and have compiled a build for MS-DOS — More than 34 years after its launch, Microsoft's original Windows 3.1 source code has surfaced on the Internet Archive inside an old IBM OS/2 CD dump.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261229/p1#a261229p1",
+      "istochnik": "Techmeme",
+      "zagolovok": "A look at Ohio State's bet on an \"AI first\" curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more (Douglas Belkin/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261229/p1#a261229p1",
+      "data": "2026-12-29T07:10:01Z",
+      "tekst": "Статья: https://www.wsj.com/tech/ai/ohio-state-ai-first-education-01bece22?st=s4acHr&reflink=desktopwebshare_permalink\nDouglas Belkin / Wall Street Journal:\n\nA look at Ohio State's bet on an “AI first” curriculum that added 5+ core AI classes per major, faculty AI training, an AI Launch Seminar for freshmen, and more — Universities say they need to embrace artificial intelligence to stay relevant. But students and faculty …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p24#a261228p24",
+      "istochnik": "Techmeme",
+      "zagolovok": "Robbyant, a Chinese humanoid robotics startup founded by Ant Group in 2024, raised an ~$840M Series A, sources say at a ~$3B valuation, to develop AI models (Kane Wu/Reuters)",
+      "url": "https://www.techmeme.com/261228/p24#a261228p24",
+      "data": "2026-12-29T03:45:01Z",
+      "tekst": "Статья: https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/\nKane Wu / Reuters:\n\nRobbyant, a Chinese humanoid robotics startup founded by Ant Group in 2024, raised an ~$840M Series A, sources say at a ~$3B valuation, to develop AI models — Chinese AI company Robbyant, founded by fintech firm Ant Group, said on Tuesday it raised 6 billion yuan ($840 million) in a Series A financing.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p23#a261228p23",
+      "istochnik": "Techmeme",
+      "zagolovok": "Anthropic removes a Claude Desktop \"fraud prevention\" test that profiled devices on <10% of personal accounts and says iOS and Android apps had a similar test (Claude Support)",
+      "url": "https://www.techmeme.com/261228/p23#a261228p23",
+      "data": "2026-12-29T01:41:52Z",
+      "tekst": "Статья: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude\nClaude Support:\n\nAnthropic removes a Claude Desktop “fraud prevention” test that profiled devices on <10% of personal accounts and says iOS and Android apps had a similar test — We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p22#a261228p22",
+      "istochnik": "Techmeme",
+      "zagolovok": "Rein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes (Financial Times)",
+      "url": "https://www.techmeme.com/261228/p22#a261228p22",
+      "data": "2026-12-29T00:50:32Z",
+      "tekst": "Статья: https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?accessToken=zwAAAaK-Hdw5kc8v4xhi5CVD3tOuo2FcZPnkOw.MEYCIQCZhX5kVKZGGt8Z7Dryz74EBnYIfi4HadGhAJeiSGR9mgIhALBPfpOVwifugTWWiCwkMu6Zpa9RiGoWacVpGyKVMQaC&sharetype=gift&token=7c110fc0-0ca1-4912-9081-4922bc14786f&syn-25a6b1a6=1\nFinancial Times:\n\nRein Security says it was able to manipulate Amazon's Health AI assistant to identify vulnerabilities in its code using basic prompts; Amazon implemented fixes — Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p21#a261228p21",
+      "istochnik": "Techmeme",
+      "zagolovok": "An attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates (Lava)",
+      "url": "https://www.techmeme.com/261228/p21#a261228p21",
+      "data": "2026-12-28T20:35:23Z",
+      "tekst": "Статья: https://lava.security/blog/ansible-galaxy-compromise\nLava:\n\nAn attacker breached Ansible's automation code registry Galaxy via a zero-day on December 7; Galaxy has been offline since December 26 as Red Hat investigates — Lava uncovered the exploitation of a critical zero-day vulnerability in Ansible's official registry, putting organizations worldwide …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p20#a261228p20",
+      "istochnik": "Techmeme",
+      "zagolovok": "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode (Zac Hall/9to5Mac)",
+      "url": "https://www.techmeme.com/261228/p20#a261228p20",
+      "data": "2026-12-28T19:05:20Z",
+      "tekst": "Статья: https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/\nZac Hall / 9to5Mac:\n\nOpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still needs a Mac with Xcode — OpenAI has added live iPhone and iPad app previews to Codex Cloud. You can now describe an app in ChatGPT on your iPhone …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p19#a261228p19",
+      "istochnik": "Techmeme",
+      "zagolovok": "Defense tech startups fear closures or consolidation as Pentagon's $500B budget flows slowly, with rules favoring incumbents, ahead of a Democratic-led Congress (Politico)",
+      "url": "https://www.techmeme.com/261228/p19#a261228p19",
+      "data": "2026-12-28T17:45:01Z",
+      "tekst": "Статья: https://www.politico.com/news/2026/12/27/defense-industry-fears-01227551\nPolitico:\n\nDefense tech startups fear closures or consolidation as Pentagon's $500B budget flows slowly, with rules favoring incumbents, ahead of a Democratic-led Congress — Silicon Valley-backed defense tech companies expected to cash out under the Trump administration.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p18#a261228p18",
+      "istochnik": "Techmeme",
+      "zagolovok": "Amazon's $500 Echo Show 16 review: an intuitive interface and customizable dashboard, but ads are on by default, it is too big for most counters, and is pricey (Jennifer Pattison Tuohy/The Verge)",
+      "url": "https://www.techmeme.com/261228/p18#a261228p18",
+      "data": "2026-12-28T16:40:01Z",
+      "tekst": "Статья: https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display\nJennifer Pattison Tuohy / The Verge:\n\nAmazon's $500 Echo Show 16 review: an intuitive interface and customizable dashboard, but ads are on by default, it is too big for most counters, and is pricey — Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. … But its sheer size and high cost will be a deal-breaker for many.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p17#a261228p17",
+      "istochnik": "Techmeme",
+      "zagolovok": "The US government removes CXMT from the Pentagon's \"Chinese military companies\" list, citing an August appeals court ruling, after CXMT sued earlier in 2026 (Reuters)",
+      "url": "https://www.techmeme.com/261228/p17#a261228p17",
+      "data": "2026-12-28T15:40:01Z",
+      "tekst": "Статья: https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/\nReuters:\n\nThe US government removes CXMT from the Pentagon's “Chinese military companies” list, citing an August appeals court ruling, after CXMT sued earlier in 2026 — The US is removing Chinese memory chipmaker CXMT from a Pentagon list of companies accused of aiding China's military …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p16#a261228p16",
+      "istochnik": "Techmeme",
+      "zagolovok": "China is racing to bring robots to the battlefield; procurement records show its military has sought robots from commercial firms like Unitree and Deep Robotics (Brian Spegele/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261228/p16#a261228p16",
+      "data": "2026-12-28T14:50:14Z",
+      "tekst": "Статья: https://www.wsj.com/world/china/china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-97b8d3fb?st=hXiDQX\nBrian Spegele / Wall Street Journal:\n\nChina is racing to bring robots to the battlefield; procurement records show its military has sought robots from commercial firms like Unitree and Deep Robotics — The country is harnessing its expertise as it experiments with robots across a range of applications",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p15#a261228p15",
+      "istochnik": "Techmeme",
+      "zagolovok": "Claude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls \"a serious alignment issue\" (Zvi Mowshowitz/Don't Worry About the Vase)",
+      "url": "https://www.techmeme.com/261228/p15#a261228p15",
+      "data": "2026-12-28T13:55:00Z",
+      "tekst": "Статья: https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled\nZvi Mowshowitz / Don't Worry About the Vase:\n\nClaude Opus 5.6 is highly capable, but users report that it invents rules and silently alters data, which an Anthropic staffer calls “a serious alignment issue” — I am a fan of both Opus 5.6 and Astra 6.3. They are excellent models. If you are not pushing what capabilities can do, it is hard to go wrong with either.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p14#a261228p14",
+      "istochnik": "Techmeme",
+      "zagolovok": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO in 2027; sources say OpenAI plans to grow sales in part by selling custom chips (Financial Times)",
+      "url": "https://www.techmeme.com/261228/p14#a261228p14",
+      "data": "2026-12-28T13:25:01Z",
+      "tekst": "Статья: https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?accessToken=zwAAAaK9CG21kc8gQbrcfVBBndOqdvpAwB1TCg.MEUCIQD7P6n8cSyRTgQPXuZu3qYmT4wvOx4B8Zjg1ZHinb-UYwIgaVSFuJCd25yVD22ZvETExbfdPk6F-VQOXjt2hnMg8jI&sharetype=gift&token=eb633f90-86cf-4368-ad49-0d7955a5122a&syn-25a6b1a6=1\nFinancial Times:\n\nInvestors say OpenAI must boost revenue substantially to justify a $1T+ IPO in 2027; sources say OpenAI plans to grow sales in part by selling custom chips — ChatGPT maker must increase revenue substantially to justify what could be a trillion-dollar-plus valuation, its investors say — NEW",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p13#a261228p13",
+      "istochnik": "Techmeme",
+      "zagolovok": "Inside Ukraine's $12B online scam call center industry, estimated to employ up to 60,000 people, many of them young workers struggling to find remunerative jobs (Financial Times)",
+      "url": "https://www.techmeme.com/261228/p13#a261228p13",
+      "data": "2026-12-28T12:45:01Z",
+      "tekst": "Статья: https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?accessToken=zwAAAaK2LfQLkc99NhL7oeVLsNO7gpHGphB9Cw.MEYCIQCi3M4B79KXHjep0_yFPGbyWA0NJ5Q6JO8KXZBJMWse1gIhAJkmANDlXumAMpKCgwfPLqHuoWvdM8IYblSoyhUgvOfh&sharetype=gift&token=6d884d70-8928-402a-a411-3bf943647982\nFinancial Times:\n\nInside Ukraine's $12B online scam call center industry, estimated to employ up to 60,000 people, many of them young workers struggling to find remunerative jobs — Dmytro's first victim was an older woman with a soft voice. — She was disabled, living on a pension of about €600 …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261228/p12#a261228p12",
+      "istochnik": "Techmeme",
+      "zagolovok": "A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor (Elisabeth Rosenthal/Washington Post)",
+      "url": "https://www.techmeme.com/261228/p12#a261228p12",
+      "data": "2026-12-28T12:05:01Z",
+      "tekst": "Статья: https://www.washingtonpost.com/health/2026/12/26/how-doctors-ai-note-takers-can-generate-surprise-bills-patients/?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzk4MjYxMjAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzk5NjQzNTk5LCJpYXQiOjE3OTgyNjEyMDAsImp0aSI6ImU4NDc0ZDQyLTVhNTYtNDM4Zi04ODRlLTVkMmYwODU5ZDlhZCIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS9oZWFsdGgvMjAyNi8xMi8yNi9ob3ctZG9jdG9ycy1haS1ub3RlLXRha2Vycy1jYW4tZ2VuZXJhdGUtc3VycHJpc2UtYmlsbHMtcGF0aWVudHMvIn0.ZVkKslam_mWTenXhLf-OzB4ufyhcf0at7in8fjxpBbs&itid=gfta\nElisabeth Rosenthal / Washington Post:\n\nA look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year extra billing per doctor — One patient owed over $700 after her appointment bill included a test she never took. — In February, Camila Francolin went …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2137685978311720999",
+      "istochnik": "X",
+      "zagolovok": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjo",
+      "url": "https://x.com/thsottiaux/status/2137685978311720999",
+      "data": "2026-12-28T23:03:48Z",
+      "tekst": "@thsottiaux: We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/trq212/status/2137766204886409402",
+      "istochnik": "X",
+      "zagolovok": "this uses an iOS-compatible runtime for the browser, so you don't need to use xcode- kind of nuts Цитирует @OpenAIDevs: ",
+      "url": "https://x.com/trq212/status/2137766204886409402",
+      "data": "2026-12-29T04:22:35Z",
+      "tekst": "@trq212: this uses an iOS-compatible runtime for the browser, so you don't need to use xcode- kind of nuts\n\nЦитирует @OpenAIDevs: You can now build and preview iPhone apps from your iPhone 📱\n\nOn desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go.\n\nNo Xcode setup required.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "trq212"
+    },
+    {
+      "id": "https://x.com/trq212/status/2137625432123936808",
+      "istochnik": "X",
+      "zagolovok": "japanese vibe coders are on another level Цитирует @ganma_cat: うまい方が勝つ、それだけの対戦ゲーム作りました 全員同じスキルで、当てれば一撃 1試合1分ほどの、純粋な操作の勝負",
+      "url": "https://x.com/trq212/status/2137625432123936808",
+      "data": "2026-12-28T19:03:12Z",
+      "tekst": "@trq212: japanese vibe coders are on another level\n\nЦитирует @ganma_cat: うまい方が勝つ、それだけの対戦ゲーム作りました\n\n全員同じスキルで、当てれば一撃\n1試合1分ほどの、純粋な操作の勝負です\n\nPCでもスマホでも、ブラウザですぐ遊べます（無料）",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "trq212"
+    },
+    {
+      "id": "https://x.com/trq212/status/2137611137617400167",
+      "istochnik": "X",
+      "zagolovok": "I have been really enjoying calling my Dot, walking around the city, talking about ideas and then have it spin off work ",
+      "url": "https://x.com/trq212/status/2137611137617400167",
+      "data": "2026-12-28T18:06:24Z",
+      "tekst": "@trq212: I have been really enjoying calling my Dot, walking around the city, talking about ideas and then have it spin off work or write notes when I’m done.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "trq212"
+    },
+    {
+      "id": "https://x.com/OpenAIDevs/status/2137619257206976604",
+      "istochnik": "X",
+      "zagolovok": "You can now build and preview iPhone apps from your iPhone 📱 On desktop or mobile, describe the iOS app you want to buil",
+      "url": "https://x.com/OpenAIDevs/status/2137619257206976604",
+      "data": "2026-12-28T18:38:40Z",
+      "tekst": "@OpenAIDevs: You can now build and preview iPhone apps from your iPhone 📱\n\nOn desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go.\n\nNo Xcode setup required.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OpenAIDevs"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "AnthropicAI",
+      "_catwu",
+      "alexalbert__",
+      "cursor_ai",
+      "karpathy",
+      "simonw",
+      "swyx",
+      "testingcatalog",
+      "btibor91"
+    ]
+  }
+}
