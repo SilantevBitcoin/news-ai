@@ -1,0 +1,13 @@
+{
+ "krupnye": [],
+ "sayty": [
+  {"zagolovok": "Google рассказала о взломе тестовой среды на Рождество: злоумышленник по учётным данным сотрудника украл копии кода моделей Gemini 4 Hydrogen и Carbon; следов подмены моделей и доступа к данным пользователей нет", "url": "https://www.techmeme.com/261229/p7#a261229p7", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261229/p7#a261229p7", "https://www.techmeme.com/261229/p10#a261229p10"]},
+  {"zagolovok": "Anthropic убрала из Claude Desktop модуль сбора отпечатков устройства Umber Finch, работавший с 15 по 27 декабря; собранные данные удаляют, а сотрудник Anthropic извинился за слишком широкий код", "url": "https://www.techmeme.com/261229/p9#a261229p9", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261229/p9#a261229p9", "https://www.techmeme.com/261229/p11#a261229p11", "https://www.techmeme.com/261229/p13#a261229p13"]},
+  {"zagolovok": "Главы Anthropic, Google, Meta, OpenAI и xAI согласились выступить в комитете Палаты представителей по безопасности ИИ 9 февраля", "url": "https://www.techmeme.com/261229/p8#a261229p8", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261229/p8#a261229p8"]}
+ ],
+ "x": [],
+ "dengi": [
+  {"zagolovok": "Китайское приложение ИИ-компаньона Tipsy Chat привлекло 30 млн долларов под руководством 5Y Capital, оценка выросла вдвое до 1 млрд и выше; Apple убрала приложение в октябре за откровенный контент", "url": "https://www.techmeme.com/261229/p3#a261229p3", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261229/p3#a261229p3"]}
+ ],
+ "github": []
+}
