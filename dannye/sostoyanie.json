@@ -2,69 +2,6 @@
   "github_obhod": true,
   "opublikovannye": [
     {
-      "data": "2026-12-15T10:21:54Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261215/p6#a261215p6",
-      "vid": "sayty",
-      "zagolovok": "OpenAI обещала помочь Австралии отражать кибератаки: предлагает самые сильные модели для безопасности и разберёт, как хакеры используют модели OpenAI и других лабораторий"
-    },
-    {
-      "data": "2026-12-15T10:21:55Z",
-      "oboroty": false,
-      "url": "https://x.com/ClaudeDevs/status/2132513194094846332",
-      "vid": "x",
-      "zagolovok": "Автосжатие в локальных сессиях Claude Code стартует в фоне: сводка пишется до заполнения контекста и обычно готова к нужному моменту; тариф тратится чуть больше, отключить можно в /config"
-    },
-    {
-      "data": "2026-12-15T10:21:55Z",
-      "oboroty": false,
-      "url": "https://x.com/OpenAI/status/2132612939320553826",
-      "vid": "x",
-      "zagolovok": "OpenAI поделилась мыслями о пределах, которые понимание человеком должно ставить ИИ: делать работу моделей понятнее, сохранять ответственность людей и держать исследования под их управлением"
-    },
-    {
-      "data": "2026-12-15T10:21:55Z",
-      "oboroty": false,
-      "url": "https://x.com/AIatMeta/status/2132592826097807736",
-      "vid": "x",
-      "zagolovok": "Meta опубликовала исследование Leanified Hoare Logic: ИИ-агенты формально доказывают, что свойство безопасности кода верно для любых входных данных"
-    },
-    {
-      "data": "2026-12-15T10:21:55Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261215/p5#a261215p5",
-      "vid": "dengi",
-      "zagolovok": "Nvidia сообщила китайским клиентам, что приостанавливает поставки четырёх ИИ-чипов, подходящих под экспортные правила США: L20, RTX Pro 5000, 5500 и 6000D"
-    },
-    {
-      "data": "2026-12-15T10:21:55Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261215/p2#a261215p2",
-      "vid": "dengi",
-      "zagolovok": "Nvidia дала Amazon 364 дня на оплату поставок чипов, а Meta — 90 дней; это намного дольше обычных сроков"
-    },
-    {
-      "data": "2026-12-15T10:21:55Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261215/p4#a261215p4",
-      "vid": "dengi",
-      "zagolovok": "Oracle подтвердила, что Microsoft свернула крупный облачный контракт; кластер GPU она перепродала за считаные часы с наценкой 12%"
-    },
-    {
-      "data": "2026-12-15T10:21:55Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261215/p7#a261215p7",
-      "vid": "dengi",
-      "zagolovok": "OpenAI привлекает китайские рекламные агентства, чтобы поднять выручку перед IPO в 2027 году"
-    },
-    {
-      "data": "2026-12-15T10:21:55Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261215/p3#a261215p3",
-      "vid": "dengi",
-      "zagolovok": "NetBox Labs, делающая открытое ПО для сетей дата-центров, привлекла 85 млн долларов серии C"
-    },
-    {
       "data": "2026-12-15T18:25:00Z",
       "oboroty": false,
       "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
@@ -1743,10 +1680,38 @@
       "url": "https://www.techmeme.com/261228/p24#a261228p24",
       "vid": "dengi",
       "zagolovok": "Китайский стартап Robbyant, созданный Ant Group, привлёк около 840 млн долларов в раунде серии A при оценке порядка 3 млрд, источники сообщают; деньги пойдут на разработку ИИ-моделей для человекоподобных роботов"
+    },
+    {
+      "data": "2026-12-29T18:21:47Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261229/p7#a261229p7",
+      "vid": "sayty",
+      "zagolovok": "Google рассказала о взломе тестовой среды на Рождество: злоумышленник по учётным данным сотрудника украл копии кода моделей Gemini 4 Hydrogen и Carbon; следов подмены моделей и доступа к данным пользователей нет"
+    },
+    {
+      "data": "2026-12-29T18:21:47Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261229/p9#a261229p9",
+      "vid": "sayty",
+      "zagolovok": "Anthropic убрала из Claude Desktop модуль сбора отпечатков устройства Umber Finch, работавший с 15 по 27 декабря; собранные данные удаляют, а сотрудник Anthropic извинился за слишком широкий код"
+    },
+    {
+      "data": "2026-12-29T18:21:47Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261229/p8#a261229p8",
+      "vid": "sayty",
+      "zagolovok": "Главы Anthropic, Google, Meta, OpenAI и xAI согласились выступить в комитете Палаты представителей по безопасности ИИ 9 февраля"
+    },
+    {
+      "data": "2026-12-29T18:21:47Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261229/p3#a261229p3",
+      "vid": "dengi",
+      "zagolovok": "Китайское приложение ИИ-компаньона Tipsy Chat привлекло 30 млн долларов под руководством 5Y Capital, оценка выросла вдвое до 1 млрд и выше; Apple убрала приложение в октябре за откровенный контент"
     }
   ],
-  "posledniy_sbor": "2026-12-29T09:16:32Z",
-  "posledniy_slot": "2026-12-29T10:00:00Z",
+  "posledniy_sbor": "2026-12-29T17:16:33Z",
+  "posledniy_slot": "2026-12-29T18:00:00Z",
   "vidennye": {
     "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/": "2026-12-17T18:24:46Z",
     "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/": "2026-12-10T18:20:58Z",
@@ -1768,7 +1733,9 @@
     "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/": "2026-12-15T18:25:01Z",
     "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/": "2026-12-15T18:25:01Z",
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/": "2026-12-22T02:25:32Z",
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/": "2026-12-29T18:21:47Z",
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/": "2026-12-04T18:24:20Z",
+    "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/": "2026-12-29T18:21:47Z",
     "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/": "2026-12-10T18:20:58Z",
     "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/": "2026-12-10T18:20:58Z",
     "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/": "2026-12-04T18:24:19Z",
@@ -2154,8 +2121,6 @@
     "https://www.techmeme.com/261129/p18#a261129p18": "2026-11-30T10:20:53Z",
     "https://www.techmeme.com/261129/p19#a261129p19": "2026-11-30T10:20:53Z",
     "https://www.techmeme.com/261129/p20#a261129p20": "2026-11-30T10:20:53Z",
-    "https://www.techmeme.com/261129/p8#a261129p8": "2026-11-29T18:17:33Z",
-    "https://www.techmeme.com/261129/p9#a261129p9": "2026-11-29T18:17:33Z",
     "https://www.techmeme.com/261130/p1#a261130p1": "2026-11-30T10:20:53Z",
     "https://www.techmeme.com/261130/p2#a261130p2": "2026-11-30T10:20:53Z",
     "https://www.techmeme.com/261130/p22#a261130p22": "2026-11-30T18:24:06Z",
@@ -3022,6 +2987,18 @@
     "https://www.techmeme.com/261228/p8#a261228p8": "2026-12-28T18:19:13Z",
     "https://www.techmeme.com/261228/p9#a261228p9": "2026-12-28T18:19:13Z",
     "https://www.techmeme.com/261229/p1#a261229p1": "2026-12-29T10:19:49Z",
+    "https://www.techmeme.com/261229/p10#a261229p10": "2026-12-29T18:21:47Z",
+    "https://www.techmeme.com/261229/p11#a261229p11": "2026-12-29T18:21:47Z",
+    "https://www.techmeme.com/261229/p12#a261229p12": "2026-12-29T18:21:47Z",
+    "https://www.techmeme.com/261229/p13#a261229p13": "2026-12-29T18:21:47Z",
+    "https://www.techmeme.com/261229/p2#a261229p2": "2026-12-29T18:21:47Z",
+    "https://www.techmeme.com/261229/p3#a261229p3": "2026-12-29T18:21:47Z",
+    "https://www.techmeme.com/261229/p4#a261229p4": "2026-12-29T18:21:47Z",
+    "https://www.techmeme.com/261229/p5#a261229p5": "2026-12-29T18:21:47Z",
+    "https://www.techmeme.com/261229/p6#a261229p6": "2026-12-29T18:21:47Z",
+    "https://www.techmeme.com/261229/p7#a261229p7": "2026-12-29T18:21:47Z",
+    "https://www.techmeme.com/261229/p8#a261229p8": "2026-12-29T18:21:47Z",
+    "https://www.techmeme.com/261229/p9#a261229p9": "2026-12-29T18:21:47Z",
     "https://x.com/AIatMeta/status/2130332900449001661": "2026-12-08T18:20:42Z",
     "https://x.com/AIatMeta/status/2132592826097807736": "2026-12-15T10:21:55Z",
     "https://x.com/AIatMeta/status/2133626130967965841": "2026-12-18T02:19:31Z",
@@ -3229,8 +3206,6 @@
     "https://x.com/bcherny/status/2135821781680509089": "2026-12-24T02:25:07Z",
     "https://x.com/bcherny/status/2136513920458514691": "2026-12-26T02:19:17Z",
     "https://x.com/bcherny/status/2136982002243101156": "2026-12-27T02:19:09Z",
-    "https://x.com/btibor91/status/2127066711706784226": "2026-11-29T18:17:33Z",
-    "https://x.com/btibor91/status/2127068194506703153": "2026-11-29T18:17:33Z",
     "https://x.com/btibor91/status/2127343751735718233": "2026-11-30T18:24:06Z",
     "https://x.com/btibor91/status/2128067964268364123": "2026-12-02T10:18:57Z",
     "https://x.com/btibor91/status/2129598924323164603": "2026-12-06T18:23:34Z",
