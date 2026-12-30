@@ -1,0 +1,267 @@
+{
+  "nachalo_progona": "2026-12-30T18:07:58Z",
+  "nachalo_perioda": "2026-12-30T09:16:34Z",
+  "nachalo_okna": "2026-12-29T18:07:58Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://latent.space/p/ainews-gemini-4-breach/",
+      "istochnik": "AINews",
+      "zagolovok": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "url": "https://latent.space/p/ainews-gemini-4-breach/",
+      "data": "2026-12-30T10:40:07Z",
+      "tekst": "While AINews usually focuses on making a browsable “first draft of history” on a daily basis, something I get do once per quarter is to round up the most important themes of the most recent few months, including some less “sexy” topics that don’t necessarily get #1 attention on any particular day, but are important nonetheless.\n\nWith the full 2027 slate announced, the first AIE of 2027 will be our chance to convene on the clearly emerging industry themes:\n\nOutcome Engines: after AIE CODE thoroughly explored Software Factories this year, it is clear that the next phase of agents is bots/projects/workstreams/engines that own outcomes, rather than tasks.\n\nVerifiable Systems: by contrast, software verification and Lean for Engineers only started getting their first talks this year. AI is solving Millennium Prize problems on a monthly basis now (BSD just fell yesterday and it WASN’T a title story!!) but even now we are seeing tremendous energy around verifiable systems like Blood-lang for AI rewrites.\n\nFor EU and enterprise audiences, we are creating new tracks around Sovereign AI as the appeal and feasibility of “owning your own intelligence” becomes increasingly economical\n\nWe’ve been supporters of MCP, System One models, Security (we are still NOT over Black October), Graphs, Evals, Product Engineering and Technical Leadership for multiple years, and are inviting new conversations and community to update these evergreen themes in 2027.\n\nAIE EU 2026 was extremely well received, and we will be doubling down on making the best AI conference in London in 2027. CFP closes tomorrow, and Regular tix are on sale now (take our usual subscriber discount if that helps you decide to commit by EOY, no refunds pls). Sponsorships are doing fine; this is mostly just a notice for people who were dillydallying on applications/tickets to get in before the year ends. Please tell a friend; we won’t ask twice!\n\nAI Twitter Recap\n\nGoogle DeepMind Security Breach and Frontier Lab Cyber Risk\n\nChristmas intrusion at Google DeepMind: Google disclosed an intrusion into an isolated Gemini cloud hosting test environment on December 24–25 after an attacker exploited a vulnerability involving an employee credential (report, details).\n\nExfiltrated assets: Google stated the attacker obtained \"copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon\" and noted additional exfiltration attempts targeting other AI companies (disclosure, summary).\n\nMateriality filing: Alphabet filed a Form 8-K with the SEC characterizing the incident as \"material\" for investors (filing note, reaction).\n\nUnresolved questions over model weights: Multiple engineers and analysts noted that Google's announcement did not explicitly confirm whether trained weights remained safe (critique, response).\n\nFake torrent claims: Viral screenshots purporting to show a 4+ TB torrent of Gemini 4 Carbon weights—including a folder labeled v5p1-d120-yolo—appear to be hoaxes created after the public disclosure (a",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "data": "2026-12-30T12:44:22Z",
+      "tekst": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.\n\n— Helen Toner, responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment\n\nTags: ai-ethics, gemini, google, generative-ai, ai, llms",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "data": "2026-12-30T01:28:11Z",
+      "tekst": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had.\n\nTags: generative-ai, openai, 3d-printing, ai, llms",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "data": "2026-12-30T01:19:23Z",
+      "tekst": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.\n\nFor me, it feels like I’ve graduated to a new level of agency.\n\nI never wanted to be a software engineer, or an artisanal coder.\n\nAs a kid? I wanted to be an inventor.\n\n— Amos Wenger\n\nTags: ai-assisted-programming, llms, ai, generative-ai",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "data": "2026-12-29T20:24:35Z",
+      "tekst": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.\n\n- Project goals\n\n- Big feature launches\n\n- Alex Garcia's video contributions\n\n- Recording and editing the videos\n\n- Using coding agents to edit video\n\n- Building the annotated transcripts\n\n- Recovering a crashed Descript session\n\n- By the numbers\n\n- Lessons for next year\n\nProject goals\n\nI had two goals in mind when I decided to take on this project.\n\nThe first was to fill a sizable gap in Datasette's documentation: we shipped a lot of stuff this year, but most of it is documented just as README updates, release notes, and the occasional blog post. Part of building software is explaining what you've built and video demos are an excellent platform that we had mostly ignored.\n\nThe second was more personal: I still drag my heels at the thought of releasing a video, and I'd like to be a lot more proactive in producing this kind of content. Forcing myself to make one per day felt like a great way to get some reps in, build up my skills, and reduce the overall friction for producing videos in the future.\n\nThat's absolutely worked. I have a great flow now for putting together a usable edited video, taking as little as half an hour for five minutes of content. I expect to be producing a whole lot more screencast style video content as a result.\n\nBig feature launches\n\nIn December 2024 OpenAI ran a promotion they called the 12 days of OpenAI. It was a mixed bag: they combined major launches (o1, Sora, o3 preview, ChatGPT Pro) with relatively minor updates (ChatGPT Search, Santa mode, ChatGPT in Apple Intelligence). As a result, those big feature launches got a little drowned out.\n\nI made the exact same mistake with my 2026 advent calendar! I launched ten major new features as advent calendar videos:\n\ndatasette-llama-server (day 9) - a plugin to run the llama.cpp LLM server as a subprocess managed by Datasette, complete with a UI for searching for and installing models.\n\nsqlite-utils migrations --record (day 10) - new tools in sqlite-utils for building migration files by running and recording individual schema changes using the CLI.\n\ndatasette-graphql integration with Datasette Agent (day 11) - the datasette-graphql plugin now lets Datasette Agent construct and preview GraphQL queries for you.\n\ndatasette-auth-atproto (day 12) - sign in to Datasette using a Bluesky or other AT Protocol account.\n\nDatasette extract columns (day 14) - a UI in Datasette core for extracting one or more columns into a new foreign key table, shipped in Datasette 1.0a49.\n\ndatasette-agent-sandbox-sprites (day 15) - a plugin that makes Fly.io Sprites v2 available as a sandboxed code execution environment for Datasette Agent.\n\ndatasette-enrichments redesigned and integrated with Datasette Agent (",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p28#a261230p28",
+      "istochnik": "Techmeme",
+      "zagolovok": "Trump signs the Death Bets Act, banning prediction market contracts tied to terrorism, assassination, war, US military operations, or an individual's death (Cassandra Dumay/Politico)",
+      "url": "https://www.techmeme.com/261230/p28#a261230p28",
+      "data": "2026-12-30T17:05:00Z",
+      "tekst": "Статья: https://www.politico.com/news/2026/12/30/trump-signs-ban-on-prediction-market-death-bets-01231024\nCassandra Dumay / Politico:\n\nTrump signs the Death Bets Act, banning prediction market contracts tied to terrorism, assassination, war, US military operations, or an individual's death — President Donald Trump signed into law bipartisan legislation banning prediction markets from offering trading tied to terrorism …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p27#a261230p27",
+      "istochnik": "Techmeme",
+      "zagolovok": "Mozilla's CEO says Firefox gained 8M+ users from EU DMA choice screens and lost 1M to a Windows 11 prompt pushing Edge; Mozilla aims for $800M+ in 2027 revenue (Jim Edwards/Fortune)",
+      "url": "https://www.techmeme.com/261230/p27#a261230p27",
+      "data": "2026-12-30T16:40:04Z",
+      "tekst": "Статья: https://fortune.com/2026/12/29/firefox-browser-revenue-ceo-anthony-enzor-demeo-interview/\nJim Edwards / Fortune:\n\nMozilla's CEO says Firefox gained 8M+ users from EU DMA choice screens and lost 1M to a Windows 11 prompt pushing Edge; Mozilla aims for $800M+ in 2027 revenue — The browser wars stopped being dramatic years ago as Google and Apple solidified their dominance by nudging users into accepting the default browser on their devices.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p26#a261230p26",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's (New York Times)",
+      "url": "https://www.techmeme.com/261230/p26#a261230p26",
+      "data": "2026-12-30T15:45:00Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.JE3-.y7QxCHAL5E0I&smid=url-share\nNew York Times:\n\nSources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's — Engineers at Mr. Musk's SpaceX covertly used Anthropic's artificial intelligence models to train its Grok chatbot.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p25#a261230p25",
+      "istochnik": "Techmeme",
+      "zagolovok": "India's Enforcement Directorate accuses local crypto exchange CoinSwitch of conducting ~$5B in cross-border transactions in violation of foreign exchange laws (Shaurya Malwa/CoinDesk)",
+      "url": "https://www.techmeme.com/261230/p25#a261230p25",
+      "data": "2026-12-30T15:35:02Z",
+      "tekst": "Статья: https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation\nShaurya Malwa / CoinDesk:\n\nIndia's Enforcement Directorate accuses local crypto exchange CoinSwitch of conducting ~$5B in cross-border transactions in violation of foreign exchange laws — India's financial crimes agency has accused local crypto exchange CoinSwitch of conducting approximately $5 billion …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p24#a261230p24",
+      "istochnik": "Techmeme",
+      "zagolovok": "Snap settles a child safety lawsuit with 39 state and local AGs for up to $500M and agrees to add stronger protections for teen accounts, time limits, and more (Sara Fischer/Axios)",
+      "url": "https://www.techmeme.com/261230/p24#a261230p24",
+      "data": "2026-12-30T14:35:01Z",
+      "tekst": "Статья: https://www.axios.com/2026/12/30/snap-meta-social-media-settlement\nSara Fischer / Axios:\n\nSnap settles a child safety lawsuit with 39 state and local AGs for up to $500M and agrees to add stronger protections for teen accounts, time limits, and more — Snap Inc. on Wednesday said it struck a settlement with a bipartisan group of 39 state and local attorneys general to resolve a child safety lawsuit.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p23#a261230p23",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: Intel discussed investing in data center CPU startup RosaicLabs and plans to give it access to some Intel technology to boost its chip development (The Information)",
+      "url": "https://www.techmeme.com/261230/p23#a261230p23",
+      "data": "2026-12-30T14:25:02Z",
+      "tekst": "Статья: https://www.theinformation.com/articles/intel-ceo-talks-startup-acquisition-help-cpu-slump\nThe Information:\n\nSources: Intel discussed investing in data center CPU startup RosaicLabs and plans to give it access to some Intel technology to boost its chip development — When Intel CEO Lip-Bu Tan was interviewed on stage last month by investor Gavin Baker, Tan talked about putting together …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p22#a261230p22",
+      "istochnik": "Techmeme",
+      "zagolovok": "How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks (Jonathan Weil/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261230/p22#a261230p22",
+      "data": "2026-12-30T14:10:14Z",
+      "tekst": "Статья: https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?st=GzxYcE&reflink=desktopwebshare_permalink\nJonathan Weil / Wall Street Journal:\n\nHow a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks — Circular deals and chip-smuggling probes have made customer names vital, yet company disclosures now force investors to guess",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p21#a261230p21",
+      "istochnik": "Techmeme",
+      "zagolovok": "NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW (Pranav Mathur/Reuters)",
+      "url": "https://www.techmeme.com/261230/p21#a261230p21",
+      "data": "2026-12-30T13:30:01Z",
+      "tekst": "Статья: http://www.reuters.com/\nPranav Mathur / Reuters:\n\nNRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW — NRG Energy (NRG.N) on Wednesday signed a 15-year deal to supply about 1 GW of power to a cloud and AI hyperscaler in Texas …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p20#a261230p20",
+      "istochnik": "Techmeme",
+      "zagolovok": "Christopher Curry, co-founder of Acorn Computers, which built the first ARM processor and helped establish Arm Holdings as a spinoff, died on December 5 at 80 (Mick O'Hare/The Guardian)",
+      "url": "https://www.techmeme.com/261230/p20#a261230p20",
+      "data": "2026-12-30T13:05:01Z",
+      "tekst": "Статья: https://www.theguardian.com/technology/2026/dec/29/chris-curry-obituary\nMick O'Hare / The Guardian:\n\nChristopher Curry, co-founder of Acorn Computers, which built the first ARM processor and helped establish Arm Holdings as a spinoff, died on December 5 at 80 — Founder of Acorn Computers, builder of the BBC Micro system that gave many British school pupils their first taste of computing",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p19#a261230p19",
+      "istochnik": "Techmeme",
+      "zagolovok": "Alibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images (Qwen)",
+      "url": "https://www.techmeme.com/261230/p19#a261230p19",
+      "data": "2026-12-30T12:35:01Z",
+      "tekst": "Статья: https://qwen.ai/\nQwen:\n\nAlibaba unveils Qwen-Image-3.5, an image generation and editing model it says keeps details intact across 100+ edits and natively generates transparent images — · QwenTeam丨Translations:.体中文 — Today, Alibaba ATH is introducing Qwen-Image-3.5, our new model for image generation and editing.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p18#a261230p18",
+      "istochnik": "Techmeme",
+      "zagolovok": "US AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up (Redwood Research)",
+      "url": "https://www.techmeme.com/261230/p18#a261230p18",
+      "data": "2026-12-30T12:15:00Z",
+      "tekst": "Статья: https://www.redwoodresearch.org/blog/could-chinese-ip-theft-destroy-the\nRedwood Research:\n\nUS AI labs remain vulnerable to IP exfiltration, including algorithmic secrets, codebases, and training pipelines, and such thefts might help China catch up — US AI companies often justify continued AI development by arguing that it is crucial for US national security for US AI models to maintain a substantial lead over Chinese ones.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p17#a261230p17",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources and docs detail the end of Jensen Huang and Alice Huang's affair, as the US and Singapore probed Megaspeed; Jensen left Trump's Beijing trip to meet her (New York Times)",
+      "url": "https://www.techmeme.com/261230/p17#a261230p17",
+      "data": "2026-12-30T11:30:07Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html?unlocked_article_code=1.b1E.yNvP.qJjKsKgTDKnS&smid=url-share\nNew York Times:\n\nSources and docs detail the end of Jensen Huang and Alice Huang's affair, as the US and Singapore probed Megaspeed; Jensen left Trump's Beijing trip to meet her — Alice Huang stepped out of the heat and into the air-conditioned lobby of Ocean Financial Centre in Singapore's central business district on June 24, 2025.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p16#a261230p16",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: Russia warned Elon Musk in late summer that SpaceX satellites would be legitimate targets if Ukraine kept using Starlink for strikes behind front lines (Wall Street Journal)",
+      "url": "https://www.techmeme.com/261230/p16#a261230p16",
+      "data": "2026-12-30T11:10:13Z",
+      "tekst": "Статья: https://www.wsj.com/world/elon-musk-superpower-ukraine-3e9fbe8a?st=12Z5cV\nWall Street Journal:\n\nSources: Russia warned Elon Musk in late summer that SpaceX satellites would be legitimate targets if Ukraine kept using Starlink for strikes behind front lines — The founder of SpaceX, which dominates satellite internet, has faced threats from Russia, defied the Pentagon and left world leaders jockeying for his favor",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p15#a261230p15",
+      "istochnik": "Techmeme",
+      "zagolovok": "University of Oxford scientists and others develop an AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack (Andrew Gregory/The Guardian)",
+      "url": "https://www.techmeme.com/261230/p15#a261230p15",
+      "data": "2026-12-30T10:55:00Z",
+      "tekst": "Статья: https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack\nAndrew Gregory / The Guardian:\n\nUniversity of Oxford scientists and others develop an AI tool that spots hidden heart inflammation in routine scans years before it can cause a heart attack — Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p14#a261230p14",
+      "istochnik": "Techmeme",
+      "zagolovok": "Math professor Ermelinda DeLaViña received ~200 proofs for her collection of 500+ graph theory conjectures in 2026, up from one or two per year, driven by AI (Ben Cohen/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261230/p14#a261230p14",
+      "data": "2026-12-30T10:15:02Z",
+      "tekst": "Статья: https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313?st=Yf7uYN&reflink=desktopwebshare_permalink\nBen Cohen / Wall Street Journal:\n\nMath professor Ermelinda DeLaViña received ~200 proofs for her collection of 500+ graph theory conjectures in 2026, up from one or two per year, driven by AI — This was the year math changed forever. So what did AI prove? — I knew things had gotten weird when I was able to solve a decades-old math problem.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://x.com/OpenAIDevs/status/2137989116163707147",
+      "istochnik": "X",
+      "zagolovok": "What does it take to make a virtual world sound real? We used sound generation and GPT-6.3 Astra in Codex to build sound",
+      "url": "https://x.com/OpenAIDevs/status/2137989116163707147",
+      "data": "2026-12-29T19:08:21Z",
+      "tekst": "@OpenAIDevs: What does it take to make a virtual world sound real?\n\nWe used sound generation and GPT-6.3 Astra in Codex to build soundscapes for a gravity-defying swimming pool, a recreation of the International Space Station, and a wingsuit game in the Alps.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OpenAIDevs"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "mikeyk",
+      "jackclarkSF",
+      "OpenAI",
+      "sama",
+      "gdb",
+      "thsottiaux",
+      "embirico",
+      "romainhuet",
+      "kevinweil",
+      "GoogleDeepMind",
+      "OfficialLoganK",
+      "demishassabis",
+      "deepseek_ai",
+      "Alibaba_Qwen",
+      "MistralAI",
+      "AIatMeta",
+      "cursor_ai",
+      "karpathy",
+      "simonw",
+      "swyx",
+      "testingcatalog",
+      "btibor91"
+    ]
+  }
+}
