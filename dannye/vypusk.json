@@ -1,0 +1,13 @@
+{
+  "krupnye": [],
+  "sayty": [
+    {"zagolovok": "Anthropic по умолчанию хранит данные API-запросов к Opus 5.6 30 дней, хотя раньше для Opus широко предлагала нулевое хранение; часть компаний возмущена", "url": "https://www.techmeme.com/261229/p24#a261229p24", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261229/p24#a261229p24"]},
+    {"zagolovok": "Разбор тестового модуля Umber Finch в Claude Desktop: он мог собирать 37 параметров устройства и привязывать Mac к ключу Secure Enclave, но на шпионскую программу не похож; Anthropic его уже убрала", "url": "https://www.techmeme.com/261229/p23#a261229p23", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261229/p23#a261229p23", "https://www.techmeme.com/261229/p13#a261229p13"]},
+    {"zagolovok": "Аноним на GitHub выложил доказательство части программы Ленглендса, сделанное с помощью ИИ; идущий аудит пока ошибок не нашёл", "url": "https://www.techmeme.com/261229/p16#a261229p16", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261229/p16#a261229p16"]}
+  ],
+  "x": [
+    {"zagolovok": "Звуковые ландшафты для виртуальных миров: в Codex на GPT-6.3 Astra и генерации звука собрали бассейн без гравитации, МКС и игру про вингсьют в Альпах", "url": "https://x.com/OpenAIDevs/status/2137989116163707147", "akkaunt": "OpenAIDevs", "zvezda": false, "idy": ["https://x.com/OpenAIDevs/status/2137989116163707147", "https://x.com/gdb/status/2138065276310896829"]}
+  ],
+  "dengi": [],
+  "github": []
+}

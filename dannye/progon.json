@@ -1,0 +1,294 @@
+{
+  "nachalo_progona": "2026-12-30T02:08:03Z",
+  "nachalo_perioda": "2026-12-29T17:16:33Z",
+  "nachalo_okna": "2026-12-29T02:08:03Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://latent.space/p/ainews-declaude/",
+      "istochnik": "AINews",
+      "zagolovok": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+      "url": "https://latent.space/p/ainews-declaude/",
+      "data": "2026-12-29T06:27:20Z",
+      "tekst": "This is a weird headline to write with $ANT closing at $154 ($2.06T mkt cap, +50% from the Nov IPO) and with Opus/Sonnet 5.6 being generally the undisputed SOTA LLMs (though Astra and Neon are still notably “good enough” frontier competitors)… but the #deClaude movement is loud enough to feature as a title story.\n\nThis is a difficult editorial decision because we try to filter out the noise for subscribers, and social media is notoriously fickle and often irrelevant for those with attention spans over 15 minutes. But the last time social media flipped from notably negative to notably positive on Anthropic in end 2025, it presaged an epic run from $180B to $1.5T valuation in one year, so one must necessarily take it somewhat seriously when the vibe shift goes the other way.\n\nThe #deClaude movement started well before this weekend. We filtered out, for example, the outrage over their decision to block LLM pretraining for everyone else but themselves, which caused many to write about the concerns about pulling up the ladder. Even though we are big fans of open research, open weights, and open science, we also curate for practical industry needs.\n\nRecent events have tipped over our threshold to put you on alert.\n\nWhat happened over the weekend?\n\nOn Saturday, @WildVariable01 reported that an encrypted module in Claude Desktop called Umber Finch made 153 system queries and produced a 136-field report in an offline Windows test. This was acknowledged by Anthropic MTS Addy Osmani (see related popular reactions from Alexey Fateev and Geiger Capital) and officially by Anthropic’s disclosure that it was a small test ran on December 15–27 on fewer than 10% of Free, Pro, Max and Ultra accounts using Claude Desktop. A personal account on a work laptop could qualify. Team, Enterprise, API accounts and Claude Code in the terminal were excluded.\n\nThe check collected device identifiers, antivirus status and whether you used a VPN or proxy. Anthropic says it didn’t read chats, documents or what you typed. It turned the test off and says it’s deleting the data, subject to legal retention requirements.\n\nBy Monday, five of the top 22 stories on Hacker News were about Anthropic.\n\n#1 Time to DeClaude, a guide to canceling Claude and moving your work elsewhere, had 797 points.\n\n#3 A tool to look for traces of Umber Finch.\n\n#4 Fraude, an “Anthropic Wall of Shame” with 26 primary sources and 26 community reports.\n\n#20 (Unproven) accusation that Anthropic stole researchers’ work. Seoul National University’s Martin Steinegger told Yonhap that emails from Anthropic staff overlapped with unpublished ideas he’d discussed in Claude.\n\n#22 Anthropic’s Addy Osmani confirming the device check. The aim was to catch account farms and resellers.\n\nAny individual one of this is probably an overreaction.* Together, they point to an overall alarming vibe shift for what was previously one of the most loved companies in AI. A few hundred pissed developers who literally change favorite LLMs e",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Jarvis",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "data": "2026-12-30T01:28:11Z",
+      "tekst": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer, is the most Tony Stark Jarvis experience I've ever had.\n\nTags: generative-ai, openai, 3d-printing, ai, llms",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Quoting Amos Wenger",
+      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "data": "2026-12-30T01:19:23Z",
+      "tekst": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.\n\nFor me, it feels like I’ve graduated to a new level of agency.\n\nI never wanted to be a software engineer, or an artisanal coder.\n\nAs a kid? I wanted to be an inventor.\n\n— Amos Wenger\n\nTags: ai-assisted-programming, llms, ai, generative-ai",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Datasette video advent calendar retrospective",
+      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "data": "2026-12-29T20:24:35Z",
+      "tekst": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.\n\n- Project goals\n\n- Big feature launches\n\n- Alex Garcia's video contributions\n\n- Recording and editing the videos\n\n- Using coding agents to edit video\n\n- Building the annotated transcripts\n\n- Recovering a crashed Descript session\n\n- By the numbers\n\n- Lessons for next year\n\nProject goals\n\nI had two goals in mind when I decided to take on this project.\n\nThe first was to fill a sizable gap in Datasette's documentation: we shipped a lot of stuff this year, but most of it is documented just as README updates, release notes, and the occasional blog post. Part of building software is explaining what you've built and video demos are an excellent platform that we had mostly ignored.\n\nThe second was more personal: I still drag my heels at the thought of releasing a video, and I'd like to be a lot more proactive in producing this kind of content. Forcing myself to make one per day felt like a great way to get some reps in, build up my skills, and reduce the overall friction for producing videos in the future.\n\nThat's absolutely worked. I have a great flow now for putting together a usable edited video, taking as little as half an hour for five minutes of content. I expect to be producing a whole lot more screencast style video content as a result.\n\nBig feature launches\n\nIn December 2024 OpenAI ran a promotion they called the 12 days of OpenAI. It was a mixed bag: they combined major launches (o1, Sora, o3 preview, ChatGPT Pro) with relatively minor updates (ChatGPT Search, Santa mode, ChatGPT in Apple Intelligence). As a result, those big feature launches got a little drowned out.\n\nI made the exact same mistake with my 2026 advent calendar! I launched ten major new features as advent calendar videos:\n\ndatasette-llama-server (day 9) - a plugin to run the llama.cpp LLM server as a subprocess managed by Datasette, complete with a UI for searching for and installing models.\n\nsqlite-utils migrations --record (day 10) - new tools in sqlite-utils for building migration files by running and recording individual schema changes using the CLI.\n\ndatasette-graphql integration with Datasette Agent (day 11) - the datasette-graphql plugin now lets Datasette Agent construct and preview GraphQL queries for you.\n\ndatasette-auth-atproto (day 12) - sign in to Datasette using a Bluesky or other AT Protocol account.\n\nDatasette extract columns (day 14) - a UI in Datasette core for extracting one or more columns into a new foreign key table, shipped in Datasette 1.0a49.\n\ndatasette-agent-sandbox-sprites (day 15) - a plugin that makes Fly.io Sprites v2 available as a sandboxed code execution environment for Datasette Agent.\n\ndatasette-enrichments redesigned and integrated with Datasette Agent (",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "istochnik": "Блог Google",
+      "zagolovok": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "data": "2026-12-29T15:00:00Z",
+      "tekst": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "istochnik": "Блог Google",
+      "zagolovok": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "data": "2026-12-29T15:00:00Z",
+      "tekst": "Here are Google’s latest AI updates from December 2026",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261229/p26#a261229p26",
+      "istochnik": "Techmeme",
+      "zagolovok": "How advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography's credibility as a 200-year-old institution (Jason Farago/New York Times)",
+      "url": "https://www.techmeme.com/261229/p26#a261229p26",
+      "data": "2026-12-30T01:10:01Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html?unlocked_article_code=1.blE.7Y4s.F1YCmEZcKRb4&smid=url-share\nJason Farago / New York Times:\n\nHow advances in computational imagery and AI diffusion models have triggered a foundational collapse of photography's credibility as a 200-year-old institution — Pictures produced by artificial intelligence may be stupid, trite, dubious. Do not treat them lightly: They are fueling …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261229/p25#a261229p25",
+      "istochnik": "Techmeme",
+      "zagolovok": "Smugglers detail schemes to get Nvidia chips into China, including a seller's pitch to set fire to a South Korean data center and report the chips destroyed (The Information)",
+      "url": "https://www.techmeme.com/261229/p25#a261229p25",
+      "data": "2026-12-30T00:20:00Z",
+      "tekst": "Статья: https://www.theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china\nThe Information:\n\nSmugglers detail schemes to get Nvidia chips into China, including a seller's pitch to set fire to a South Korean data center and report the chips destroyed — Last year, two chip smugglers in China got an unusual pitch from an overseas seller. The seller claimed to have Nvidia servers …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261229/p24#a261229p24",
+      "istochnik": "Techmeme",
+      "zagolovok": "Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies (Laura Bratton/The Information)",
+      "url": "https://www.techmeme.com/261229/p24#a261229p24",
+      "data": "2026-12-30T00:05:00Z",
+      "tekst": "Статья: https://www.theinformation.com/articles/anthropics-new-data-policy-opus-model-sparks-backlash\nLaura Bratton / The Information:\n\nAnthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash from some companies — Anthropic is already under fire from some users over limits it introduced with its newest AI model.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261229/p23#a261229p23",
+      "istochnik": "Techmeme",
+      "zagolovok": "An analysis of Claude Desktop's Umber Finch test finds it could collect 37 device fields and tie Macs to a Secure Enclave key, but doesn't resemble spyware (Patrick Wardle/Objective-See's Blog)",
+      "url": "https://www.techmeme.com/261229/p23#a261229p23",
+      "data": "2026-12-29T23:50:01Z",
+      "tekst": "Статья: https://objective-see.org/blog/blog_0x8B.html\nPatrick Wardle / Objective-See's Blog:\n\nAn analysis of Claude Desktop's Umber Finch test finds it could collect 37 device fields and tie Macs to a Secure Enclave key, but doesn't resemble spyware — Reverse engineering Claude Desktop's anti-fraud code on macOS … Background — Over the holidays, a rather explosive post started making …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261229/p22#a261229p22",
+      "istochnik": "Techmeme",
+      "zagolovok": "Google is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be \"hard\" to recreate from the stolen copies (Financial Times)",
+      "url": "https://www.techmeme.com/261229/p22#a261229p22",
+      "data": "2026-12-29T22:25:02Z",
+      "tekst": "Статья: https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?accessToken=zwAAAaLD8BTtkdOFqPTa6D9LYNOJA-Q435MNVA.MEQCIDGz_py6K4vp077gc_AtYN7HYwsVPRcSdqBht7z-cj7hAiAqSVwiMTSdLiWAg6RAdA7Z290rZ1lbTNs_TyjUFGEAEQ&sharetype=gift&token=6c48ca16-d288-4da6-8f1e-f45aea1fa435&syn-25a6b1a6=1\nFinancial Times:\n\nGoogle is working with the FBI on the theft of Gemini 4 Carbon and Hydrogen code; a source says the models would be “hard” to recreate from the stolen copies — A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261229/p21#a261229p21",
+      "istochnik": "Techmeme",
+      "zagolovok": "China's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability (Jeffrey Kampman/Tom's Hardware)",
+      "url": "https://www.techmeme.com/261229/p21#a261229p21",
+      "data": "2026-12-29T22:10:01Z",
+      "tekst": "Статья: https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai\nJeffrey Kampman / Tom's Hardware:\n\nChina's Moore Threads unveils the S180, a GPU for gaming and local AI with 96GB of VRAM, touting RTX 5080-class performance; no details on price or availability — Moore Threads throws down with the most VRAM of any consumer GPU. … Chinese GPU and AI accelerator company Moore Threads …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261229/p20#a261229p20",
+      "istochnik": "Techmeme",
+      "zagolovok": "A US judge blocks the CFTC's approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures (Douglas Gillison/Reuters)",
+      "url": "https://www.techmeme.com/261229/p20#a261229p20",
+      "data": "2026-12-29T22:00:46Z",
+      "tekst": "Статья: https://www.reuters.com/legal/government/us-judge-blocks-kalshi-coinnbase-stock-perpetuals-2026-12-29/\nDouglas Gillison / Reuters:\n\nA US judge blocks the CFTC's approval of single-stock perpetuals on Kalshi, Bitnomial, and Coinbase, saying CFTC unlawfully misclassified them as futures — A federal judge in Manhattan on Tuesday blocked US regulators' decision last month to allow the trading platforms Kalshi …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261229/p19#a261229p19",
+      "istochnik": "Techmeme",
+      "zagolovok": "Researchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password (glib*hit)",
+      "url": "https://www.techmeme.com/261229/p19#a261229p19",
+      "data": "2026-12-29T21:50:00Z",
+      "tekst": "Статья: https://glibchit.com/\nglib*hit:\n\nResearchers detail a now-patched 26-year-old glibc bug that lets local users exploit UTF-7 text encoding to get root on major Linux distros without a password — For 26 years, any user on most Linux systems could pick the character set su uses for its error messages.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261229/p18#a261229p18",
+      "istochnik": "Techmeme",
+      "zagolovok": "At an event this summer, Alexandr Wang said AI will create \"incredible abundance\", build better businesses than humans, show \"capitalism is a false aim\", more (Cade Metz/New York Times)",
+      "url": "https://www.techmeme.com/261229/p18#a261229p18",
+      "data": "2026-12-29T21:15:04Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.BjzB._eFMBRVCrqY2&smid=url-share\nCade Metz / New York Times:\n\nAt an event this summer, Alexandr Wang said AI will create “incredible abundance”, build better businesses than humans, show “capitalism is a false aim”, more — In unsparing and at times offensive terms, the 29-year-old executive told a gathering of start-up founders …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261229/p17#a261229p17",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia's biggest customer in SEA, aided by Jensen Huang (New York Times)",
+      "url": "https://www.techmeme.com/261229/p17#a261229p17",
+      "data": "2026-12-29T20:50:00Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html?unlocked_article_code=1.blE.nSDZ.bYePCs_Y8Uah&smid=url-share\nNew York Times:\n\nSources and documents detail how Alice Huang turned Megaspeed into a conduit for AI chips to China and Nvidia's biggest customer in SEA, aided by Jensen Huang — Jensen Huang was stirring risotto inside a giant wheel of cheese. — It was the holiday season of 2023 and Mr. Huang …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261229/p16#a261229p16",
+      "istochnik": "Techmeme",
+      "zagolovok": "An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's \"grand unified theory\"; an ongoing audit has found no errors (Joseph Howlett/Scientific American)",
+      "url": "https://www.techmeme.com/261229/p16#a261229p16",
+      "data": "2026-12-29T19:45:11Z",
+      "tekst": "Статья: https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/\nJoseph Howlett / Scientific American:\n\nAn anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's “grand unified theory”; an ongoing audit has found no errors — An anonymous AI-using researcher just gave mathematicians a late Christmas gift: 18 million lines of code purportedly making …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261229/p15#a261229p15",
+      "istochnik": "Techmeme",
+      "zagolovok": "Experts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a \"security incident\" (Reuters)",
+      "url": "https://www.techmeme.com/261229/p15#a261229p15",
+      "data": "2026-12-29T18:55:01Z",
+      "tekst": "Статья: https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/\nReuters:\n\nExperts call the Google hack the first publicly known code theft from a leading AI company; it was disclosed days after Mistral announced a “security incident” — A hacker stole software code from two of Google's widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261229/p14#a261229p14",
+      "istochnik": "Techmeme",
+      "zagolovok": "Filing: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon (Loren Grush/Bloomberg)",
+      "url": "https://www.techmeme.com/261229/p14#a261229p14",
+      "data": "2026-12-29T17:45:00Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-29/spacex-asks-to-launch-satellite-network-for-moon-communications\nLoren Grush / Bloomberg:\n\nFiling: SpaceX seeks FCC approval to launch Lunarlink, a 605-satellite constellation to provide communication services for operations on and near the moon — SpaceX is requesting permission from the US government to launch a new satellite network around the moon to provide communication services …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261229/p13#a261229p13",
+      "istochnik": "Techmeme",
+      "zagolovok": "Claude Desktop's Umber Finch is the second undisclosed tracker Anthropic pulled after a backlash in 2026; in July, it removed a tool to identify users in China (Axios)",
+      "url": "https://www.techmeme.com/261229/p13#a261229p13",
+      "data": "2026-12-29T16:50:01Z",
+      "tekst": "Статья: https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool\nAxios:\n\nClaude Desktop's Umber Finch is the second undisclosed tracker Anthropic pulled after a backlash in 2026; in July, it removed a tool to identify users in China — Anthropic's race to keep its powerful AI models out of the wrong hands is raising significant privacy and surveillance concerns …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261229/p12#a261229p12",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out (Jess Weatherbed/The Verge)",
+      "url": "https://www.techmeme.com/261229/p12#a261229p12",
+      "data": "2026-12-29T16:35:01Z",
+      "tekst": "Статья: https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training\nJess Weatherbed / The Verge:\n\nSony is notifying PlayStation users of a privacy policy change, in effect since September 29, that lets it use personal info to train AI, with no clear opt-out — The policy update took effect in September and doesn't give gamers a clear way to opt out.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://x.com/trq212/status/2137766204886409402",
+      "istochnik": "X",
+      "zagolovok": "this uses an iOS-compatible runtime for the browser, so you don't need to use xcode- kind of nuts Цитирует @OpenAIDevs: ",
+      "url": "https://x.com/trq212/status/2137766204886409402",
+      "data": "2026-12-29T04:22:35Z",
+      "tekst": "@trq212: this uses an iOS-compatible runtime for the browser, so you don't need to use xcode- kind of nuts\n\nЦитирует @OpenAIDevs: You can now build and preview iPhone apps from your iPhone 📱\n\nOn desktop or mobile, describe the iOS app you want to build in Codex Cloud, interact with a live preview right alongside your chat, and iterate as you go.\n\nNo Xcode setup required.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "trq212"
+    },
+    {
+      "id": "https://x.com/OpenAIDevs/status/2137989116163707147",
+      "istochnik": "X",
+      "zagolovok": "What does it take to make a virtual world sound real? We used sound generation and GPT-6.3 Astra in Codex to build sound",
+      "url": "https://x.com/OpenAIDevs/status/2137989116163707147",
+      "data": "2026-12-29T19:08:21Z",
+      "tekst": "@OpenAIDevs: What does it take to make a virtual world sound real?\n\nWe used sound generation and GPT-6.3 Astra in Codex to build soundscapes for a gravity-defying swimming pool, a recreation of the International Space Station, and a wingsuit game in the Alps.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "OpenAIDevs"
+    },
+    {
+      "id": "https://x.com/gdb/status/2138065276310896829",
+      "istochnik": "X",
+      "zagolovok": "build your own soundscape for your virtual world: Цитирует @OpenAIDevs: What does it take to make a virtual world sound ",
+      "url": "https://x.com/gdb/status/2138065276310896829",
+      "data": "2026-12-30T00:10:59Z",
+      "tekst": "@gdb: build your own soundscape for your virtual world:\n\nЦитирует @OpenAIDevs: What does it take to make a virtual world sound real?\n\nWe used sound generation and GPT-6.3 Astra in Codex to build soundscapes for a gravity-defying swimming pool, a recreation of the International Space Station, and a wingsuit game in the Alps.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "thsottiaux",
+      "embirico",
+      "romainhuet",
+      "kevinweil",
+      "GoogleDeepMind",
+      "OfficialLoganK",
+      "demishassabis",
+      "deepseek_ai",
+      "Alibaba_Qwen",
+      "MistralAI",
+      "AIatMeta",
+      "cursor_ai",
+      "karpathy",
+      "simonw",
+      "swyx",
+      "testingcatalog",
+      "btibor91"
+    ]
+  }
+}
