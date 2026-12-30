@@ -2,97 +2,6 @@
   "github_obhod": true,
   "opublikovannye": [
     {
-      "data": "2026-12-16T02:22:41Z",
-      "oboroty": false,
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "vid": "krupnaya",
-      "zagolovok": "Google выпустила Gemini Decision 2 — быструю модель-«решатель» уровня передовых"
-    },
-    {
-      "data": "2026-12-16T02:22:41Z",
-      "oboroty": false,
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "vid": "sayty",
-      "zagolovok": "Google Flow получил агента в экспериментальном превью: из брифа он собирает многокадровое видео в одном рабочем пространстве (для подписчиков AI Ultra)"
-    },
-    {
-      "data": "2026-12-16T02:22:41Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261215/p39#a261215p39",
-      "vid": "sayty",
-      "zagolovok": "Computer use в Gemini стал бесплатным для англоязычных пользователей в США, Индии, Японии и Южной Корее; приложение Gemini для Mac и Windows получило интеграции с приложениями Apple"
-    },
-    {
-      "data": "2026-12-16T02:22:41Z",
-      "oboroty": false,
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "vid": "sayty",
-      "zagolovok": "OpenAI показала технику «динамического программирования странных машин»: GPT-6 Cyber подстраивает эксплойт под живую цель и надёжно добился исполнения кода на тестовом сервере NGINX"
-    },
-    {
-      "data": "2026-12-16T02:22:41Z",
-      "oboroty": false,
-      "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/",
-      "vid": "sayty",
-      "zagolovok": "Google AI Studio: до 10 опубликованных приложений бесплатно, просмотр и правка данных Firestore и аналитика опубликованных приложений"
-    },
-    {
-      "data": "2026-12-16T02:22:41Z",
-      "oboroty": false,
-      "url": "https://code.claude.com/docs/en/changelog#2-1-348",
-      "vid": "sayty",
-      "zagolovok": "Claude Code 2.1.348: вложения в хуках UserPromptSubmit, выделение текста и открытие ссылок с клавиатуры в полноэкранном режиме, восстановление повреждённого конфига в режиме -p"
-    },
-    {
-      "data": "2026-12-16T02:22:41Z",
-      "oboroty": false,
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#opentelemetry-advisor-call-spans",
-      "vid": "sayty",
-      "zagolovok": "Claude Platform: трассы OpenTelemetry для вызовов advisor, сжатия контекста, чат-запросов и MCP-клиента, трассировка API в Google Cloud"
-    },
-    {
-      "data": "2026-12-16T02:22:41Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261215/p45#a261215p45",
-      "vid": "sayty",
-      "zagolovok": "SemiAnalysis: первый собственный чип OpenAI Jalapeño в тесте агентного вывода даёт до 17 раз больше производительности на ватт, чем Nvidia Vera Rubin NVL72"
-    },
-    {
-      "data": "2026-12-16T02:22:41Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261215/p44#a261215p44",
-      "vid": "sayty",
-      "zagolovok": "Anthropic предложила семь принципов законов о встроенных проверяющих в передовых ИИ-компаниях, включая право государств действовать по их выводам"
-    },
-    {
-      "data": "2026-12-16T02:22:41Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261215/p46#a261215p46",
-      "vid": "sayty",
-      "zagolovok": "Проект закона SAFE AI Act сделает разработчиков передовых моделей ответственными за предсказуемый вред и позволит блокировать открытые модели"
-    },
-    {
-      "data": "2026-12-16T02:22:41Z",
-      "oboroty": false,
-      "url": "https://x.com/testingcatalog/status/2132994672343544311",
-      "vid": "x",
-      "zagolovok": "ChatGPT Plus: можно получить адрес электронной почты для «точки», а она теперь отправляет письма от имени пользователя на тарифах Plus, Pro и Business"
-    },
-    {
-      "data": "2026-12-16T02:22:41Z",
-      "oboroty": false,
-      "url": "https://x.com/testingcatalog/status/2132925580064801139",
-      "vid": "x",
-      "zagolovok": "Soniox выпустила Omnio — модель реального времени, которая слышит и говорит одновременно, видит экран и ведёт пользователя по интерфейсу; 60+ языков"
-    },
-    {
-      "data": "2026-12-16T02:22:41Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261215/p48#a261215p48",
-      "vid": "dengi",
-      "zagolovok": "Doppel, сервис защиты от ИИ-фишинга и социальной инженерии, привлекла 150 млн долларов серией D при оценке 1,25 млрд"
-    },
-    {
       "data": "2026-12-16T10:23:47Z",
       "oboroty": false,
       "url": "https://www.techmeme.com/261216/p2#a261216p2",
@@ -1645,10 +1554,38 @@
       "url": "https://x.com/OpenAIDevs/status/2137989116163707147",
       "vid": "x",
       "zagolovok": "Звуковые ландшафты для виртуальных миров: в Codex на GPT-6.3 Astra и генерации звука собрали бассейн без гравитации, МКС и игру про вингсьют в Альпах"
+    },
+    {
+      "data": "2026-12-30T10:18:06Z",
+      "oboroty": false,
+      "url": "https://x.com/Alibaba_Qwen/status/2138184689110405281",
+      "vid": "x",
+      "zagolovok": "Alibaba выпустила Qwen-Image-3.5 — модель генерации и редактирования изображений: по тексту и по картинке, многошаговое редактирование, стабильна на 100+ правках"
+    },
+    {
+      "data": "2026-12-30T10:18:06Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261230/p4#a261230p4",
+      "vid": "dengi",
+      "zagolovok": "Oracle занимает до 15,7 млрд долларов у Broadcom; по данным источников, Oracle собирается купить у OpenAI чипы Jalapeño для дата-центров, разработанные с Broadcom"
+    },
+    {
+      "data": "2026-12-30T10:18:06Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261229/p28#a261229p28",
+      "vid": "dengi",
+      "zagolovok": "Entrust покупает PlainID, разработчика управления доступом для ИИ-агентов, по данным источников за около 250 млн долларов"
+    },
+    {
+      "data": "2026-12-30T10:18:06Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/261230/p8#a261230p8",
+      "vid": "dengi",
+      "zagolovok": "По оценке Visible Alpha, Amazon, Alphabet, Meta, Microsoft и Oracle потратят в 2027 году на капвложения 1,2 трлн долларов — больше, чем все остальные компании S&P 500 вместе"
     }
   ],
-  "posledniy_sbor": "2026-12-30T01:16:30Z",
-  "posledniy_slot": "2026-12-30T02:00:00Z",
+  "posledniy_sbor": "2026-12-30T09:16:34Z",
+  "posledniy_slot": "2026-12-30T10:00:00Z",
   "vidennye": {
     "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/": "2026-12-17T18:24:46Z",
     "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/": "2026-12-10T18:20:58Z",
@@ -2018,6 +1955,8 @@
     "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": "2026-12-04T18:24:20Z",
     "https://simonwillison.net/2026/Dec/3/datasette-graphql/": "2026-12-04T18:24:20Z",
     "https://simonwillison.net/2026/Dec/3/matthew-prince/": "2026-12-04T18:24:20Z",
+    "https://simonwillison.net/2026/Dec/30/amos-wenger/": "2026-12-30T10:18:07Z",
+    "https://simonwillison.net/2026/Dec/30/jarvis/": "2026-12-30T10:18:07Z",
     "https://simonwillison.net/2026/Dec/4/datasette-lite/": "2026-12-05T02:18:53Z",
     "https://simonwillison.net/2026/Dec/4/november/": "2026-12-05T02:18:53Z",
     "https://simonwillison.net/2026/Dec/4/talk-python/": "2026-12-05T02:18:53Z",
@@ -2038,8 +1977,6 @@
     "https://simonwillison.net/2026/Dec/9/datasette/": "2026-12-09T10:20:39Z",
     "https://simonwillison.net/2026/Dec/9/dbshare-town/": "2026-12-09T10:20:39Z",
     "https://simonwillison.net/2026/Dec/9/running-local-llms/": "2026-12-10T02:21:08Z",
-    "https://simonwillison.net/2026/Nov/29/lennys-podcast/": "2026-11-30T02:22:16Z",
-    "https://simonwillison.net/2026/Nov/29/sqlite-utils/": "2026-11-30T02:22:16Z",
     "https://simonwillison.net/2026/Nov/30/week-progress/": "2026-12-01T02:23:28Z",
     "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6": "2026-12-22T18:25:05Z",
     "https://www.anthropic.com/research/honeytokens": "2026-12-04T18:24:20Z",
@@ -2048,13 +1985,6 @@
     "https://www.bensbites.com/p/computers-and-feet": "2026-12-15T18:25:01Z",
     "https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai": "2026-12-01T18:21:35Z",
     "https://www.bensbites.com/p/i-dunno-why-i-make-some-things": "2026-12-08T18:20:47Z",
-    "https://www.techmeme.com/261129/p10#a261129p10": "2026-11-30T02:22:16Z",
-    "https://www.techmeme.com/261129/p11#a261129p11": "2026-11-30T02:22:16Z",
-    "https://www.techmeme.com/261129/p12#a261129p12": "2026-11-30T02:22:16Z",
-    "https://www.techmeme.com/261129/p13#a261129p13": "2026-11-30T02:22:16Z",
-    "https://www.techmeme.com/261129/p14#a261129p14": "2026-11-30T02:22:16Z",
-    "https://www.techmeme.com/261129/p15#a261129p15": "2026-11-30T02:22:16Z",
-    "https://www.techmeme.com/261129/p16#a261129p16": "2026-11-30T02:22:16Z",
     "https://www.techmeme.com/261129/p17#a261129p17": "2026-11-30T10:20:53Z",
     "https://www.techmeme.com/261129/p18#a261129p18": "2026-11-30T10:20:53Z",
     "https://www.techmeme.com/261129/p19#a261129p19": "2026-11-30T10:20:53Z",
@@ -2943,6 +2873,7 @@
     "https://www.techmeme.com/261229/p24#a261229p24": "2026-12-30T02:22:12Z",
     "https://www.techmeme.com/261229/p25#a261229p25": "2026-12-30T02:22:12Z",
     "https://www.techmeme.com/261229/p26#a261229p26": "2026-12-30T02:22:12Z",
+    "https://www.techmeme.com/261229/p28#a261229p28": "2026-12-30T10:18:06Z",
     "https://www.techmeme.com/261229/p3#a261229p3": "2026-12-29T18:21:47Z",
     "https://www.techmeme.com/261229/p4#a261229p4": "2026-12-29T18:21:47Z",
     "https://www.techmeme.com/261229/p5#a261229p5": "2026-12-29T18:21:47Z",
@@ -2950,6 +2881,18 @@
     "https://www.techmeme.com/261229/p7#a261229p7": "2026-12-29T18:21:47Z",
     "https://www.techmeme.com/261229/p8#a261229p8": "2026-12-29T18:21:47Z",
     "https://www.techmeme.com/261229/p9#a261229p9": "2026-12-29T18:21:47Z",
+    "https://www.techmeme.com/261230/p1#a261230p1": "2026-12-30T10:18:07Z",
+    "https://www.techmeme.com/261230/p10#a261230p10": "2026-12-30T10:18:07Z",
+    "https://www.techmeme.com/261230/p11#a261230p11": "2026-12-30T10:18:07Z",
+    "https://www.techmeme.com/261230/p12#a261230p12": "2026-12-30T10:18:07Z",
+    "https://www.techmeme.com/261230/p2#a261230p2": "2026-12-30T10:18:07Z",
+    "https://www.techmeme.com/261230/p3#a261230p3": "2026-12-30T10:18:07Z",
+    "https://www.techmeme.com/261230/p4#a261230p4": "2026-12-30T10:18:06Z",
+    "https://www.techmeme.com/261230/p5#a261230p5": "2026-12-30T10:18:07Z",
+    "https://www.techmeme.com/261230/p6#a261230p6": "2026-12-30T10:18:07Z",
+    "https://www.techmeme.com/261230/p7#a261230p7": "2026-12-30T10:18:07Z",
+    "https://www.techmeme.com/261230/p8#a261230p8": "2026-12-30T10:18:06Z",
+    "https://www.techmeme.com/261230/p9#a261230p9": "2026-12-30T10:18:07Z",
     "https://x.com/AIatMeta/status/2130332900449001661": "2026-12-08T18:20:42Z",
     "https://x.com/AIatMeta/status/2132592826097807736": "2026-12-15T10:21:55Z",
     "https://x.com/AIatMeta/status/2133626130967965841": "2026-12-18T02:19:31Z",
@@ -2968,6 +2911,8 @@
     "https://x.com/Alibaba_Qwen/status/2128696912304062886": "2026-12-04T18:24:19Z",
     "https://x.com/Alibaba_Qwen/status/2130971078004724007": "2026-12-10T18:20:58Z",
     "https://x.com/Alibaba_Qwen/status/2136300288298590266": "2026-12-25T10:19:17Z",
+    "https://x.com/Alibaba_Qwen/status/2138184689110405281": "2026-12-30T10:18:06Z",
+    "https://x.com/Alibaba_Qwen/status/2138191457811054765": "2026-12-30T10:18:06Z",
     "https://x.com/AnthropicAI/status/2127538548119339339": "2026-12-01T02:23:28Z",
     "https://x.com/AnthropicAI/status/2128932614069444731": "2026-12-05T02:18:52Z",
     "https://x.com/AnthropicAI/status/2129264898932899987": "2026-12-05T18:19:24Z",
@@ -3286,6 +3231,7 @@
     "https://x.com/gdb/status/2137395205393526786": "2026-12-28T10:19:10Z",
     "https://x.com/gdb/status/2137437198291255308": "2026-12-29T02:24:43Z",
     "https://x.com/gdb/status/2138065276310896829": "2026-12-30T02:22:12Z",
+    "https://x.com/gdb/status/2138115213119631655": "2026-12-30T10:18:07Z",
     "https://x.com/jackclarkSF/status/2129278842426847534": "2026-12-06T02:19:43Z",
     "https://x.com/jackclarkSF/status/2130052358235472198": "2026-12-08T02:22:43Z",
     "https://x.com/jackclarkSF/status/2130814109340057869": "2026-12-10T02:21:08Z",
@@ -3347,7 +3293,6 @@
     "https://x.com/sama/status/2135179055028662577": "2026-12-22T10:23:34Z",
     "https://x.com/sama/status/2135841878721589325": "2026-12-24T02:25:07Z",
     "https://x.com/sama/status/2136163636779642958": "2026-12-25T02:21:01Z",
-    "https://x.com/simonw/status/2127200261739618540": "2026-11-30T02:22:16Z",
     "https://x.com/simonw/status/2127920438517116966": "2026-12-02T02:22:12Z",
     "https://x.com/simonw/status/2128189454158582210": "2026-12-04T18:24:20Z",
     "https://x.com/simonw/status/2128284377268515188": "2026-12-04T18:24:20Z",
@@ -3388,6 +3333,7 @@
     "https://x.com/simonw/status/2136490269990396083": "2026-12-25T18:19:11Z",
     "https://x.com/simonw/status/2136492031333867839": "2026-12-25T18:19:11Z",
     "https://x.com/simonw/status/2138008527033835598": "2026-12-30T02:22:12Z",
+    "https://x.com/simonw/status/2138085313545457866": "2026-12-30T10:18:07Z",
     "https://x.com/swyx/status/2127227032551792874": "2026-11-30T10:20:53Z",
     "https://x.com/swyx/status/2127626224759714115": "2026-12-01T10:15:52Z",
     "https://x.com/swyx/status/2127851987467444559": "2026-12-02T02:22:12Z",
@@ -3439,7 +3385,8 @@
     "https://x.com/swyx/status/2137799644390531265": "2026-12-30T02:22:12Z",
     "https://x.com/swyx/status/2138042198377803999": "2026-12-30T02:22:12Z",
     "https://x.com/swyx/status/2138074809145917542": "2026-12-30T02:22:12Z",
-    "https://x.com/testingcatalog/status/2127112588613861769": "2026-11-30T02:22:16Z",
+    "https://x.com/swyx/status/2138150729554829402": "2026-12-30T10:18:07Z",
+    "https://x.com/swyx/status/2138169464818458839": "2026-12-30T10:18:07Z",
     "https://x.com/testingcatalog/status/2127318706271232223": "2026-11-30T10:20:53Z",
     "https://x.com/testingcatalog/status/2127374618222587915": "2026-11-30T18:24:06Z",
     "https://x.com/testingcatalog/status/2127387803994534340": "2026-11-30T18:24:05Z",
@@ -3716,6 +3663,9 @@
     "https://x.com/testingcatalog/status/2137664440602608034": "2026-12-29T10:19:49Z",
     "https://x.com/testingcatalog/status/2137819739028419047": "2026-12-29T10:19:49Z",
     "https://x.com/testingcatalog/status/2137829921372176516": "2026-12-29T10:19:49Z",
+    "https://x.com/testingcatalog/status/2138000431728955424": "2026-12-30T10:18:07Z",
+    "https://x.com/testingcatalog/status/2138018170782781684": "2026-12-30T10:18:07Z",
+    "https://x.com/testingcatalog/status/2138021938383770050": "2026-12-30T10:18:07Z",
     "https://x.com/thsottiaux/status/2127630384460668973": "2026-12-01T10:15:52Z",
     "https://x.com/thsottiaux/status/2127632122823549130": "2026-12-01T10:15:52Z",
     "https://x.com/thsottiaux/status/2127647342405054646": "2026-12-01T10:15:51Z",
@@ -3772,7 +3722,7 @@
     "https://x.com/thsottiaux/status/2137685978311720999": "2026-12-29T02:24:43Z",
     "https://x.com/thsottiaux/status/2137980066672112019": "2026-12-30T02:22:12Z",
     "https://x.com/thsottiaux/status/2138064766333804799": "2026-12-30T02:22:12Z",
-    "https://x.com/trq212/status/2127117052590891357": "2026-11-30T02:22:16Z",
+    "https://x.com/thsottiaux/status/2138086935554113935": "2026-12-30T10:18:07Z",
     "https://x.com/trq212/status/2127528537854988298": "2026-12-01T02:23:28Z",
     "https://x.com/trq212/status/2127804889002566007": "2026-12-01T18:21:35Z",
     "https://x.com/trq212/status/2128294166715380114": "2026-12-04T18:24:20Z",
