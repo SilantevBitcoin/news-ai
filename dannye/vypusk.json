@@ -1,0 +1,13 @@
+{
+  "krupnye": [],
+  "sayty": [],
+  "x": [
+    {"zagolovok": "Alibaba выпустила Qwen-Image-3.5 — модель генерации и редактирования изображений: по тексту и по картинке, многошаговое редактирование, стабильна на 100+ правках", "url": "https://x.com/Alibaba_Qwen/status/2138184689110405281", "akkaunt": "Alibaba_Qwen", "zvezda": false, "idy": ["https://x.com/Alibaba_Qwen/status/2138184689110405281", "https://x.com/Alibaba_Qwen/status/2138191457811054765"]}
+  ],
+  "dengi": [
+    {"zagolovok": "Oracle занимает до 15,7 млрд долларов у Broadcom; по данным источников, Oracle собирается купить у OpenAI чипы Jalapeño для дата-центров, разработанные с Broadcom", "url": "https://www.techmeme.com/261230/p4#a261230p4", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261230/p4#a261230p4"]},
+    {"zagolovok": "Entrust покупает PlainID, разработчика управления доступом для ИИ-агентов, по данным источников за около 250 млн долларов", "url": "https://www.techmeme.com/261229/p28#a261229p28", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261229/p28#a261229p28"]},
+    {"zagolovok": "По оценке Visible Alpha, Amazon, Alphabet, Meta, Microsoft и Oracle потратят в 2027 году на капвложения 1,2 трлн долларов — больше, чем все остальные компании S&P 500 вместе", "url": "https://www.techmeme.com/261230/p8#a261230p8", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261230/p8#a261230p8"]}
+  ],
+  "github": []
+}
