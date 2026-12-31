@@ -1,0 +1,273 @@
+{
+  "nachalo_progona": "2026-12-31T18:08:07Z",
+  "nachalo_perioda": "2026-12-31T09:16:27Z",
+  "nachalo_okna": "2026-12-30T18:08:07Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "istochnik": "AINews",
+      "zagolovok": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "data": "2026-12-31T06:33:49Z",
+      "tekst": "Longtime readers will know that we have been big Qwen fans in this house for being one of the top Chinese AI tigers. They have just released one of the best image models in the world… and the best TTS model period. After the personnel moves of the past year, the future was less certain, but the team continues to show that they can consistently ship at the frontier… just not releasing open weights by default. There’s nothing released on training detail, so just know that there is\n\nImages (tweet, blog, AA ranks #3 imagen model after OAI and MAI)\n\nView post on X ↗\n\nAudio (tweet, which AA ranks the #1 TTS model in the world, above Mistral Voxtral, Fish Audio, and ElevenLabs v4!!)\n\nView post on X ↗\n\nAI Twitter Recap\n\nAnthropic Enterprise and Privacy Backlash: Fingerprinting, ZDR Rollback and Research Refusals\n\nAdditional device fingerprinting found in Claude Desktop: Following Anthropic's removal of Umber Finch, developers inspected recent macOS builds (20.3155.2 and 20.10192.1) and documented two additional fingerprinting systems—third-party fraud vendor Sift and an apparently in-house collector codenamed Glistening Summit (@gocacheme, @WildVariable01, @kimmonismus).\n\nTechnical findings: Sift reportedly transmits 77–78 parameters—including persistent audio and GPU fingerprints, CPU thread count, device memory, screen resolution, and session IDs—to s-cdn.anthropic.com via a 1×1 GIF request prior to prompt submission; Anthropic's site lists Sift for all products except Claude for Government (@WildVariable01, @kimmonismus). Glistening Summit shares Umber Finch's device_check_token endpoint, reads 23 browser/device attributes, supports WebGL and Canvas fingerprinting, and embeds part of its collection logic in an encrypted WebAssembly module (@gocacheme, @WildVariable01).\n\nSandbox HTTPS inspection: Separately, @lahmish warned that Claude Chat's code sandbox decrypts outbound HTTPS traffic through an Anthropic proxy that cannot be disabled even on Enterprise plans, exposing credentials such as AWS tokens in plaintext.\n\nZero-Data-Retention (ZDR) revoked for Claude Opus 5.6: Anthropic reportedly ended broad ZDR guarantees on Opus 5.6, returning HTTP 400 errors on direct API accounts and 403 blocks on Google Cloud unless customers obtain an individual exception or accept 30-day prompt and output logging—extending up to 2 years for safety-flagged prompts, with safety scores stored for 7 years (@choblin29).\n\nEnterprise impact: Palantir's platform reportedly blocks any Anthropic model lacking ZDR, keeping Opus 5.6 locked out, while startups with client no-storage contracts such as day.ai cannot ship the model without per-customer exemptions; Twin Sun CEO Dave Lane called the change an \"erosion of trust\" (@choblin29).\n\nCompetitive response: OpenAI is pitching encrypted Private Inference that its own staff cannot inspect as an alternative (@choblin29).\n\nAI research prompt bans and $100K refund dispute: Researcher @VictorTaelin stated that Anthropic refused to ref",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p13#a261231p13",
+      "istochnik": "Techmeme",
+      "zagolovok": "In a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys (Stephanie Palazzolo/The Information)",
+      "url": "https://www.techmeme.com/261231/p13#a261231p13",
+      "data": "2026-12-31T17:55:00Z",
+      "tekst": "Статья: https://www.theinformation.com/\nStephanie Palazzolo / The Information:\n\nIn a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys — An unauthorized party gained access to a Datadog system earlier this week and was able to obtain sensitive information …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p12#a261231p12",
+      "istochnik": "Techmeme",
+      "zagolovok": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)",
+      "url": "https://www.techmeme.com/261231/p12#a261231p12",
+      "data": "2026-12-31T17:35:02Z",
+      "tekst": "Статья: https://x.com/drakefjustin\nJustin Drake / @drakefjustin:\n\nEthereum researcher Justin Drake urges users to “safely” exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI — Disclaimer: this is a personal take, not an EF one. I am posting it because I feel doing so is the responsible and moral thing to do. The evidence boils down to “trust me bro”. No Lean 4, no zk proof, no PDF. Just my word and reputation. I strongly urge users of Tornado Cash, R...",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p11#a261231p11",
+      "istochnik": "Techmeme",
+      "zagolovok": "France's Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services (William Horobin/Bloomberg)",
+      "url": "https://www.techmeme.com/261231/p11#a261231p11",
+      "data": "2026-12-31T16:25:03Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-31/france-s-id-card-agency-suspends-site-after-cyberattack\nWilliam Horobin / Bloomberg:\n\nFrance's Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services — France's Interior Ministry suspended services on the website of the agency that manages identification documents on Thursday …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p10#a261231p10",
+      "istochnik": "Techmeme",
+      "zagolovok": "Filing: US utility Xcel Energy signs a 20-year deal to power an unnamed hyperscaler's data center, with an ~$8B investment and ~4.4GW of new generation planned (Katha Kalia/Reuters)",
+      "url": "https://www.techmeme.com/261231/p10#a261231p10",
+      "data": "2026-12-31T15:20:02Z",
+      "tekst": "Статья: https://www.reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31/\nKatha Kalia / Reuters:\n\nFiling: US utility Xcel Energy signs a 20-year deal to power an unnamed hyperscaler's data center, with an ~$8B investment and ~4.4GW of new generation planned — US utility Xcel Energy (XEL.O) said in a regulatory filing on Thursday that it had entered into a 20-year electric service agreement …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p9#a261231p9",
+      "istochnik": "Techmeme",
+      "zagolovok": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots (Christopher Otts/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261231/p9#a261231p9",
+      "data": "2026-12-31T12:25:01Z",
+      "tekst": "Статья: https://www.wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?st=TKvJPE&reflink=desktopwebshare_permalink\nChristopher Otts / Wall Street Journal:\n\nCar buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't work on the bots — Auto dealers find themselves pitted against AI bots that can't be worn down by the usual tactics — Marcus Kelley was a relentless negotiator.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p8#a261231p8",
+      "istochnik": "Techmeme",
+      "zagolovok": "37signals says an internal key mistakenly left public for over a year let someone access data from ~76K accounts across Basecamp, HEY, Fizzy, and older products (Marcus Mendes/9to5Mac)",
+      "url": "https://www.techmeme.com/261231/p8#a261231p8",
+      "data": "2026-12-31T11:25:00Z",
+      "tekst": "Статья: https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/\nMarcus Mendes / 9to5Mac:\n\n37signals says an internal key mistakenly left public for over a year let someone access data from ~76K accounts across Basecamp, HEY, Fizzy, and older products — 37signals today confirmed that someone accessed details from about 76,000 accounts across its products using an internal key …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p7#a261231p7",
+      "istochnik": "Techmeme",
+      "zagolovok": "Researcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more (David Bellamy/@davidrbellamy)",
+      "url": "https://www.techmeme.com/261231/p7#a261231p7",
+      "data": "2026-12-31T10:45:01Z",
+      "tekst": "Статья: https://x.com/davidrbellamy\nDavid Bellamy / @davidrbellamy:\n\nResearcher says he found a third-party Sift Science fraud tracker installed by Claude under an Anthropic domain, sending plaintext titles of private chats, more — I had already stopped using Claude, but I just found a third-party fraud tracker that Claude installed unknown to me - Sift Science - disguised under an anthropic domain ( https://s-cdn.anthropic.com/ ). My Mac's local cache proves that across hundreds of background requests, Sift w...",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p6#a261231p6",
+      "istochnik": "Techmeme",
+      "zagolovok": "OpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 (Tim Bradshaw/Financial Times)",
+      "url": "https://www.techmeme.com/261231/p6#a261231p6",
+      "data": "2026-12-31T07:35:01Z",
+      "tekst": "Статья: https://www.ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?accessToken=zwAAAaLK0uF5kc9JVYpcXplB-dOWWfCQfLzbDw.MEQCIDzPfXbNZ2techOYkG81LSsMj2m6CPhGgHOKuT793MZkAiAQAImFYclwIX1IiuChRY8WFGNjRgOIOCkJFKuVRFVZcQ&sharetype=gift&token=235bf89c-8a3a-462e-8bb7-da41d48acf31\nTim Bradshaw / Financial Times:\n\nOpenAI, Apple, and others are set to launch new AI-powered devices in 2027, with AI gadgets expected to feature prominently at CES 2027 — OpenAI, Apple and a range of start-ups are set to unveil devices that bring AI assistants into the physical world — A deluge of new AI-powered devices …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p5#a261231p5",
+      "istochnik": "Techmeme",
+      "zagolovok": "Analysis: Spotify's top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better (Soulless)",
+      "url": "https://www.techmeme.com/261231/p5#a261231p5",
+      "data": "2026-12-31T06:45:01Z",
+      "tekst": "Статья: https://soullessmusic.com/articles/biggest-ai-artists-december-2026\nSoulless:\n\nAnalysis: Spotify's top 18 AI artists had a 66% fall in total monthly listeners from 14.3M on June 29 to 4.9M on December 30; AI country acts held up better — 14.3 million monthly listeners in June. 4.9 million in December. That is the combined Spotify audience of the 18 biggest AI artists we track, down 66% in six months.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p4#a261231p4",
+      "istochnik": "Techmeme",
+      "zagolovok": "Hedge funds are on track for their worst year since the 2022 tech stock slump, after the AI trade began to unwind in the second half of 2026 (Financial Times)",
+      "url": "https://www.techmeme.com/261231/p4#a261231p4",
+      "data": "2026-12-31T06:30:00Z",
+      "tekst": "Статья: https://www.ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?accessToken=zwAAAaLK16Q8kdOQdHU1xbRKgNOHH3kvTfVQZg.MEQCIDk-tyuZvvVsx_dUgEMMGepXei5iPxlI_8y-_trzQjKvAiB2eGquNgaYXANeCvWYs_Ng_8lB4seHdpq1YBK1qTAHRg&sharetype=gift&token=b358e486-2da8-4069-a3b0-47524225da53\nFinancial Times:\n\nHedge funds are on track for their worst year since the 2022 tech stock slump, after the AI trade began to unwind in the second half of 2026 — Managers are on track for their worst year since 2022 tech stock sell-off — Hedge funds are on course for their worst year of performance since …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p3#a261231p3",
+      "istochnik": "Techmeme",
+      "zagolovok": "Documents show Chinese chipmakers rely heavily on foreign machinery and expertise; SemiAnalysis says China produced just five immersion DUV machines in 2026 (Eduardo Baptista/Reuters)",
+      "url": "https://www.techmeme.com/261231/p3#a261231p3",
+      "data": "2026-12-31T06:15:03Z",
+      "tekst": "Статья: https://www.reuters.com/world/china/china-reliant-foreign-chipmaking-gear-us-curbs-loom-records-show-2026-12-31/\nEduardo Baptista / Reuters:\n\nDocuments show Chinese chipmakers rely heavily on foreign machinery and expertise; SemiAnalysis says China produced just five immersion DUV machines in 2026 — Chinese chipmakers are relying heavily on foreign machinery and technical expertise, corporate records show, exposing a vulnerability …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p2#a261231p2",
+      "istochnik": "Techmeme",
+      "zagolovok": "FDM CCS Insight: Chinese manufacturers accounted for just 19% of smartphones in Europe and 12% in the UK in 2026, down from 25% and 16%, respectively, in 2025 (Kieran Smith/Financial Times)",
+      "url": "https://www.techmeme.com/261231/p2#a261231p2",
+      "data": "2026-12-31T05:50:01Z",
+      "tekst": "Статья: https://www.ft.com/content/13b6b0ec-b710-4040-9116-434d3a7fc440\nKieran Smith / Financial Times:\n\nFDM CCS Insight: Chinese manufacturers accounted for just 19% of smartphones in Europe and 12% in the UK in 2026, down from 25% and 16%, respectively, in 2025 — Rising memory chip prices hit manufacturers in low-cost handset market — Chinese smartphone makers are losing ground in Europe …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p1#a261231p1",
+      "istochnik": "Techmeme",
+      "zagolovok": "Following a probe, China's market regulator issues 10 food delivery rules, including a ban on subsidies that drive prices below cost or disrupt \"normal pricing\" (Aileen Chuang/Bloomberg)",
+      "url": "https://www.techmeme.com/261231/p1#a261231p1",
+      "data": "2026-12-31T05:30:02Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-30/china-issues-new-rules-to-curb-food-delivery-subsidy-competition\nAileen Chuang / Bloomberg:\n\nFollowing a probe, China's market regulator issues 10 food delivery rules, including a ban on subsidies that drive prices below cost or disrupt “normal pricing” — Tesla Stock Faces Rare Yearly Drop as AI, Deal Hopes Atrophy … Subscribe",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p38#a261230p38",
+      "istochnik": "Techmeme",
+      "zagolovok": "Australian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian Food and NZ$90M in New Zealand Food (Achol Arok/The Guardian)",
+      "url": "https://www.techmeme.com/261230/p38#a261230p38",
+      "data": "2026-12-31T04:15:01Z",
+      "tekst": "Статья: https://www.theguardian.com/technology/2026/dec/31/woolworths-announces-1bn-in-lost-sales-from-cyber-attacks\nAchol Arok / The Guardian:\n\nAustralian grocer Woolworths says it lost ~AU$1B in sales after two December cyberattacks, including AU$860M in Australian Food and NZ$90M in New Zealand Food — Embattled retailer David Jones pauses gift card and reward points redemption after ‘suspected fraudulent activity’ on New Year's Eve",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p37#a261230p37",
+      "istochnik": "Techmeme",
+      "zagolovok": "A profile of CFTC Chairman Michael Selig, who has focused on asserting the agency's authority over prediction markets and on challenging US state regulations (Bloomberg)",
+      "url": "https://www.techmeme.com/261230/p37#a261230p37",
+      "data": "2026-12-31T03:55:00Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/features/2026-12-29/trump-s-cftc-chairman-serves-as-prediction-markets-chief-cheerleader?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODU4MjAzNSwiZXhwIjoxNzk5MTg2ODM1LCJhcnRpY2xlSWQiOiJUUVRVR1FSS1YyVFgwMCIsImJjb25uZWN0SWQiOiJBOTI0NjhGNTJFMkE0NDI3ODg1RUIzRTVDNkFCNzMxRSJ9.r2zyDQMFIRXtT1NcLIKkzJ4ICpU0YyviOq_EXVmbgtU&leadSource=article-gifting\nBloomberg:\n\nA profile of CFTC Chairman Michael Selig, who has focused on asserting the agency's authority over prediction markets and on challenging US state regulations — Michael Selig wields unprecedented power to reshape how the world trades. As chairman of the CFTC, he's made helping Kalshi beat state regulation a priority.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://x.com/alexalbert__/status/2138674043381583896",
+      "istochnik": "X",
+      "zagolovok": "What are your predictions for AI in 2027?",
+      "url": "https://x.com/alexalbert__/status/2138674043381583896",
+      "data": "2026-12-31T16:30:01Z",
+      "tekst": "@alexalbert__: What are your predictions for AI in 2027?",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "alexalbert__"
+    },
+    {
+      "id": "https://x.com/gdb/status/2138580643252744533",
+      "istochnik": "X",
+      "zagolovok": "Astra for creating a new kind of game: Цитирует @jankrom123: I built a game where time only moves wherever I shine my fl",
+      "url": "https://x.com/gdb/status/2138580643252744533",
+      "data": "2026-12-31T10:18:52Z",
+      "tekst": "@gdb: Astra for creating a new kind of game:\n\nЦитирует @jankrom123: I built a game where time only moves wherever I shine my flashlight\n\nBuilt with Astra 6.3. It built its own game engine and physics engine from scratch in C++, with procedurally generated water particles, GPU-based fluid simulations supporting up to 10 million water particles, volumetric fire simulated across over a million cells, custom rigid body dynamics, foliage motion, sand deformation and a custom rendering pipeline with hardware-accelerated ray tracing, HDR lighting, reflections and refraction\n\nMy favorite part is the local time simulation. Time is simulated independently across different parts of the world, down to individual water droplets and tiny pockets of fire. 120 times a second, the engine calculates how much light reaches each one and determines how fast time moves for it\n\nVERY impressed by how well the physics simulation turned out",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2138374030289772571",
+      "istochnik": "X",
+      "zagolovok": "skydive for small businesses: Цитирует @nbaschez: Yesterday @SoniaBaschez used Skydive to help her dad do a bookkeeping/",
+      "url": "https://x.com/gdb/status/2138374030289772571",
+      "data": "2026-12-30T20:37:52Z",
+      "tekst": "@gdb: skydive for small businesses:\n\nЦитирует @nbaschez: Yesterday @SoniaBaschez used Skydive to help her dad do a bookkeeping/billing process for his small business that used to take him ~30 mins, they got it done in 5",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2138488687654748540",
+      "istochnik": "X",
+      "zagolovok": "I want to say that we’re sorry. The amount of stuff we shipped in December is something we should have been way more tra",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "data": "2026-12-31T04:13:28Z",
+      "tekst": "@thsottiaux: I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/OfficialLoganK/status/2138682344882196642",
+      "istochnik": "X",
+      "zagolovok": "What are you optimistic about going into the new year (2027)?",
+      "url": "https://x.com/OfficialLoganK/status/2138682344882196642",
+      "data": "2026-12-31T17:03:00Z",
+      "tekst": "@OfficialLoganK: What are you optimistic about going into the new year (2027)?",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "OfficialLoganK"
+    },
+    {
+      "id": "https://x.com/OfficialLoganK/status/2138359792116875559",
+      "istochnik": "X",
+      "zagolovok": "In AI right now, it’s very easy to mistaken macro tailwinds for personal genius.",
+      "url": "https://x.com/OfficialLoganK/status/2138359792116875559",
+      "data": "2026-12-30T19:41:17Z",
+      "tekst": "@OfficialLoganK: In AI right now, it’s very easy to mistaken macro tailwinds for personal genius.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OfficialLoganK"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "AnthropicAI",
+      "claudeai",
+      "ClaudeDevs",
+      "deepseek_ai",
+      "Alibaba_Qwen",
+      "MistralAI",
+      "AIatMeta",
+      "cursor_ai",
+      "karpathy",
+      "simonw",
+      "swyx",
+      "testingcatalog",
+      "btibor91"
+    ]
+  }
+}
