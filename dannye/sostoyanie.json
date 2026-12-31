@@ -2,34 +2,6 @@
   "github_obhod": true,
   "opublikovannye": [
     {
-      "data": "2026-12-17T10:23:18Z",
-      "oboroty": false,
-      "url": "https://platform.claude.com/docs/en/release-notes/overview#rust-sdk",
-      "vid": "sayty",
-      "zagolovok": "Rust SDK для Claude API вышел в публичной бете: типизированные запросы, потоковый вывод, структурированные ответы"
-    },
-    {
-      "data": "2026-12-17T10:23:18Z",
-      "oboroty": false,
-      "url": "https://www.techmeme.com/261217/p6#a261217p6",
-      "vid": "sayty",
-      "zagolovok": "Google с 1 февраля требует от сторонних ИИ-агентов ходить в Workspace только через её MCP-серверы и ограничивает хранение данных 30 днями"
-    },
-    {
-      "data": "2026-12-17T10:23:18Z",
-      "oboroty": false,
-      "url": "https://x.com/claudeai/status/2133249367868092649",
-      "vid": "x",
-      "zagolovok": "Claude для Outlook вышел в общем доступе на всех платных тарифах; в Word добавили правки с рецензированием, в PowerPoint — быстрее сборку презентаций"
-    },
-    {
-      "data": "2026-12-17T10:23:18Z",
-      "oboroty": false,
-      "url": "https://x.com/ClaudeDevs/status/2133242571098869865",
-      "vid": "x",
-      "zagolovok": "Плагины теперь могут предлагать регистрацию через Claude — подсказки в чате превращаются в новых пользователей"
-    },
-    {
       "data": "2026-12-17T18:24:46Z",
       "oboroty": false,
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
@@ -1395,8 +1367,8 @@
       "zagolovok": "Извинился за хаотичный декабрь: Astra получила втрое больше лимитов, сброс лимитов решал человек, сам он отключил ограничение, а ещё один сброс уже запланирован на завтра"
     }
   ],
-  "posledniy_sbor": "2026-12-31T09:16:27Z",
-  "posledniy_slot": "2026-12-31T10:00:00Z",
+  "posledniy_sbor": "2026-12-31T17:16:29Z",
+  "posledniy_slot": "2026-12-31T18:00:00Z",
   "vidennye": {
     "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/": "2026-12-17T18:24:46Z",
     "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/": "2026-12-10T18:20:58Z",
@@ -2673,11 +2645,16 @@
     "https://www.techmeme.com/261230/p8#a261230p8": "2026-12-30T10:18:06Z",
     "https://www.techmeme.com/261230/p9#a261230p9": "2026-12-30T10:18:07Z",
     "https://www.techmeme.com/261231/p1#a261231p1": "2026-12-31T10:21:57Z",
+    "https://www.techmeme.com/261231/p10#a261231p10": "2026-12-31T18:20:54Z",
+    "https://www.techmeme.com/261231/p11#a261231p11": "2026-12-31T18:20:54Z",
     "https://www.techmeme.com/261231/p2#a261231p2": "2026-12-31T10:21:57Z",
     "https://www.techmeme.com/261231/p3#a261231p3": "2026-12-31T10:21:57Z",
     "https://www.techmeme.com/261231/p4#a261231p4": "2026-12-31T10:21:57Z",
     "https://www.techmeme.com/261231/p5#a261231p5": "2026-12-31T10:21:57Z",
     "https://www.techmeme.com/261231/p6#a261231p6": "2026-12-31T10:21:56Z",
+    "https://www.techmeme.com/261231/p7#a261231p7": "2026-12-31T18:20:54Z",
+    "https://www.techmeme.com/261231/p8#a261231p8": "2026-12-31T18:20:54Z",
+    "https://www.techmeme.com/261231/p9#a261231p9": "2026-12-31T18:20:54Z",
     "https://x.com/AIatMeta/status/2130332900449001661": "2026-12-08T18:20:42Z",
     "https://x.com/AIatMeta/status/2132592826097807736": "2026-12-15T10:21:55Z",
     "https://x.com/AIatMeta/status/2133626130967965841": "2026-12-18T02:19:31Z",
@@ -2701,6 +2678,7 @@
     "https://x.com/Alibaba_Qwen/status/2138470285439598687": "2026-12-31T10:21:57Z",
     "https://x.com/Alibaba_Qwen/status/2138474505819578682": "2026-12-31T10:21:57Z",
     "https://x.com/Alibaba_Qwen/status/2138511056800755952": "2026-12-31T10:21:57Z",
+    "https://x.com/Alibaba_Qwen/status/2138573892587516379": "2026-12-31T18:20:54Z",
     "https://x.com/AnthropicAI/status/2128932614069444731": "2026-12-05T02:18:52Z",
     "https://x.com/AnthropicAI/status/2129264898932899987": "2026-12-05T18:19:24Z",
     "https://x.com/AnthropicAI/status/2130380794904317956": "2026-12-09T02:19:01Z",
@@ -2814,6 +2792,7 @@
     "https://x.com/OfficialLoganK/status/2136213844511060276": "2026-12-25T02:21:01Z",
     "https://x.com/OfficialLoganK/status/2137237622418530322": "2026-12-28T02:21:05Z",
     "https://x.com/OfficialLoganK/status/2138359792116875559": "2026-12-31T10:21:57Z",
+    "https://x.com/OfficialLoganK/status/2138682344882196642": "2026-12-31T18:20:54Z",
     "https://x.com/OpenAI/status/2127922309256388620": "2026-12-02T02:22:12Z",
     "https://x.com/OpenAI/status/2127923202923860274": "2026-12-02T02:22:12Z",
     "https://x.com/OpenAI/status/2128136924430991456": "2026-12-02T18:26:08Z",
@@ -2878,6 +2857,7 @@
     "https://x.com/alexalbert__/status/2135109365401309225": "2026-12-22T02:25:31Z",
     "https://x.com/alexalbert__/status/2135115179168072052": "2026-12-22T02:25:31Z",
     "https://x.com/alexalbert__/status/2136114693060313461": "2026-12-24T18:19:09Z",
+    "https://x.com/alexalbert__/status/2138674043381583896": "2026-12-31T18:20:54Z",
     "https://x.com/bcherny/status/2130776914809979363": "2026-12-10T02:21:08Z",
     "https://x.com/bcherny/status/2131105499487887415": "2026-12-11T18:24:37Z",
     "https://x.com/bcherny/status/2133385146942529738": "2026-12-17T10:23:18Z",
@@ -2897,6 +2877,9 @@
     "https://x.com/btibor91/status/2132158178406363384": "2026-12-13T18:22:54Z",
     "https://x.com/btibor91/status/2132207951599554943": "2026-12-14T02:22:53Z",
     "https://x.com/btibor91/status/2136428025772216565": "2026-12-25T18:19:11Z",
+    "https://x.com/btibor91/status/2138672596661215343": "2026-12-31T18:20:54Z",
+    "https://x.com/btibor91/status/2138672751485550768": "2026-12-31T18:20:54Z",
+    "https://x.com/btibor91/status/2138682114199695800": "2026-12-31T18:20:54Z",
     "https://x.com/claudeai/status/2128148913991397700": "2026-12-02T18:26:13Z",
     "https://x.com/claudeai/status/2128280613883162826": "2026-12-04T18:24:20Z",
     "https://x.com/claudeai/status/2128507514912407674": "2026-12-04T18:24:20Z",
@@ -3012,6 +2995,7 @@
     "https://x.com/gdb/status/2138065276310896829": "2026-12-30T02:22:12Z",
     "https://x.com/gdb/status/2138115213119631655": "2026-12-30T10:18:07Z",
     "https://x.com/gdb/status/2138374030289772571": "2026-12-31T10:21:57Z",
+    "https://x.com/gdb/status/2138580643252744533": "2026-12-31T18:20:54Z",
     "https://x.com/jackclarkSF/status/2129278842426847534": "2026-12-06T02:19:43Z",
     "https://x.com/jackclarkSF/status/2130052358235472198": "2026-12-08T02:22:43Z",
     "https://x.com/jackclarkSF/status/2130814109340057869": "2026-12-10T02:21:08Z",
@@ -3430,6 +3414,8 @@
     "https://x.com/testingcatalog/status/2138420297430597954": "2026-12-31T10:21:57Z",
     "https://x.com/testingcatalog/status/2138424283030290838": "2026-12-31T10:21:57Z",
     "https://x.com/testingcatalog/status/2138543093175439613": "2026-12-31T10:21:57Z",
+    "https://x.com/testingcatalog/status/2138566084261298636": "2026-12-31T18:20:54Z",
+    "https://x.com/testingcatalog/status/2138644486389633378": "2026-12-31T18:20:54Z",
     "https://x.com/thsottiaux/status/2127987172976529572": "2026-12-02T10:18:57Z",
     "https://x.com/thsottiaux/status/2128180097371021400": "2026-12-02T18:26:08Z",
     "https://x.com/thsottiaux/status/2128395632465576043": "2026-12-04T18:24:20Z",
