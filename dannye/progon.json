@@ -1,0 +1,279 @@
+{
+  "nachalo_progona": "2026-12-31T02:08:11Z",
+  "nachalo_perioda": "2026-12-30T17:16:21Z",
+  "nachalo_okna": "2026-12-30T02:08:11Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://latent.space/p/ainews-gemini-4-breach/",
+      "istochnik": "AINews",
+      "zagolovok": "[AINews] AI Engineer Europe: the Major Themes of 2027",
+      "url": "https://latent.space/p/ainews-gemini-4-breach/",
+      "data": "2026-12-30T10:40:07Z",
+      "tekst": "While AINews usually focuses on making a browsable “first draft of history” on a daily basis, something I get do once per quarter is to round up the most important themes of the most recent few months, including some less “sexy” topics that don’t necessarily get #1 attention on any particular day, but are important nonetheless.\n\nWith the full 2027 slate announced, the first AIE of 2027 will be our chance to convene on the clearly emerging industry themes:\n\nOutcome Engines: after AIE CODE thoroughly explored Software Factories this year, it is clear that the next phase of agents is bots/projects/workstreams/engines that own outcomes, rather than tasks.\n\nVerifiable Systems: by contrast, software verification and Lean for Engineers only started getting their first talks this year. AI is solving Millennium Prize problems on a monthly basis now (BSD just fell yesterday and it WASN’T a title story!!) but even now we are seeing tremendous energy around verifiable systems like Blood-lang for AI rewrites.\n\nFor EU and enterprise audiences, we are creating new tracks around Sovereign AI as the appeal and feasibility of “owning your own intelligence” becomes increasingly economical\n\nWe’ve been supporters of MCP, System One models, Security (we are still NOT over Black October), Graphs, Evals, Product Engineering and Technical Leadership for multiple years, and are inviting new conversations and community to update these evergreen themes in 2027.\n\nAIE EU 2026 was extremely well received, and we will be doubling down on making the best AI conference in London in 2027. CFP closes tomorrow, and Regular tix are on sale now (take our usual subscriber discount if that helps you decide to commit by EOY, no refunds pls). Sponsorships are doing fine; this is mostly just a notice for people who were dillydallying on applications/tickets to get in before the year ends. Please tell a friend; we won’t ask twice!\n\nAI Twitter Recap\n\nGoogle DeepMind Security Breach and Frontier Lab Cyber Risk\n\nChristmas intrusion at Google DeepMind: Google disclosed an intrusion into an isolated Gemini cloud hosting test environment on December 24–25 after an attacker exploited a vulnerability involving an employee credential (report, details).\n\nExfiltrated assets: Google stated the attacker obtained \"copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon\" and noted additional exfiltration attempts targeting other AI companies (disclosure, summary).\n\nMateriality filing: Alphabet filed a Form 8-K with the SEC characterizing the incident as \"material\" for investors (filing note, reaction).\n\nUnresolved questions over model weights: Multiple engineers and analysts noted that Google's announcement did not explicitly confirm whether trained weights remained safe (critique, response).\n\nFake torrent claims: Viral screenshots purporting to show a 4+ TB torrent of Gemini 4 Carbon weights—including a folder labeled v5p1-d120-yolo—appear to be hoaxes created after the public disclosure (a",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Quoting Helen Toner",
+      "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "data": "2026-12-30T12:44:22Z",
+      "tekst": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.\n\n— Helen Toner, responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment\n\nTags: ai-ethics, gemini, google, generative-ai, ai, llms",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p35#a261230p35",
+      "istochnik": "Techmeme",
+      "zagolovok": "US agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation (David DiMolfetta/Nextgov/FCW)",
+      "url": "https://www.techmeme.com/261230/p35#a261230p35",
+      "data": "2026-12-31T00:35:02Z",
+      "tekst": "Статья: https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/\nDavid DiMolfetta / Nextgov/FCW:\n\nUS agencies call DSA, deprecated Diffie-Hellman groups, and pairing-based cryptography the most vulnerable to AI labs' findings and urge immediate mitigation — Officials called for immediate safeguards on systems that use certain methods, including an older digital signature standard …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p34#a261230p34",
+      "istochnik": "Techmeme",
+      "zagolovok": "A US federal judge rejects Google, Meta, and TikTok's bid to block a California law limiting addictive features for under-16s set to take effect on January 1 (Jonathan Stempel/Reuters)",
+      "url": "https://www.techmeme.com/261230/p34#a261230p34",
+      "data": "2026-12-30T23:50:00Z",
+      "tekst": "Статья: https://www.reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30/\nJonathan Stempel / Reuters:\n\nA US federal judge rejects Google, Meta, and TikTok's bid to block a California law limiting addictive features for under-16s set to take effect on January 1 — A federal judge on Wednesday rejected requests by Google (GOOGL.O), Meta Platforms (META.O) and TikTok to block California …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p33#a261230p33",
+      "istochnik": "Techmeme",
+      "zagolovok": "Coinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months (Stephen Alpher/CoinDesk)",
+      "url": "https://www.techmeme.com/261230/p33#a261230p33",
+      "data": "2026-12-30T23:30:01Z",
+      "tekst": "Статья: https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds\nStephen Alpher / CoinDesk:\n\nCoinbase says an attacker stole ~$87.5M of its corporate funds on December 25 via a flaw in how it credits Solana deposits after testing the method for months — Coinbase said a Christmas Day attacker exploited a flaw in how it credits Solana deposits, draining about $87.5 million of the exchange's own money.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p32#a261230p32",
+      "istochnik": "Techmeme",
+      "zagolovok": "The NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards (Raphael Satter/Reuters)",
+      "url": "https://www.techmeme.com/261230/p32#a261230p32",
+      "data": "2026-12-30T22:30:00Z",
+      "tekst": "Статья: https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/\nRaphael Satter / Reuters:\n\nThe NSA names cryptographic algorithms vulnerable to AI-assisted discoveries, including P-256-based ones and Ed25519, and urges a faster shift to PQC standards — The US National Security Agency on Wednesday publicly identified the set of cryptographic algorithms it saw as vulnerable …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p31#a261230p31",
+      "istochnik": "Techmeme",
+      "zagolovok": "The Alexandr Wang backlash is only the start: AI labs promise a future unwanted by most people, frame it as inevitable, and likely won't suffer the consequences (Nate Silver/Silver Bulletin)",
+      "url": "https://www.techmeme.com/261230/p31#a261230p31",
+      "data": "2026-12-30T22:10:00Z",
+      "tekst": "Статья: https://www.natesilver.net/p/nobody-asked-for-this-ai-future\nNate Silver / Silver Bulletin:\n\nThe Alexandr Wang backlash is only the start: AI labs promise a future unwanted by most people, frame it as inevitable, and likely won't suffer the consequences — Few people outside the bubble want the world the AI labs are promising, even if everything goes right. Expect 2027 to bring a massive backlash.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p30#a261230p30",
+      "istochnik": "Techmeme",
+      "zagolovok": "Chinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010 (Sangmi Cha/Bloomberg)",
+      "url": "https://www.techmeme.com/261230/p30#a261230p30",
+      "data": "2026-12-30T21:00:12Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts\nSangmi Cha / Bloomberg:\n\nChinese memory chipmaker XTX surges 114% and AI chip designer CVA Innovation 110% in their Hong Kong debuts, capping the city's biggest year for IPOs since 2010 — Two Chinese chip suppliers capped Hong Kong's biggest year for initial public offerings since 2010 with blockbuster trading debuts.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p29#a261230p29",
+      "istochnik": "Techmeme",
+      "zagolovok": "Source: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen (A.J. Vicens/Reuters)",
+      "url": "https://www.techmeme.com/261230/p29#a261230p29",
+      "data": "2026-12-30T19:05:00Z",
+      "tekst": "Статья: https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/\nA.J. Vicens / Reuters:\n\nSource: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google, and has no indication that anything was stolen — Anthropic (ANT.O) detected and foiled attempts to break into its systems similar to those disclosed by Google on Tuesday …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p28#a261230p28",
+      "istochnik": "Techmeme",
+      "zagolovok": "Trump signs the Death Bets Act, banning prediction market contracts tied to terrorism, assassination, war, US military operations, or an individual's death (Cassandra Dumay/Politico)",
+      "url": "https://www.techmeme.com/261230/p28#a261230p28",
+      "data": "2026-12-30T17:05:00Z",
+      "tekst": "Статья: https://www.politico.com/news/2026/12/30/trump-signs-ban-on-prediction-market-death-bets-01231024\nCassandra Dumay / Politico:\n\nTrump signs the Death Bets Act, banning prediction market contracts tied to terrorism, assassination, war, US military operations, or an individual's death — President Donald Trump signed into law bipartisan legislation banning prediction markets from offering trading tied to terrorism …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p27#a261230p27",
+      "istochnik": "Techmeme",
+      "zagolovok": "Mozilla's CEO says Firefox gained 8M+ users from EU DMA choice screens and lost 1M to a Windows 11 prompt pushing Edge; Mozilla aims for $800M+ in 2027 revenue (Jim Edwards/Fortune)",
+      "url": "https://www.techmeme.com/261230/p27#a261230p27",
+      "data": "2026-12-30T16:40:04Z",
+      "tekst": "Статья: https://fortune.com/2026/12/29/firefox-browser-revenue-ceo-anthony-enzor-demeo-interview/\nJim Edwards / Fortune:\n\nMozilla's CEO says Firefox gained 8M+ users from EU DMA choice screens and lost 1M to a Windows 11 prompt pushing Edge; Mozilla aims for $800M+ in 2027 revenue — The browser wars stopped being dramatic years ago as Google and Apple solidified their dominance by nudging users into accepting the default browser on their devices.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p26#a261230p26",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's (New York Times)",
+      "url": "https://www.techmeme.com/261230/p26#a261230p26",
+      "data": "2026-12-30T15:45:00Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.JE3-.y7QxCHAL5E0I&smid=url-share\nNew York Times:\n\nSources: SpaceX covertly used Anthropic's models to train Grok for over a year; after Anthropic complained, SpaceX shut off access to its employees and Tesla's — Engineers at Mr. Musk's SpaceX covertly used Anthropic's artificial intelligence models to train its Grok chatbot.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p25#a261230p25",
+      "istochnik": "Techmeme",
+      "zagolovok": "India's Enforcement Directorate accuses local crypto exchange CoinSwitch of conducting ~$5B in cross-border transactions in violation of foreign exchange laws (Shaurya Malwa/CoinDesk)",
+      "url": "https://www.techmeme.com/261230/p25#a261230p25",
+      "data": "2026-12-30T15:35:02Z",
+      "tekst": "Статья: https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation\nShaurya Malwa / CoinDesk:\n\nIndia's Enforcement Directorate accuses local crypto exchange CoinSwitch of conducting ~$5B in cross-border transactions in violation of foreign exchange laws — India's financial crimes agency has accused local crypto exchange CoinSwitch of conducting approximately $5 billion …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p24#a261230p24",
+      "istochnik": "Techmeme",
+      "zagolovok": "Snap settles a child safety lawsuit with 39 state and local AGs for up to $500M and agrees to add stronger protections for teen accounts, time limits, and more (Sara Fischer/Axios)",
+      "url": "https://www.techmeme.com/261230/p24#a261230p24",
+      "data": "2026-12-30T14:35:01Z",
+      "tekst": "Статья: https://www.axios.com/2026/12/30/snap-meta-social-media-settlement\nSara Fischer / Axios:\n\nSnap settles a child safety lawsuit with 39 state and local AGs for up to $500M and agrees to add stronger protections for teen accounts, time limits, and more — Snap Inc. on Wednesday said it struck a settlement with a bipartisan group of 39 state and local attorneys general to resolve a child safety lawsuit.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p23#a261230p23",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: Intel discussed investing in data center CPU startup RosaicLabs and plans to give it access to some Intel technology to boost its chip development (The Information)",
+      "url": "https://www.techmeme.com/261230/p23#a261230p23",
+      "data": "2026-12-30T14:25:02Z",
+      "tekst": "Статья: https://www.theinformation.com/articles/intel-ceo-talks-startup-acquisition-help-cpu-slump\nThe Information:\n\nSources: Intel discussed investing in data center CPU startup RosaicLabs and plans to give it access to some Intel technology to boost its chip development — When Intel CEO Lip-Bu Tan was interviewed on stage last month by investor Gavin Baker, Tan talked about putting together …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p22#a261230p22",
+      "istochnik": "Techmeme",
+      "zagolovok": "How a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks (Jonathan Weil/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261230/p22#a261230p22",
+      "data": "2026-12-30T14:10:14Z",
+      "tekst": "Статья: https://www.wsj.com/finance/the-misguided-government-rule-creating-ai-blind-spots-20e94bd2?st=GzxYcE&reflink=desktopwebshare_permalink\nJonathan Weil / Wall Street Journal:\n\nHow a 2020 SEC rule change that removed requirements to name customers accounting for 10%+ of revenue obscured AI circular financing and concentration risks — Circular deals and chip-smuggling probes have made customer names vital, yet company disclosures now force investors to guess",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261230/p21#a261230p21",
+      "istochnik": "Techmeme",
+      "zagolovok": "NRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW (Pranav Mathur/Reuters)",
+      "url": "https://www.techmeme.com/261230/p21#a261230p21",
+      "data": "2026-12-30T13:30:01Z",
+      "tekst": "Статья: http://www.reuters.com/\nPranav Mathur / Reuters:\n\nNRG signs a 15-year deal to supply ~1GW of power to an unnamed AI hyperscaler from a planned $3.2B Texas gas plant and is in talks to supply another 2.4GW — NRG Energy (NRG.N) on Wednesday signed a 15-year deal to supply about 1 GW of power to a cloud and AI hyperscaler in Texas …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://x.com/gdb/status/2138374030289772571",
+      "istochnik": "X",
+      "zagolovok": "skydive for small businesses: Цитирует @nbaschez: Yesterday @SoniaBaschez used Skydive to help her dad do a bookkeeping/",
+      "url": "https://x.com/gdb/status/2138374030289772571",
+      "data": "2026-12-30T20:37:52Z",
+      "tekst": "@gdb: skydive for small businesses:\n\nЦитирует @nbaschez: Yesterday @SoniaBaschez used Skydive to help her dad do a bookkeeping/billing process for his small business that used to take him ~30 mins, they got it done in 5",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2138115213119631655",
+      "istochnik": "X",
+      "zagolovok": "try skydive Цитирует @rpnickson: I've used Skydive every day since it launched and I still catch myself shaking my head ",
+      "url": "https://x.com/gdb/status/2138115213119631655",
+      "data": "2026-12-30T03:29:25Z",
+      "tekst": "@gdb: try skydive\n\nЦитирует @rpnickson: I've used Skydive every day since it launched and I still catch myself shaking my head in disbelief at how good it is",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/OfficialLoganK/status/2138359792116875559",
+      "istochnik": "X",
+      "zagolovok": "In AI right now, it’s very easy to mistaken macro tailwinds for personal genius.",
+      "url": "https://x.com/OfficialLoganK/status/2138359792116875559",
+      "data": "2026-12-30T19:41:17Z",
+      "tekst": "@OfficialLoganK: In AI right now, it’s very easy to mistaken macro tailwinds for personal genius.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "OfficialLoganK"
+    },
+    {
+      "id": "https://x.com/Alibaba_Qwen/status/2138230079004327947",
+      "istochnik": "X",
+      "zagolovok": "Qwen-Image-3.5 ranks #5 in Image Editing on Artificial Analysis. Thanks @ArtificialAnlys! Try it and show us your creati",
+      "url": "https://x.com/Alibaba_Qwen/status/2138230079004327947",
+      "data": "2026-12-30T11:05:51Z",
+      "tekst": "@Alibaba_Qwen: Qwen-Image-3.5 ranks #5 in Image Editing on Artificial Analysis. Thanks @ArtificialAnlys! Try it and show us your creations! 👀\n\nЦитирует @ArtificialAnlys: Alibaba’s Qwen-Image-3.5 launches at #5 in Image Editing on the Artificial Analysis leaderboards, behind only models from Microsoft AI and OpenAI\n\nQwen-Image-3.5 is Alibaba’s latest model for image generation and editing. It accepts up to 10 reference images and can generate images with transparent backgrounds.\n\n➤ Image Editing: Ranks #5, up from #31 for Qwen-Image-3.0-Pro. It ranks #1 for adding, removing or replacing objects, up from #29.\n\n➤ Text to Image: Ranks #8, up from #28. Its biggest gain is in Physics, up from #30 to #3.\n\n➤ Price: At 1K, $12 per 1k output images, down from $40 for Qwen-Image-3.0-Pro. Input images for edits cost an extra $8 per 1k.\n\nCongratulations to @Alibaba_Qwen on the release!\n\nSee below for our analysis and example outputs from Qwen-Image-3.5 in the Artificial Analysis Image Arena 🧵",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "Alibaba_Qwen"
+    },
+    {
+      "id": "https://x.com/Alibaba_Qwen/status/2138191457811054765",
+      "istochnik": "X",
+      "zagolovok": "Qwen-Image-3.5 scores 1481 pts and makes Alibaba the #2 lab overall. 🎉 Thanks @arena. Give it a try! Цитирует @arena: Ex",
+      "url": "https://x.com/Alibaba_Qwen/status/2138191457811054765",
+      "data": "2026-12-30T08:32:23Z",
+      "tekst": "@Alibaba_Qwen: Qwen-Image-3.5 scores 1481 pts and makes Alibaba the #2 lab overall. 🎉 Thanks @arena. Give it a try!\n\nЦитирует @arena: Exciting news! Qwen-Image-3.5 just landed in the Image Edit Arena with 1481 pts. This release makes @Alibaba_Qwen the #2 lab overall.\n\nQwen-Image-3.5 is tied for #3 (1481 pts) by model in the Image Edit Arena with a median cost of $0.01 per edit, and #4 in Multi Image Edit with 1476 pts. In both arenas, it reshaped the Pareto frontier! See placement and more details in thread.\n\nIn the Image Edit Arena, Qwen-Image-3.5 marks a +118 pt improvement over its predecessor, Qwen-Image-2.1, which ranks #26 with 1363 pts. It improved across all categories:\n- #2 in Cartoon, Anime & Fantasy (+126 pts)\n- #3 in Text Rendering (+167 pts)\n- #3 in Portraits (+113 pts)\n- #4 in 3D Imaging & Modeling (+110 pts)\n- #4 in Product, Branding & Commercial Design (+137 pts)\n- #5 in Photorealistic & Cinematic Imagery (+105 pts)\n- #10 in Agentic (+77 pts)\n\nCongrats to the @Alibaba_Qwen team on this release!",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "Alibaba_Qwen"
+    },
+    {
+      "id": "https://x.com/Alibaba_Qwen/status/2138184689110405281",
+      "istochnik": "X",
+      "zagolovok": "🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model! It supports text-to-image, image-to-i",
+      "url": "https://x.com/Alibaba_Qwen/status/2138184689110405281",
+      "data": "2026-12-30T08:05:30Z",
+      "tekst": "@Alibaba_Qwen: 🎨 Today we are releasing Qwen-Image-3.5, a new image generation and editing model! \n\nIt supports text-to-image, image-to-image, and multi-turn editing, with a significant leap in visual intelligence, bringing deeper understanding, stronger reasoning, and more precise execution.\n\nMain upgrades:\n- Stable through 100+ edit rounds: pixel-level consistency holds even after a hundred rounds of changes.\n- Up to 10 reference images: fuse people, objects, scenes, and styles into one image, and edit exactly what you point to.\n- Native RGBA transparency: outputs four-channel transparent images directly, ready to drop into posters and game engines.\n- Multilingual and world-aware: renders dozens of languages natively for cross-market localization, with stronger world knowledge and reasoning.\n\nPrice:\n- Input: $0.008 / image (both 1K and 2K)\n- Output: $0.012 / image (1K), $0.024 / image (2K)\n\nLearn more about Qwen-Image-3.5 and try it out! 👀\n- Blog: \nhttps://qwen.ai/blog?id=qwen-image-3.5\n- QwenCloud: \nhttp://www.qwencloud.com/models/qwen-image-3.5",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "Alibaba_Qwen"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "AnthropicAI",
+      "bcherny",
+      "AIatMeta",
+      "cursor_ai",
+      "karpathy",
+      "simonw",
+      "swyx",
+      "testingcatalog",
+      "btibor91"
+    ]
+  }
+}
