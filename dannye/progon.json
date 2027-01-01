@@ -1,0 +1,364 @@
+{
+  "nachalo_progona": "2027-01-01T02:08:08Z",
+  "nachalo_perioda": "2026-12-31T17:16:29Z",
+  "nachalo_okna": "2026-12-31T02:08:08Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://latent.space/p/ainews-grok-5/",
+      "istochnik": "AINews",
+      "zagolovok": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "data": "2027-01-01T02:03:22Z",
+      "tekst": "It’s been an open secret that the Grok 4 series has not been well received, causing an internal shakeup with Elon’s characteristic bluntness and focus on prioritization causing the Cursor brand to be retired for Grok Build. The new pretrain started on Dec 12, and because benchmarks came in far better, the major version bumped:\n\nView post on X ↗\n\nSpaceX says Grok 5 puts it among the “top three Super Intelligence companies” and independent benchmarks back it up.\n\nView post on X ↗\n\nThe 1.8T-parameter looped model jumped 25 points over Grok 4.7 on the Artificial Analysis Intelligence Index, putting it in Gemini 4 Neon territory. Other notable evals:\n\n#3 on SemiAnalysis GDPx. Grok went from 3.9% to 29.9%, just ahead of GPT-6.3 Astra (29.3%) at $51 vs. $118 a task at list prices. Claude Opus 5.6 won at 33.7% for $48, followed by GPT-Ada at 33.6%.\n\n#2 on Mercor APEX-Agents 1.1. Grok scored 84% on the first try, a hair behind Gemini 4 Carbon’s 84.2%.\n\n#1 on FrontierRSI. On 24 AI research tasks, Grok 5 scored 83.44 out of 150, Astra 80.41, Opus 5.6 63.45 and Gemini 4 Neon 53.76. Astra won 3 of 4 categories! Grok beat Astra by 36 points on GPU kernels, which account for 9 of the 24 tasks.\n\nHow much of that last result is #DeClaude?\n\nWhen we wrote about #DeClaude on Monday, it was the Claude Desktop privacy story that got Gergely Orosz to uninstall. For people training LLMs, the issue came a week earlier. Anthropic said it would block pretraining research on the new Opus and route those requests to an older model in its apps. This is something\n\nHere’s what that looks like on FrontierRSI v1.2 (a previously not well known benchmark, but suddently relevant due to current events).\n\nView post on X ↗\n\nAs Puck put it, “After the Anthropic fiasco, ‘not nerfed for AI work’ is now a launch feature.”\n\nAnother key debate resolved by this launch is the degree to which SpaceX distilled from Anthropic for data, which was a (disputed) story run in the New York Times. Now you have the model you can see the disparities in capabilities:\n\nView post on X ↗\n\nAI Twitter Recap\n\nSpaceXSI closed out 2026 by releasing Grok 5 in early beta, posting a massive generational jump over Grok 4.7 across independent agentic, coding, legal, and hardware engineering benchmarks.\n\nOfficial beta launch: SpaceXSI announced Grok 5 in request-only early beta (spacexsi.com/news/grok-5), stating the model surpasses all other frontier models on internal SpaceX and Tesla engineering benchmarks and puts the lab into the top three frontier AI companies @SpaceXSI, @SpaceXSI.\n\nInternal dogfooding and product rollout: SpaceXSI leadership confirmed thousands of SpaceX staff tested the checkpoint over the holidays, with broader release, Grok Bot, and Grok Build upgrades planned after ironing out rough edges @mntruell, @amanrsanger, @draecomino.\n\nLooped architecture and 3.6T successor: Elon Musk disclosed that the current Grok 5 beta is built on a 1.8T-parameter looped foundation model still undergoing supplemen",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "istochnik": "AINews",
+      "zagolovok": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+      "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+      "data": "2026-12-31T06:33:49Z",
+      "tekst": "Longtime readers will know that we have been big Qwen fans in this house for being one of the top Chinese AI tigers. They have just released one of the best image models in the world… and the best TTS model period. After the personnel moves of the past year, the future was less certain, but the team continues to show that they can consistently ship at the frontier… just not releasing open weights by default. There’s nothing released on training detail, so just know that there is\n\nImages (tweet, blog, AA ranks #3 imagen model after OAI and MAI)\n\nView post on X ↗\n\nAudio (tweet, which AA ranks the #1 TTS model in the world, above Mistral Voxtral, Fish Audio, and ElevenLabs v4!!)\n\nView post on X ↗\n\nAI Twitter Recap\n\nAnthropic Enterprise and Privacy Backlash: Fingerprinting, ZDR Rollback and Research Refusals\n\nAdditional device fingerprinting found in Claude Desktop: Following Anthropic's removal of Umber Finch, developers inspected recent macOS builds (20.3155.2 and 20.10192.1) and documented two additional fingerprinting systems—third-party fraud vendor Sift and an apparently in-house collector codenamed Glistening Summit (@gocacheme, @WildVariable01, @kimmonismus).\n\nTechnical findings: Sift reportedly transmits 77–78 parameters—including persistent audio and GPU fingerprints, CPU thread count, device memory, screen resolution, and session IDs—to s-cdn.anthropic.com via a 1×1 GIF request prior to prompt submission; Anthropic's site lists Sift for all products except Claude for Government (@WildVariable01, @kimmonismus). Glistening Summit shares Umber Finch's device_check_token endpoint, reads 23 browser/device attributes, supports WebGL and Canvas fingerprinting, and embeds part of its collection logic in an encrypted WebAssembly module (@gocacheme, @WildVariable01).\n\nSandbox HTTPS inspection: Separately, @lahmish warned that Claude Chat's code sandbox decrypts outbound HTTPS traffic through an Anthropic proxy that cannot be disabled even on Enterprise plans, exposing credentials such as AWS tokens in plaintext.\n\nZero-Data-Retention (ZDR) revoked for Claude Opus 5.6: Anthropic reportedly ended broad ZDR guarantees on Opus 5.6, returning HTTP 400 errors on direct API accounts and 403 blocks on Google Cloud unless customers obtain an individual exception or accept 30-day prompt and output logging—extending up to 2 years for safety-flagged prompts, with safety scores stored for 7 years (@choblin29).\n\nEnterprise impact: Palantir's platform reportedly blocks any Anthropic model lacking ZDR, keeping Opus 5.6 locked out, while startups with client no-storage contracts such as day.ai cannot ship the model without per-customer exemptions; Twin Sun CEO Dave Lane called the change an \"erosion of trust\" (@choblin29).\n\nCompetitive response: OpenAI is pitching encrypted Private Inference that its own staff cannot inspect as an alternative (@choblin29).\n\nAI research prompt bans and $100K refund dispute: Researcher @VictorTaelin stated that Anthropic refused to ref",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "data": "2027-01-01T01:39:12Z",
+      "tekst": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day.\n\nA lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally.\n\n— Ben Collins\n\nTags: ben-collins",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "data": "2026-12-31T23:47:39Z",
+      "tekst": "unkernel\n\nunkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa, who has serious open source credentials as maintainer/creator of Nitro, H3, and UnJS.\n\nI've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM.\n\nThe project launched in November but is already attracting a flurry of activity.\n\nIt works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code.\n\nunkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs, using Wasmtime as the WebAssembly engine.\n\nHere's a uv one-liner to try that out:\n\nuv run --with unkernel-rs python -c '\nimport unkernel_rs\nprint(unkernel_rs.Vm().shell(\"uname -a\").stdout_text)'\n\nI get this output:\n\nLinux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux\n\nI came across unkernel while digging into computerplease by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare's Durable Objects.\n\nTags: javascript, linux, python, sandboxing, rust, cloudflare, webassembly, uv",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "data": "2026-12-31T23:33:36Z",
+      "tekst": "It's the last day of 2026 and two separate labs are rushing out one last model.\n\nSpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th) just announced Grok 5.\n\nTheir internal benchmarks rank it highly:\n\nOn real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.\n\nArtificial Analysis score it equal to Gemini 4 Neon, just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7.\n\nThe SpaceXSI announcement has more details than we usually get from a closed frontier lab:\n\nGrok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...]\n\nGrok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...]\n\nThey even talked about their power usage during training:\n\nWe also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%.\n\nThe model is currently in a closed beta, and I've not been able to access it myself.\n\nAnd River-1-Base from a former-xAI co-founder\n\nIn related news, also releasing today is River-1-Base from newcomer River. River's CEO and co-founder is Igor Babuschkin, who previously co-founded xAI.\n\nRiver-1-Base is a \"2.66T-parameter open-weight model (52.8B active, 1M context)\":\n\nBuilt end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...]\n\nthe entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed)\n\n2.66T parameters works out as 5.32 TB on Hugging Face, where it's released under an open weight license that requires that any downstream model clearly carry “River” in its name.\n\nI haven't tried River-1 yet either - I'm waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant.\n\nIt's refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab.\n\nTags: ai, generative-ai, llms, training-data, grok, llm-release, xai",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p25#a261231p25",
+      "istochnik": "Techmeme",
+      "zagolovok": "DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)",
+      "url": "https://www.techmeme.com/261231/p25#a261231p25",
+      "data": "2027-01-01T01:35:01Z",
+      "tekst": "Статья: https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord\nAshley Gold / Semafor:\n\nDNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety — OpenAI, Anthropic, Meta, and other major tech companies have tapped independent firms to monitor their AI safety as part …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p24#a261231p24",
+      "istochnik": "Techmeme",
+      "zagolovok": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)",
+      "url": "https://www.techmeme.com/261231/p24#a261231p24",
+      "data": "2026-12-31T23:50:01Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwMzkxNiwiZXhwIjoxNzk5MjA4NzE2LCJhcnRpY2xlSWQiOiJUUTk5Qk5UOTZPU0gwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.s3AusnrytU9BcC_AMErN0dhde1NtAYwgB5TYiaJBJj0\nBloomberg:\n\nHow Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit — Simon Tokumine, a senior product executive at Google, used to send himself emails late at night with reminders and rambling thoughts.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p23#a261231p23",
+      "istochnik": "Techmeme",
+      "zagolovok": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation (John Koetsier/Forbes)",
+      "url": "https://www.techmeme.com/261231/p23#a261231p23",
+      "data": "2026-12-31T23:00:45Z",
+      "tekst": "Статья: https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/\nJohn Koetsier / Forbes:\n\nTesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation — Tesla finally showed the world Optimus Gen 3 today, and the first thing its new humanoid robot did was play soccer. — Against another Optimus.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p22#a261231p22",
+      "istochnik": "Techmeme",
+      "zagolovok": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
+      "url": "https://www.techmeme.com/261231/p22#a261231p22",
+      "data": "2026-12-31T21:40:01Z",
+      "tekst": "Статья: https://artificialanalysis.ai/articles/grok-5\nArtificial Analysis:\n\nArtificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon — Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p21#a261231p21",
+      "istochnik": "Techmeme",
+      "zagolovok": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)",
+      "url": "https://www.techmeme.com/261231/p21#a261231p21",
+      "data": "2026-12-31T21:20:01Z",
+      "tekst": "Статья: https://9to5mac.com/2026/12/31/grok-5-beta-access/\nZac Hall / 9to5Mac:\n\nGrok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta — SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers. The company says its new AI model delivers the first reply in Grok Bot about 60% faster.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p20#a261231p20",
+      "istochnik": "Techmeme",
+      "zagolovok": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence)",
+      "url": "https://www.techmeme.com/261231/p20#a261231p20",
+      "data": "2026-12-31T21:02:43Z",
+      "tekst": "Статья: https://spacexsi.com/news/grok-5\nSpaceX Super Intelligence:\n\nSpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks — We're launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p19#a261231p19",
+      "istochnik": "Techmeme",
+      "zagolovok": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
+      "url": "https://www.techmeme.com/261231/p19#a261231p19",
+      "data": "2026-12-31T20:10:01Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers\nSummer Maxwell / Bloomberg:\n\nThe FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November — The US Federal Communications Commission issued its second approval for an orbital data center network, authorizing a plan …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p18#a261231p18",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are \"stupid or replaceable\" and he will be \"more thoughtful\" in the future (Jyoti Mann/The Information)",
+      "url": "https://www.techmeme.com/261231/p18#a261231p18",
+      "data": "2026-12-31T19:45:01Z",
+      "tekst": "Статья: https://www.theinformation.com/\nJyoti Mann / The Information:\n\nSources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are “stupid or replaceable” and he will be “more thoughtful” in the future — Meta Platforms' Chief AI Officer Alexandr Wang told employees that he doesn't believe humans are …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p17#a261231p17",
+      "istochnik": "Techmeme",
+      "zagolovok": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261231/p17#a261231p17",
+      "data": "2026-12-31T19:35:01Z",
+      "tekst": "Статья: https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?st=nHZ8B6&reflink=article_copyURL_share\nAndrew Tangel / Wall Street Journal:\n\nThe US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September — Agreement allows U.S. government to own up to 10% of startup Air Space Intelligence, the provider of an air-traffic management tool",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p16#a261231p16",
+      "istochnik": "Techmeme",
+      "zagolovok": "OpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature (Tibo/@thsottiaux)",
+      "url": "https://www.techmeme.com/261231/p16#a261231p16",
+      "data": "2026-12-31T19:15:03Z",
+      "tekst": "Статья: https://x.com/thsottiaux\nTibo / @thsottiaux:\n\nOpenAI says a bug from June caused the Codex app to send local code changes to its servers even when analytics was off, and it has disabled the related feature — On https://github.com/... First, if you have training turned off in Codex, we don't use your data to train our models.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p15#a261231p15",
+      "istochnik": "Techmeme",
+      "zagolovok": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics (Clark Holton/Mooth)",
+      "url": "https://www.techmeme.com/261231/p15#a261231p15",
+      "data": "2026-12-31T19:10:01Z",
+      "tekst": "Статья: https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass\nClark Holton / Mooth:\n\nSecurity company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model training and analytics — Picture a careful developer working inside a proprietary Git repository. Before opening ChatGPT Desktop …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p14#a261231p14",
+      "istochnik": "Techmeme",
+      "zagolovok": "xAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window (River AI)",
+      "url": "https://www.techmeme.com/261231/p14#a261231p14",
+      "data": "2026-12-31T18:54:34Z",
+      "tekst": "Статья: https://river.ai/river-1-base\nRiver AI:\n\nxAI co-founder Igor Babuschkin's River AI releases River-1-Base, an open-weight model with 2.66T total and 52.8B active parameters and a 1M-token context window — Open-Weight Pretraining Beyond Frontier Efficiency — Today we are releasing River-1-Base, a 2.66-trillion-parameter open …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p13#a261231p13",
+      "istochnik": "Techmeme",
+      "zagolovok": "In a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys (Stephanie Palazzolo/The Information)",
+      "url": "https://www.techmeme.com/261231/p13#a261231p13",
+      "data": "2026-12-31T17:55:00Z",
+      "tekst": "Статья: https://www.theinformation.com/\nStephanie Palazzolo / The Information:\n\nIn a security notice sent to a partner, Datadog says hackers breached a Datadog system earlier this week and accessed sensitive information, including API keys — An unauthorized party gained access to a Datadog system earlier this week and was able to obtain sensitive information …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p12#a261231p12",
+      "istochnik": "Techmeme",
+      "zagolovok": "Ethereum researcher Justin Drake urges users to \"safely\" exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI (Justin Drake/@drakefjustin)",
+      "url": "https://www.techmeme.com/261231/p12#a261231p12",
+      "data": "2026-12-31T17:35:02Z",
+      "tekst": "Статья: https://x.com/drakefjustin\nJustin Drake / @drakefjustin:\n\nEthereum researcher Justin Drake urges users to “safely” exit Tornado Cash, RAILGUN, and Privacy Pools, saying the BN254 curve they rely on is vulnerable to AI — Disclaimer: this is a personal take, not an EF one. I am posting it because I feel doing so is the responsible and moral thing to do. The evidence boils down to “trust me bro”. No Lean 4, no zk proof, no PDF. Just my word and reputation. I strongly urge users of Tornado Cash, R...",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p11#a261231p11",
+      "istochnik": "Techmeme",
+      "zagolovok": "France's Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services (William Horobin/Bloomberg)",
+      "url": "https://www.techmeme.com/261231/p11#a261231p11",
+      "data": "2026-12-31T16:25:03Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-31/france-s-id-card-agency-suspends-site-after-cyberattack\nWilliam Horobin / Bloomberg:\n\nFrance's Interior Ministry says personal data appears to be compromised in a breach of its agency managing passports and IDs, and suspends its online services — France's Interior Ministry suspended services on the website of the agency that manages identification documents on Thursday …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2138805081932001443",
+      "istochnik": "X",
+      "zagolovok": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us",
+      "url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "data": "2027-01-01T01:10:43Z",
+      "tekst": "@thsottiaux: Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.\n\nЦитирует @thsottiaux: 5pm PST",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2138759663550452084",
+      "istochnik": "X",
+      "zagolovok": "5pm PST",
+      "url": "https://x.com/thsottiaux/status/2138759663550452084",
+      "data": "2026-12-31T22:10:14Z",
+      "tekst": "@thsottiaux: 5pm PST",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2138705110570336332",
+      "istochnik": "X",
+      "zagolovok": "On https://github.com/openai/codex/issues/71902 First, if you have training turned off in Codex, we don’t use your data ",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332",
+      "data": "2026-12-31T18:33:28Z",
+      "tekst": "@thsottiaux: On https://github.com/openai/codex/issues/71902\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\n\nAs part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2138488687654748540",
+      "istochnik": "X",
+      "zagolovok": "I want to say that we’re sorry. The amount of stuff we shipped in December is something we should have been way more tra",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "data": "2026-12-31T04:13:28Z",
+      "tekst": "@thsottiaux: I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/gdb/status/2138580643252744533",
+      "istochnik": "X",
+      "zagolovok": "Astra for creating a new kind of game: Цитирует @jankrom123: I built a game where time only moves wherever I shine my fl",
+      "url": "https://x.com/gdb/status/2138580643252744533",
+      "data": "2026-12-31T10:18:52Z",
+      "tekst": "@gdb: Astra for creating a new kind of game:\n\nЦитирует @jankrom123: I built a game where time only moves wherever I shine my flashlight\n\nBuilt with Astra 6.3. It built its own game engine and physics engine from scratch in C++, with procedurally generated water particles, GPU-based fluid simulations supporting up to 10 million water particles, volumetric fire simulated across over a million cells, custom rigid body dynamics, foliage motion, sand deformation and a custom rendering pipeline with hardware-accelerated ray tracing, HDR lighting, reflections and refraction\n\nMy favorite part is the local time simulation. Time is simulated independently across different parts of the world, down to individual water droplets and tiny pockets of fire. 120 times a second, the engine calculates how much light reaches each one and determines how fast time moves for it\n\nVERY impressed by how well the physics simulation turned out",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/kevinweil/status/2138762611592446087",
+      "istochnik": "X",
+      "zagolovok": "Want Цитирует @Tesla: Optimus Gen 3 Everything you see is autonomous & no teleop, running fully based on the cameras & t",
+      "url": "https://x.com/kevinweil/status/2138762611592446087",
+      "data": "2026-12-31T22:21:57Z",
+      "tekst": "@kevinweil: Want\n\nЦитирует @Tesla: Optimus Gen 3\n\nEverything you see is autonomous & no teleop, running fully based on the cameras & the AI compute on the bot itself.\n\nJoin us @Tesla_Optimus!",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "kevinweil"
+    },
+    {
+      "id": "https://x.com/OfficialLoganK/status/2138682344882196642",
+      "istochnik": "X",
+      "zagolovok": "What are you optimistic about going into the new year (2027)?",
+      "url": "https://x.com/OfficialLoganK/status/2138682344882196642",
+      "data": "2026-12-31T17:03:00Z",
+      "tekst": "@OfficialLoganK: What are you optimistic about going into the new year (2027)?",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OfficialLoganK"
+    },
+    {
+      "id": "https://x.com/Alibaba_Qwen/status/2138573892587516379",
+      "istochnik": "X",
+      "zagolovok": "Qwen-Audio-4-Live ranks #5 on the Artificial Analysis Speech to Speech Index and #1 on τ-Voice 2.0. Start a conversation",
+      "url": "https://x.com/Alibaba_Qwen/status/2138573892587516379",
+      "data": "2026-12-31T09:52:03Z",
+      "tekst": "@Alibaba_Qwen: Qwen-Audio-4-Live ranks #5 on the Artificial Analysis Speech to Speech Index and #1 on τ-Voice 2.0. Start a conversation today! 🎙️@ArtificialAnlys\n\nЦитирует @ArtificialAnlys: Alibaba's Qwen Audio 4 Live (alpha) ranks #5 on the Artificial Analysis Speech to Speech Index at 88.9, up from 84.7 for Qwen Audio 3.1 Realtime Flash, with a #1 on 𝜏-Voice 2.0\n\nResults cover the alpha version on Alibaba Cloud\n\n➤ 𝜏-Voice 2.0: 89.6%, up from 76.0%\n➤ Speech Agent Arena: #22, Task Success Rate 93.9% (#6)\n➤ Cost per Hour of Input Audio: $2.34, up from $0.49\n➤ Time to First Audio: 1.76s, slowest of the Index top 10\n\nCongratulations to @Alibaba_Qwen on the release! 🧵",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "Alibaba_Qwen"
+    },
+    {
+      "id": "https://x.com/Alibaba_Qwen/status/2138511056800755952",
+      "istochnik": "X",
+      "zagolovok": "Qwen-Audio-4-ASR ranks #1 on the AA-WER Index for Speech to Text, with a 1.58% word error rate. Come build with it! 🥳 @A",
+      "url": "https://x.com/Alibaba_Qwen/status/2138511056800755952",
+      "data": "2026-12-31T05:42:22Z",
+      "tekst": "@Alibaba_Qwen: Qwen-Audio-4-ASR ranks #1 on the AA-WER Index for Speech to Text, with a 1.58% word error rate. Come build with it! 🥳 @ArtificialAnlys\n\nЦитирует @ArtificialAnlys: Alibaba's Qwen-Audio-4-ASR ranks #1 on the AA-WER Index for non-streaming Speech to Text, at 1.58% word error rate\n\nIt transcribes pre-recorded audio through Alibaba Cloud's Model Studio API.\n\n➤ AA-WER Index: just ahead of Seed ASR 2.5 (1.59%), and down from 3.94% for Alibaba's earlier Qwen3 ASR Flash\n➤ By dataset: #2 on AA-AgentTalk, #3 on Earnings22, #9 on VoxPopuli\n➤ Speed: 38x faster than real time, slower than most of the 10 most accurate models\n➤ Price: $1.68 per 1,000 minutes, less than Seed ASR 2.5 ($2.00)\n\nCongratulations to the @Alibaba_Qwen team on the release! 🧵",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "Alibaba_Qwen"
+    },
+    {
+      "id": "https://x.com/Alibaba_Qwen/status/2138474505819578682",
+      "istochnik": "X",
+      "zagolovok": "Qwen-Audio-4-TTS ranks #1 in English on both Speech Arena leaderboards. Thanks @ArtificialAnlys! Now available globally.",
+      "url": "https://x.com/Alibaba_Qwen/status/2138474505819578682",
+      "data": "2026-12-31T03:17:07Z",
+      "tekst": "@Alibaba_Qwen: Qwen-Audio-4-TTS ranks #1 in English on both Speech Arena leaderboards. Thanks @ArtificialAnlys! Now available globally. Try it out! 🎙️\n\nЦитирует @ArtificialAnlys: Alibaba's Qwen-Audio-4-TTS takes #1 in English on both Artificial Analysis Speech Arena leaderboards: Provider Voice and Controlled Voice\n\nFor now, its API is only available via Aliyun, and not yet globally via Alibaba Cloud\n\n➤ Provider Voice: #1, on par with Qwen-Audio-3.1-TTS-Plus\n\n➤ Controlled Voice: #1 in English, just ahead of MOSS-TTS-2.0-Pro-Preview\n\n➤ Mandarin: #3, behind Seed TTS 3.0 and MOSS-TTS-2.0-Pro-Preview\n\nCongratulations to @Alibaba_Qwen on the release! 🧵",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "Alibaba_Qwen"
+    },
+    {
+      "id": "https://x.com/Alibaba_Qwen/status/2138470285439598687",
+      "istochnik": "X",
+      "zagolovok": "🎙️ Today we are releasing the Qwen-Audio-4 series, with three specialized models for real-time speech, recognition, and ",
+      "url": "https://x.com/Alibaba_Qwen/status/2138470285439598687",
+      "data": "2026-12-31T03:00:21Z",
+      "tekst": "@Alibaba_Qwen: 🎙️ Today we are releasing the Qwen-Audio-4 series, with three specialized models for real-time speech, recognition, and synthesis.\n\nHighlights:\n- Live: A native full-duplex model for real-time voice interaction and agent collaboration. It listens and speaks at the same time, with conversation and task execution running in parallel.\n- ASR: Multimodal context-enhanced recognition in 153 languages, with real-time speaker diarization, visual context, and controllable text refinement.\n- TTS: Controllable speech generation in 138 languages, with independent control of voice identity and speaking style.\n\nQwen-Audio-4 series is now available. Give it a try 🙌 :\n- Qwen-Audio-4-Live: \nhttps://www.qwencloud.com/models/qwen-audio-4-live?region=ap-southeast-1&service-site=international\n- Qwen-Audio-4-ASR: \nhttps://www.qwencloud.com/models/qwen-audio-4-asr?region=ap-southeast-1&service-site=international\n- Qwen-Audio-4-TTS: \nhttps://www.qwencloud.com/models/qwen-audio-4-tts?region=ap-southeast-1&service-site=international",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "Alibaba_Qwen"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "claudeai",
+      "ClaudeDevs",
+      "bcherny",
+      "_catwu",
+      "alexalbert__",
+      "mikeyk",
+      "cursor_ai",
+      "testingcatalog",
+      "btibor91"
+    ]
+  }
+}
