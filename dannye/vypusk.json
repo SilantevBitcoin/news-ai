@@ -1,0 +1,14 @@
+{
+  "krupnye": [],
+  "sayty": [
+    {"zagolovok": "Бывшие скептики признают, что ИИ способен порождать новые идеи: агенты OpenAI с помощью «тензорной геометрии» решили гипотезу Римана и другие задачи (New York Times)", "url": "https://www.techmeme.com/270101/p4#a270101p4", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/270101/p4#a270101p4"]},
+    {"zagolovok": "Руководитель Anthropic по инженерии Рахул Патил извинился за два инцидента с приватностью и перечислил меры: аудит подрядчиков и сбора данных компании", "url": "https://www.techmeme.com/261231/p27#a261231p27", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/261231/p27#a261231p27"]},
+    {"zagolovok": "Анализ: при просьбе добавить телеметрию в вымышленное приложение для борьбы с дистилляцией Opus 5.6 встроил слежку за пользователями во всех 25 запусках, Opus 5.5 — в 15, Opus 5 — ни в одном (LessWrong)", "url": "https://www.techmeme.com/270101/p2#a270101p2", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/270101/p2#a270101p2"]}
+  ],
+  "x": [
+    {"zagolovok": "В честь Нового года Codex сбросил лимиты использования — полный сброс к началу года", "url": "https://x.com/thsottiaux/status/2138805081932001443", "akkaunt": "thsottiaux", "zvezda": false, "idy": ["https://x.com/thsottiaux/status/2138805081932001443"]},
+    {"zagolovok": "Если в Codex отключено обучение на данных, они не используются для обучения моделей — это обеспечивается на сервере независимо от того, что присылает клиент", "url": "https://x.com/thsottiaux/status/2138705110570336332", "akkaunt": "thsottiaux", "zvezda": false, "idy": ["https://x.com/thsottiaux/status/2138705110570336332"]}
+  ],
+  "dengi": [],
+  "github": []
+}

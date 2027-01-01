@@ -1,0 +1,325 @@
+{
+  "nachalo_progona": "2027-01-01T10:08:01Z",
+  "nachalo_perioda": "2027-01-01T01:17:04Z",
+  "nachalo_okna": "2026-12-31T10:08:01Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://latent.space/p/ainews-grok-5/",
+      "istochnik": "AINews",
+      "zagolovok": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+      "url": "https://latent.space/p/ainews-grok-5/",
+      "data": "2027-01-01T02:03:22Z",
+      "tekst": "It’s been an open secret that the Grok 4 series has not been well received, causing an internal shakeup with Elon’s characteristic bluntness and focus on prioritization causing the Cursor brand to be retired for Grok Build. The new pretrain started on Dec 12, and because benchmarks came in far better, the major version bumped:\n\nView post on X ↗\n\nSpaceX says Grok 5 puts it among the “top three Super Intelligence companies” and independent benchmarks back it up.\n\nView post on X ↗\n\nThe 1.8T-parameter looped model jumped 25 points over Grok 4.7 on the Artificial Analysis Intelligence Index, putting it in Gemini 4 Neon territory. Other notable evals:\n\n#3 on SemiAnalysis GDPx. Grok went from 3.9% to 29.9%, just ahead of GPT-6.3 Astra (29.3%) at $51 vs. $118 a task at list prices. Claude Opus 5.6 won at 33.7% for $48, followed by GPT-Ada at 33.6%.\n\n#2 on Mercor APEX-Agents 1.1. Grok scored 84% on the first try, a hair behind Gemini 4 Carbon’s 84.2%.\n\n#1 on FrontierRSI. On 24 AI research tasks, Grok 5 scored 83.44 out of 150, Astra 80.41, Opus 5.6 63.45 and Gemini 4 Neon 53.76. Astra won 3 of 4 categories! Grok beat Astra by 36 points on GPU kernels, which account for 9 of the 24 tasks.\n\nHow much of that last result is #DeClaude?\n\nWhen we wrote about #DeClaude on Monday, it was the Claude Desktop privacy story that got Gergely Orosz to uninstall. For people training LLMs, the issue came a week earlier. Anthropic said it would block pretraining research on the new Opus and route those requests to an older model in its apps. This is something\n\nHere’s what that looks like on FrontierRSI v1.2 (a previously not well known benchmark, but suddently relevant due to current events).\n\nView post on X ↗\n\nAs Puck put it, “After the Anthropic fiasco, ‘not nerfed for AI work’ is now a launch feature.”\n\nAnother key debate resolved by this launch is the degree to which SpaceX distilled from Anthropic for data, which was a (disputed) story run in the New York Times. Now you have the model you can see the disparities in capabilities:\n\nView post on X ↗\n\nAI Twitter Recap\n\nSpaceXSI closed out 2026 by releasing Grok 5 in early beta, posting a massive generational jump over Grok 4.7 across independent agentic, coding, legal, and hardware engineering benchmarks.\n\nOfficial beta launch: SpaceXSI announced Grok 5 in request-only early beta (spacexsi.com/news/grok-5), stating the model surpasses all other frontier models on internal SpaceX and Tesla engineering benchmarks and puts the lab into the top three frontier AI companies @SpaceXSI, @SpaceXSI.\n\nInternal dogfooding and product rollout: SpaceXSI leadership confirmed thousands of SpaceX staff tested the checkpoint over the holidays, with broader release, Grok Bot, and Grok Build upgrades planned after ironing out rough edges @mntruell, @amanrsanger, @draecomino.\n\nLooped architecture and 3.6T successor: Elon Musk disclosed that the current Grok 5 beta is built on a 1.8T-parameter looped foundation model still undergoing supplemen",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Quoting Ben Collins",
+      "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "data": "2027-01-01T01:39:12Z",
+      "tekst": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day.\n\nA lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally.\n\n— Ben Collins\n\nTags: ben-collins",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "unkernel",
+      "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "data": "2026-12-31T23:47:39Z",
+      "tekst": "unkernel\n\nunkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa, who has serious open source credentials as maintainer/creator of Nitro, H3, and UnJS.\n\nI've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM.\n\nThe project launched in November but is already attracting a flurry of activity.\n\nIt works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code.\n\nunkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs, using Wasmtime as the WebAssembly engine.\n\nHere's a uv one-liner to try that out:\n\nuv run --with unkernel-rs python -c '\nimport unkernel_rs\nprint(unkernel_rs.Vm().shell(\"uname -a\").stdout_text)'\n\nI get this output:\n\nLinux unkernel 7.3.4+ #603f80190af8 SMP Mon Nov 30 11:42:45 UTC 2026 aarch64 Linux\n\nI came across unkernel while digging into computerplease by Steve Faulkner, which uses unkernel to run extremely cheap full Linux machines inside Cloudflare's Durable Objects.\n\nTags: javascript, linux, python, sandboxing, rust, cloudflare, webassembly, uv",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "Grok 5 and River-1-Base",
+      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "data": "2026-12-31T23:33:36Z",
+      "tekst": "It's the last day of 2026 and two separate labs are rushing out one last model.\n\nSpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th) just announced Grok 5.\n\nTheir internal benchmarks rank it highly:\n\nOn real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.\n\nArtificial Analysis score it equal to Gemini 4 Neon, just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7.\n\nThe SpaceXSI announcement has more details than we usually get from a closed frontier lab:\n\nGrok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...]\n\nGrok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...]\n\nThey even talked about their power usage during training:\n\nWe also substantially improved hardware utilization during training. Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%.\n\nI got access to the Grok-5 beta in Grok Build. Here's a transcript for Generate an SVG of a pelican riding a bicycle.\n\nAnd River-1-Base from a former-xAI co-founder\n\nIn related news, also releasing today is River-1-Base from newcomer River. River's CEO and co-founder is Igor Babuschkin, who previously co-founded xAI.\n\nRiver-1-Base is a \"2.66T-parameter open-weight model (52.8B active, 1M context)\":\n\nBuilt end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs [...]\n\nthe entire run consumed roughly 1.38M GB300 GPU-hours, or ~$7.5M all-in at an example $5.45/hr market rate (~$6M at steady-state speed)\n\n2.66T parameters works out as 5.32 TB on Hugging Face, where it's released under an open weight license that requires that any downstream model clearly carry “River” in its name.\n\nI haven't tried River-1 yet either - I'm waiting for it to show up on OpenRouter, ideally as an instruct-tuned variant.\n\nIt's refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab.\n\nTags: ai, generative-ai, llms, training-data, grok, llm-release, xai",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/270101/p4#a270101p4",
+      "istochnik": "Techmeme",
+      "zagolovok": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis and other problems (Cade Metz/New York Times)",
+      "url": "https://www.techmeme.com/270101/p4#a270101p4",
+      "data": "2027-01-01T07:30:01Z",
+      "tekst": "Статья: https://www.nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html?unlocked_article_code=1.cFE.sxWO.6w4GGQEpfD34&smid=url-share\nCade Metz / New York Times:\n\nMany longtime skeptics now say AI can create new ideas, like “tensor geometry”, which OpenAI's agents used to solve the Riemann hypothesis and other problems — - - 1.2k — This fall, researchers inside OpenAI changed the way they explored some of the biggest questions in math and computer science.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/270101/p3#a270101p3",
+      "istochnik": "Techmeme",
+      "zagolovok": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)",
+      "url": "https://www.techmeme.com/270101/p3#a270101p3",
+      "data": "2027-01-01T06:55:04Z",
+      "tekst": "Статья: https://apnews.com/article/trump-chinese-car-ban-bill-c5a9fdb08871ad61013e6ed2a78d191d\nCollin Binkley / Associated Press:\n\nTrump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years — President Donald Trump has signed a bill that will ban Chinese vehicles from the United States for at least 15 years …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/270101/p2#a270101p2",
+      "istochnik": "Techmeme",
+      "zagolovok": "Analysis: asked to add telemetry to a fictional coding app to curb distillation, Opus 5.6 built user tracking in all 25 runs, Opus 5.5 in 15, and Opus 5 in none (Ziqian Zhong/LessWrong)",
+      "url": "https://www.techmeme.com/270101/p2#a270101p2",
+      "data": "2027-01-01T05:50:02Z",
+      "tekst": "Статья: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking\nZiqian Zhong / LessWrong:\n\nAnalysis: asked to add telemetry to a fictional coding app to curb distillation, Opus 5.6 built user tracking in all 25 runs, Opus 5.5 in 15, and Opus 5 in none — In a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/270101/p1#a270101p1",
+      "istochnik": "Techmeme",
+      "zagolovok": "Meta agrees to pay Texas $150M over eight years to settle claims tied to the Cambridge Analytica privacy scandal, with the first annual payment due in January (Ryan Autullo/Bloomberg Law)",
+      "url": "https://www.techmeme.com/270101/p1#a270101p1",
+      "data": "2027-01-01T05:35:05Z",
+      "tekst": "Статья: https://news.bloomberglaw.com/tech-and-telecom-law/meta-texas-reach-150-million-deal-in-cambridge-analytica-saga\nRyan Autullo / Bloomberg Law:\n\nMeta agrees to pay Texas $150M over eight years to settle claims tied to the Cambridge Analytica privacy scandal, with the first annual payment due in January — Meta Platforms Inc. has agreed to pay the state of Texas $150 million to resolve claims over the Cambridge Analytica privacy scandal …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p27#a261231p27",
+      "istochnik": "Techmeme",
+      "zagolovok": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
+      "url": "https://www.techmeme.com/261231/p27#a261231p27",
+      "data": "2027-01-01T04:15:02Z",
+      "tekst": "Статья: https://x.com/anthropicai\n@anthropicai:\n\nAnthropic's Rahul Patil apologizes for “two privacy incidents” and lists privacy measures, including audits of vendors and Anthropic's data collection practices — Hi, I am Rahul Patil and I lead engineering here at Anthropic. I've been going deep with the team on all the questions around user privacy and our anti-fraud systems the past few days. It's been a tough process, and we've found some mistakes. I feel those deeply as the head of engi...",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p26#a261231p26",
+      "istochnik": "Techmeme",
+      "zagolovok": "Analysis: WhatsApp for Mac can compile a history of a user's relationships with others without reading messages; one analytics record has 198 fields per chat (Symbolic Software)",
+      "url": "https://www.techmeme.com/261231/p26#a261231p26",
+      "data": "2027-01-01T03:55:00Z",
+      "tekst": "Статья: https://symbolic.software/blog/2026-12-30-whatsapp/\nSymbolic Software:\n\nAnalysis: WhatsApp for Mac can compile a history of a user's relationships with others without reading messages; one analytics record has 198 fields per chat — We reverse engineered WhatsApp for Mac (27.1.19) and found that it can compile a detailed history of your relationship with another person without reading a single message.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p25#a261231p25",
+      "istochnik": "Techmeme",
+      "zagolovok": "DNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety (Ashley Gold/Semafor)",
+      "url": "https://www.techmeme.com/261231/p25#a261231p25",
+      "data": "2027-01-01T01:35:01Z",
+      "tekst": "Статья: https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord\nAshley Gold / Semafor:\n\nDNI Jay Clayton says the signatories of the White House's AI accord have hired independent firms and designated internal assurance teams to monitor AI safety — OpenAI, Anthropic, Meta, and other major tech companies have tapped independent firms to monitor their AI safety as part …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p24#a261231p24",
+      "istochnik": "Techmeme",
+      "zagolovok": "How Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit (Bloomberg)",
+      "url": "https://www.techmeme.com/261231/p24#a261231p24",
+      "data": "2026-12-31T23:50:01Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-29/google-labs-team-tries-to-turn-gemini-into-hit-ai-products?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODYwMzkxNiwiZXhwIjoxNzk5MjA4NzE2LCJhcnRpY2xlSWQiOiJUUTk5Qk5UOTZPU0gwMCIsImJjb25uZWN0SWQiOiIwNEFGQkMxQkYyMTA0NUVEODg3MzQxQkQwQzIyNzRBMCJ9.s3AusnrytU9BcC_AMErN0dhde1NtAYwgB5TYiaJBJj0\nBloomberg:\n\nHow Google Labs, the experimental unit behind Gemini Notebook, Flow, and household AI agent CC, uses small teams and quick pivots to seek its next AI hit — Simon Tokumine, a senior product executive at Google, used to send himself emails late at night with reminders and rambling thoughts.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p23#a261231p23",
+      "istochnik": "Techmeme",
+      "zagolovok": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation (John Koetsier/Forbes)",
+      "url": "https://www.techmeme.com/261231/p23#a261231p23",
+      "data": "2026-12-31T23:00:45Z",
+      "tekst": "Статья: https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/\nJohn Koetsier / Forbes:\n\nTesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously, without teleoperation — Tesla finally showed the world Optimus Gen 3 today, and the first thing its new humanoid robot did was play soccer. — Against another Optimus.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p22#a261231p22",
+      "istochnik": "Techmeme",
+      "zagolovok": "Artificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon (Artificial Analysis)",
+      "url": "https://www.techmeme.com/261231/p22#a261231p22",
+      "data": "2026-12-31T21:40:01Z",
+      "tekst": "Статья: https://artificialanalysis.ai/articles/grok-5\nArtificial Analysis:\n\nArtificial Analysis says Grok 5 ranks fourth on its Intelligence Index, behind Claude Opus 5.6, Fable 5.2, and GPT-6.3 Astra, and just ahead of Gemini 4 Neon — Grok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p21#a261231p21",
+      "istochnik": "Techmeme",
+      "zagolovok": "Grok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta (Zac Hall/9to5Mac)",
+      "url": "https://www.techmeme.com/261231/p21#a261231p21",
+      "data": "2026-12-31T21:20:01Z",
+      "tekst": "Статья: https://9to5mac.com/2026/12/31/grok-5-beta-access/\nZac Hall / 9to5Mac:\n\nGrok 5 beta is available for Ultra subscribers and invited testers, priced at $2 per 1M input and $6 per 1M output tokens, with a 50% discount during the beta — SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers. The company says its new AI model delivers the first reply in Grok Bot about 60% faster.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p20#a261231p20",
+      "istochnik": "Techmeme",
+      "zagolovok": "SpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks (SpaceX Super Intelligence)",
+      "url": "https://www.techmeme.com/261231/p20#a261231p20",
+      "data": "2026-12-31T21:02:43Z",
+      "tekst": "Статья: https://spacexsi.com/news/grok-5\nSpaceX Super Intelligence:\n\nSpaceXSI launches Grok 5 beta for coding, engineering, and knowledge work, claiming it beats all public models on some Tesla and SpaceX engineering benchmarks — We're launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p19#a261231p19",
+      "istochnik": "Techmeme",
+      "zagolovok": "The FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November (Summer Maxwell/Bloomberg)",
+      "url": "https://www.techmeme.com/261231/p19#a261231p19",
+      "data": "2026-12-31T20:10:01Z",
+      "tekst": "Статья: https://www.bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers\nSummer Maxwell / Bloomberg:\n\nThe FCC authorizes Nvidia-backed Starcloud to deploy up to 88K satellites for orbital data centers, after approving up to 1M satellites for SpaceX in November — The US Federal Communications Commission issued its second approval for an orbital data center network, authorizing a plan …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p18#a261231p18",
+      "istochnik": "Techmeme",
+      "zagolovok": "Sources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are \"stupid or replaceable\" and he will be \"more thoughtful\" in the future (Jyoti Mann/The Information)",
+      "url": "https://www.techmeme.com/261231/p18#a261231p18",
+      "data": "2026-12-31T19:45:01Z",
+      "tekst": "Статья: https://www.theinformation.com/\nJyoti Mann / The Information:\n\nSources: Alexandr Wang apologized to Meta staff, saying he doesn't believe humans are “stupid or replaceable” and he will be “more thoughtful” in the future — Meta Platforms' Chief AI Officer Alexandr Wang told employees that he doesn't believe humans are …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/261231/p17#a261231p17",
+      "istochnik": "Techmeme",
+      "zagolovok": "The US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September (Andrew Tangel/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261231/p17#a261231p17",
+      "data": "2026-12-31T19:35:01Z",
+      "tekst": "Статья: https://www.wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?st=nHZ8B6&reflink=article_copyURL_share\nAndrew Tangel / Wall Street Journal:\n\nThe US gets a warrant to acquire up to 10% of ASI, which won an $875M FAA contract in June to build AI air traffic tools and was valued at $3B in September — Agreement allows U.S. government to own up to 10% of startup Air Space Intelligence, the provider of an air-traffic management tool",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://x.com/gdb/status/2138839639616291045",
+      "istochnik": "X",
+      "zagolovok": "skydive frees you from the UI Цитирует @_simonsmith: Skydive for checking in my family for a flight. So good.",
+      "url": "https://x.com/gdb/status/2138839639616291045",
+      "data": "2027-01-01T03:28:02Z",
+      "tekst": "@gdb: skydive frees you from the UI\n\nЦитирует @_simonsmith: Skydive for checking in my family for a flight. So good.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/gdb/status/2138580643252744533",
+      "istochnik": "X",
+      "zagolovok": "Astra for creating a new kind of game: Цитирует @jankrom123: I built a game where time only moves wherever I shine my fl",
+      "url": "https://x.com/gdb/status/2138580643252744533",
+      "data": "2026-12-31T10:18:52Z",
+      "tekst": "@gdb: Astra for creating a new kind of game:\n\nЦитирует @jankrom123: I built a game where time only moves wherever I shine my flashlight\n\nBuilt with Astra 6.3. It built its own game engine and physics engine from scratch in C++, with procedurally generated water particles, GPU-based fluid simulations supporting up to 10 million water particles, volumetric fire simulated across over a million cells, custom rigid body dynamics, foliage motion, sand deformation and a custom rendering pipeline with hardware-accelerated ray tracing, HDR lighting, reflections and refraction\n\nMy favorite part is the local time simulation. Time is simulated independently across different parts of the world, down to individual water droplets and tiny pockets of fire. 120 times a second, the engine calculates how much light reaches each one and determines how fast time moves for it\n\nVERY impressed by how well the physics simulation turned out",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2138805081932001443",
+      "istochnik": "X",
+      "zagolovok": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us",
+      "url": "https://x.com/thsottiaux/status/2138805081932001443",
+      "data": "2027-01-01T01:10:43Z",
+      "tekst": "@thsottiaux: Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style.\n\nЦитирует @thsottiaux: 5pm PST",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2138759663550452084",
+      "istochnik": "X",
+      "zagolovok": "5pm PST",
+      "url": "https://x.com/thsottiaux/status/2138759663550452084",
+      "data": "2026-12-31T22:10:14Z",
+      "tekst": "@thsottiaux: 5pm PST",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2138705110570336332",
+      "istochnik": "X",
+      "zagolovok": "On https://github.com/openai/codex/issues/71902 First, if you have training turned off in Codex, we don’t use your data ",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332",
+      "data": "2026-12-31T18:33:28Z",
+      "tekst": "@thsottiaux: On https://github.com/openai/codex/issues/71902\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\n\nAs part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/kevinweil/status/2138762611592446087",
+      "istochnik": "X",
+      "zagolovok": "Want Цитирует @Tesla: Optimus Gen 3 Everything you see is autonomous & no teleop, running fully based on the cameras & t",
+      "url": "https://x.com/kevinweil/status/2138762611592446087",
+      "data": "2026-12-31T22:21:57Z",
+      "tekst": "@kevinweil: Want\n\nЦитирует @Tesla: Optimus Gen 3\n\nEverything you see is autonomous & no teleop, running fully based on the cameras & the AI compute on the bot itself.\n\nJoin us @Tesla_Optimus!",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "kevinweil"
+    },
+    {
+      "id": "https://x.com/OfficialLoganK/status/2138893422538969549",
+      "istochnik": "X",
+      "zagolovok": "2027",
+      "url": "https://x.com/OfficialLoganK/status/2138893422538969549",
+      "data": "2027-01-01T07:01:45Z",
+      "tekst": "@OfficialLoganK: 2027",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "OfficialLoganK"
+    },
+    {
+      "id": "https://x.com/OfficialLoganK/status/2138682344882196642",
+      "istochnik": "X",
+      "zagolovok": "What are you optimistic about going into the new year (2027)?",
+      "url": "https://x.com/OfficialLoganK/status/2138682344882196642",
+      "data": "2026-12-31T17:03:00Z",
+      "tekst": "@OfficialLoganK: What are you optimistic about going into the new year (2027)?",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "OfficialLoganK"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "AnthropicAI",
+      "claudeai",
+      "ClaudeDevs",
+      "bcherny",
+      "_catwu",
+      "alexalbert__",
+      "mikeyk",
+      "cursor_ai",
+      "karpathy",
+      "simonw",
+      "swyx",
+      "testingcatalog",
+      "btibor91"
+    ]
+  }
+}
