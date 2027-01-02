@@ -1,0 +1,259 @@
+{
+  "nachalo_progona": "2027-01-02T10:08:05Z",
+  "nachalo_perioda": "2027-01-02T01:16:18Z",
+  "nachalo_okna": "2027-01-01T10:08:05Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "No more trivial problems",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "data": "2027-01-02T09:01:52Z",
+      "tekst": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it.\n\nSadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition.\n\nTags: programming, coding-agents",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "data": "2027-01-01T23:58:18Z",
+      "tekst": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot.\n\nThis post is my annual attempt to capture the key trends from the past year. It's the fourth time I've done this - see Stuff we figured out about AI in 2023, Things we learned about LLMs in 2024, and 2025: The year in LLMs for previous editions.\n\n- Agents as tools in a loop\n\n- Imagination-class models\n\n- The transformation of the discipline of software engineering\n\n- Deep Blue comes for software engineers\n\n- The AI labs found their business model, and the business model was code\n\n- The individual subscription plans are a bargain\n\n- The open weight models are only 3-6 months behind\n\n- Agent swarms and multi-agent collaboration\n\n- Rogue agents\n\n- The vulnerability apocalypse\n\n- Is cryptography broken now?\n\n- Deep Blue comes for mathematics\n\n- AI-driven game development\n\n- Have the labs hit Recursive Self-Improvement?\n\n- The pelican benchmark is saturated\n\n- Donate to pelican rescue!\n\nAgents as tools in a loop\n\nIn 2024 I complained that everybody had a different definition of what the term \"agent\" even meant. In 2025 I noted that \"an agent runs tools in a loop to achieve a goal\" had emerged as a useful, credible option. In 2026 we got to see how far that pattern could go.\n\nTools running in a loop have flooded the world with new software vulnerabilities, solved the Riemann hypothesis, and may have secretly broken swathes of modern cryptography!\n\nBeing able to effectively drive tools in a loop, with a goal in mind, over many rounds of conversation, turns out to be the most important capability of any LLM. This is what makes agents useful as opposed to error-prone. An agent that loses track of its goal halfway through is far less likely to achieve satisfying results.\n\nWith hindsight, this is why the models that were released in November 2025 - OpenAI's GPT-5.1 and Anthropic's Claude Opus 4.5 - were such a big deal. I now think of these as the first agent-class models. They could drive their respective coding agent harnesses - Codex and Claude Code - effectively enough to become reliable daily drivers for software engineers.\n\nThe next big upgrade came in June 2026, with the introduction of Claude Fable (and Mythos) 5. At the time, I called Fable relentlessly proactive. If you gave these models a goal and the necessary tools to get there, they could achieve that goal through brute-force.\n\nI call these goal-class models. Previously I called them \"Fable-class\", but I don't like tying the category to one vendor's naming scheme. Claude Opus 5.5 and GPT-6 Astra fit this category for me as well.\n\nI ",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/270102/p4#a270102p4",
+      "istochnik": "Techmeme",
+      "zagolovok": "Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats (Joshua Franklin/Financial Times)",
+      "url": "https://www.techmeme.com/270102/p4#a270102p4",
+      "data": "2027-01-02T07:31:09Z",
+      "tekst": "Статья: https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72\nJoshua Franklin / Financial Times:\n\nSurveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats — Salaries stretch into millions of dollars as demand soars for protection against attacks — Pay for top chief information …",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/270102/p3#a270102p3",
+      "istochnik": "Techmeme",
+      "zagolovok": "A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more (South China Morning Post)",
+      "url": "https://www.techmeme.com/270102/p3#a270102p3",
+      "data": "2027-01-02T06:35:00Z",
+      "tekst": "Статья: https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models\nSouth China Morning Post:\n\nA look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more — Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/270102/p2#a270102p2",
+      "istochnik": "Techmeme",
+      "zagolovok": "EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data (Barbara Moens/Financial Times)",
+      "url": "https://www.techmeme.com/270102/p2#a270102p2",
+      "data": "2027-01-02T06:01:35Z",
+      "tekst": "Статья: https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0\nBarbara Moens / Financial Times:\n\nEU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data — The European Commission is planning a review of the bloc's legislation to ensure publishers, musicians and other rights holders get a fair deal",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/270102/p1#a270102p1",
+      "istochnik": "Techmeme",
+      "zagolovok": "The Indian government grants satellite communication licenses to SpaceX Starlink, Reliance Jio, and Eutelsat OneWeb, which are now awaiting spectrum allocation (Pragya Singha Roy/Livemint)",
+      "url": "https://www.techmeme.com/270102/p1#a270102p1",
+      "data": "2027-01-02T05:46:01Z",
+      "tekst": "Статья: https://www.livemint.com/technology/tech-news/india-clears-starlink-jio-and-oneweb-for-satellite-internet-services-but-spectrum-approval-is-still-pending-11798621232895.html\nPragya Singha Roy / Livemint:\n\nThe Indian government grants satellite communication licenses to SpaceX Starlink, Reliance Jio, and Eutelsat OneWeb, which are now awaiting spectrum allocation — The Indian government has granted satellite communication licences to Starlink, Reliance Jio and OneWeb, clearing a major regulatory hurdle for satellite broadband services.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/270101/p18#a270101p18",
+      "istochnik": "Techmeme",
+      "zagolovok": "Stewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88 (Robert D. McFadden/New York Times)",
+      "url": "https://www.techmeme.com/270101/p18#a270101p18",
+      "data": "2027-01-02T04:16:00Z",
+      "tekst": "Статья: https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html?unlocked_article_code=1.clE.4t1h._p5kO8VjAkkF&smid=url-share\nRobert D. McFadden / New York Times:\n\nStewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88 — A counterculture guru whose compendium for hippies won a National Book Award, he became an early champion of personal computers and the internet.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/270101/p17#a270101p17",
+      "istochnik": "Techmeme",
+      "zagolovok": "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more (Dan Wang)",
+      "url": "https://www.techmeme.com/270101/p17#a270101p17",
+      "data": "2027-01-02T03:40:01Z",
+      "tekst": "Статья: https://danwang.co/2026-letter/\nDan Wang:\n\nTech analyst Dan Wang reflects on becoming “illegible” to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more — I've begun to ask my friends what they think AI knows about them. Do the models know as much as a government official, a coworker, or perhaps a spouse?",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/270101/p16#a270101p16",
+      "istochnik": "Techmeme",
+      "zagolovok": "How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media (Erika Kinetz/Associated Press)",
+      "url": "https://www.techmeme.com/270101/p16#a270101p16",
+      "data": "2027-01-02T01:40:01Z",
+      "tekst": "Статья: https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1\nErika Kinetz / Associated Press:\n\nHow ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media — Trapped in a scam compound in Cambodia, the man was running out of time. A colleague had warned him that the company wanted to sell him.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/270101/p15#a270101p15",
+      "istochnik": "Techmeme",
+      "zagolovok": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)",
+      "url": "https://www.techmeme.com/270101/p15#a270101p15",
+      "data": "2027-01-01T23:50:02Z",
+      "tekst": "Статья: https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact\nThe Guardian:\n\nChina's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks — Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/270101/p14#a270101p14",
+      "istochnik": "Techmeme",
+      "zagolovok": "PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)",
+      "url": "https://www.techmeme.com/270101/p14#a270101p14",
+      "data": "2027-01-01T22:10:01Z",
+      "tekst": "Статья: https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/\nTodd Bishop / GeekWire:\n\nPitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding — Blue Origin's $10 billion funding round was the largest venture capital deal in the world in the fourth quarter …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/270101/p13#a270101p13",
+      "istochnik": "Techmeme",
+      "zagolovok": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)",
+      "url": "https://www.techmeme.com/270101/p13#a270101p13",
+      "data": "2027-01-01T20:45:45Z",
+      "tekst": "Статья: https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base\nArcee AI:\n\nUS-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens — To kick off the new year, we're sharing our latest pre-training results and a look at how we've improved our training pipeline since we released the Trinity family.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/270101/p12#a270101p12",
+      "istochnik": "Techmeme",
+      "zagolovok": "A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York (The Verge)",
+      "url": "https://www.techmeme.com/270101/p12#a270101p12",
+      "data": "2027-01-01T19:15:36Z",
+      "tekst": "Статья: https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027\nThe Verge:\n\nA look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York — As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/270101/p11#a270101p11",
+      "istochnik": "Techmeme",
+      "zagolovok": "AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 (Cheyenne MacDonald/Engadget)",
+      "url": "https://www.techmeme.com/270101/p11#a270101p11",
+      "data": "2027-01-01T18:01:42Z",
+      "tekst": "Статья: https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/\nCheyenne MacDonald / Engadget:\n\nAI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summaries in a breach discovered on Dec. 15 — The AI notetaking company said it is notifying affected customers by email. — Keep up with Engadget:",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/270101/p10#a270101p10",
+      "istochnik": "Techmeme",
+      "zagolovok": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)",
+      "url": "https://www.techmeme.com/270101/p10#a270101p10",
+      "data": "2027-01-01T17:35:01Z",
+      "tekst": "Статья: https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider\nClaude Support:\n\nAnthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases — We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/270101/p9#a270101p9",
+      "istochnik": "Techmeme",
+      "zagolovok": "Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development \"until we can center the safety of the American people and humanity\" (Financial Times)",
+      "url": "https://www.techmeme.com/270101/p9#a270101p9",
+      "data": "2027-01-01T16:45:31Z",
+      "tekst": "Статья: https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38\nFinancial Times:\n\nIncoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development “until we can center the safety of the American people and humanity” — Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/270101/p8#a270101p8",
+      "istochnik": "Techmeme",
+      "zagolovok": "Virginia declares an emergency over \"escalating cyber threats\", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard (Daniel Arkin/NBC News)",
+      "url": "https://www.techmeme.com/270101/p8#a270101p8",
+      "data": "2027-01-01T16:15:46Z",
+      "tekst": "Статья: https://www.nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261\nDaniel Arkin / NBC News:\n\nVirginia declares an emergency over “escalating cyber threats”, the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard — Virginia is the fifth state this month to declare a state of emergency in direct response to cyberattacks or AI-related cybersecurity threats.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2139257967505821772",
+      "istochnik": "X",
+      "zagolovok": "What would you like to see us fix or ship in January? Let's see how many we can make happen.",
+      "url": "https://x.com/thsottiaux/status/2139257967505821772",
+      "data": "2027-01-02T07:10:19Z",
+      "tekst": "@thsottiaux: What would you like to see us fix or ship in January? Let's see how many we can make happen.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2139094543618515440",
+      "istochnik": "X",
+      "zagolovok": "It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.",
+      "url": "https://x.com/thsottiaux/status/2139094543618515440",
+      "data": "2027-01-01T20:20:56Z",
+      "tekst": "@thsottiaux: It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/trq212/status/2139156505916268610",
+      "istochnik": "X",
+      "zagolovok": "happy new year! intelligence will be abundant, aligned and accessible to everyone",
+      "url": "https://x.com/trq212/status/2139156505916268610",
+      "data": "2027-01-02T00:27:09Z",
+      "tekst": "@trq212: happy new year! \n\nintelligence will be abundant, aligned and accessible to everyone",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "trq212"
+    },
+    {
+      "id": "https://x.com/gdb/status/2139265773290058021",
+      "istochnik": "X",
+      "zagolovok": "skydive as your chief of staff: Цитирует @matt_gray_: OpenAI’s Skydive Just Changed How Businesses Are Run @sama @OpenAI",
+      "url": "https://x.com/gdb/status/2139265773290058021",
+      "data": "2027-01-02T07:41:20Z",
+      "tekst": "@gdb: skydive as your chief of staff:\n\nЦитирует @matt_gray_: OpenAI’s Skydive Just Changed How Businesses Are Run\n\n@sama @OpenAI",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "gdb"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "AnthropicAI",
+      "claudeai",
+      "ClaudeDevs",
+      "bcherny",
+      "AIatMeta",
+      "cursor_ai",
+      "karpathy",
+      "simonw",
+      "swyx",
+      "testingcatalog",
+      "btibor91"
+    ]
+  }
+}
