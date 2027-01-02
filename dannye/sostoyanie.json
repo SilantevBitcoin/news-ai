@@ -1134,10 +1134,31 @@
       "url": "https://www.techmeme.com/270102/p2#a270102p2",
       "vid": "sayty",
       "zagolovok": "Власти ЕС ищут способ изменить авторское право, чтобы правообладатели получили больше сил в переговорах с ИИ-лабораториями об обучающих данных"
+    },
+    {
+      "data": "2027-01-02T18:18:24Z",
+      "oboroty": false,
+      "url": "https://x.com/testingcatalog/status/2139371797866770687",
+      "vid": "x",
+      "zagolovok": "Grok 5 начали раскатывать на всех подписчиков тарифа Ultra: они получают ранний доступ первыми, как и обещал Илон Маск"
+    },
+    {
+      "data": "2027-01-02T18:18:24Z",
+      "oboroty": false,
+      "url": "https://x.com/testingcatalog/status/2139307797657354750",
+      "vid": "x",
+      "zagolovok": "В Hermes Agent от Nous Research появился каталог готовых агентов: на старте 13, в том числе менеджер почты и учебный тренер; уровни — официальные, проверенные партнёрами и от сообщества"
+    },
+    {
+      "data": "2027-01-02T18:18:24Z",
+      "oboroty": false,
+      "url": "https://www.techmeme.com/270102/p5#a270102p5",
+      "vid": "dengi",
+      "zagolovok": "В 2026 году в США появилось 183 новых единорога, в основном ИИ-стартапы; среди них Discovery Loop Джеффа Дина с оценкой около 10 млрд долларов после стартового раунда в 1,2 млрд"
     }
   ],
-  "posledniy_sbor": "2027-01-02T09:16:19Z",
-  "posledniy_slot": "2027-01-02T10:00:00Z",
+  "posledniy_sbor": "2027-01-02T17:16:31Z",
+  "posledniy_slot": "2027-01-02T18:00:00Z",
   "vidennye": {
     "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/": "2026-12-17T18:24:46Z",
     "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/": "2026-12-10T18:20:58Z",
@@ -2397,6 +2418,9 @@
     "https://www.techmeme.com/270102/p2#a270102p2": "2027-01-02T10:21:11Z",
     "https://www.techmeme.com/270102/p3#a270102p3": "2027-01-02T10:21:11Z",
     "https://www.techmeme.com/270102/p4#a270102p4": "2027-01-02T10:21:11Z",
+    "https://www.techmeme.com/270102/p5#a270102p5": "2027-01-02T18:18:24Z",
+    "https://www.techmeme.com/270102/p6#a270102p6": "2027-01-02T18:18:25Z",
+    "https://www.techmeme.com/270102/p7#a270102p7": "2027-01-02T18:18:25Z",
     "https://x.com/AIatMeta/status/2130332900449001661": "2026-12-08T18:20:42Z",
     "https://x.com/AIatMeta/status/2132592826097807736": "2026-12-15T10:21:55Z",
     "https://x.com/AIatMeta/status/2133626130967965841": "2026-12-18T02:19:31Z",
@@ -3131,6 +3155,10 @@
     "https://x.com/testingcatalog/status/2139069346164981846": "2027-01-02T10:21:11Z",
     "https://x.com/testingcatalog/status/2139152350333862356": "2027-01-02T10:21:11Z",
     "https://x.com/testingcatalog/status/2139164642115019010": "2027-01-02T10:21:11Z",
+    "https://x.com/testingcatalog/status/2139300970756514018": "2027-01-02T18:18:25Z",
+    "https://x.com/testingcatalog/status/2139307797657354750": "2027-01-02T18:18:24Z",
+    "https://x.com/testingcatalog/status/2139333081915912309": "2027-01-02T18:18:25Z",
+    "https://x.com/testingcatalog/status/2139371797866770687": "2027-01-02T18:18:24Z",
     "https://x.com/thsottiaux/status/2128395632465576043": "2026-12-04T18:24:20Z",
     "https://x.com/thsottiaux/status/2128718792188703039": "2026-12-04T18:24:20Z",
     "https://x.com/thsottiaux/status/2130209164953841732": "2026-12-08T10:18:30Z",
