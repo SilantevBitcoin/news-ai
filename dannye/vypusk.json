@@ -1,0 +1,13 @@
+{
+  "krupnye": [],
+  "sayty": [
+    {"zagolovok": "Arcee выпустила открытые базовые модели: Neo-Flash на 426 млрд параметров, обученную примерно за 19 дней, и Neo-Lite на 206 млрд, обученную на 65 трлн токенов", "url": "https://www.techmeme.com/270101/p13#a270101p13", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/270101/p13#a270101p13"]},
+    {"zagolovok": "Саймон Уиллисон подводит итоги 2026 года в LLM: агенты стали полезной категорией ПО, а разработка изменилась почти до неузнаваемости", "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/", "istochnik": "Simon Willison", "zvezda": false, "idy": ["https://simonwillison.net/2027/Jan/1/2026-in-llms/"]},
+    {"zagolovok": "Китайский проект закона об ИИ предусматривает меры против крайних рисков — выхода моделей из-под контроля и автономных кибератак", "url": "https://www.techmeme.com/270101/p15#a270101p15", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/270101/p15#a270101p15"]}
+  ],
+  "x": [],
+  "dengi": [
+    {"zagolovok": "PitchBook: стартапы США в 2026 году привлекли рекордные 618,5 млрд долларов, почти вдвое больше, чем в 2025-м; на ИИ-стартапы пришлось 80% финансирования", "url": "https://www.techmeme.com/270101/p14#a270101p14", "istochnik": "Techmeme", "zvezda": false, "idy": ["https://www.techmeme.com/270101/p14#a270101p14"]}
+  ],
+  "github": []
+}
