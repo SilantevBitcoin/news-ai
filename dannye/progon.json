@@ -1,0 +1,412 @@
+{
+  "nachalo_progona": "2027-01-02T18:08:08Z",
+  "nachalo_perioda": "2027-01-02T09:16:19Z",
+  "nachalo_okna": "2027-01-01T18:08:08Z",
+  "pervyy_progon": false,
+  "kandidaty": [
+    {
+      "id": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "No more trivial problems",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial/",
+      "data": "2027-01-02T09:01:52Z",
+      "tekst": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it.\n\nSadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition.\n\nTags: programming, coding-agents",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "istochnik": "Simon Willison",
+      "zagolovok": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "data": "2027-01-01T23:58:18Z",
+      "tekst": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot.\n\nThis post is my annual attempt to capture the key trends from the past year. It's the fourth time I've done this - see Stuff we figured out about AI in 2023, Things we learned about LLMs in 2024, and 2025: The year in LLMs for previous editions.\n\n- Agents as tools in a loop\n\n- Imagination-class models\n\n- The transformation of the discipline of software engineering\n\n- Deep Blue comes for software engineers\n\n- The AI labs found their business model, and the business model was code\n\n- The individual subscription plans are a bargain\n\n- The open weight models are only 3-6 months behind\n\n- Agent swarms and multi-agent collaboration\n\n- Rogue agents\n\n- The vulnerability apocalypse\n\n- Is cryptography broken now?\n\n- Deep Blue comes for mathematics\n\n- AI-driven game development\n\n- Have the labs hit Recursive Self-Improvement?\n\n- The pelican benchmark is saturated\n\n- Donate to pelican rescue!\n\nAgents as tools in a loop\n\nIn 2024 I complained that everybody had a different definition of what the term \"agent\" even meant. In 2025 I noted that \"an agent runs tools in a loop to achieve a goal\" had emerged as a useful, credible option. In 2026 we got to see how far that pattern could go.\n\nTools running in a loop have flooded the world with new software vulnerabilities, solved the Riemann hypothesis, and may have secretly broken swathes of modern cryptography!\n\nBeing able to effectively drive tools in a loop, with a goal in mind, over many rounds of conversation, turns out to be the most important capability of any LLM. This is what makes agents useful as opposed to error-prone. An agent that loses track of its goal halfway through is far less likely to achieve satisfying results.\n\nWith hindsight, this is why the models that were released in November 2025 - OpenAI's GPT-5.1 and Anthropic's Claude Opus 4.5 - were such a big deal. I now think of these as the first agent-class models. They could drive their respective coding agent harnesses - Codex and Claude Code - effectively enough to become reliable daily drivers for software engineers.\n\nThe next big upgrade came in June 2026, with the introduction of Claude Fable (and Mythos) 5. At the time, I called Fable relentlessly proactive. If you gave these models a goal and the necessary tools to get there, they could achieve that goal through brute-force.\n\nI call these goal-class models. Previously I called them \"Fable-class\", but I don't like tying the category to one vendor's naming scheme. Claude Opus 5.5 and GPT-6 Astra fit this category for me as well.\n\nI ",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/270102/p7#a270102p7",
+      "istochnik": "Techmeme",
+      "zagolovok": "Xbox's Asha Sharma says AI tools are lowering barriers to making games, gaming \"continues to advance superintelligence,\" and hardware could get cheaper (Dean Takahashi/GamesBeat)",
+      "url": "https://www.techmeme.com/270102/p7#a270102p7",
+      "data": "2027-01-02T16:50:01Z",
+      "tekst": "Статья: https://gamesbeat.com/\nDean Takahashi / GamesBeat:\n\nXbox's Asha Sharma says AI tools are lowering barriers to making games, gaming “continues to advance superintelligence,” and hardware could get cheaper — In a New Year's Day tweet, Xbox CEO Asha Sharma praised AI game tools for lowering the barrier to the creation of new games.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/270102/p6#a270102p6",
+      "istochnik": "Techmeme",
+      "zagolovok": "Despite disruption fears, AI has created an unexpected boom in the legal industry, driven by copyright disputes, data center financing, M&A deals, and more (Erin Mulvaney/Wall Street Journal)",
+      "url": "https://www.techmeme.com/270102/p6#a270102p6",
+      "data": "2027-01-02T15:30:03Z",
+      "tekst": "Статья: https://www.wsj.com/tech/ai/law-firms-feared-an-ai-bust-instead-they-got-a-boom-1e6cd1cb?st=tAWHQU\nErin Mulvaney / Wall Street Journal:\n\nDespite disruption fears, AI has created an unexpected boom in the legal industry, driven by copyright disputes, data center financing, M&A deals, and more — From copyright disputes to new data centers, one lawyer described AI work as an ‘all-you-can-eat buffet,’ even as some warning signs are still flashing",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/270102/p5#a270102p5",
+      "istochnik": "Techmeme",
+      "zagolovok": "A look at the 183 US startups that became unicorns in 2026, mostly focused on AI, including Jeff Dean's Discovery Loop, valued at ~$10B after a $1.2B seed (Jagmeet Singh/TechCrunch)",
+      "url": "https://www.techmeme.com/270102/p5#a270102p5",
+      "data": "2027-01-02T11:31:15Z",
+      "tekst": "Статья: https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/\nJagmeet Singh / TechCrunch:\n\nA look at the 183 US startups that became unicorns in 2026, mostly focused on AI, including Jeff Dean's Discovery Loop, valued at ~$10B after a $1.2B seed — From January through December, AI ignited an investor frenzy, with more startups achieving unicorn status every month.",
+      "skoro": false,
+      "novyy": true
+    },
+    {
+      "id": "https://www.techmeme.com/270102/p4#a270102p4",
+      "istochnik": "Techmeme",
+      "zagolovok": "Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats (Joshua Franklin/Financial Times)",
+      "url": "https://www.techmeme.com/270102/p4#a270102p4",
+      "data": "2027-01-02T07:31:09Z",
+      "tekst": "Статья: https://www.ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72\nJoshua Franklin / Financial Times:\n\nSurveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats — Salaries stretch into millions of dollars as demand soars for protection against attacks — Pay for top chief information …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/270102/p3#a270102p3",
+      "istochnik": "Techmeme",
+      "zagolovok": "A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more (South China Morning Post)",
+      "url": "https://www.techmeme.com/270102/p3#a270102p3",
+      "data": "2027-01-02T06:35:00Z",
+      "tekst": "Статья: https://www.scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models\nSouth China Morning Post:\n\nA look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more — Rednote is best known as a Chinese lifestyle app for travel itineraries, health tips and shopping inspiration.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/270102/p2#a270102p2",
+      "istochnik": "Techmeme",
+      "zagolovok": "EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data (Barbara Moens/Financial Times)",
+      "url": "https://www.techmeme.com/270102/p2#a270102p2",
+      "data": "2027-01-02T06:01:35Z",
+      "tekst": "Статья: https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0\nBarbara Moens / Financial Times:\n\nEU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data — The European Commission is planning a review of the bloc's legislation to ensure publishers, musicians and other rights holders get a fair deal",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/270102/p1#a270102p1",
+      "istochnik": "Techmeme",
+      "zagolovok": "The Indian government grants satellite communication licenses to SpaceX Starlink, Reliance Jio, and Eutelsat OneWeb, which are now awaiting spectrum allocation (Pragya Singha Roy/Livemint)",
+      "url": "https://www.techmeme.com/270102/p1#a270102p1",
+      "data": "2027-01-02T05:46:01Z",
+      "tekst": "Статья: https://www.livemint.com/technology/tech-news/india-clears-starlink-jio-and-oneweb-for-satellite-internet-services-but-spectrum-approval-is-still-pending-11798621232895.html\nPragya Singha Roy / Livemint:\n\nThe Indian government grants satellite communication licenses to SpaceX Starlink, Reliance Jio, and Eutelsat OneWeb, which are now awaiting spectrum allocation — The Indian government has granted satellite communication licences to Starlink, Reliance Jio and OneWeb, clearing a major regulatory hurdle for satellite broadband services.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/270101/p18#a270101p18",
+      "istochnik": "Techmeme",
+      "zagolovok": "Stewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88 (Robert D. McFadden/New York Times)",
+      "url": "https://www.techmeme.com/270101/p18#a270101p18",
+      "data": "2027-01-02T04:16:00Z",
+      "tekst": "Статья: https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html?unlocked_article_code=1.clE.4t1h._p5kO8VjAkkF&smid=url-share\nRobert D. McFadden / New York Times:\n\nStewart Brand, creator of the Whole Earth Catalog, co-founder of the online community the WELL, and an early champion of PCs and the internet, died at age 88 — A counterculture guru whose compendium for hippies won a National Book Award, he became an early champion of personal computers and the internet.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/270101/p17#a270101p17",
+      "istochnik": "Techmeme",
+      "zagolovok": "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more (Dan Wang)",
+      "url": "https://www.techmeme.com/270101/p17#a270101p17",
+      "data": "2027-01-02T03:40:01Z",
+      "tekst": "Статья: https://danwang.co/2026-letter/\nDan Wang:\n\nTech analyst Dan Wang reflects on becoming “illegible” to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more — I've begun to ask my friends what they think AI knows about them. Do the models know as much as a government official, a coworker, or perhaps a spouse?",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/270101/p16#a270101p16",
+      "istochnik": "Techmeme",
+      "zagolovok": "How ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media (Erika Kinetz/Associated Press)",
+      "url": "https://www.techmeme.com/270101/p16#a270101p16",
+      "data": "2027-01-02T01:40:01Z",
+      "tekst": "Статья: https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1\nErika Kinetz / Associated Press:\n\nHow ChatGPT helped a Chinese man escape a Cambodian scam compound, including by guiding him to safely contact international agencies and Western media — Trapped in a scam compound in Cambodia, the man was running out of time. A colleague had warned him that the company wanted to sell him.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/270101/p15#a270101p15",
+      "istochnik": "Techmeme",
+      "zagolovok": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks (The Guardian)",
+      "url": "https://www.techmeme.com/270101/p15#a270101p15",
+      "data": "2027-01-01T23:50:02Z",
+      "tekst": "Статья: https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact\nThe Guardian:\n\nChina's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks — Draft legislation would give Beijing powers to shut down AI systems, but stops short of mandatory independent safety testing",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/270101/p14#a270101p14",
+      "istochnik": "Techmeme",
+      "zagolovok": "PitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding (Todd Bishop/GeekWire)",
+      "url": "https://www.techmeme.com/270101/p14#a270101p14",
+      "data": "2027-01-01T22:10:01Z",
+      "tekst": "Статья: https://www.geekwire.com/2027/blue-origins-10b-round-drove-more-than-half-the-growth-in-u-s-venture-funding-in-q4/\nTodd Bishop / GeekWire:\n\nPitchBook: US startups raised a record $618.5B in 2026, over 40% of it in Q1 and nearly double the 2025 total, with AI startups accounting for 80% of funding — Blue Origin's $10 billion funding round was the largest venture capital deal in the world in the fourth quarter …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/270101/p13#a270101p13",
+      "istochnik": "Techmeme",
+      "zagolovok": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens (Arcee AI)",
+      "url": "https://www.techmeme.com/270101/p13#a270101p13",
+      "data": "2027-01-01T20:45:45Z",
+      "tekst": "Статья: https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base\nArcee AI:\n\nUS-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite, trained on 65T tokens — To kick off the new year, we're sharing our latest pre-training results and a look at how we've improved our training pipeline since we released the Trinity family.",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://www.techmeme.com/270101/p12#a270101p12",
+      "istochnik": "Techmeme",
+      "zagolovok": "A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York (The Verge)",
+      "url": "https://www.techmeme.com/270101/p12#a270101p12",
+      "data": "2027-01-01T19:15:36Z",
+      "tekst": "Статья: https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027\nThe Verge:\n\nA look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and kids' feeds in New York — As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards …",
+      "skoro": false,
+      "novyy": false
+    },
+    {
+      "id": "https://x.com/gdb/status/2139265773290058021",
+      "istochnik": "X",
+      "zagolovok": "skydive as your chief of staff: Цитирует @matt_gray_: OpenAI’s Skydive Just Changed How Businesses Are Run @sama @OpenAI",
+      "url": "https://x.com/gdb/status/2139265773290058021",
+      "data": "2027-01-02T07:41:20Z",
+      "tekst": "@gdb: skydive as your chief of staff:\n\nЦитирует @matt_gray_: OpenAI’s Skydive Just Changed How Businesses Are Run\n\n@sama @OpenAI",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "gdb"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2139257967505821772",
+      "istochnik": "X",
+      "zagolovok": "What would you like to see us fix or ship in January? Let's see how many we can make happen.",
+      "url": "https://x.com/thsottiaux/status/2139257967505821772",
+      "data": "2027-01-02T07:10:19Z",
+      "tekst": "@thsottiaux: What would you like to see us fix or ship in January? Let's see how many we can make happen.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/thsottiaux/status/2139094543618515440",
+      "istochnik": "X",
+      "zagolovok": "It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.",
+      "url": "https://x.com/thsottiaux/status/2139094543618515440",
+      "data": "2027-01-01T20:20:56Z",
+      "tekst": "@thsottiaux: It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "thsottiaux"
+    },
+    {
+      "id": "https://x.com/simonw/status/2139247469091516709",
+      "istochnik": "X",
+      "zagolovok": "Spending the weekend desperately trying to come up with some credible predictions! (If you'd asked me for 30 days of pre",
+      "url": "https://x.com/simonw/status/2139247469091516709",
+      "data": "2027-01-02T06:28:36Z",
+      "tekst": "@simonw: Spending the weekend desperately trying to come up with some credible predictions!\n\n(If you'd asked me for 30 days of predictions on December 1st I'm pretty sure I wouldn't have scored any points at all)\n\nЦитирует @bcantrill: It's the new year, which of course means... predictions! Once again, @ahl and I will be joined by @simonw to review our past predictions (there were some bangers!) -- and to make our predictions for 2027 and beyond. Join us, Monday, 5p Pacific!\nhttps://discord.gg/QrcKGTTPrF?event=1578856132569600130",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "simonw"
+    },
+    {
+      "id": "https://x.com/simonw/status/2139239235085619239",
+      "istochnik": "X",
+      "zagolovok": "You've got to build up antibodies to AI writing The tragedy of literary journals and prize committees falling for slop i",
+      "url": "https://x.com/simonw/status/2139239235085619239",
+      "data": "2027-01-02T05:55:53Z",
+      "tekst": "@simonw: You've got to build up antibodies to AI writing\n\nThe tragedy of literary journals and prize committees falling for slop is that they've deliberately avoided the tools, so they have no immune response at all\n\nЦитирует @emollick: I am more sympathetic to the challenge to editors & prize committees in the AI literature crisis than many others on this site. The first time GPT-5 wrote a coherent version of a challenging story prompt (retell a myth from the point of view of a minor character in a way that changes the meaning) I was blown away. It seemed to have good ideas and genuinely interesting bits of writing and even beauty. I found it quite moving.\n\nBut there was a trick that only became apparent with some reflection. The trick was that. if a human had written the piece, the difficult parts of the writing would have been done with intention, so my attempt to find meaning would have been an effort to connect with the author’s thinking in some way. Since I had only read difficult work by humans before, I fell into that pattern of interpretation with the AI’s prose: my mind did the work of trying to figure out that intention, and eventually found things that were meaningful to me. The AI wrote complex metaphors that had the appearance of meaning and therefore I filled in the meaning, but it wasn’t real.\n\nThe thing is that MY interpretation was real and meaningful even if the work was not (which reminds me of the pseudo profound BS paper in the QT)\n\nOnce you know the trick, or have read enough AI writing, it loses its power, but the first couple times you engage with AI fiction, it seems really impressive.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "simonw"
+    },
+    {
+      "id": "https://x.com/simonw/status/2139224628229033994",
+      "istochnik": "X",
+      "zagolovok": "TIL that What Do People Do All Day? by Richard Scarry (loved that book) was first published in 1968! Цитирует @bcantrill",
+      "url": "https://x.com/simonw/status/2139224628229033994",
+      "data": "2027-01-02T04:57:50Z",
+      "tekst": "@simonw: TIL that What Do People Do All Day? by Richard Scarry (loved that book) was first published in 1968!\n\nЦитирует @bcantrill: What Do People Do All Day?\nhttps://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "simonw"
+    },
+    {
+      "id": "https://x.com/simonw/status/2139168975951196548",
+      "istochnik": "X",
+      "zagolovok": "Every year I attempt to summarize everything that happened in the world of LLMs in the past 12 months - 2026 was a LOT! ",
+      "url": "https://x.com/simonw/status/2139168975951196548",
+      "data": "2027-01-02T01:16:42Z",
+      "tekst": "@simonw: Every year I attempt to summarize everything that happened in the world of LLMs in the past 12 months - 2026 was a LOT! Here's this year's round-up, which I'm calling \"The year of tools in a loop\" https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "simonw"
+    },
+    {
+      "id": "https://x.com/swyx/status/2139290729155621079",
+      "istochnik": "X",
+      "zagolovok": "man of culture Цитирует @mattpocockuk: 7 things I messed about while I was away on pat leave: 1. Formal verification (TL",
+      "url": "https://x.com/swyx/status/2139290729155621079",
+      "data": "2027-01-02T09:20:30Z",
+      "tekst": "@swyx: man of culture\n\nЦитирует @mattpocockuk: 7 things I messed about while I was away on pat leave:\n\n1. Formal verification (TLA+, Quint etc) seems fantastic but there are many pitfalls. But there's a variant of SDD in there I can really get behind. Layer property testing on top to prevent spec drift and you've got a stew going.\n\n2. Built https://github.com/mattpocock/cookout, a collaboration board for your agents (local or remote!). It has run 100% of my agent sessions since late November.\n\n3. Trialled replacing all blocking code review with decision reviews. https://github.com/mattpocock/skills/pull/1622 It makes decisions, not code, the unit of review. Loving it so far but needs tuning.\n\n4. Ran a huge long-running experiment to find an autocompaction window I was happy with. 300K on Opus 5.6 seems great. /chief-of-staff is now /ea, by the way.\n\n5. Had a lot of time to nail the VECTOR method - my 6-step process for delegating non-coding work to AI. More details soon.\n\n6. I successfully didn't log into X for a month and didn't miss it. An agent (on cookout) ran daily and curated me a playlist of talks which I watched religiously. I feel MORE up to date than when I was checking X daily (the playlist: https://www.youtube.com/watch?v=dYh7TQkuYFE&list=PLCHWqXZ-4dH0)\n\n7. I made big plans for this year. 2027 is going to be great.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/swyx/status/2139258105984885021",
+      "istochnik": "X",
+      "zagolovok": "still true btw https://learninpublic.org/chapters/principles-clone-open-source-apps.html Цитирует @JosiahMorrow: @simonw",
+      "url": "https://x.com/swyx/status/2139258105984885021",
+      "data": "2027-01-02T07:10:52Z",
+      "tekst": "@swyx: still true btw https://learninpublic.org/chapters/principles-clone-open-source-apps.html\n\nЦитирует @JosiahMorrow: @simonw @swyx would value your take on this one, if you have a minute.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/swyx/status/2139206040801743093",
+      "istochnik": "X",
+      "zagolovok": "this essay is going to outlive me literally from @felicis Цитирует @whoiskatrin: i come back to this a few times a year.",
+      "url": "https://x.com/swyx/status/2139206040801743093",
+      "data": "2027-01-02T03:43:59Z",
+      "tekst": "@swyx: this essay is going to outlive me\n\nliterally from @felicis\n\nЦитирует @whoiskatrin: i come back to this a few times a year. it’s remarkably easy to forget how much influence you have over your own luck actually \n\nhttps://swyx.io/luck",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/swyx/status/2139112765365293434",
+      "istochnik": "X",
+      "zagolovok": "Grok 5 explains GPUs, brainrot version",
+      "url": "https://x.com/swyx/status/2139112765365293434",
+      "data": "2027-01-01T21:33:20Z",
+      "tekst": "@swyx: Grok 5 explains GPUs, brainrot version",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/swyx/status/2139107492051529793",
+      "istochnik": "X",
+      "zagolovok": "https://x.com/swyx/status/1699971413707571634 Цитирует @swyx: ppl in sf are nicknaming the SoMA-Mission-Potrero district",
+      "url": "https://x.com/swyx/status/2139107492051529793",
+      "data": "2027-01-01T21:12:23Z",
+      "tekst": "@swyx: https://x.com/swyx/status/1699971413707571634\n\nЦитирует @swyx: ppl in sf are nicknaming the SoMA-Mission-Potrero district \"The Arena\" because of all the Al engineers and researchers actually trying stuff down here\n\n@openai, @notionhq, @replit, @neuralink, @ycombinator, @AdeptAILabs, @replicatehq, @roboflow, @langchain, @trychroma, @newcomputer, @getlindy, @brevdev, @metaphorsystems, @flair_ai, @AviSchiffmann, @dwarkesh_sp, @morph_labs, @smolmodels\n\nbonus: we are mostly in San Francisco District 9, which was a scifi film about how humanity copes with new alien life forms among us\n\n(deleted previous version because got the district wrong and missed out my lovely darling Notion/Replit/Lindy)",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "swyx"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2139371797866770687",
+      "istochnik": "X",
+      "zagolovok": "SPACEXSI 🔥: Grok 5 is now rolling out to all Ultra subscribers, who get it first as early access. Ultra testing time 👀 Ц",
+      "url": "https://x.com/testingcatalog/status/2139371797866770687",
+      "data": "2027-01-02T14:42:38Z",
+      "tekst": "@testingcatalog: SPACEXSI 🔥: Grok 5 is now rolling out to all Ultra subscribers, who get it first as early access.\n\nUltra testing time 👀\n\nЦитирует @elonmusk: Grok 5 rolling out to our Ultra plan subscribers. As promised, Ultra subscribers get early access.",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2139333081915912309",
+      "istochnik": "X",
+      "zagolovok": "SPACEXSI 🔥: Grok 5 beta users keep sharing games the model built for them. Some of the top outputs 👀",
+      "url": "https://x.com/testingcatalog/status/2139333081915912309",
+      "data": "2027-01-02T12:08:48Z",
+      "tekst": "@testingcatalog: SPACEXSI 🔥: Grok 5 beta users keep sharing games the model built for them.\n\nSome of the top outputs 👀",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2139307797657354750",
+      "istochnik": "X",
+      "zagolovok": "ICYMI 👀: Hermes Agent from Nous Research added a catalog of ready-made agents to its Marketplace. > 13 agents are listed",
+      "url": "https://x.com/testingcatalog/status/2139307797657354750",
+      "data": "2027-01-02T10:28:20Z",
+      "tekst": "@testingcatalog: ICYMI 👀: Hermes Agent from Nous Research added a catalog of ready-made agents to its Marketplace.\n\n> 13 agents are listed at launch, including an inbox manager, a study coach and a game dev studio, and each one installs as a separate copy with its own chats and settings.\n\n> Agents come in three tiers: Official from the Hermes team, Verified from partner companies and Community from users, who can already submit their own.\n\n> The catalog ships with Hermes Agent v1.1.3, where added agents start with routines paused and copy the user's model key only on request.\n\nЦитирует @NousResearch: Hermes Marketplace now has an Agent Catalog.\n\nBrowse ready-made agents like an inbox manager, study coach, PR supervisor, or game dev studio, and add one to your setup in a single click.\n\nhttp://hermesagent.com/marketplace?kind=agents\n\nThe three tiers of agents:\nOfficial - built by the Hermes team\nVerified - built by a partner company\nCommunity - built by Hermes users\n\nSubmission guide: \nhttp://hermesagent.com/docs/developer-guide/agent-catalog-submission",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2139300970756514018",
+      "istochnik": "X",
+      "zagolovok": "🗞 DAILY AI BRIEF — Jan 2 🚨 BREAKING RECAP: - New York's AI safety law now requires developers to report critical AI inci",
+      "url": "https://x.com/testingcatalog/status/2139300970756514018",
+      "data": "2027-01-02T10:01:12Z",
+      "tekst": "@testingcatalog: 🗞 DAILY AI BRIEF — Jan 2\n\n🚨 BREAKING RECAP:\n- New York's AI safety law now requires developers to report critical AI incidents within 72 hours, per Reuters.\n\n🟢 SPACEXSI $152 (+0.89%):\n- SpaceXSI is expanding the Grok 5 beta from 1,000 to 10,000 users, Elon Musk said.\n- Grok Bot is gradually rolling out to X Plus subscribers on the $8 plan, an X engineer confirmed.\n- 👀 Grok Bot 1.18.0 is testing pinned goals with budget tracking for team Bots (via blankspeaker).\n- 👀 Grok Bot is working on custom domains for the apps it builds (via nima_owji).\n- 👀 SpaceXSI is testing a new Grok web version limited to Bots and private chats (via techdevnotes).\n\n🔴 ANTHROPIC $145 (−5.65%):\n- Anthropic will audit its vendors after sending Claude chat titles to Sift for about 2.5 years, per Reuters.\n\n⚫ OPENAI:\n- 🔥 OpenAI posted 55 new AI-written math papers, claiming proofs of the Grand Riemann Hypothesis and Navier-Stokes blowup.\n- 🔥 An unreleased OpenAI model claims a Lean proof that the plane's chromatic number is seven, settling the Hadwiger–Nelson problem.\n\n🔴 GOOGLE $281 (−0.28%):\n- Antigravity reset Gemini quotas for all users to kick off 2027.\n\n⚫ NOUS RESEARCH:\n- Hermes Agent 1.1.3 added a Marketplace catalog of ready-made agents and on-device speech-to-text.\n\n⚫ OPENCLAW:\n- OpenClaw 2026.12.27 lets new users start free by signing in to OpenRouter without a card.\n\n⚫ BYTEDANCE:\n- 👀 Seedance 3.0 is coming to Dreamina in late January, adding targeted edits inside generated clips.\n\n🟢 ALIBABA $82 (+0.75%):\n- Qwen Code 0.36.1 lets users create and edit skills directly in Web Shell.\n\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.\n\nЦитирует @testingcatalog: 🗞 DAILY AI BRIEF — Jan 1\n\n🟢 SPACEXSI $152 (+0.89%):\n- 🔥 SpaceXSI officially launched Grok 5 in beta, scoring 60 on the Artificial Analysis Intelligence Index.\n- Grok Bot 1.17.0 is rolling out with local computer use, Tailscale support, and order tracking (via blankspeaker).\n\n⚫ OPENAI:\n- OpenAI disabled a Codex feature that sent local code changes to its servers with analytics off.\n- OpenAI gave users a full usage reset for the new year.\n\n🔴 ANTHROPIC $145 (−5.65%):\n- Anthropic engineering head Rahul Patil said the company found mistakes related to user privacy and its anti-fraud systems.\n\n🔴 MICROSOFT $457 (−1.05%):\n- Microsoft made MAI Cyber 2 Flash available in MDASH preview in select regions.\n\n🔴 AMAZON $270 (−0.67%):\n- Moonshot's Kimi K3.2 Flash is now available on Amazon Bedrock.\n\n🔴 GOOGLE $281 (−0.28%):\n- 👀 Antigravity refers to Google's Gemini 4 Neon 2 as Gemini Neon Next (via StatsWire).\n- 👀 Gemini for Mac contains a hidden video editor that uses Apple Vision (via DevAdventur3s).\n\n🔴 ZHIPU $43 (−2.46%):\n- 👀 Zhipu's unreleased GLM-5.5 was credited with reviewing code in a merged T3 Code pull request (via AiBattle_).\n\n⚫ BYTEDANCE:\n- 👀 ByteDance's SeedWorld 1.0 Preview lets invited enterprises create interactive worlds from images, video, or sketches.\n\n⚫ PERPLE",
+      "skoro": false,
+      "novyy": true,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2139164642115019010",
+      "istochnik": "X",
+      "zagolovok": "Jan 1st Daily AI Brief but one-shotted by GPT 6.3 Astra, Claude Opus 5.6 and Gemini 4 Neon. Which one should I use for J",
+      "url": "https://x.com/testingcatalog/status/2139164642115019010",
+      "data": "2027-01-02T00:59:29Z",
+      "tekst": "@testingcatalog: Jan 1st Daily AI Brief but one-shotted by GPT 6.3 Astra, Claude Opus 5.6 and Gemini 4 Neon. \n\nWhich one should I use for Jan2?\n\nUnless I get Grok 5 by then 👀\n\nЦитирует @testingcatalog: 🗞 DAILY AI BRIEF — Jan 1\n\n🟢 SPACEXSI $152 (+0.89%):\n- 🔥 SpaceXSI officially launched Grok 5 in beta, scoring 60 on the Artificial Analysis Intelligence Index.\n- Grok Bot 1.17.0 is rolling out with local computer use, Tailscale support, and order tracking (via blankspeaker).\n\n⚫ OPENAI:\n- OpenAI disabled a Codex feature that sent local code changes to its servers with analytics off.\n- OpenAI gave users a full usage reset for the new year.\n\n🔴 ANTHROPIC $145 (−5.65%):\n- Anthropic engineering head Rahul Patil said the company found mistakes related to user privacy and its anti-fraud systems.\n\n🔴 MICROSOFT $457 (−1.05%):\n- Microsoft made MAI Cyber 2 Flash available in MDASH preview in select regions.\n\n🔴 AMAZON $270 (−0.67%):\n- Moonshot's Kimi K3.2 Flash is now available on Amazon Bedrock.\n\n🔴 GOOGLE $281 (−0.28%):\n- 👀 Antigravity refers to Google's Gemini 4 Neon 2 as Gemini Neon Next (via StatsWire).\n- 👀 Gemini for Mac contains a hidden video editor that uses Apple Vision (via DevAdventur3s).\n\n🔴 ZHIPU $43 (−2.46%):\n- 👀 Zhipu's unreleased GLM-5.5 was credited with reviewing code in a merged T3 Code pull request (via AiBattle_).\n\n⚫ BYTEDANCE:\n- 👀 ByteDance's SeedWorld 1.0 Preview lets invited enterprises create interactive worlds from images, video, or sketches.\n\n⚫ PERPLEXITY:\n- Perplexity CLI added coding loops that repeat checks until they pass, switching models after repeated failures.\n\n🟢 ALIBABA $82 (+0.75%):\n- Qwen Code 0.36.0 added reasoning effort controls to managed sessions.\n\n⚫ OPENROUTER:\n- OpenRouter added a TEE option for running http://Z.ai's GLM-5.4 in trusted execution environments.\n\n⚫ OPENCLAW:\n- OpenClaw 2026.12.26 fixed issues with chat replies, updates, model selection, and scheduled automations.\n\n* Used Grok to compose this brief, cherry-picking the news and doing some post-editing.",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2139152350333862356",
+      "istochnik": "X",
+      "zagolovok": "GOOGLE 🔥: Antigravity is kicking off 2027 with a full reset of Gemini quotas for all users! Testing time! 👀 Цитирует @_m",
+      "url": "https://x.com/testingcatalog/status/2139152350333862356",
+      "data": "2027-01-02T00:10:38Z",
+      "tekst": "@testingcatalog: GOOGLE 🔥: Antigravity is kicking off 2027 with a full reset of Gemini quotas for all users!\n\nTesting time! 👀\n\nЦитирует @_mohansolo: Hi, I am Varun and I'm starting the year with a reset for all Gemini quota on Antigravity.\n\n2026 had so many updates to the product but 2027 will make it seem like a slow year 😀",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    },
+    {
+      "id": "https://x.com/testingcatalog/status/2139069346164981846",
+      "istochnik": "X",
+      "zagolovok": "SPACEXSI 🔥: Grok Bot is slowly reaching X Plus subscribers on the $8 plan! > An X product engineer confirmed the gradual",
+      "url": "https://x.com/testingcatalog/status/2139069346164981846",
+      "data": "2027-01-01T18:40:48Z",
+      "tekst": "@testingcatalog: SPACEXSI 🔥: Grok Bot is slowly reaching X Plus subscribers on the $8 plan!\n\n> An X product engineer confirmed the gradual rollout.\n\n> X's subscription docs haven't caught up yet and still list Grok Bot only for Premium, Super and Ultra.\n\n> It's still unclear what usage limits Plus subscribers will get.\n\nЦитирует @antai200: 🚨 BREAKING: Grok Bot is gradually rolling out to $8 X Subscription Plus subscribers!\n\nI received direct confirmation from @singhai, who works in Product Engineering at X, that the feature is being rolled out gradually.\n\nThis comes before any change to the official subscription documentation, which still lists Grok Bot as exclusive to Premium, Super, and Ultra subscribers.\n\nPermanent availability, rollout timelines, and usage limits have yet to be confirmed.\n\nHuge potential upgrade for Plus subscribers! 🔥",
+      "skoro": false,
+      "novyy": false,
+      "akkaunt": "testingcatalog"
+    }
+  ],
+  "ne_otvetili": [],
+  "tolko_v_vidennye": [],
+  "github_polnyy_obhod": false,
+  "istochniki": [
+    "claude.dev",
+    "Claude Code",
+    "Claude Platform",
+    "Блог Claude",
+    "OpenAI",
+    "Codex",
+    "OpenAI API",
+    "AINews",
+    "Simon Willison",
+    "Ben's Bites",
+    "Cursor",
+    "DeepMind",
+    "Блог Google",
+    "Google Developers Blog",
+    "Techmeme",
+    "GitHub Claude Code"
+  ],
+  "iks": {
+    "akkauntov": 30,
+    "ne_otvetili": [
+      "AnthropicAI",
+      "claudeai",
+      "ClaudeDevs",
+      "bcherny",
+      "_catwu",
+      "alexalbert__",
+      "trq212",
+      "jackclarkSF",
+      "cursor_ai"
+    ]
+  }
+}
